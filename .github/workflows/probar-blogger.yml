@@ -1,0 +1,90 @@
+name: Probar Blogger
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Crear borrador de prueba
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import sys
+          import urllib.parse
+          import urllib.request
+          import urllib.error
+
+          def enviar(url, datos, headers):
+              request = urllib.request.Request(
+                  url, data=datos, headers=headers, method="POST"
+              )
+              try:
+                  with urllib.request.urlopen(request, timeout=60) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as error:
+                  print(f"Error HTTP {error.code}")
+                  try:
+                      detalle = json.loads(error.read())
+                      problema = detalle.get("error")
+                      if isinstance(problema, dict):
+                          print(problema.get("message", "Error de Google"))
+                      else:
+                          print(problema or "Error de autorización")
+                  except Exception:
+                      print("No se pudo interpretar la respuesta de Google.")
+                  sys.exit(1)
+
+          nombres = (
+              "GOOGLE_CLIENT_ID",
+              "GOOGLE_CLIENT_SECRET",
+              "GOOGLE_REFRESH_TOKEN",
+          )
+          for nombre in nombres:
+              if not os.environ.get(nombre):
+                  sys.exit(f"Falta el secreto: {nombre}")
+
+          datos = urllib.parse.urlencode({
+              "client_id": os.environ["GOOGLE_CLIENT_ID"],
+              "client_secret": os.environ["GOOGLE_CLIENT_SECRET"],
+              "refresh_token": os.environ["GOOGLE_REFRESH_TOKEN"],
+              "grant_type": "refresh_token",
+          }).encode()
+
+          autorizacion = enviar(
+              "https://oauth2.googleapis.com/token",
+              datos,
+              {"Content-Type": "application/x-www-form-urlencoded"},
+          )
+
+          entrada = {
+              "title": "Prueba de conexión automática — Money Meets AI",
+              "content": (
+                  "<p>La conexión entre GitHub Actions y Blogger funciona.</p>"
+                  "<p>Este borrador es una prueba técnica.</p>"
+              ),
+          }
+
+          resultado = enviar(
+              "https://www.googleapis.com/blogger/v3/blogs/"
+              "2588723661486266159/posts?isDraft=true",
+              json.dumps(entrada).encode(),
+              {
+                  "Authorization": "Bearer " + autorizacion["access_token"],
+                  "Content-Type": "application/json",
+              },
+          )
+
+          print("Borrador creado correctamente.")
+          print("ID de la entrada:", resultado["id"])
+          PY
