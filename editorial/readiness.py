@@ -12,7 +12,12 @@ def main():
     try:
         blogger = Blogger(read('config.json'))
         result['blogger'] = 'connected'
-        result['existing_posts_including_drafts'] = len(blogger.posts())
+        posts = blogger.posts()
+        result['existing_posts_including_drafts'] = len(posts)
+        result['published_posts'] = sum(p.get('status') == 'LIVE' for p in posts)
+        result['draft_posts'] = sum(p.get('status') == 'DRAFT' for p in posts)
+        tracked = {r['id'] for r in read('data/state.json')['records']}
+        result['tracked_editorial_posts'] = [{'id': p['id'], 'title': p['title'], 'status': p['status']} for p in posts if p['id'] in tracked]
     except Exception as error:
         result['blogger'] = str(error) if isinstance(error, Blocked) else 'connection_failed'
     if result['gemini_key_present']:
@@ -35,4 +40,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-

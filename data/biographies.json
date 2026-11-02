@@ -1,7 +1,41 @@
 [
-  {"person":"Katherine Johnson","title":"Katherine Johnson: las matemáticas detrás de los vuelos espaciales","sources":["https://science.nasa.gov/people/katherine-johnson/","https://www.nasa.gov/katherine-johnson/"]},
-  {"person":"Margaret Hamilton","title":"Margaret Hamilton: ingeniería de software y misiones espaciales","sources":["https://computerhistory.org/profile/margaret-hamilton/"]},
-  {"person":"Donald Knuth","title":"Donald Knuth: algoritmos, enseñanza y tipografía digital","sources":["https://computerhistory.org/profile/donald-knuth/","https://computerhistory.org/profile/donald-e-knuth/"]},
-  {"person":"Alan Kay","title":"Alan Kay: las ideas detrás de la computación personal","sources":["https://computerhistory.org/profile/alan-kay/","https://computerhistory.org/profile/alan-kay-2/"]},
-  {"person":"Mary Jackson","title":"Mary Jackson: ingeniería y oportunidades en la NASA","sources":["https://www.nasa.gov/history/mary-w-jackson/"]}
+  {
+    "person": "Katherine Johnson",
+    "title": "Katherine Johnson: las matemáticas detrás de los vuelos espaciales",
+    "sources": [
+      "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
+      "https://science.nasa.gov/people/katherine-johnson/",
+      "https://www.nasa.gov/katherine-johnson/"
+    ]
+  },
+  {
+    "person": "Margaret Hamilton",
+    "title": "Margaret Hamilton: ingeniería de software y misiones espaciales",
+    "sources": [
+      "https://computerhistory.org/profile/margaret-hamilton/"
+    ]
+  },
+  {
+    "person": "Donald Knuth",
+    "title": "Donald Knuth: algoritmos, enseñanza y tipografía digital",
+    "sources": [
+      "https://computerhistory.org/profile/donald-knuth/",
+      "https://computerhistory.org/profile/donald-e-knuth/"
+    ]
+  },
+  {
+    "person": "Alan Kay",
+    "title": "Alan Kay: las ideas detrás de la computación personal",
+    "sources": [
+      "https://computerhistory.org/profile/alan-kay/",
+      "https://computerhistory.org/profile/alan-kay-2/"
+    ]
+  },
+  {
+    "person": "Mary Jackson",
+    "title": "Mary Jackson: ingeniería y oportunidades en la NASA",
+    "sources": [
+      "https://www.nasa.gov/history/mary-w-jackson/"
+    ]
+  }
 ]

@@ -1,0 +1,37 @@
+name: Apply audited corrections to existing drafts only
+on:
+  push:
+    branches: [main]
+    paths: ['editorial/apply_draft_corrections.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: money-meets-ai-editorial
+  cancel-in-progress: false
+jobs:
+  corrections:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m editorial.apply_draft_corrections
+        env:
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID || secrets.GOOGLE_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET || secrets.GOOGLE_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN || secrets.GOOGLE_REFRESH_TOKEN }}
+          ENABLE_PUBLISH: 'false'
+      - name: Preserve corrected content fingerprints
+        if: always()
+        run: |
+          git config user.name "money-meets-ai-bot"
+          git config user.email "money-meets-ai-bot@users.noreply.github.com"
+          git add data/state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Record audited draft corrections without publication"
+            git push
+          fi

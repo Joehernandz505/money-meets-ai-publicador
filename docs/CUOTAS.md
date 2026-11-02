@@ -1,5 +1,13 @@
 # Cuotas y coste cero: comprobación del 1 de noviembre de 2026
 
+## Actualización de la prueba con clave conectada
+
+GitHub detectó `GEMINI_API_KEY`, el catálogo respondió HTTP 200 y Blogger mantuvo su autorización. La primera generación con `gemini-2.5-flash-lite` respondió HTTP 404 pese a aparecer en el catálogo; no se trata como una prueba exitosa del modelo. Se migró a `gemini-3.5-flash-lite`, identificador confirmado en el catálogo con `generateContent` y en la [documentación oficial del modelo](https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite). La [tarifa oficial](https://ai.google.dev/gemini-api/docs/pricing) muestra entrada y salida gratuitas en Free Tier; en la inspección de esta cuenta figuraban 15 RPM, 250.000 TPM y 500 RPD para este modelo.
+
+La producción mantiene el techo local de doce llamadas diarias. Durante las pruebas **exclusivamente en borrador** se permite un máximo de 32 intentos diarios, para probar correcciones y recuperación, dentro de la cuota gratuita observada. El contador incluye los intentos fallidos, también el del modelo anterior. No hay cambio automático a planes de pago. El flujo de prueba fuerza `ENABLE_PUBLISH=false`, no configura respaldo y no activa horario alguno.
+
+Las propuestas sin validar y los contenidos que aprueban quedan guardados en el repositorio privado. Así se pueden examinar los fallos y retomar contenidos con fuentes sin cambios; una propuesta no equivale a aprobación y siempre pasa los controles antes de insertarse en Blogger. Los artículos con observaciones tienen como máximo una corrección automática, seguida de otra comprobación factual completa.
+
 ## Comprobación directa de la cuenta
 
 Después de la investigación pública se abrió la sesión existente de AI Studio. Tanto `Proyecto de Gemini` como `Default Gemini Project` aparecen con **Nivel gratuito** y la opción «Configurar la facturación». En el segundo proyecto, `gen-lang-client-0525279619`, la tabla de cuotas mostró:

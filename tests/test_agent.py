@@ -5,6 +5,7 @@ from unittest.mock import patch, Mock
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
                              Blogger, slot, official, render, image_for, read, Models, run)
 from editorial.layout_drafts import build
+from editorial import apply_draft_corrections
 
 
 class SafetyTests(unittest.TestCase):
@@ -103,6 +104,28 @@ class SafetyTests(unittest.TestCase):
              'claims': [{'claim': 'test', 'quote': 'literal evidence from document', 'source_url': 'https://nist.gov/a'}] * 3}
         with self.assertRaises(Blocked):
             evidence_valid(a, [{'url': 'https://nist.gov/a', 'text': 'literal evidence from document'}])
+
+    def test_corrections_refuse_live_post_before_any_patch(self):
+        values = {'validation.json': {'approved': False}, 'config.json': {},
+                  'data/state.json': {'records': [{'id': '1', 'key': 'slot', 'content_sha256': 'old'}]},
+                  'data/draft-corrections.json': [{'id': '1', 'bundle': 'data/prepared/test.json'}],
+                  'data/prepared/test.json': {'key': 'slot'}}
+        blogger = Mock()
+        blogger.request.return_value = {'id': '1', 'status': 'LIVE'}
+        with patch.object(apply_draft_corrections, 'read', side_effect=lambda name: values[name]), patch.object(apply_draft_corrections, 'Blogger', return_value=blogger), self.assertRaises(Blocked):
+            apply_draft_corrections.main()
+        blogger.request.assert_called_once_with('GET', '/posts/1')
+
+    def test_profile_update_uses_editorial_local_date(self):
+        a = {'title': 'Test', 'lead': 'Test', 'person': 'Person', 'sections': [],
+             'facts': [{'label': 'Actualización', 'value': '2 de noviembre de 2026.'}] * 6,
+             'related_urls': ['https://moneymeets-ai.blogspot.com/a', 'https://moneymeets-ai.blogspot.com/b']}
+        image = {'url': 'https://example.org/i.jpg', 'alt': 'portrait', 'author': 'Author', 'source_url': 'https://example.org/',
+                 'license_url': 'https://creativecommons.org/licenses/by/4.0/', 'license': 'CC BY 4.0', 'changes': 'Sin cambios'}
+        with patch('editorial.agent.editorial_date', return_value='1 de noviembre de 2026'):
+            content = render(a, 'Biografías', image, [], [{'url': u, 'title': 'Existing'} for u in a['related_urls']])
+        self.assertIn('1 de noviembre de 2026', content)
+        self.assertNotIn('2 de noviembre de 2026', content)
 
 
 if __name__ == '__main__':

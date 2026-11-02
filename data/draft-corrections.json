@@ -1,0 +1,31 @@
+[
+  {
+    "id": "8985266787281874156",
+    "bundle": "data/prepared/2026-11-01/91f0b92c574c4097137f524c.json",
+    "labels": [
+      "IA"
+    ]
+  },
+  {
+    "id": "6180997457599458260",
+    "bundle": "data/prepared/2026-11-01/b1508182f85f8cd6a95c68e2.json",
+    "labels": [
+      "Economía"
+    ]
+  },
+  {
+    "id": "7063370396731715399",
+    "bundle": "data/prepared/2026-11-01/00fdeb2099f899aa157396b9.json",
+    "labels": [
+      "Tecnología"
+    ]
+  },
+  {
+    "id": "748258695615951630",
+    "bundle": "data/prepared/2026-11-01/1900b4b5f266041df4abba01.json",
+    "labels": [
+      "Biografías",
+      "Tecnología"
+    ]
+  }
+]
