@@ -111,10 +111,10 @@ class SafetyTests(unittest.TestCase):
                   'data/draft-corrections.json': [{'id': '1', 'bundle': 'data/prepared/test.json'}],
                   'data/prepared/test.json': {'key': 'slot'}}
         blogger = Mock()
-        blogger.request.return_value = {'id': '1', 'status': 'LIVE'}
+        blogger.posts.return_value = [{'id': '1', 'status': 'LIVE'}]
         with patch.object(apply_draft_corrections, 'read', side_effect=lambda name: values[name]), patch.object(apply_draft_corrections, 'Blogger', return_value=blogger), self.assertRaises(Blocked):
             apply_draft_corrections.main()
-        blogger.request.assert_called_once_with('GET', '/posts/1')
+        blogger.request.assert_not_called()
 
     def test_profile_update_uses_editorial_local_date(self):
         a = {'title': 'Test', 'lead': 'Test', 'person': 'Person', 'sections': [],

@@ -12,6 +12,7 @@ def digest(content):
 def main():
     require(read('validation.json')['approved'] is False, 'Esta corrección pertenece a la validación inicial')
     blogger, state = Blogger(read('config.json')), read('data/state.json')
+    posts = {p['id']: p for p in blogger.posts()}
     plan = []
     for correction in read('data/draft-corrections.json'):
         path = (ROOT / correction['bundle']).resolve()
@@ -19,7 +20,8 @@ def main():
         bundle = read(correction['bundle'])
         records = [r for r in state['records'] if r['id'] == correction['id']]
         require(records and records[-1]['key'] == bundle['key'], 'Registro del borrador no coincide')
-        post = blogger.request('GET', '/posts/' + correction['id'])
+        require(correction['id'] in posts, 'Borrador no encontrado en el catálogo administrativo')
+        post = posts[correction['id']]
         require(post['status'] == 'DRAFT', 'La entrada ya no es borrador; no modificar')
         content = bundle['content'] + '<!-- mma-slot:' + bundle['key'] + ' -->'
         require(digest(post['content']) == records[-1]['content_sha256'], 'El borrador cambió fuera del agente; revisar sin sobrescribir')
