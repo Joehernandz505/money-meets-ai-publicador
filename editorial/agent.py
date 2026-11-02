@@ -199,6 +199,8 @@ con un MÁXIMO TOTAL de 20 palabras por fuente en TODO el artículo. No son obli
 es preferible omitirlas y explicar con palabras propias. Este límite no afecta a claims,
 que son evidencia interna y no se publican.
 claims (lista de {claim,source_url,quote}; evidencia literal en idioma original de cada dato factual).
+Incluye AL MENOS TRES afirmaciones en claims, y tantas como necesites para cubrir
+todos los hechos verificables del texto; dos afirmaciones no son suficientes.
 Incluye hechos verificables de título, entradilla, ficha y cuerpo en claims. No inventes citas.
 Escribe en español claro, con contexto cotidiano, analogías identificadas como editoriales,
 fechas y unidades; separa anuncio, resultado y previsión. Atribuye declaraciones al proveedor.
@@ -431,18 +433,20 @@ def run(mode):
             old_hashes = [(s['url'], s['sha256']) for s in previous.get('sources', [])]
             new_hashes = [(s['url'], s['sha256']) for s in sources]
             if old_hashes == new_hashes and previous.get('topic') == topic and isinstance(previous.get('article', {}).get('person'), str):
-                try:
-                    evidence_valid(previous['article'], sources)
-                    article = previous['article']
-                    print('Recuperada redacción con fuentes sin cambios: ' + category, flush=True)
-                except Blocked:
-                    pass
+                article = previous['article']
+                print('Recuperada propuesta con fuentes sin cambios: ' + category, flush=True)
         if article is None:
             article = models.call(prompt, schema=read('editorial/article-schema.json'))
         if mode == 'draft':
             save('data/proposals/' + day + '/' + key + '.json', {'article': article, 'sources': sources, 'category': category, 'topic': topic, 'status': 'unvalidated'})
         print('Redacción recibida: ' + category, flush=True)
-        evidence_valid(article, sources)
+        try:
+            evidence_valid(article, sources)
+        except Blocked as error:
+            require(not article.get('blocked'), 'Fuentes insuficientes para este artículo')
+            article = models.call(SCHEMA + '\nCorrige esta propuesta conservando el tema y usando SOLO las fuentes. Problema detectado: ' + str(error) + '\n' + json.dumps({'article': article, 'sources': sources, 'catalog': existing}, ensure_ascii=False), schema=read('editorial/article-schema.json'))
+            evidence_valid(article, sources)
+            print('Mapa de evidencia corregido y comprobado: ' + category, flush=True)
         require(isinstance(article.get('person'), str), 'Campo de personaje no es texto')
         if category == 'Biografías':
             require(normalized(article.get('person', '')) == normalized(topic['person']), 'El modelo cambió de personaje')

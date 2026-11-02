@@ -1,5 +1,5 @@
 name: Initial Gemini draft validation - NO PUBLICATION
-# Validation revision 5: licensed reviewed imagery and bounded factual correction.
+# Validation revision 6: recover and repair incomplete evidence maps without lowering checks.
 on:
   push:
     branches: [main]
