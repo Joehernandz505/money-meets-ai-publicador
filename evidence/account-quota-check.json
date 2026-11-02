@@ -1,0 +1,14 @@
+{
+  "date_managua": "2026-11-01",
+  "method": "Read-only Google AI Studio browser inspection; API key value not opened",
+  "project": "gen-lang-client-0525279619",
+  "display_name": "Default Gemini Project",
+  "tier": "Free",
+  "configured_model": "gemini-2.5-flash-lite",
+  "rpm": 10,
+  "tpm": 250000,
+  "rpd": 20,
+  "image_generation_quota": 0,
+  "key_in_github": false,
+  "github_minutes_verified": false
+}

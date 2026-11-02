@@ -1,5 +1,22 @@
 # Cuotas y coste cero: comprobación del 1 de noviembre de 2026
 
+## Comprobación directa de la cuenta
+
+Después de la investigación pública se abrió la sesión existente de AI Studio. Tanto `Proyecto de Gemini` como `Default Gemini Project` aparecen con **Nivel gratuito** y la opción «Configurar la facturación». En el segundo proyecto, `gen-lang-client-0525279619`, la tabla de cuotas mostró:
+
+| Modelo | RPM | TPM de entrada | RPD |
+|---|---:|---:|---:|
+| Gemini 2.5 Flash Lite, configurado | 10 | 250.000 | 20 |
+| Gemini 3.1 Flash Lite | 15 | 250.000 | 500 |
+| Gemini 3.5 Flash Lite | 15 | 250.000 | 500 |
+| Modelos Nano Banana revisados | 0 | 0 | 0 |
+
+La cuota del modelo configurado admite el diseño de hasta doce llamadas por lote y conserva ocho solicitudes de margen, siempre que no las consuman otras aplicaciones. La tabla es de esta cuenta y fecha; no es una garantía futura. Los nombres de los modelos nuevos sí aparecieron en esta inspección, pero sus identificadores API y acceso no se han probado con una clave. Por eso no se cambia automáticamente al modelo más nuevo.
+
+La clave aún no está guardada en GitHub y no se leyó su valor en esta inspección. Vincular una clave de otro proyecto requiere comprobar de nuevo sus cuotas. Se mantiene `FREE_TIER_CONFIRMED` sin configurar hasta asociar la clave correcta.
+
+GitHub Actions confirmó que OAuth de Blogger funciona y creó cuatro borradores de maquetación. La página de facturación de GitHub pidió iniciar sesión: no se ha podido comprobar el saldo mensual de minutos ni el bloqueo del gasto adicional desde esta sesión. El coste cero sostenido sigue pendiente de esa comprobación.
+
 ## Evidencia oficial y condiciones
 
 | Servicio | Comprobado públicamente | Pendiente en la cuenta |

@@ -4,6 +4,8 @@ Implementación inicial para [moneymeets-ai.blogspot.com](https://moneymeets-ai.
 
 **Estado: publicación automática desactivada; validación inicial pendiente.**
 
+Implementado en GitHub. Las 16 pruebas pasaron localmente y en Actions; Blogger conectado y cuatro borradores de maquetación creados, todos `DRAFT`. Falta `GEMINI_API_KEY` en el repositorio. AI Studio muestra Free Tier y cuota de 20 solicitudes diarias para el modelo configurado en Default Gemini Project. Falta verificar minutos disponibles/bloqueo de gasto en GitHub y ejecutar cuatro borradores completos con Gemini.
+
 Se indexaron 31 artículos y se estudiaron 11 ejemplos reales. Las cuatro plantillas proceden de su HTML, con las variantes documentadas en [el informe editorial](docs/PLANTILLAS.md). El tema de Blogger controla cabecera, firma, fecha, navegación y modo claro/oscuro; el agente solo inserta el cuerpo y las etiquetas.
 
 El lote previsto contiene IA, Economía, Tecnología y una Biografía al día. Herramientas de IA permanece inactiva. No existen integraciones de redes sociales.

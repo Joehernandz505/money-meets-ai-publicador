@@ -1,0 +1,60 @@
+{
+  "date_managua": "2026-11-01",
+  "commit": "a8ae5e6532991b720185b25c8cd0abba05acce33",
+  "repository": "Joehernandz505/money-meets-ai-publicador",
+  "blogger_connected": true,
+  "gemini_key_present": false,
+  "free_tier_confirmed": false,
+  "publication_enabled": false,
+  "initial_validation": false,
+  "runs": [
+    {
+      "id": 41364957451,
+      "name": "Read-only connection readiness",
+      "result": "success"
+    },
+    {
+      "id": 41364957337,
+      "name": "Four layout drafts - never publish",
+      "result": "success"
+    },
+    {
+      "id": 41364957335,
+      "name": "Editorial safety checks",
+      "result": "success"
+    }
+  ],
+  "layout_drafts": [
+    {
+      "category": "IA",
+      "id": "3552624244460635357",
+      "status": "DRAFT"
+    },
+    {
+      "category": "Economía",
+      "id": "8998048673403088730",
+      "status": "DRAFT"
+    },
+    {
+      "category": "Tecnología",
+      "id": "1205783782713768758",
+      "status": "DRAFT"
+    },
+    {
+      "category": "Biografías",
+      "id": "2337829682820562471",
+      "status": "DRAFT"
+    }
+  ],
+  "limitation": "Layout-only canaries, not Gemini article validation. No real articles published.",
+  "layout_draft_recovery_test": {
+    "run_id": 41364957337,
+    "attempt": 2,
+    "result": "success",
+    "reused_same_four_ids": true
+  },
+  "visual_check": {
+    "biography": "Blogger preview inspected at desktop and smartphone sizes, dark theme; no clipping observed in inspected fact card",
+    "all_four_full_articles": "not_generated_without_Gemini_key"
+  }
+}
