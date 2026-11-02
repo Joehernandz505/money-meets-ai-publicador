@@ -1,5 +1,5 @@
 name: Initial Gemini draft validation - NO PUBLICATION
-# Validation revision 4: enforce typed article output and current Commons thumbnail host.
+# Validation revision 5: licensed reviewed imagery and bounded factual correction.
 on:
   push:
     branches: [main]
