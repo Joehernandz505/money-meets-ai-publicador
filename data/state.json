@@ -1,6 +1,104 @@
 {
   "calls": {
-    "2026-11-01": 6
+    "2026-11-01": 13
   },
-  "records": []
+  "records": [
+    {
+      "id": "8985266787281874156",
+      "key": "91f0b92c574c4097137f524c",
+      "day": "2026-11-01",
+      "category": "IA",
+      "content_sha256": "98e40ada1fa922a4db683a2386b4b6fe201e1b933da23d09d222da61b5472fdc",
+      "sources": [
+        {
+          "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+          "retrieved_at": "2026-11-02T00:28:05.508262+00:00",
+          "sha256": "a41959df9c9aa2f151e9532dc9ed399d93de148c15f6de0b6b26c14eaf575b6e"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg/1280px-NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "NOIRLab/NSF/AURA/T. Slovinský",
+        "reviewed_by": "Codex: inspección visual y consulta de metadatos; sin revisión humana",
+        "reviewed_at": "2026-11-01"
+      }
+    },
+    {
+      "id": "6180997457599458260",
+      "key": "b1508182f85f8cd6a95c68e2",
+      "day": "2026-11-01",
+      "category": "Economía",
+      "content_sha256": "aedaeea8f2865be5fd1f04ec3e26050beabff6ff957e5359a4a8058903c2c9ad",
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261030~08d9d540f0.en.html",
+          "retrieved_at": "2026-11-02T00:31:27.677467+00:00",
+          "sha256": "615a984249615663a91b0bd5ca71770d02211fd98eee7aa73b44cc377f02c7f6"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "DXR",
+        "reviewed_by": "Codex: inspección visual y consulta de metadatos; sin revisión humana",
+        "reviewed_at": "2026-11-01"
+      }
+    },
+    {
+      "id": "7063370396731715399",
+      "key": "00fdeb2099f899aa157396b9",
+      "day": "2026-11-01",
+      "category": "Tecnología",
+      "content_sha256": "9bbe8db7fe20fef1a1c46d657285b19a9f24382f94c75c705e772fb25489e98f",
+      "sources": [
+        {
+          "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+          "retrieved_at": "2026-11-02T00:32:10.882074+00:00",
+          "sha256": "b4c1dcd6e81c40421c39370351c808164169567b5d7bbe862243a46ebdc70c17"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Network_cables_and_switch.jpg/1280px-Network_cables_and_switch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "ProjectManhattan",
+        "reviewed_by": "Codex: inspección visual y consulta de metadatos; sin revisión humana",
+        "reviewed_at": "2026-11-01"
+      }
+    },
+    {
+      "id": "748258695615951630",
+      "key": "1900b4b5f266041df4abba01",
+      "day": "2026-11-01",
+      "category": "Biografías",
+      "content_sha256": "52217e5054bbe4562092235d4b80dd9a4e4952210879274ac2566e6f8e04b700",
+      "sources": [
+        {
+          "url": "https://science.nasa.gov/people/katherine-johnson/",
+          "retrieved_at": "2026-11-02T00:33:19.508165+00:00",
+          "sha256": "e42e866833f0e80a60b24609f02c0f59f9c974fa571130d2032bdb821dbf4494"
+        },
+        {
+          "url": "https://www.nasa.gov/katherine-johnson/",
+          "retrieved_at": "2026-11-02T00:33:19.644904+00:00",
+          "sha256": "03d071549bd235e2ac8e6fe301c3348d6b2a09c43fa1e3ddc0e482431a36f135"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Katherine_Johnson_1983.jpg/1280px-Katherine_Johnson_1983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_1983.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "NASA",
+        "reviewed_by": "Codex: inspección visual y consulta de metadatos; sin revisión humana",
+        "reviewed_at": "2026-11-01"
+      }
+    }
+  ]
 }

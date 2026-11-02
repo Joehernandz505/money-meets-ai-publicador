@@ -1,0 +1,128 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NIST publica su guía para adoptar estándares de criptografía poscuántica",
+    "lead": "El Instituto Nacional de Estándares y Tecnología de Estados Unidos ha presentado su hoja de ruta oficial para ayudar a las organizaciones a migrar hacia algoritmos resistentes a los futuros ordenadores cuánticos.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security locks",
+    "sections": [
+      {
+        "heading": "Una transición planificada ante una amenaza en desarrollo",
+        "paragraphs": [
+          "El Instituto Nacional de Estándares y Tecnología (NIST) ha publicado un documento técnico titulado Transition to Post-Quantum Cryptography Standards, conocido como NISTIR 8547. Este informe complementa los estándares criptográficos poscuánticos presentados en agosto de 2024 y ofrece directrices para que las agencias federales y las empresas identifiquen los sistemas vulnerables.",
+          "Aunque los ordenadores cuánticos con la potencia necesaria para romper la criptografía actual todavía se encuentran en fase de desarrollo, la urgencia de la migración responde al fenómeno conocido como recolectar ahora, descifrar después. Bajo esta amenaza, los actores malintencionados almacenan información confidencial cifrada en el presente con la intención de descifrarla cuando la tecnología cuántica alcance la madurez."
+        ]
+      },
+      {
+        "heading": "Fechas objetivo y mandatos gubernamentales",
+        "paragraphs": [
+          "El Memorando de Seguridad Nacional 10 estableció el año 2035 como el plazo principal para completar la transición a la criptografía poscuántica en todos los sistemas federales de Estados Unidos. Posteriormente, la Orden Ejecutiva 14412 aceleró este calendario para activos de alto valor y sistemas críticos, fijando como límite el año 2030 para el establecimiento de claves y el 2031 para las firmas digitales.",
+          "Una comparación editorial ayuda a dimensionar el esfuerzo: actualizar la seguridad digital de una gran organización equivale a cambiar todas las cerraduras de un edificio complejo mientras este sigue funcionando. Conviene distinguir entre el anuncio de una normativa y la ejecución técnica, ya que cada infraestructura requiere un diagnóstico previo para evitar interrupciones en los servicios cotidianos."
+        ]
+      },
+      {
+        "heading": "Estrategias flexibles y prioridades logísticas",
+        "paragraphs": [
+          "El organismo subraya que no existe una única estrategia aplicable a todos los casos. Según Dustin Moody, quien encabeza el proyecto de estandarización poscuántica en el NIST, el informe detalla por qué algunos procesos de migración exigirán más tiempo que otros y cómo se irán deshabilitando gradualmente los algoritmos vulnerables.",
+          "Para gestionar la complejidad logística, las entidades pueden priorizar la protección de datos altamente sensibles utilizando el estándar de establecimiento de claves FIPS 203. Otra alternativa es adoptar un enfoque híbrido que combine métodos criptográficos convencionales con los nuevos estándares, comparado de forma sencilla con el uso de dos candados diferentes en una misma puerta para reforzar la seguridad."
+        ],
+        "table": {
+          "caption": "Resumen operativo para la migración criptográfica.",
+          "headers": [
+            "Elemento de migración",
+            "Función principal"
+          ],
+          "rows": [
+            [
+              "Estándares PQC",
+              "Sustituir algoritmos vulnerables a los ordenadores cuánticos."
+            ],
+            [
+              "Enfoque híbrido",
+              "Combinar criptografía clásica y poscuántica simultáneamente."
+            ],
+            [
+              "NCCoE",
+              "Ofrecer herramientas prácticas y demostraciones de implementación."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Herramientas prácticas a través de la colaboración",
+        "paragraphs": [
+          "Además del documento teórico, el Centro Nacional de Ciberseguridad de Excelencia (NCCoE) del NIST impulsa un proyecto de colaboración intersectorial. Esta iniciativa se centra en demostrar prácticas de visibilidad criptográfica y gestión de riesgos, ofreciendo herramientas y guías prácticas para que las organizaciones implementen los cambios de forma ordenada.",
+          "Mientras que el NIST define los requisitos normativos y los plazos generales, el NCCoE aporta las demostraciones técnicas necesarias para llevar a cabo la transición en entornos reales. Ambas líneas de trabajo buscan facilitar que los proveedores de tecnología y los socios industriales adapten sus hojas de ruta de preparación cuántica."
+        ]
+      },
+      {
+        "heading": "Próximos pasos para las organizaciones afectadas",
+        "paragraphs": [
+          "El impacto de estas directrices no se limita al sector público federal, sino que alcanza a numerosos proveedores y empresas que colaboran con la administración estadounidense. Las entidades deben revisar no solo sus propios componentes de software y hardware, sino también toda su cadena de suministro criptográfica.",
+          "Para el sector privado, el valor de estas recomendaciones reside en anticiparse a las fechas límite institucionales sin comprometer la operatividad diaria. Evaluar qué información requiere protección prioritaria y comprobar la compatibilidad de los sistemas actuales son los primeros pasos recomendados antes de ejecutar cualquier cambio técnico."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-seguridad-poscuantica-ya-tiene.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html"
+    ],
+    "claims": [
+      {
+        "claim": "El NIST publicó un informe titulado Transition to Post-Quantum Cryptography Standards (NISTIR 8547) el 27 de octubre de 2026.",
+        "source_url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+        "quote": "The report, Transition to Post-Quantum Cryptography Standards (NISTIR 8547) , outlines NIST’s official approach and timelines"
+      },
+      {
+        "claim": "El Memorando de Seguridad Nacional 10 fijó el año 2035 como objetivo para completar la migración poscuántica en sistemas federales.",
+        "source_url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+        "quote": "National Security Memorandum 10 established the year 2035 as the primary target for completing the migration to PQC across federal systems."
+      },
+      {
+        "claim": "La Orden Ejecutiva 14412 exige la migración en alta prioridad para 2030 en establecimiento de claves y 2031 para firmas digitales.",
+        "source_url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+        "quote": "Executive Order 14412 accelerated this timeline, requiring federal high-value assets and high-impact systems to migrate by 2030 for key establishment and 2031 for digital signatures."
+      },
+      {
+        "claim": "Dustin Moody encabeza el proyecto de estandarización PQC en el NIST.",
+        "source_url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+        "quote": "said NIST mathematician Dustin Moody, who heads the PQC standardization project."
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "00fdeb2099f899aa157396b9",
+  "sources": [
+    {
+      "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+      "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards | NIST",
+      "text": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards | NIST Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography NEWS NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards October 27, 2026 Share Facebook Linkedin X.com Email A finalized report will help organizations transition to NIST’s post-quantum standards, which are necessary to withstand attacks by future quantum computers. The report identifies existing quantum-vulnerable cryptographic standards and the quantum-resistant standards that are designed to replace them. This report describes the timelines and migration activities for federal agencies, and it can serve as a key resource for technology providers and organizations that are developing their quantum-readiness road maps. Credit: J. Wang/NIST and Shutterstock In August 2024, the National Institute of Standards and Technology (NIST) released post-quantum cryptography (PQC) standards made to withstand the assault of a future quantum computer. Now, the agency has released its high-level road map to help organizations switch to these standards. The report, Transition to Post-Quantum Cryptography Standards (NISTIR 8547) , outlines NIST’s official approach and timelines for transitioning away from quantum-vulnerable algorithms to quantum-resistant standards. It is the core technical document meant to inform federal agencies, industry partners and standards organizations about what needs to change and when during the migration to PQC standards — a cryptographic modernization with details that will vary by organization but timelines that apply broadly. “The report describes different use cases and says why one migration might take longer than another,” said NIST mathematician Dustin Moody, who heads the PQC standardization project. “We understand there’s not one strategy that fits all use cases, and we want to help people handle their migration while staying abreast of what’s changing.” While quantum computers are still in development, a sufficiently powerful device — known as a cryptanalytically relevant quantum computer — would threaten the encryption methods that protect our confidential electronic information, from email messages to financial statements. Even though the transition to PQC is beginning before such a device appears, today’s encrypted data is already at risk from the “harvest now, decrypt later” threat, where adversaries collect sensitive data now with the intention of decrypting it when quantum technology matures. This threat is one of the main reasons why the transition to PQC is urgent, driving the need to make changes on a well-considered schedule. National Security Memorandum 10 established the year 2035 as the primary target for completing the migration to PQC across federal systems. Executive Order 14412 accelerated this timeline, requiring federal high-value assets and high-impact systems to migrate by 2030 for key establishment and 2031 for digital signatures. NISTIR 8547 supports these migration timelines. While the memorandum applies specifically to federal systems, many organizations that work with the federal government will be affected as well. The NIST report identifies quantum-vulnerable algorithms among NIST’s existing cryptographic standards. The report then provides the transition plan for the quantum-vulnerable algorithms in these standards, referencing the post-quantum algorithm standards NIST published in 2024. “We lay out how certain encryption algorithms people are using today will get phased out,” Moody said. “It’s important to know how a given algorithm might be disallowed in federal systems after a certain date, for instance, or whether it will be allowed but at the user’s own risk. Factors like this can help an organization plan.” Because migration is a logistically complex undertaking, the report also helps delineate the numerous factors that organizations should consider to complete the process. Not only are an organization’s own system components important, but also its entire cryptographic supply chain. Some actions may take priority over others, Moody said. For example, because of the “harvest now, decrypt later” threat, organizations might prioritize migrating to the PQC key establishment standard ( FIPS 203 ) for data that is particularly sensitive or needs to be kept secure for a long time. The report also discusses the option of taking a hybrid approach, in which an organization hedges its bets by combining conventional encryption with PQC, akin to using two padlocks on a door instead of one. NIST accommodates this option, which has the advantage of being more conservative from a security standpoint but also demands more computational resources. The publication’s contents complement the migration to PQC guidelines project at NIST’s National Cybersecurity Center of Excellence (NCCoE). The project has established a cross-sector collaboration focused on the use of the NIST PQC standards — working on demonstrations of cryptographic visibility and risk management practices to prioritize migration to PQC. The project aims to highlight considerations of cryptographic agility and demonstrations of PQC implementations to support migration timelines. “The new report can help you understand the standards and requirements of the migration,” Moody said, “while the NCCoE project can show you the practical tools and blueprints to get the job done.” Information technology , Cybersecurity and privacy and Cryptography Media Contact Chad Boutin [email protected] (301) 975-4261 NIST in your inbox Stay up to date with the latest news from NIST. Enter Email Address Learn More NIST IR 8547: Transition to Post-Quantum Cryptography Standards NIST Releases First 3 Finalized Post-Quantum Encryption Standards PQC Standardization Process Organizations NIST Headquarters Laboratory Programs Information Technology Laboratory Computer Security Division Cryptographic Technology Group Released October 27, 2026 Was this page helpful?",
+      "retrieved_at": "2026-11-02T00:32:10.882074+00:00",
+      "sha256": "b4c1dcd6e81c40421c39370351c808164169567b5d7bbe862243a46ebdc70c17"
+    }
+  ],
+  "image": {
+    "topic": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Network_cables_and_switch.jpg/1280px-Network_cables_and_switch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "ProjectManhattan",
+    "alt": "Cables Ethernet conectados a un conmutador de red. Fotografía de archivo utilizada para ilustrar infraestructura digital.",
+    "changes": "Miniatura de Commons; sin recortes ni retoques adicionales.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Codex: inspección visual y consulta de metadatos; sin revisión humana",
+    "reviewed_at": "2026-11-01",
+    "authentic_portrait": false,
+    "generated": false,
+    "context": "Cables Ethernet conectados a un conmutador de red. Fotografía de archivo utilizada para ilustrar infraestructura digital."
+  },
+  "review": {
+    "approved": true,
+    "issues": [],
+    "coverage_complete": true
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">El Instituto Nacional de Estándares y Tecnología de Estados Unidos ha presentado su hoja de ruta oficial para ayudar a las organizaciones a migrar hacia algoritmos resistentes a los futuros ordenadores cuánticos.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Network_cables_and_switch.jpg/1280px-Network_cables_and_switch.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Cables Ethernet conectados a un conmutador de red. Fotografía de archivo utilizada para ilustrar infraestructura digital.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">ProjectManhattan, vía <a href=\"https://commons.wikimedia.org/wiki/File:Network_cables_and_switch.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>. Miniatura de Commons; sin recortes ni retoques adicionales. Cables Ethernet conectados a un conmutador de red. Fotografía de archivo utilizada para ilustrar infraestructura digital.</figcaption></figure><h2>Una transición planificada ante una amenaza en desarrollo</h2><p>El Instituto Nacional de Estándares y Tecnología (NIST) ha publicado un documento técnico titulado Transition to Post-Quantum Cryptography Standards, conocido como NISTIR 8547. Este informe complementa los estándares criptográficos poscuánticos presentados en agosto de 2024 y ofrece directrices para que las agencias federales y las empresas identifiquen los sistemas vulnerables.</p><p>Aunque los ordenadores cuánticos con la potencia necesaria para romper la criptografía actual todavía se encuentran en fase de desarrollo, la urgencia de la migración responde al fenómeno conocido como recolectar ahora, descifrar después. Bajo esta amenaza, los actores malintencionados almacenan información confidencial cifrada en el presente con la intención de descifrarla cuando la tecnología cuántica alcance la madurez.</p><h2>Fechas objetivo y mandatos gubernamentales</h2><p>El Memorando de Seguridad Nacional 10 estableció el año 2035 como el plazo principal para completar la transición a la criptografía poscuántica en todos los sistemas federales de Estados Unidos. Posteriormente, la Orden Ejecutiva 14412 aceleró este calendario para activos de alto valor y sistemas críticos, fijando como límite el año 2030 para el establecimiento de claves y el 2031 para las firmas digitales.</p><p>Una comparación editorial ayuda a dimensionar el esfuerzo: actualizar la seguridad digital de una gran organización equivale a cambiar todas las cerraduras de un edificio complejo mientras este sigue funcionando. Conviene distinguir entre el anuncio de una normativa y la ejecución técnica, ya que cada infraestructura requiere un diagnóstico previo para evitar interrupciones en los servicios cotidianos.</p><h2>Estrategias flexibles y prioridades logísticas</h2><p>El organismo subraya que no existe una única estrategia aplicable a todos los casos. Según Dustin Moody, quien encabeza el proyecto de estandarización poscuántica en el NIST, el informe detalla por qué algunos procesos de migración exigirán más tiempo que otros y cómo se irán deshabilitando gradualmente los algoritmos vulnerables.</p><p>Para gestionar la complejidad logística, las entidades pueden priorizar la protección de datos altamente sensibles utilizando el estándar de establecimiento de claves FIPS 203. Otra alternativa es adoptar un enfoque híbrido que combine métodos criptográficos convencionales con los nuevos estándares, comparado de forma sencilla con el uso de dos candados diferentes en una misma puerta para reforzar la seguridad.</p><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Resumen operativo para la migración criptográfica.</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Elemento de migración</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Función principal</th></tr></thead><tbody><tr><td style=\"padding:12px\">Estándares PQC</td><td style=\"padding:12px\">Sustituir algoritmos vulnerables a los ordenadores cuánticos.</td></tr><tr><td style=\"padding:12px\">Enfoque híbrido</td><td style=\"padding:12px\">Combinar criptografía clásica y poscuántica simultáneamente.</td></tr><tr><td style=\"padding:12px\">NCCoE</td><td style=\"padding:12px\">Ofrecer herramientas prácticas y demostraciones de implementación.</td></tr></tbody></table></div><h2>Herramientas prácticas a través de la colaboración</h2><p>Además del documento teórico, el Centro Nacional de Ciberseguridad de Excelencia (NCCoE) del NIST impulsa un proyecto de colaboración intersectorial. Esta iniciativa se centra en demostrar prácticas de visibilidad criptográfica y gestión de riesgos, ofreciendo herramientas y guías prácticas para que las organizaciones implementen los cambios de forma ordenada.</p><p>Mientras que el NIST define los requisitos normativos y los plazos generales, el NCCoE aporta las demostraciones técnicas necesarias para llevar a cabo la transición en entornos reales. Ambas líneas de trabajo buscan facilitar que los proveedores de tecnología y los socios industriales adapten sus hojas de ruta de preparación cuántica.</p><h2>Próximos pasos para las organizaciones afectadas</h2><p>El impacto de estas directrices no se limita al sector público federal, sino que alcanza a numerosos proveedores y empresas que colaboran con la administración estadounidense. Las entidades deben revisar no solo sus propios componentes de software y hardware, sino también toda su cadena de suministro criptográfica.</p><p>Para el sector privado, el valor de estas recomendaciones reside en anticiparse a las fechas límite institucionales sin comprometer la operatividad diaria. Evaluar qué información requiere protección prioritaria y comprobar la compatibilidad de los sistemas actuales son los primeros pasos recomendados antes de ejecutar cualquier cambio técnico.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography\">NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards | NIST</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-01.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-seguridad-poscuantica-ya-tiene.html\">La seguridad poscuántica ya tiene estándares: el trabajo empieza por saber qué sistemas hay que actualizar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html\">Los centros de datos podrían consumir 950 TWh en 2030: la IA también necesita enchufes</a></li></ul></div>"
+}
