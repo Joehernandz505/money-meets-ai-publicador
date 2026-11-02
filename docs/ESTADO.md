@@ -1,6 +1,10 @@
 # Estado verificado — 1 de noviembre de 2026, Managua
 
-**Gemini y Blogger conectados. Cuatro artículos completos guardados como borradores. Ningún artículo nuevo publicado.**
+**Cuatro borradores revisados y coste cero comprobado. App Google en Producción. Activación pendiente únicamente de renovar y guardar el permiso antiguo de Blogger, que conserva su caducidad corta.**
+
+Noticias con máximo de cinco días exactos, priorizando las más recientes. El control vuelve a ejecutarse antes de publicar y bloquea borradores de validación sin fecha original registrada. Sin redes sociales; Herramientas de IA apagada.
+
+La revisión detallada está en [REVISION-INICIAL.md](REVISION-INICIAL.md); los límites y evidencia de cuentas en [CUOTAS.md](CUOTAS.md). El horario sigue comentado y approved=false; no se publicó ningún artículo. Blogger mantiene 31 entradas publicadas y 9 borradores.
 
 Repositorio: [Joehernandz505/money-meets-ai-publicador](https://github.com/Joehernandz505/money-meets-ai-publicador).
 
@@ -15,35 +19,15 @@ Repositorio: [Joehernandz505/money-meets-ai-publicador](https://github.com/Joehe
 
 ## Comprobaciones completadas
 
-- Clave detectada en GitHub, catálogo Gemini HTTP 200 y generación real con `gemini-3.5-flash-lite`.
-- [Lote completo en modo borrador](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/41367586634): correcto. Segunda ejecución: mismos cuatro IDs, sin nuevas generaciones ni entradas duplicadas.
-- [Correcciones de los borradores](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/41368539516): correctas; las cuatro entradas continuaron DRAFT.
-- [Comprobación de conexiones y estados](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/41368539500): 31 artículos públicos y 9 borradores en total. Los 9 incluyen los cuatro artículos completos, cuatro canarios de maquetación y un recurso de imágenes previo.
-- [18 pruebas automáticas en GitHub](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/41368539372) y 18 pruebas locales correctas.
-- Trece intentos de API durante toda la validación, incluidos fallos; cuota observada de 500 RPD para el modelo actual. Fotografías existentes, sin generar imágenes de pago.
+- Gemini: clave válida, generación real y Free Tier sin cuenta de facturación.
+- GitHub: plan Free; 0 USD facturables, cuota incluida disponible y gasto adicional de Actions bloqueado a 0 USD.
+- Cuatro borradores completos y corregidos revisados con el tema real; fotos, créditos, fuentes y enlaces comprobados.
+- Repetición del lote: mismos cuatro IDs, sin duplicados ni nuevas generaciones.
+- 20 pruebas correctas localmente; comprobaciones de seguridad y conexión también correctas en GitHub.
+- App OAuth money-meets-ai pasada a Producción con autorización explícita del propietario. No se amplió el alcance Blogger ni se activó facturación.
 
-## Correcciones surgidas del contraste editorial
+## Paso que falta
 
-La segunda revisión automática no detectó todos los problemas. El contraste adicional con documentos originales corrigió:
+Google devolvió todavía refresh_token_expires_in para el permiso emitido en Prueba, incluso después de cambiar a Producción. Se debe obtener un token nuevo y guardarlo como GOOGLE_REFRESH_TOKEN en GitHub. No compartirlo en chats. El auxiliar de renovación de esta carpeta permite hacerlo con el JSON original del cliente de escritorio, sin escribir tokens en archivos ni publicar contenido.
 
-- IA: reducción del olvido como resultado experimental, sin presentar ausencia de olvido ni disponibilidad comercial como garantías.
-- Economía: identificación del discurso del 30/10/2026 y alcance de la encuesta, sin extrapolar la muestra a todos los trabajadores europeos.
-- Tecnología: fecha del anuncio, alcance federal estadounidense de los plazos y coste computacional del enfoque híbrido.
-- Biografías: inicio laboral en Langley en verano de 1953, confirmado por la biografía formal de NASA. La entrevista citaba 1952 al recordar que conoció la vacante, no como fecha de contratación. Actualización fechada en Managua, 1/11/2026.
-
-Se revisaron visualmente las cuatro fotografías y sus metadatos/licencias. El editor de Blogger mostró la biografía corregida con fuentes, fecha y etiquetas guardadas. Las vistas previas ya abiertas pueden conservar una copia anterior: abrir el editor y generar de nuevo la vista previa permite revisar la versión guardada. No se considera completada la aprobación visual/editorial del propietario.
-
-## Controles que permanecen cerrados
-
-- `validation.json`: `approved=false`.
-- Horario automático comentado; sin publicación recurrente.
-- Publicación forzada a false en los flujos de borradores y correcciones.
-- Herramientas de IA inactiva; sin redes sociales.
-
-## Pendiente antes de cualquier activación
-
-1. Revisión final del propietario de los cuatro borradores completos, en móvil/escritorio y modos claro/oscuro.
-2. Confirmar minutos disponibles y bloqueo de gasto adicional en GitHub; la página de facturación pidió iniciar sesión.
-3. Comprobar persistencia OAuth a largo plazo y completar el acta inicial solo tras la aprobación real.
-
-No se ha activado la publicación. Las correcciones y comprobaciones automáticas no equivalen a una revisión humana especializada.
+Después: ejecutar readiness, comprobar que ya no existe caducidad corta, cerrar la validación y activar cuatro artículos al día a las 08:17 de Managua. La autorización del propietario para activar ya fue recibida; no necesita solicitarse de nuevo si se mantiene el alcance acordado.

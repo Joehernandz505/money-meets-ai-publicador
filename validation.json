@@ -1,11 +1,17 @@
 {
   "approved": false,
-  "template_review": false,
-  "four_blogger_drafts_reviewed": false,
-  "duplicate_recovery_test": false,
-  "free_tier_account_checked": false,
+  "template_review": true,
+  "four_blogger_drafts_reviewed": true,
+  "duplicate_recovery_test": true,
+  "free_tier_account_checked": true,
   "oauth_persistence_checked": false,
   "approved_by": "",
-  "draft_ids": [],
-  "notes": "No activar hasta revisar cuatro borradores reales, cuotas y permisos."
+  "draft_ids": [
+    "8985266787281874156",
+    "6180997457599458260",
+    "7063370396731715399",
+    "748258695615951630"
+  ],
+  "notes": "Revisión de contenido y vistas previas de las cuatro categorías completada. Imágenes y créditos verificados; muestras escritorio/móvil y claro/oscuro. Noticias: máximo 120 horas, elegir la más reciente. No promover los borradores de validación vencidos. GitHub Free: facturable 0 USD, presupuesto Actions 0 USD con uso adicional bloqueado. Gemini sin cuenta de facturación. App OAuth money-meets-ai puesta en Producción con autorización del propietario; el refresh token anterior sigue venciendo en unas 26 horas y debe renovarse. approved=false y oauth_persistence_checked=false hasta probar el token nuevo. Horario desactivado; sin redes sociales.",
+  "reviewed_by": "Codex, revisión delegada expresamente por Joe Hernández"
 }

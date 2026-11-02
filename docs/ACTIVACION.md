@@ -1,3 +1,15 @@
+# Activación — punto actual
+
+El propietario ya autorizó la activación condicionada y el paso de OAuth a Producción. No volver a pedir esas aprobaciones. La app de Google ya está en Producción, pero el refresh token guardado aún conserva un vencimiento de unas 26 horas: se comprobó con Google después del cambio. Falta renovarlo y guardar el nuevo valor como secreto GOOGLE_REFRESH_TOKEN.
+
+El auxiliar `renovar_blogger.py` es de uso interactivo del propietario: necesita su JSON original del cliente de escritorio. Abre el consentimiento de Google, comprueba acceso al blog correcto y entrega el permiso solo en memoria para copiarlo a GitHub. No imprime claves, no guarda archivos de tokens y no crea artículos. El propietario debe introducir y guardar la credencial nueva; no pegarla en el chat.
+
+Antes de terminar: ejecutar readiness con el nuevo secreto, comprobar persistencia, actualizar oauth_persistence_checked/approved y responsable de revisión, poner FREE_TIER_CONFIRMED=true y ENABLE_PUBLISH=true, habilitar el cron 17 14 * * * (08:17 Managua). Los borradores de validación antiguos quedan fuera de publicación si vencieron o no registran fecha original.
+
+Noticias: máximo 120 horas desde publicación original, última novedad oficial disponible primero. Las biografías mantienen sus fechas históricas y una actualización no se considera noticia nueva. Cuatro categorías diarias, sin redes sociales y sin Herramientas de IA.
+
+---
+
 # Conexiones y validación antes de activar
 
 ## Repositorio y secretos

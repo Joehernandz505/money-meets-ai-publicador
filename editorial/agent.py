@@ -426,6 +426,9 @@ def run(mode):
     if mode == 'publish':
         activation_valid(read('validation.json'))
     blogger = Blogger(config) if mode in ('draft', 'publish') else None
+    if mode == 'publish':
+        require(not blogger.refresh_token_expires_in or blogger.refresh_token_expires_in > 7 * 86400,
+                'Permiso Blogger con caducidad corta: renovar en Producción antes de activar')
     remote = blogger.posts() if blogger else []
     existing = read('data/existing.json') + [{'title': p['title'], 'url': p.get('url', '')} for p in remote]
     day = datetime.now(ZoneInfo(config['timezone'])).date().isoformat()
