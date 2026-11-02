@@ -1,36 +1,49 @@
 # Estado verificado — 1 de noviembre de 2026, Managua
 
-El agente quedó instalado en [Joehernandz505/money-meets-ai-publicador](https://github.com/Joehernandz505/money-meets-ai-publicador). La publicación automática permanece desactivada.
+**Gemini y Blogger conectados. Cuatro artículos completos guardados como borradores. Ningún artículo nuevo publicado.**
 
-## Completado
+Repositorio: [Joehernandz505/money-meets-ai-publicador](https://github.com/Joehernandz505/money-meets-ai-publicador).
 
-- Índice de los 31 artículos existentes y análisis de 11 muestras de las cuatro categorías.
-- Plantillas HTML extraídas y documentación de sus variantes visuales.
-- Implementación del lote de cuatro categorías, incluida biografía diaria; categoría futura inactiva y sin redes sociales.
-- Dieciséis pruebas locales y [comprobación correcta en GitHub](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/41364957335).
-- [Conexión con Blogger verificada](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/41364957451), reutilizando los secretos existentes sin mostrar sus valores.
-- [Cuatro borradores de maquetación creados](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/41364957337), visibles en Blogger y marcados «PRUEBA VISUAL — NO PUBLICAR». Siguen existiendo 31 artículos publicados; no se añadió ninguno público.
-- Inspección directa del nivel gratuito y cuotas de AI Studio, sin revelar ni copiar claves. Modelo configurado: 10 RPM, 250.000 TPM y 20 RPD. Generación de imágenes: cero cuota en los modelos revisados.
+## Borradores completos actuales
 
-## Borradores de prueba
-
-| Categoría | ID | Abrir en Blogger |
+| Categoría | Artículo | Estado |
 |---|---|---|
-| IA | 3552624244460635357 | [Editar/revisar](https://www.blogger.com/blog/post/edit/2588723661486266159/3552624244460635357) |
-| Economía | 8998048673403088730 | [Editar/revisar](https://www.blogger.com/blog/post/edit/2588723661486266159/8998048673403088730) |
-| Tecnología | 1205783782713768758 | [Editar/revisar](https://www.blogger.com/blog/post/edit/2588723661486266159/1205783782713768758) |
-| Biografías | 2337829682820562471 | [Editar/revisar](https://www.blogger.com/blog/post/edit/2588723661486266159/2337829682820562471) |
+| IA | [El marco de sueño: una nueva técnica para que los modelos de lenguaje conserven conocimientos](https://www.blogger.com/blog/post/edit/2588723661486266159/8985266787281874156) | DRAFT |
+| Economía | [La adopción de la inteligencia artificial en Europa: tendencias y financiación](https://www.blogger.com/blog/post/edit/2588723661486266159/6180997457599458260) | DRAFT |
+| Tecnología | [NIST publica su guía para adoptar estándares de criptografía poscuántica](https://www.blogger.com/blog/post/edit/2588723661486266159/7063370396731715399) | DRAFT |
+| Biografías | [Katherine Johnson: las matemáticas detrás de los vuelos espaciales](https://www.blogger.com/blog/post/edit/2588723661486266159/748258695615951630) | DRAFT |
 
-Estos cuatro borradores son pruebas del diseño con contenido de relleno explícito, no artículos generados por Gemini ni perfiles nuevos. Sus IDs no se usarán como aprobación factual en `validation.json`.
+## Comprobaciones completadas
 
-Se repitió la prueba de maquetación: recuperó los mismos cuatro IDs sin crear duplicados. La ficha biográfica se comprobó en la vista previa real de Blogger, en escritorio y smartphone con tema oscuro; sigue pendiente la revisión visual completa de los cuatro artículos definitivos.
+- Clave detectada en GitHub, catálogo Gemini HTTP 200 y generación real con `gemini-3.5-flash-lite`.
+- [Lote completo en modo borrador](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/41367586634): correcto. Segunda ejecución: mismos cuatro IDs, sin nuevas generaciones ni entradas duplicadas.
+- [Correcciones de los borradores](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/41368539516): correctas; las cuatro entradas continuaron DRAFT.
+- [Comprobación de conexiones y estados](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/41368539500): 31 artículos públicos y 9 borradores en total. Los 9 incluyen los cuatro artículos completos, cuatro canarios de maquetación y un recurso de imágenes previo.
+- [18 pruebas automáticas en GitHub](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/41368539372) y 18 pruebas locales correctas.
+- Trece intentos de API durante toda la validación, incluidos fallos; cuota observada de 500 RPD para el modelo actual. Fotografías existentes, sin generar imágenes de pago.
 
-## Pendiente para completar la validación
+## Correcciones surgidas del contraste editorial
 
-1. Guardar en GitHub una clave del proyecto Gemini gratuito como `GEMINI_API_KEY`, mediante la interfaz segura de secretos. Nunca enviarla al chat.
-2. Comprobar minutos disponibles y gasto adicional bloqueado en la cuenta GitHub. Su página de facturación requiere iniciar sesión en el navegador.
-3. Probar acceso al modelo con esa clave, asociar su proyecto y confirmar el nivel gratuito. Solo entonces establecer `FREE_TIER_CONFIRMED=true`.
-4. Crear los cuatro artículos completos en modo borrador, revisar hechos y licencias, comparar con el diseño del blog y probar recuperación sin duplicados.
-5. Registrar la validación inicial con sus cuatro IDs y activar posteriormente los dos interruptores. Mientras falte cualquiera de esos pasos, no se publicará contenido automáticamente.
+La segunda revisión automática no detectó todos los problemas. El contraste adicional con documentos originales corrigió:
 
-La responsabilidad editorial sigue en el administrador. Una segunda llamada al modelo no equivale a una revisión profesional ni garantiza que toda afirmación sea verdadera.
+- IA: reducción del olvido como resultado experimental, sin presentar ausencia de olvido ni disponibilidad comercial como garantías.
+- Economía: identificación del discurso del 30/10/2026 y alcance de la encuesta, sin extrapolar la muestra a todos los trabajadores europeos.
+- Tecnología: fecha del anuncio, alcance federal estadounidense de los plazos y coste computacional del enfoque híbrido.
+- Biografías: inicio laboral en Langley en verano de 1953, confirmado por la biografía formal de NASA. La entrevista citaba 1952 al recordar que conoció la vacante, no como fecha de contratación. Actualización fechada en Managua, 1/11/2026.
+
+Se revisaron visualmente las cuatro fotografías y sus metadatos/licencias. El editor de Blogger mostró la biografía corregida con fuentes, fecha y etiquetas guardadas. Las vistas previas ya abiertas pueden conservar una copia anterior: abrir el editor y generar de nuevo la vista previa permite revisar la versión guardada. No se considera completada la aprobación visual/editorial del propietario.
+
+## Controles que permanecen cerrados
+
+- `validation.json`: `approved=false`.
+- Horario automático comentado; sin publicación recurrente.
+- Publicación forzada a false en los flujos de borradores y correcciones.
+- Herramientas de IA inactiva; sin redes sociales.
+
+## Pendiente antes de cualquier activación
+
+1. Revisión final del propietario de los cuatro borradores completos, en móvil/escritorio y modos claro/oscuro.
+2. Confirmar minutos disponibles y bloqueo de gasto adicional en GitHub; la página de facturación pidió iniciar sesión.
+3. Comprobar persistencia OAuth a largo plazo y completar el acta inicial solo tras la aprobación real.
+
+No se ha activado la publicación. Las correcciones y comprobaciones automáticas no equivalen a una revisión humana especializada.

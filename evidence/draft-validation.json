@@ -1,0 +1,47 @@
+{
+  "date_managua": "2026-11-01",
+  "gemini_connected": true,
+  "model": "gemini-3.5-flash-lite",
+  "blogger_connected": true,
+  "published_count": 31,
+  "total_drafts": 9,
+  "new_complete_drafts": [
+    {
+      "id": "8985266787281874156",
+      "category": "IA",
+      "title": "El marco de sueño: una nueva técnica para que los modelos de lenguaje conserven conocimientos",
+      "status": "DRAFT"
+    },
+    {
+      "id": "6180997457599458260",
+      "category": "Economía",
+      "title": "La adopción de la inteligencia artificial en Europa: tendencias y financiación",
+      "status": "DRAFT"
+    },
+    {
+      "id": "7063370396731715399",
+      "category": "Tecnología",
+      "title": "NIST publica su guía para adoptar estándares de criptografía poscuántica",
+      "status": "DRAFT"
+    },
+    {
+      "id": "748258695615951630",
+      "category": "Biografías",
+      "title": "Katherine Johnson: las matemáticas detrás de los vuelos espaciales",
+      "status": "DRAFT"
+    }
+  ],
+  "duplicate_recovery": "passed, same IDs, no new model calls",
+  "api_attempts": 13,
+  "unit_tests": 18,
+  "publication_enabled": false,
+  "initial_approval": false,
+  "draft_validation_run": 41367586634,
+  "correction_run": 41368539516,
+  "readiness_run": 41368539500,
+  "limitations": [
+    "Owner editorial and visual approval pending",
+    "GitHub remaining free minutes and spending block not verified",
+    "Long-term OAuth persistence not yet verified"
+  ]
+}

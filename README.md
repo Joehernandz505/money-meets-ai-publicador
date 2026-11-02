@@ -4,7 +4,7 @@ Implementación inicial para [moneymeets-ai.blogspot.com](https://moneymeets-ai.
 
 **Estado: publicación automática desactivada; validación inicial pendiente.**
 
-Implementado en GitHub. Las 16 pruebas pasaron localmente y en Actions; Blogger conectado y cuatro borradores de maquetación creados, todos `DRAFT`. Falta `GEMINI_API_KEY` en el repositorio. AI Studio muestra Free Tier y cuota de 20 solicitudes diarias para el modelo configurado en Default Gemini Project. Falta verificar minutos disponibles/bloqueo de gasto en GitHub y ejecutar cuatro borradores completos con Gemini.
+Implementado en GitHub. Gemini y Blogger están conectados; las 18 pruebas pasaron localmente y en Actions. Se crearon cuatro artículos completos en estado `DRAFT`, se repitió la ejecución sin duplicados y se aplicaron correcciones tras contrastar las fuentes. Siguen existiendo 31 artículos públicos, sin nuevas publicaciones. El modelo actual es Gemini 3.5 Flash-Lite, con cuota gratuita observada de 500 solicitudes diarias. La validación usó 13 intentos; la publicación y el horario siguen desactivados. Falta la revisión final del propietario y comprobar los minutos disponibles/bloqueo de gasto en GitHub.
 
 Se indexaron 31 artículos y se estudiaron 11 ejemplos reales. Las cuatro plantillas proceden de su HTML, con las variantes documentadas en [el informe editorial](docs/PLANTILLAS.md). El tema de Blogger controla cabecera, firma, fecha, navegación y modo claro/oscuro; el agente solo inserta el cuerpo y las etiquetas.
 

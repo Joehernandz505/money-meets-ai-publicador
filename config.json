@@ -6,7 +6,7 @@
   "future_categories": {"Herramientas de IA": {"enabled": false}},
   "gemini_model": "gemini-3.5-flash-lite",
   "fallback_model": "",
-  "max_calls_per_day": 12,
+  "max_calls_per_day": 24,
   "max_validation_calls_per_day": 32,
   "max_source_chars": 24000,
   "source_max_age_days": 7,
