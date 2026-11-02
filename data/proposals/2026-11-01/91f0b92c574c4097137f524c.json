@@ -1,91 +1,65 @@
 {
   "article": {
-    "title": "El marco de sueño en la IA: cómo los modelos de lenguaje pueden conservar conocimientos sin olvidar el pasado",
-    "lead": "Actualizar los modelos de lenguaje suele provocar el fenómeno del olvido catastrófico. Investigadores de Google proponen un ciclo de sueño con fases de consolidación y sueños sintéticos para integrar nueva información y mejorar el razonamiento sin perder lo aprendido.",
-    "person": {
-      "biography": ""
-    },
-    "facts": [
-      {
-        "label": "Nacimiento",
-        "value": "No aplica (marco metodológico y de investigación publicado en octubre de 2026)"
-      },
-      {
-        "label": "Lugar",
-        "value": "Google Research"
-      },
-      {
-        "label": "Formación",
-        "value": "Investigación en inteligencia artificial y aprendizaje continuo"
-      },
-      {
-        "label": "Aporte",
-        "value": "Creación del marco de sueño para que los modelos de lenguaje alternen entre fases activas y de consolidación de memoria"
-      },
-      {
-        "label": "Proyectos",
-        "value": "Optimización de memoria en modelos de lenguaje, escalado de contexto de hasta 10 millones de tokens y mejora en razonamiento matemático"
-      },
-      {
-        "label": "Actualización",
-        "value": "Octubre de 2026"
-      }
-    ],
-    "image_query": "neural network sleep framework AI",
+    "blocked": "",
+    "title": "El marco de sueño: una nueva técnica para que los modelos de lenguaje conserven conocimientos",
+    "lead": "Google Research presentó un método que alterna fases activas y de reposo para permitir que los grandes modelos de lenguaje asimilen nuevos hechos sin sufrir olvido catastrófico ni depender únicamente de ventanas de contexto efímeras.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack cooling lights",
     "sections": [
       {
-        "heading": "Qué ocurrió y por qué importa",
+        "heading": "Qué ocurrió esta semana",
         "paragraphs": [
-          "El 27 de octubre de 2026, investigadores de Google Research presentaron un avance metodológico denominado «marco de sueño» (the sleep framework), diseñado para el aprendizaje continuo en grandes modelos de lenguaje (LLM). La propuesta busca resolver una tensión clásica en la inteligencia artificial: cómo incorporar nuevos datos de manera constante sin destruir el conocimiento que el modelo ya poseía.",
-          "Cuando un modelo se actualiza continuamente con información reciente, suele sufrir lo que en informática se conoce como olvido catastrófico: aprende tareas nuevas, pero su rendimiento en las anteriores se degrada de forma severa. Por otro lado, depender únicamente del contexto inmediato limita la retención a la sesión actual. El nuevo enfoque imita la forma en que el cerebro humano estabiliza la memoria durante el descanso para mantener un equilibrio entre estabilidad y flexibilidad."
+          "El 27 de octubre de 2026, investigadores de Google Research publicaron una propuesta metodológica denominada marco de sueño (sleep framework) en el aprendizaje continuo de la inteligencia artificial. La iniciativa busca resolver un dilema persistente en los sistemas avanzados: cómo integrar información reciente sin alterar las capacidades previamente adquiridas y sin requerir un entrenamiento desde cero.",
+          "Hasta ahora, actualizar un modelo con nuevos datos suele provocar el fenómeno conocido como olvido catastrófico, donde el rendimiento en tareas anteriores se degrada gravemente. Por otro lado, confiar solo en la memoria a corto plazo del contexto actual hace que la información se pierda en cuanto finaliza la sesión de usuario."
         ]
       },
       {
-        "heading": "Cómo funciona el ciclo de actividad y descanso",
+        "heading": "Cómo funciona el ciclo de sueño en la inteligencia artificial",
         "paragraphs": [
-          "En analogía editorial con el ritmo biológico, el marco divide las operaciones de la IA en dos fases principales: una activa y otra de reposo. En la fase activa, el modelo recibe y procesa las interacciones cotidianas de los usuarios, almacenando la información temporalmente en componentes de memoria rápida.",
-          "Durante la fase de sueño, el modelo detiene la entrada de nuevas peticiones externas y redirige su capacidad de cálculo hacia la consolidación interna y la mejora autónoma. Este proceso se ejecuta dentro de la misma arquitectura fija y reglas predefinidas, utilizando bloques de memoria de Mezcla de Expertos (MoE) que se desbloquean de manera temporal para absorber los nuevos aprendizajes."
+          "Inspirado en la forma en que el cerebro humano estabiliza recuerdos durante el descanso, el paradigma divide la actividad del modelo en dos fases complementarias. En la fase activa o de vigilia, el sistema recibe inputs y procesa consultas de forma convencional mediante componentes rápidos de corto plazo.",
+          "Durante la fase de sueño, el modelo suspende la entrada de nuevos datos externos para redirigir su capacidad computacional hacia la consolidación interna y la mejora autónoma. Este proceso offline actualiza los pesos numéricos utilizando ejemplos generados por el propio sistema, manteniendo intacta la arquitectura base."
+        ]
+      },
+      {
+        "heading": "Consolidación de memoria y la técnica de soñar",
+        "paragraphs": [
+          "La consolidación imita el sueño de ondas lentas mediante dos mecanismos técnicos. Primero, utiliza una expansión de parámetros apoyada en una arquitectura de mezcla de expertos (MoE) para almacenar nuevos conocimientos en bloques de memoria estables sin alterar los parámetros antiguos.",
+          "Segundo, transfiere los rastros frágiles de la memoria a corto plazo hacia los parámetros de largo plazo mediante destilación de conocimiento. A su vez, la etapa de ensueño simula el sueño REM mediante selección aleatoria de expertos y refinamiento por refuerzo, diversificando los patrones aprendidos."
         ],
         "table": {
-          "caption": "Comparativa de fases en el marco de sueño; cuadro orientativo.",
+          "caption": "Comparativa de fases en el marco de sueño propuesto por Google Research.",
           "headers": [
-            "Fase",
-            "Operación principal",
-            "Destino de la información"
+            "Fase del modelo",
+            "Objetivo principal",
+            "Mecanismo operativo"
           ],
           "rows": [
             [
               "Activa (vigilia)",
-              "Recepción y procesamiento de entradas",
-              "Memoria rápida a corto plazo"
+              "Recibir y procesar consultas",
+              "Uso de memoria rápida a corto plazo"
             ],
             [
-              "De sueño (reposo)",
-              "Consolidación y automejora mediante ejemplos sintéticos",
-              "Parámetros estables a largo plazo"
+              "Sueño (reposo)",
+              "Consolidación y mejora autónoma",
+              "Expansión MoE y actualización de pesos"
             ]
           ]
         }
       },
       {
-        "heading": "Consolidación de memoria y trasvase de conocimientos",
+        "heading": "Resultados en tareas complejas y razonamiento",
         "paragraphs": [
-          "La primera etapa del reposo imita el sueño de ondas lentas humano, encargándose de transformar memorias frágiles en estructuras permanentes. Para lograrlo, el sistema emplea una jerarquía de memoria continua y expansión de parámetros mediante la arquitectura de Mezcla de Expertos, lo que evita que los nuevos datos pisen las conexiones antiguas.",
-          "Posteriormente, ocurre un proceso llamado «siembra de conocimiento» (upward distillation), donde los datos almacenados en capas de alta frecuencia se transfieren hacia los parámetros estables a largo plazo. Mediante técnicas de destilación y aprendizaje por refuerzo, el modelo evalúa similitudes semánticas y ajusta sus pesos sin alterar la base de código principal."
+          "En las pruebas de evaluación publicadas por Google Research, el enfoque demostró ventajas notables frente a métodos tradicionales como la afinación supervisada (SFT). En comprensión de contextos largos utilizando la prueba BABILong, el sistema escaló de forma estable hasta alcanzar los diez millones de tokens.",
+          "Asimismo, en benchmarks de razonamiento matemático como AIME y HMMT, las versiones mejoradas con este marco de sueño obtuvieron puntuaciones destacadas de precisión, mostrando que combinar la consolidación de memoria con el aprendizaje por imitación optimiza la resolución de problemas complejos."
         ]
       },
       {
-        "heading": "La fase de sueños sintéticos y automejora",
+        "heading": "Perspectivas para el aprendizaje autónomo",
         "paragraphs": [
-          "Inspirada en la fase REM del sueño biológico, la segunda etapa del marco implementa un bucle de automejora autónoma. El sistema genera ejemplos de entrenamiento sintéticos a los que denomina «sueños», combinando expertos de forma aleatoria para forzar al modelo a mezclar dominios de conocimiento dispares y descubrir patrones latentes.",
-          "Estos escenarios simulados se filtran mediante selecciones basadas en gradientes para conservar únicamente aquellos que aportan un beneficio real al rendimiento general. De este modo, la IA refina sus capacidades en tareas posteriores sin depender exclusivamente de la recopilación manual de nuevos conjuntos de datos."
-        ]
-      },
-      {
-        "heading": "Resultados en traducción, contexto y razonamiento",
-        "paragraphs": [
-          "En las evaluaciones comparativas publicadas por los investigadores, el marco de sueño demostró un rendimiento superior frente a enfoques tradicionales como el ajuste fino supervisado o el aprendizaje en contexto. En tareas de traducción continua con idiomas poco frecuentes, el modelo mantuvo una caída de rendimiento cercana a cero a lo largo de múltiples etapas secuenciales.",
-          "Asimismo, en pruebas de comprensión de contextos extensos bajo la referencia BABILong, el método escaló de forma casi perfecta hasta alcanzar los 10 millones de tokens. En razonamiento matemático y incorporación de datos fácticos, la combinación de consolidación de memoria y aprendizaje por imitación superó a diversas líneas base publicadas anteriormente."
+          "El avance apunta hacia sistemas de inteligencia artificial capaces de evolucionar de manera autónoma tras su despliegue comercial. Al superar la barrera de las fechas de corte estáticas, los modelos podrían mantenerse actualizados de forma continua.",
+          "No obstante, la implementación en entornos de producción requerirá verificar la estabilidad a gran escala y la eficiencia energética de estos ciclos de consolidación offline frente a métodos convencionales de reentrenamiento."
         ]
       }
     ],
@@ -95,19 +69,24 @@
     ],
     "claims": [
       {
-        "claim": "El marco de sueño fue introducido por Ali Behrouz y Vahab Mirrokni de Google Research el 27 de octubre de 2026.",
+        "claim": "El marco de sueño fue introducido por investigadores de Google Research el 27 de octubre de 2026.",
         "source_url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
-        "quote": "The sleep framework: A new way for LLMs to retain knowledge in continual learning October 27, 2026 Ali Behrouz and Vahab Mirrokni, Google Research"
+        "quote": "The sleep framework: A new way for LLMs to retain knowledge in continual learning October 27, 2026 Ali Behrouz and Vahab Mirrokni, Google Research We introduce a sleep phase in continual learning"
       },
       {
-        "claim": "El marco de sueño permite alternar entre interacción activa y consolidación de memoria fuera de línea para retener conocimientos y razonamiento.",
+        "claim": "El modelo de sueño aborda el olvido catastrófico y las limitaciones de las fechas de corte estáticas.",
         "source_url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
-        "quote": "With this framework, we demonstrate that alternating between active interaction and offline memory consolidation allows LLMs to continuously acquire new facts, retain long-context knowledge up to 10M tokens, and improve complex reasoning."
+        "quote": "enabling large language models to continuously integrate new facts and enhance reasoning while mitigating catastrophic forgetting or static knowledge cutoffs"
       },
       {
-        "claim": "En comprensión de contexto largo en BABILong, el método alcanzó una escala de hasta 10 millones de tokens.",
+        "claim": "El sistema maneja contextos largos de hasta 10M tokens mediante consolidación en memoria paramétrica.",
         "source_url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
-        "quote": "In long-context understanding on the BABILong benchmark, our sleep method demonstrated near-perfect scaling up to 10M tokens"
+        "quote": "retain long-context knowledge up to 10M tokens, and improve complex reasoning"
+      },
+      {
+        "claim": "En las pruebas matemáticas de AIME 24/25, el modelo optimizado alcanzó puntuaciones del 79.2% y 69.0%.",
+        "source_url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+        "quote": "on mathematical reasoning benchmarks including AIME 24/25 and HMMT 25 , sleep-enhanced base-model achieved accuracy scores of 79.2%, 69.0%, and 46.1%, respectively"
       }
     ]
   },
@@ -116,7 +95,7 @@
       "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
       "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
       "text": "The sleep framework: A new way for LLMs to retain knowledge in continual learning October 27, 2026 Ali Behrouz and Vahab Mirrokni, Google Research We introduce a sleep phase in continual learning, enabling large language models to continuously integrate new facts and enhance reasoning while mitigating catastrophic forgetting or static knowledge cutoffs. Modern LLMs achieve impressive performance via pre-training and in-context learning (ICL). However, once deployed, they remain largely static, operating with a fixed knowledge cutoff date that leaves them unable to acquire long-term capabilities or adapt to new information. While updating models with new data seems like the obvious solution, continual parameter updates often trigger catastrophic forgetting , a fundamental issue where learning new tasks severely degrades performance on previously learned ones. Alternatively, relying strictly on ICL limits knowledge retention to the immediate context window: once the context session ends, the acquired short-term information is forgotten. Inspired by how the human brain processes and stabilizes memory during rest, we introduce a sleep framework in continual learning: a learning paradigm that equips large language models (LLMs) with a continuous periodic lifecycle, enabling them to continually learn, consolidate fragile short-term context into stable long-term parameters. With this framework, we demonstrate that alternating between active interaction and offline memory consolidation allows LLMs to continuously acquire new facts, retain long-context knowledge up to 10M tokens, and improve complex reasoning. Rethinking machine learning: Active (wake) vs. sleep phases Traditional machine learning relies on a strict separation between training and inference. In a continual learning framework, this distinction becomes artificial; an intelligent agent must constantly learn, adapt, and process information. Under the sleep paradigm, an LLM operates across two primary states: Active (wake) phase : The model actively receives, processes, and interacts with inputs, storing temporary information in fast, short-term memory components. Sleep phase : The model pauses processing new inputs and redirects its internal computations toward memory consolidation and self-improvement. While terms like \"sleep,\" \"dreaming,\" and \"self-improvement\" borrow from neuroscience, our framework operates entirely within a fixed model architecture and human-defined training rules. During the offline sleep phase, the model unlocks pre-allocated Mixture-of-Experts (MoE) memory blocks and updates its numerical weights using self-generated practice examples. This automated post-training cycle helps a deployed model absorb new facts and sharpen its reasoning accuracy while keeping its core codebase and design unchanged. Key components of the sleep process The sleep paradigm addresses catastrophic forgetting and continuous adaptation through two stages: memory consolidation and dreaming. 1. Memory consolidation In the human brain, non-rapid eye movement (NREM) slow-wave sleep consolidates fragile memories into long-term structures via abstraction and distillation. Our proposed sleep framework mirrors this natural phenomenon through two key technical mechanisms: Parameter expansion & continuum memory hierarchy: To prevent catastrophic forgetting, the model dynamically scales its capacity during sleep. Using a Mixture of Experts (MoE) and Hope architecture , newly unlocked, low-rank experts are integrated into stable, lower-frequency memory blocks to store incoming knowledge without disrupting older parameters. Knowledge seeding (upward distillation): Fragile short-term memories stored in high-frequency layers (e.g., in-context memory) are transferred into the newly expanded long-term parameters. This is achieved through Generalized Knowledge Distillation (GKD) combined with reinforcement learning (RL)-based imitation learning : On-policy distillation: The expanded student model learns token-specific feedback from teacher distributions generated on self-sampled sequences. Learning to imitate (LTI): The student model is rewarded based on semantic and absolute similarity ( Levenshtein distance ) when completing prefixes of teacher-generated text. Synaptic pruning: Once the memory consolidation into lower-frequency modules is complete, the high-frequency temporary parameters are reset, freeing up capacity for future active sessions. Overview of our sleep framework: Input streams from the active phase are stored in short-term memory before entering the sleep cycle, which bifurcates into Consolidation (transferring fragile short-term tokens into expanded long-term parametric memory using low-rank structures and MoE) and Dreaming (autonomous self-improvement via synthetic routing with random experts and RL refinement). 2. Dreaming for self-improvement During REM sleep , the human brain actively simulates scenarios, consolidates emotional/semantic connections, and explores novel neural pathways. Mirroring this, during the “dreaming stage”, the sleep framework implements an autonomous self-improvement loop: Random expert selection: During synthetic data generation, the MoE router randomly activates non-standard experts. This forces the model to mix disparate domains of knowledge and uncover latent patterns. Curated rehearsal: The model generates synthetic training samples (\"dreams\") and filters them using gradient-based data selection to prioritize samples with the highest potential to boost overall model capability. RL refinement: The model performs supervised fine-tuning on top-rated dream samples and evaluates whether the generation improves performance on downstream tasks. Theoretical foundations Beyond the empirical results, our sleep paradigm is grounded in a theory that clarifies why its two stages (memory consolidation and dreaming) can support continual learning without simply trading new knowledge for old capabilities. For memory consolidation, the analysis shows that knowledge seeding can be understood as a structured, low-rank compression problem. The model is not asked to copy every detail of its short-term traces into its parameters. Instead, it identifies a compact set of directions that best preserve both the model’s own on-policy behavior and the semantic qualities rewarded by the learning objective. This perspective explains the complementary roles of the two signals: on-policy distillation aligns consolidation with the trajectories the model will actually produce at inference time, reducing the mismatch that can arise when training only on teacher-generated distributions; meanwhile, the semantic reward changes what is worth retaining, prioritizing directions that preserve meaning and task-relevant behavior rather than merely matching token probabilities. Parameter expansion then provides the capacity needed to write these selected memories without overwriting previously consolidated knowledge. For dreaming, the theory characterizes random expert activation and reward-based sample selection as mechanisms for improving the geometry of learning. Injecting different MoEs broadens the set of gradient directions explored during synthetic generation, exposing the model to a richer collection of updates than those induced by its ordinary wake-time data alone. Gradient-based filtering then emphasizes the synthetic experiences that carry the most useful learning signal, strengthening informative directions while preserving the structure of the underlying gradient space. Together, these steps yield a more balanced optimization landscape: learning is less dominated by a small number of directions, gradients are better conditioned, and the model can make more stable progress when refining its capabilities. In this view, dreaming is not simply self-generated data augmentation; it is a deliberate process for diversifying, selecting, and consolidating the updates through which the model improves itself. Comparative performance of our sleep framework against baseline approaches (such as in-context learning and supervised fine-tuning) across major evaluation axes, including Class-Incremental Learning, continual translation, long-context scaling up to 10M tokens, factual knowledge incorporation, and mathematical reasoning. For continual translation , in unseen languages, such as Manchu and Kalamang, the sleep framework maintained a near-zero performance drop in multi-stage evaluations, whereas standard baselines like ICL, Cartridges , and supervised fine-tuning (SFT) suffered severe catastrophic forgetting during sequential learning. In long-context understanding on the BABILong benchmark, our sleep method demonstrated near-perfect scaling up to 10M tokens, outperforming strong baselines like GPT-4 , and Titans by using sleep-time consolidation to compress long-context information directly into parametric memory. For factual knowledge incorporation evaluated on SQuAD and continued pre-training (CPT), our sleep method achieved 48.9% on single-task and 46.2% on CPT evaluations, outperforming baseline methods including the base model, SFT, and Self-Adapting Language Models (SEAL) by successfully integrating new factual information without degrading existing model representations. Finally, on mathematical reasoning benchmarks including AIME 24/25 and HMMT 25 , sleep-enhanced base-model achieved accuracy scores of 79.2%, 69.0%, and 46.1%, respectively. This outperformed baselines like SFT, group relative policy optimization (GRPO), and on-policy self-distillation (OPSD), showing that pairing memory consolidation with imitation learning drives superior reasoning performance. Conclusion Our sleep paradigm provides a path toward autonomous, continually learning AI systems. By moving beyond static pre-training and fragile context windows, alternating between active learning and offline rest empowers LLMs to retain short-term memories, abstract new skills into long-term parameter structures, and continuously self-improve without catastrophic forgetting. Acknowledgements This research was conducted by Ali Behrouz (Google and Cornell University), Farnoosh Hashemi (Cornell University), Adel Javanmard (Google and University of Southern California), and Vahab Mirrokni. We thank Yuan Deng and Corinna Cortes for reviewing the work and their valuable suggestions. We also thank Mark Simborg, Kimberly Schwede, and Tim Herrmann for their help in crafting this blog post. Labels: Education Innovation General Science Machine Intelligence Natural Language Processing Other posts of interest October 16, 2026 Grounding AI agents in biological reality: Building blocks for autonomous wet labs General Science · Health & Bioscience · Robotics October 14, 2026 Research@ 2026: 10 ways we're amplifying human ingenuity General Science · Generative AI · Health & Bioscience October 14, 2026 Analyzing technical documents with Deep Review General Science · Machine Intelligence · Natural Language Processing × ❮ ❯ Flowchart illustrating the Sleep Phase architecture, showing how short-term memory is consolidated into parametric memory. Two bar charts showing that Sleep methods outperform other approaches in class-incremental learning and continual translation.",
-      "retrieved_at": "2026-11-02T00:20:58.843528+00:00",
+      "retrieved_at": "2026-11-02T00:23:06.060469+00:00",
       "sha256": "a41959df9c9aa2f151e9532dc9ed399d93de148c15f6de0b6b26c14eaf575b6e"
     }
   ],
