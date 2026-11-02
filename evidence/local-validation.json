@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-01",
+  "unit_tests": 16,
+  "unit_tests_result": "passed",
+  "publish_guard": "blocked_before_network",
+  "gemini_generation_tested": false,
+  "blogger_live_publication_tested": false,
+  "notes": "Integration connections to be checked in GitHub Actions. No real article published."
+}

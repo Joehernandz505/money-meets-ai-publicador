@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://science.nasa.gov/people/katherine-johnson/",
+    "status": "ok",
+    "characters": 6903,
+    "sha256": "e42e866833f0e80a60b24609f02c0f59f9c974fa571130d2032bdb821dbf4494"
+  },
+  {
+    "url": "https://www.nasa.gov/katherine-johnson/",
+    "status": "ok",
+    "characters": 897,
+    "sha256": "03d071549bd235e2ac8e6fe301c3348d6b2a09c43fa1e3ddc0e482431a36f135"
+  },
+  {
+    "url": "https://computerhistory.org/profile/margaret-hamilton/",
+    "status": "ok",
+    "characters": 3488,
+    "sha256": "322204cc747a6754d3d3067f5896b12686fcdd52f68218e6960738f3e05ac51b"
+  },
+  {
+    "url": "https://computerhistory.org/profile/donald-knuth/",
+    "status": "ok",
+    "characters": 2092,
+    "sha256": "292650ba3cdaee48e0d8e409ebfae41fc57ab1c95dd098a7c315cb7bb7f14ad9"
+  },
+  {
+    "url": "https://computerhistory.org/profile/donald-e-knuth/",
+    "status": "ok",
+    "characters": 1059,
+    "sha256": "e1db175780f1b49d65a63e8de6e38197986cf9c5d19178dacfd532d7a5516fe5"
+  },
+  {
+    "url": "https://computerhistory.org/profile/alan-kay/",
+    "status": "ok",
+    "characters": 4239,
+    "sha256": "c6a796db134df4a162a1c7e2d6970e72c92c7d33b406e410e2a2b675135e0ef0"
+  },
+  {
+    "url": "https://computerhistory.org/profile/alan-kay-2/",
+    "status": "ok",
+    "characters": 1345,
+    "sha256": "22f642e539f97e91a46cfb86efd620d8814f2bcb1e83babd1edcab0c0a53abd6"
+  },
+  {
+    "url": "https://www.nasa.gov/history/mary-w-jackson/",
+    "status": "ok",
+    "characters": 4549,
+    "sha256": "a28d96e3136f41fbedf5d81e64d01172f78a361c81519ac26df712e04f78fb70"
+  }
+]

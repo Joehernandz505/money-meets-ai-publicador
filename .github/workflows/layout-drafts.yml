@@ -1,0 +1,26 @@
+name: Four layout drafts - never publish
+on:
+  push:
+    branches: [main]
+    paths: ['editorial/layout_drafts.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: money-meets-ai-editorial
+  cancel-in-progress: false
+jobs:
+  layout-drafts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m editorial.layout_drafts
+        env:
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID || secrets.GOOGLE_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET || secrets.GOOGLE_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN || secrets.GOOGLE_REFRESH_TOKEN }}

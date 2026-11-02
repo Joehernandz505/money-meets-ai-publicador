@@ -1,0 +1,20 @@
+{
+  "quote": "<blockquote style=\"border-left:4px solid #c8f750;padding:16px 22px;margin:28px 0;background:#edf1e8\">{{quote}}</blockquote>",
+  "table": {
+    "caption": {
+      "style": "text-align:left;color:#535d55;padding:12px 0"
+    },
+    "th": {
+      "style": "padding:12px;text-align:left;border-bottom:1px solid #dce1d8"
+    },
+    "td": {
+      "style": "padding:12px"
+    },
+    "table": {
+      "style": "width:100%;border-collapse:collapse"
+    },
+    "wrapper": {
+      "style": "overflow-x:auto"
+    }
+  }
+}

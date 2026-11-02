@@ -1,0 +1,35 @@
+"""Read-only connection checks. Does not generate, insert or publish articles."""
+import json
+import os
+from .agent import Blogger, Blocked, SESSION, read
+
+
+def main():
+    result = {'blogger': 'not_checked', 'gemini_key_present': bool(os.getenv('GEMINI_API_KEY')),
+              'free_tier_confirmed': os.getenv('FREE_TIER_CONFIRMED') == 'true',
+              'publication_enabled': os.getenv('ENABLE_PUBLISH') == 'true',
+              'initial_validation': read('validation.json')['approved']}
+    try:
+        blogger = Blogger(read('config.json'))
+        result['blogger'] = 'connected'
+        result['existing_posts_including_drafts'] = len(blogger.posts())
+    except Exception as error:
+        result['blogger'] = str(error) if isinstance(error, Blocked) else 'connection_failed'
+    if result['gemini_key_present']:
+        try:
+            response = SESSION.get('https://generativelanguage.googleapis.com/v1beta/models',
+                                   headers={'x-goog-api-key': os.environ['GEMINI_API_KEY']}, timeout=30)
+            result['gemini_models_http'] = response.status_code
+            if response.ok:
+                result['configured_model_available'] = any(m['name'] == 'models/' + read('config.json')['gemini_model'] for m in response.json().get('models', []))
+        except Exception:
+            result['gemini_models_http'] = 'connection_failed'
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    summary = os.getenv('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary, 'a', encoding='utf-8') as out:
+            out.write('## Read-only readiness\n```json\n' + json.dumps(result, ensure_ascii=False, indent=2) + '\n```\n')
+
+
+if __name__ == '__main__':
+    main()

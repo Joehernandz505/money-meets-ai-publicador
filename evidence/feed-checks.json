@@ -1,0 +1,36 @@
+[
+  {
+    "url": "https://blog.google/technology/ai/rss/",
+    "status": 200,
+    "items": 20,
+    "final_url": "https://blog.google/innovation-and-ai/technology/ai/rss/"
+  },
+  {
+    "url": "https://research.google/blog/rss/",
+    "status": 200,
+    "items": 100,
+    "final_url": "https://research.google/blog/rss/"
+  },
+  {
+    "url": "https://www.ecb.europa.eu/rss/press.html",
+    "status": 200,
+    "items": 15,
+    "final_url": "https://www.ecb.europa.eu/rss/press.html"
+  },
+  {
+    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+    "status": 200,
+    "items": 20,
+    "final_url": "https://www.federalreserve.gov/feeds/press_all.xml"
+  },
+  {
+    "url": "https://www.nist.gov/news-events/news/rss.xml",
+    "status": 200,
+    "items": 40,
+    "final_url": "https://www.nist.gov/news-events/news/rss.xml"
+  },
+  {
+    "url": "https://blogs.microsoft.com/feed/",
+    "error": "ParseError"
+  }
+]

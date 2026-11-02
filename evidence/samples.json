@@ -1,0 +1,444 @@
+[
+  {
+    "id": "8239158426949133930",
+    "title": "Tim Berners-Lee: el creador de la Web que quiere devolver el control de los datos a las personas",
+    "url": "https://moneymeets-ai.blogspot.com/2026/10/tim-berners-lee-el-creador-de-la-web.html",
+    "labels": [
+      "Biografías",
+      "Tecnología"
+    ],
+    "published": "2026-10-31T12:53:43.422-07:00",
+    "file": "post-0.html",
+    "words": 908,
+    "headings": [
+      "Antes de la Web hubo un problema de información",
+      "Creó la Web, no toda Internet",
+      "El valor de ponerse de acuerdo",
+      "Solid: separar los datos de la aplicación",
+      "Inrupt, proyectos abiertos e inversiones: tres cosas distintas",
+      "Por qué su historia sigue vigente en 2026",
+      "Para seguir entendiendo"
+    ],
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Sir_Tim_Berners-Lee_%28cropped%29.jpg",
+        "alt": "Tim Berners-Lee a su llegada al Guildhall de Londres en septiembre de 2014, fotografiado por Paul Clarke.",
+        "style": "display:block;width:100%;height:auto;border-radius:14px",
+        "loading": "eager",
+        "fetchpriority": "high"
+      }
+    ],
+    "styles": [
+      {
+        "style": "background:#17201b;color:#f6f7f2;border-radius:16px;padding:26px;margin:28px 0;border-top:3px solid #c8f750"
+      },
+      {
+        "style": "font-size:14px;color:#535d55;margin-top:30px"
+      },
+      {
+        "style": "border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px"
+      }
+    ]
+  },
+  {
+    "id": "3184628674311211295",
+    "title": "Canadá y la Unión Europea exploran un cable de datos: la infraestructura detrás de la nube",
+    "url": "https://moneymeets-ai.blogspot.com/2026/10/canada-y-la-union-europea-exploran-un.html",
+    "labels": [
+      "Tecnología"
+    ],
+    "published": "2026-10-31T12:53:05.725-07:00",
+    "file": "post-1.html",
+    "words": 752,
+    "headings": [
+      "Un anuncio con distintos grados de avance",
+      "La nube también tiene geografía",
+      "Por qué más de una ruta puede marcar una diferencia",
+      "Qué puede significar para una empresa pequeña",
+      "Qué falta conocer",
+      "Para seguir entendiendo"
+    ],
+    "images": [
+      {
+        "alt": "Sección ilustrativa de un cable submarino de fibra óptica sobre un banco de trabajo, frente a un mapa del Atlántico Norte.",
+        "style": "display:block;width:100%;height:auto;border-radius:14px",
+        "fetchpriority": "high",
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyi2KQE2H7SLWL67yAWNYSWPtKevJOVFOxDi2Z6Lpi0f7NxiZgNBXeKvax47j2b4lulFUbWQu6Eakh9wG0_OgU2CMlAFb6uaWWEAAuHXLFbD0HoZg95257-uvTpxC90HuCYFifGgZPOBcWGsetmkmgGsSx9wcwn6rLZILD5JxRF9Dl1UadU92h6vozRXqY/s1600-rw/clipboard.png",
+        "srcset": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyi2KQE2H7SLWL67yAWNYSWPtKevJOVFOxDi2Z6Lpi0f7NxiZgNBXeKvax47j2b4lulFUbWQu6Eakh9wG0_OgU2CMlAFb6uaWWEAAuHXLFbD0HoZg95257-uvTpxC90HuCYFifGgZPOBcWGsetmkmgGsSx9wcwn6rLZILD5JxRF9Dl1UadU92h6vozRXqY/w320-rw/clipboard.png 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyi2KQE2H7SLWL67yAWNYSWPtKevJOVFOxDi2Z6Lpi0f7NxiZgNBXeKvax47j2b4lulFUbWQu6Eakh9wG0_OgU2CMlAFb6uaWWEAAuHXLFbD0HoZg95257-uvTpxC90HuCYFifGgZPOBcWGsetmkmgGsSx9wcwn6rLZILD5JxRF9Dl1UadU92h6vozRXqY/w640-rw/clipboard.png 640w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyi2KQE2H7SLWL67yAWNYSWPtKevJOVFOxDi2Z6Lpi0f7NxiZgNBXeKvax47j2b4lulFUbWQu6Eakh9wG0_OgU2CMlAFb6uaWWEAAuHXLFbD0HoZg95257-uvTpxC90HuCYFifGgZPOBcWGsetmkmgGsSx9wcwn6rLZILD5JxRF9Dl1UadU92h6vozRXqY/w960-rw/clipboard.png 960w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyi2KQE2H7SLWL67yAWNYSWPtKevJOVFOxDi2Z6Lpi0f7NxiZgNBXeKvax47j2b4lulFUbWQu6Eakh9wG0_OgU2CMlAFb6uaWWEAAuHXLFbD0HoZg95257-uvTpxC90HuCYFifGgZPOBcWGsetmkmgGsSx9wcwn6rLZILD5JxRF9Dl1UadU92h6vozRXqY/w1536-rw/clipboard.png 1536w",
+        "sizes": "(max-width: 700px) calc(100vw - 32px), 960px",
+        "width": "1536",
+        "height": "1024",
+        "decoding": "async"
+      }
+    ],
+    "styles": [
+      {
+        "style": "background: rgb(237, 241, 232); border-left: 4px solid rgb(200, 247, 80); margin: 28px 0px; padding: 16px 22px;"
+      },
+      {
+        "style": "overflow-x: auto;"
+      },
+      {
+        "style": "color: #535d55; font-size: 14px; margin-top: 30px;"
+      },
+      {
+        "style": "border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;"
+      }
+    ]
+  },
+  {
+    "id": "3423027367950004005",
+    "title": "Nicaragua prevé crecer entre 3,5 % y 4,5 % en 2026: qué significa para el bolsillo",
+    "url": "https://moneymeets-ai.blogspot.com/2026/10/nicaragua-preve-crecer-entre-35-y-45-en.html",
+    "labels": [
+      "Economía"
+    ],
+    "published": "2026-10-31T12:52:23.605-07:00",
+    "file": "post-2.html",
+    "words": 782,
+    "headings": [
+      "Qué dice la actualización de octubre",
+      "Primero: crecer no significa vender todo más caro",
+      "Segundo: menos inflación no significa precios más bajos",
+      "La pregunta cotidiana es cuánto alcanza el ingreso",
+      "Qué conviene seguir en las próximas publicaciones",
+      "Para seguir entendiendo"
+    ],
+    "images": [
+      {
+        "alt": "Puesto de un mercado con frijoles, tomates, plátanos y una calculadora junto a un cuaderno de cuentas.",
+        "style": "display:block;width:100%;height:auto;border-radius:14px",
+        "fetchpriority": "high",
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu3_a5V1cN-zCBbtbsKGnyWhCM2WKYggz9EMnc9L2eV-3ohyphenhyphenlFknZ2E_FBEZnbdOvydAA2uwRYttzzULvW09_8IS0nfuKqlmTyOTnEkxzZSYm1br4Z1Bhvtq5rVz7bhwWWLv6aVtLxMoI-5Ta2rvGCWnGol24N6F6lKkTGL-RH_wVB9loCUOa4yDxqdoad/s1600-rw/clipboard.png",
+        "srcset": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu3_a5V1cN-zCBbtbsKGnyWhCM2WKYggz9EMnc9L2eV-3ohyphenhyphenlFknZ2E_FBEZnbdOvydAA2uwRYttzzULvW09_8IS0nfuKqlmTyOTnEkxzZSYm1br4Z1Bhvtq5rVz7bhwWWLv6aVtLxMoI-5Ta2rvGCWnGol24N6F6lKkTGL-RH_wVB9loCUOa4yDxqdoad/w320-rw/clipboard.png 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu3_a5V1cN-zCBbtbsKGnyWhCM2WKYggz9EMnc9L2eV-3ohyphenhyphenlFknZ2E_FBEZnbdOvydAA2uwRYttzzULvW09_8IS0nfuKqlmTyOTnEkxzZSYm1br4Z1Bhvtq5rVz7bhwWWLv6aVtLxMoI-5Ta2rvGCWnGol24N6F6lKkTGL-RH_wVB9loCUOa4yDxqdoad/w640-rw/clipboard.png 640w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu3_a5V1cN-zCBbtbsKGnyWhCM2WKYggz9EMnc9L2eV-3ohyphenhyphenlFknZ2E_FBEZnbdOvydAA2uwRYttzzULvW09_8IS0nfuKqlmTyOTnEkxzZSYm1br4Z1Bhvtq5rVz7bhwWWLv6aVtLxMoI-5Ta2rvGCWnGol24N6F6lKkTGL-RH_wVB9loCUOa4yDxqdoad/w960-rw/clipboard.png 960w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu3_a5V1cN-zCBbtbsKGnyWhCM2WKYggz9EMnc9L2eV-3ohyphenhyphenlFknZ2E_FBEZnbdOvydAA2uwRYttzzULvW09_8IS0nfuKqlmTyOTnEkxzZSYm1br4Z1Bhvtq5rVz7bhwWWLv6aVtLxMoI-5Ta2rvGCWnGol24N6F6lKkTGL-RH_wVB9loCUOa4yDxqdoad/w1536-rw/clipboard.png 1536w",
+        "sizes": "(max-width: 700px) calc(100vw - 32px), 960px",
+        "width": "1536",
+        "height": "1024",
+        "decoding": "async"
+      }
+    ],
+    "styles": [
+      {
+        "style": "border-left:4px solid #c8f750;padding:16px 22px;margin:28px 0;background:#edf1e8"
+      },
+      {
+        "style": "overflow-x:auto"
+      },
+      {
+        "style": "font-size:14px;color:#535d55;margin-top:30px"
+      },
+      {
+        "style": "border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px"
+      }
+    ]
+  },
+  {
+    "id": "3817718606035850428",
+    "title": "Wikimedia pide distinguir entre entrenar una IA y reutilizar sus fuentes al responder",
+    "url": "https://moneymeets-ai.blogspot.com/2026/10/wikimedia-pide-distinguir-entre.html",
+    "labels": [
+      "IA"
+    ],
+    "published": "2026-10-31T12:51:05.843-07:00",
+    "file": "post-3.html",
+    "words": 755,
+    "headings": [
+      "Qué ocurrió esta semana",
+      "Dos momentos diferentes: aprender y consultar",
+      "Que algo sea accesible no significa que carezca de condiciones",
+      "Un ejemplo para reconocer el problema",
+      "Lo que cambia para un lector y para un pequeño medio",
+      "Para seguir entendiendo"
+    ],
+    "images": [
+      {
+        "alt": "Una persona contrasta libros de referencia con una enciclopedia digital y una respuesta de un asistente de IA.",
+        "style": "display:block;width:100%;height:auto;border-radius:14px",
+        "fetchpriority": "high",
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAFFUWFu867oQnPRYICGpFiOy-_XVx92yXH07HNDgh6J4pi-9ujxk9NSvbxwxTEd1QBJpLI2IZuQA7Y3qmmy6zeb5IJiB-jN50BTPQO9IvmeeBZEk6CBh7egiRnPlXMKzNZ4R7W9HhqGX5vn-Z2fX3DQHs9BzRS9ucMFC-etzQJ5ZMQm8YYv_k69O7AcLy/s1600-rw/clipboard.png",
+        "srcset": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAFFUWFu867oQnPRYICGpFiOy-_XVx92yXH07HNDgh6J4pi-9ujxk9NSvbxwxTEd1QBJpLI2IZuQA7Y3qmmy6zeb5IJiB-jN50BTPQO9IvmeeBZEk6CBh7egiRnPlXMKzNZ4R7W9HhqGX5vn-Z2fX3DQHs9BzRS9ucMFC-etzQJ5ZMQm8YYv_k69O7AcLy/w320-rw/clipboard.png 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAFFUWFu867oQnPRYICGpFiOy-_XVx92yXH07HNDgh6J4pi-9ujxk9NSvbxwxTEd1QBJpLI2IZuQA7Y3qmmy6zeb5IJiB-jN50BTPQO9IvmeeBZEk6CBh7egiRnPlXMKzNZ4R7W9HhqGX5vn-Z2fX3DQHs9BzRS9ucMFC-etzQJ5ZMQm8YYv_k69O7AcLy/w640-rw/clipboard.png 640w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAFFUWFu867oQnPRYICGpFiOy-_XVx92yXH07HNDgh6J4pi-9ujxk9NSvbxwxTEd1QBJpLI2IZuQA7Y3qmmy6zeb5IJiB-jN50BTPQO9IvmeeBZEk6CBh7egiRnPlXMKzNZ4R7W9HhqGX5vn-Z2fX3DQHs9BzRS9ucMFC-etzQJ5ZMQm8YYv_k69O7AcLy/w960-rw/clipboard.png 960w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAFFUWFu867oQnPRYICGpFiOy-_XVx92yXH07HNDgh6J4pi-9ujxk9NSvbxwxTEd1QBJpLI2IZuQA7Y3qmmy6zeb5IJiB-jN50BTPQO9IvmeeBZEk6CBh7egiRnPlXMKzNZ4R7W9HhqGX5vn-Z2fX3DQHs9BzRS9ucMFC-etzQJ5ZMQm8YYv_k69O7AcLy/w1536-rw/clipboard.png 1536w",
+        "sizes": "(max-width: 700px) calc(100vw - 32px), 960px",
+        "width": "1536",
+        "height": "1024",
+        "decoding": "async"
+      }
+    ],
+    "styles": [
+      {
+        "style": "border-left:4px solid #c8f750;padding:16px 22px;margin:28px 0;background:#edf1e8"
+      },
+      {
+        "style": "overflow-x:auto"
+      },
+      {
+        "style": "font-size:14px;color:#535d55;margin-top:30px"
+      },
+      {
+        "style": "border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px"
+      }
+    ]
+  },
+  {
+    "id": "5493031791295186114",
+    "title": "Grace Hopper: la pionera que acercó la programación al lenguaje humano",
+    "url": "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
+    "labels": [
+      "Biografías",
+      "Tecnología"
+    ],
+    "published": "2026-10-29T09:34:45.367-07:00",
+    "file": "post-5.html",
+    "words": 629,
+    "headings": [
+      "De las matemáticas a las primeras computadoras",
+      "La idea de traducir instrucciones",
+      "COBOL fue un esfuerzo colectivo",
+      "Tres hitos para seguir el recorrido",
+      "Comprender una herramienta también es una forma de poder",
+      "Una lección sobre diseño de tecnología",
+      "Para seguir entendiendo"
+    ],
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Grace_Hopper.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "alt": "Retrato oficial de Grace Hopper realizado en 1984",
+        "style": "max-height:520px;width:auto;max-width:100%"
+      }
+    ],
+    "styles": [
+      {
+        "class": [
+          "bio-facts"
+        ]
+      },
+      {
+        "style": "margin-top:36px;padding:22px;border:1px solid #dce1d8;border-radius:12px"
+      }
+    ]
+  },
+  {
+    "id": "7544313838314227251",
+    "title": "Passkeys: cómo iniciar sesión sin escribir una contraseña",
+    "url": "https://moneymeets-ai.blogspot.com/2026/10/passkeys-como-iniciar-sesion-sin.html",
+    "labels": [
+      "Tecnología"
+    ],
+    "published": "2026-10-29T09:33:33.769-07:00",
+    "file": "post-6.html",
+    "words": 571,
+    "headings": [
+      "Qué es una passkey",
+      "Una escena que ayuda a entenderlo",
+      "Qué revisar antes de cambiar",
+      "La diferencia entre iniciar sesión y recuperar una cuenta",
+      "Una transición con criterio",
+      "Para seguir entendiendo"
+    ],
+    "images": [
+      {
+        "alt": "Persona utiliza un teléfono junto a un portátil para representar un inicio de sesión protegido. Ilustración con IA.",
+        "style": "width:100%;height:auto",
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjQwh2_Fs5KsU3mlpkZq3FqrKP1sZUjjXQYj-fRBU0XYaB__SvWKF-BiCp1djfewiGy-2WYdefbDL1KcyYYATeKAHVny0YxmBZFVoxZW6tb9YKt6DY_IJWqm4YKRdXBBnSzkFM_Ds8zoCHpCN9rDgKRzsNSjW2FfIBtzpLmVsUe0HX6wySJjkF3Em7OChO/s1600-rw/clipboard.png",
+        "srcset": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjQwh2_Fs5KsU3mlpkZq3FqrKP1sZUjjXQYj-fRBU0XYaB__SvWKF-BiCp1djfewiGy-2WYdefbDL1KcyYYATeKAHVny0YxmBZFVoxZW6tb9YKt6DY_IJWqm4YKRdXBBnSzkFM_Ds8zoCHpCN9rDgKRzsNSjW2FfIBtzpLmVsUe0HX6wySJjkF3Em7OChO/w320-rw/clipboard.png 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjQwh2_Fs5KsU3mlpkZq3FqrKP1sZUjjXQYj-fRBU0XYaB__SvWKF-BiCp1djfewiGy-2WYdefbDL1KcyYYATeKAHVny0YxmBZFVoxZW6tb9YKt6DY_IJWqm4YKRdXBBnSzkFM_Ds8zoCHpCN9rDgKRzsNSjW2FfIBtzpLmVsUe0HX6wySJjkF3Em7OChO/w640-rw/clipboard.png 640w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjQwh2_Fs5KsU3mlpkZq3FqrKP1sZUjjXQYj-fRBU0XYaB__SvWKF-BiCp1djfewiGy-2WYdefbDL1KcyYYATeKAHVny0YxmBZFVoxZW6tb9YKt6DY_IJWqm4YKRdXBBnSzkFM_Ds8zoCHpCN9rDgKRzsNSjW2FfIBtzpLmVsUe0HX6wySJjkF3Em7OChO/w960-rw/clipboard.png 960w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjQwh2_Fs5KsU3mlpkZq3FqrKP1sZUjjXQYj-fRBU0XYaB__SvWKF-BiCp1djfewiGy-2WYdefbDL1KcyYYATeKAHVny0YxmBZFVoxZW6tb9YKt6DY_IJWqm4YKRdXBBnSzkFM_Ds8zoCHpCN9rDgKRzsNSjW2FfIBtzpLmVsUe0HX6wySJjkF3Em7OChO/w1536-rw/clipboard.png 1536w",
+        "sizes": "(max-width: 700px) calc(100vw - 32px), 960px",
+        "width": "1536",
+        "height": "1024",
+        "decoding": "async"
+      }
+    ],
+    "styles": [
+      {
+        "style": "margin-top:36px;padding:22px;border:1px solid #dce1d8;border-radius:12px"
+      }
+    ]
+  },
+  {
+    "id": "5110233356452676901",
+    "title": "Enviar remesas: por qué una comisión de cero no siempre significa menor costo",
+    "url": "https://moneymeets-ai.blogspot.com/2026/10/enviar-remesas-por-que-una-comision-de.html",
+    "labels": [
+      "Economía"
+    ],
+    "published": "2026-10-29T09:32:28.554-07:00",
+    "file": "post-7.html",
+    "words": 553,
+    "headings": [
+      "La diferencia puede estar en el cambio",
+      "Un ejemplo con números sencillos",
+      "El presupuesto debe ser el mismo en ambos casos",
+      "Tres preguntas antes de confirmar",
+      "Lo que un dato global no cuenta",
+      "Para seguir entendiendo"
+    ],
+    "images": [
+      {
+        "alt": "Manos comparan dos recibos junto a un teléfono y monedas. Ilustración con IA.",
+        "style": "width:100%;height:auto",
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5dVu_KF8kXGU76eXmRcaIjuWiYhsHtY-HGDR_hUfz78wZRS62atZJUD6CxW6hFJydPnpYLqrdqhU6GkOx4bib2Ni7Lp7xH9EA7jStmVehwur9jde1rBPHKXaQzFFoIeRX7_XllsBvQYvia7_d77j5LKsCreHRodZc59k7dCGHgk50z3BwWSqzYs6UvadQ/s1600-rw/clipboard.png",
+        "srcset": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5dVu_KF8kXGU76eXmRcaIjuWiYhsHtY-HGDR_hUfz78wZRS62atZJUD6CxW6hFJydPnpYLqrdqhU6GkOx4bib2Ni7Lp7xH9EA7jStmVehwur9jde1rBPHKXaQzFFoIeRX7_XllsBvQYvia7_d77j5LKsCreHRodZc59k7dCGHgk50z3BwWSqzYs6UvadQ/w320-rw/clipboard.png 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5dVu_KF8kXGU76eXmRcaIjuWiYhsHtY-HGDR_hUfz78wZRS62atZJUD6CxW6hFJydPnpYLqrdqhU6GkOx4bib2Ni7Lp7xH9EA7jStmVehwur9jde1rBPHKXaQzFFoIeRX7_XllsBvQYvia7_d77j5LKsCreHRodZc59k7dCGHgk50z3BwWSqzYs6UvadQ/w640-rw/clipboard.png 640w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5dVu_KF8kXGU76eXmRcaIjuWiYhsHtY-HGDR_hUfz78wZRS62atZJUD6CxW6hFJydPnpYLqrdqhU6GkOx4bib2Ni7Lp7xH9EA7jStmVehwur9jde1rBPHKXaQzFFoIeRX7_XllsBvQYvia7_d77j5LKsCreHRodZc59k7dCGHgk50z3BwWSqzYs6UvadQ/w960-rw/clipboard.png 960w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5dVu_KF8kXGU76eXmRcaIjuWiYhsHtY-HGDR_hUfz78wZRS62atZJUD6CxW6hFJydPnpYLqrdqhU6GkOx4bib2Ni7Lp7xH9EA7jStmVehwur9jde1rBPHKXaQzFFoIeRX7_XllsBvQYvia7_d77j5LKsCreHRodZc59k7dCGHgk50z3BwWSqzYs6UvadQ/w1536-rw/clipboard.png 1536w",
+        "sizes": "(max-width: 700px) calc(100vw - 32px), 960px",
+        "width": "1536",
+        "height": "1024",
+        "decoding": "async"
+      }
+    ],
+    "styles": [
+      {
+        "style": "margin-top:36px;padding:22px;border:1px solid #dce1d8;border-radius:12px"
+      }
+    ]
+  },
+  {
+    "id": "4387843253607612954",
+    "title": "Ingeniería de contexto: por qué darle más información a la IA no siempre ayuda",
+    "url": "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+    "labels": [
+      "IA"
+    ],
+    "published": "2026-10-29T09:31:12.269-07:00",
+    "file": "post-8.html",
+    "words": 530,
+    "headings": [
+      "Qué significa ingeniería de contexto",
+      "Un ejemplo: preparar una propuesta comercial",
+      "Una ficha que se puede reutilizar",
+      "Cómo evaluar una respuesta sin quedarse en la impresión",
+      "La información también necesita mantenimiento",
+      "Para seguir entendiendo"
+    ],
+    "images": [
+      {
+        "alt": "Mesa de trabajo con portátil y notas organizadas para preparar el contexto de una tarea. Ilustración con IA.",
+        "style": "width:100%;height:auto",
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZjxxsmWK-oRIEOuHKKTgQ3ipWeqMdDr1UWpbfOpFcjadxjcjwFuNRQDtuUXljS5oovBqgXlpw3RzsF5ueM07JEDSvZGdnc_lR8WHov74WrupZEsgaJjDORmpC40vkyg_hs0ETxo_y9BYYh6njl5vPQgSBh8gbMnoJyTJ9Mgvt-nBHyf6-MjKpCFr0iOcM/s1600-rw/clipboard.png",
+        "srcset": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZjxxsmWK-oRIEOuHKKTgQ3ipWeqMdDr1UWpbfOpFcjadxjcjwFuNRQDtuUXljS5oovBqgXlpw3RzsF5ueM07JEDSvZGdnc_lR8WHov74WrupZEsgaJjDORmpC40vkyg_hs0ETxo_y9BYYh6njl5vPQgSBh8gbMnoJyTJ9Mgvt-nBHyf6-MjKpCFr0iOcM/w320-rw/clipboard.png 320w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZjxxsmWK-oRIEOuHKKTgQ3ipWeqMdDr1UWpbfOpFcjadxjcjwFuNRQDtuUXljS5oovBqgXlpw3RzsF5ueM07JEDSvZGdnc_lR8WHov74WrupZEsgaJjDORmpC40vkyg_hs0ETxo_y9BYYh6njl5vPQgSBh8gbMnoJyTJ9Mgvt-nBHyf6-MjKpCFr0iOcM/w640-rw/clipboard.png 640w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZjxxsmWK-oRIEOuHKKTgQ3ipWeqMdDr1UWpbfOpFcjadxjcjwFuNRQDtuUXljS5oovBqgXlpw3RzsF5ueM07JEDSvZGdnc_lR8WHov74WrupZEsgaJjDORmpC40vkyg_hs0ETxo_y9BYYh6njl5vPQgSBh8gbMnoJyTJ9Mgvt-nBHyf6-MjKpCFr0iOcM/w960-rw/clipboard.png 960w, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZjxxsmWK-oRIEOuHKKTgQ3ipWeqMdDr1UWpbfOpFcjadxjcjwFuNRQDtuUXljS5oovBqgXlpw3RzsF5ueM07JEDSvZGdnc_lR8WHov74WrupZEsgaJjDORmpC40vkyg_hs0ETxo_y9BYYh6njl5vPQgSBh8gbMnoJyTJ9Mgvt-nBHyf6-MjKpCFr0iOcM/w1536-rw/clipboard.png 1536w",
+        "sizes": "(max-width: 700px) calc(100vw - 32px), 960px",
+        "width": "1536",
+        "height": "1024",
+        "decoding": "async"
+      }
+    ],
+    "styles": [
+      {
+        "style": "margin-top:36px;padding:22px;border:1px solid #dce1d8;border-radius:12px"
+      }
+    ]
+  },
+  {
+    "id": "7979685935308496073",
+    "title": "Warren Buffett: cómo convirtió una textil en una escuela de inversión",
+    "url": "https://moneymeets-ai.blogspot.com/2026/10/warren-buffett-como-convirtio-una.html",
+    "labels": [
+      "Biografías",
+      "Economía"
+    ],
+    "published": "2026-10-27T09:28:52.118-07:00",
+    "file": "post-9.html",
+    "words": 754,
+    "headings": [
+      "Su gran historia empresarial empezó con un error",
+      "Comprar una empresa o comprar una pequeña parte",
+      "Cuatro participaciones, con fecha y contexto",
+      "El cambio de 2026: tres funciones distintas",
+      "Qué puede aprender un lector sin copiar su cartera",
+      "Para seguir entendiendo"
+    ],
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Warren_Buffett_KU_Visit.jpg",
+        "alt": "Warren Buffett conversando con estudiantes de la Universidad de Kansas en 2005",
+        "style": "max-height:520px;width:auto"
+      }
+    ],
+    "styles": [
+      {
+        "class": [
+          "bio-facts"
+        ]
+      },
+      {
+        "style": "margin-top:36px;padding:22px;border:1px solid #dce1d8;border-radius:12px"
+      }
+    ]
+  },
+  {
+    "id": "8190395139862386829",
+    "title": "Fei-Fei Li: la científica que quiere que la IA entienda el mundo físico",
+    "url": "https://moneymeets-ai.blogspot.com/2026/10/fei-fei-li-la-cientifica-que-quiere-que.html",
+    "labels": [
+      "Biografías",
+      "IA"
+    ],
+    "published": "2026-10-27T09:27:09.548-07:00",
+    "file": "post-10.html",
+    "words": 754,
+    "headings": [
+      "La formación detrás de una pregunta sencilla",
+      "Reconocer algo no es lo mismo que entender cómo funciona",
+      "World Labs y el paso de las palabras a los espacios",
+      "El anuncio reciente: un acuerdo con AMD",
+      "Quién invierte en su empresa y dónde invierte ella",
+      "La influencia que también pasa por la educación",
+      "Para seguir entendiendo"
+    ],
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Fei-Fei_Li_at_AI_for_Good_2017.jpg",
+        "alt": "Fei-Fei Li hablando en la cumbre AI for Good de 2017",
+        "style": "max-height:520px;width:auto"
+      }
+    ],
+    "styles": [
+      {
+        "class": [
+          "bio-facts"
+        ]
+      },
+      {
+        "style": "margin-top:36px;padding:22px;border:1px solid #dce1d8;border-radius:12px"
+      }
+    ]
+  },
+  {
+    "id": "4844654318804278803",
+    "title": "Jensen Huang: de los videojuegos al motor de la inteligencia artificial",
+    "url": "https://moneymeets-ai.blogspot.com/2026/10/jensen-huang-de-los-videojuegos-al.html",
+    "labels": [
+      "Biografías",
+      "Tecnología"
+    ],
+    "published": "2026-10-27T09:25:36.468-07:00",
+    "file": "post-11.html",
+    "words": 679,
+    "headings": [
+      "Un ingeniero antes que un personaje de portada",
+      "Por qué un chip de videojuegos terminó siendo útil para la IA",
+      "Las empresas en las que invierte: una distinción importante",
+      "Qué conviene mirar detrás del entusiasmo",
+      "Una trayectoria en cuatro pasos",
+      "Para seguir entendiendo"
+    ],
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Jensen_Huang_%28cropped%29_%282024%29.jpg",
+        "alt": "Jensen Huang durante una visita de Josep Borrell en mayo de 2024",
+        "style": "max-height:520px;width:auto"
+      }
+    ],
+    "styles": [
+      {
+        "class": [
+          "bio-facts"
+        ]
+      },
+      {
+        "class": [
+          "bio-timeline"
+        ]
+      },
+      {
+        "style": "margin-top:36px;padding:22px;border:1px solid #dce1d8;border-radius:12px"
+      }
+    ]
+  }
+]

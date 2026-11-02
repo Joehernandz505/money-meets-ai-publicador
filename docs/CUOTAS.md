@@ -1,0 +1,25 @@
+# Cuotas y coste cero: comprobación del 1 de noviembre de 2026
+
+## Evidencia oficial y condiciones
+
+| Servicio | Comprobado públicamente | Pendiente en la cuenta |
+|---|---|---|
+| Gemini Developer API | [Precio oficial](https://ai.google.dev/gemini-api/docs/pricing): Gemini 2.5 Flash-Lite Standard ofrece entrada/salida gratuitas en Free Tier. El contenido gratuito puede usarse para mejorar productos. | Clave, disponibilidad del modelo, proyecto sin facturación y cuotas vigentes en AI Studio. |
+| Límites Gemini | [Documentación](https://ai.google.dev/gemini-api/docs/rate-limits): por proyecto, con límites RPM, TPM y RPD; reinicio diario en horario del Pacífico. | No se adoptan las cifras de las capturas del chat anterior, ni se dan por existentes modelos mencionados allí. |
+| GitHub Actions | [Facturación oficial](https://docs.github.com/en/actions/concepts/billing-and-usage): runners estándar gratis en repositorios públicos; [GitHub Free](https://github.com/pricing): 2.000 minutos mensuales para privados. | El repositorio elegido es privado. Verificar plan, minutos restantes compartidos y bloqueo del gasto adicional. No convertirlo en público para ahorrar. |
+| Blogger | [Inserción oficial](https://developers.google.com/blogger/docs/3.0/reference/posts/insert): OAuth y parámetro `isDraft`. | Cuotas efectivas y autorización vigente en el proyecto de Google Cloud. No se inventa un número universal de solicitudes diarias. |
+| Groq opcional | [Límites oficiales](https://console.groq.com/docs/rate-limits): dependen del modelo/cuenta. | Desactivado: modelo vacío, sin aprobación Free Tier ni clave exigida. No se presupone una cuota ilimitada. |
+| Imágenes generadas | [Tarifas Gemini](https://ai.google.dev/gemini-api/docs/pricing): los modelos de imágenes revisados, incluido 3.1 Flash Lite Image, indican Free Tier no disponible. | No habilitar ni suponer que la gratuidad de la interfaz de AI Studio equivale a API gratuita. |
+| Commons | Consulta pública de metadatos y licencias, con atribución. [Reutilización](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia). | Cada archivo tiene condiciones propias; acceso público no basta. |
+
+## Presupuesto de la implementación
+
+Redacción y revisión: dos llamadas de texto por artículo, ocho por lote. La búsqueda visual en Commons añade hasta una revisión de imagen por artículo: hasta doce llamadas en total. Un respaldo consume el mismo techo; si se alcanza, el lote se detiene. Intervalo mínimo 13 segundos entre llamadas al modelo, sin reintentos automáticos ilimitados. No se utiliza búsqueda de Google facturable dentro del modelo, almacenamiento de contexto ni API de imágenes generadas.
+
+El contador se guarda por día del Pacífico en `data/state.json`, antes de enviar cada intento, y se conserva en GitHub aun si falla la ejecución. Otras aplicaciones del mismo proyecto también consumen cuota; este contador no las ve. Una cancelación o fallo de guardado puede hacer incompleto el contador local, por lo que el límite gratuito del proveedor sigue siendo el control principal. Si falla el guardado del estado, revisar antes de reanudar.
+
+GitHub limita el trabajo editorial a diez minutos diarios: hasta 310 minutos en 31 días, más instalación/pruebas y comprobaciones manuales. Es una cota por ejecución, no una medición de consumo real ni una reserva de la cuota de toda la cuenta. Las pruebas de conexión/maquetación tienen límite de tres minutos. No se suben artifacts, evitando cargos por almacenamiento de esos archivos.
+
+Coste cero solo puede confirmarse con el proyecto Gemini en Free Tier sin facturación habilitada, el respaldo igualmente gratuito o apagado y minutos gratuitos suficientes en GitHub con gasto adicional bloqueado. Un presupuesto de alertas de Google Cloud no es un límite duro. `FREE_TIER_CONFIRMED=true` es una declaración del propietario, no una detección automática del sistema de pagos.
+
+No se garantiza que cuatro artículos diarios puedan sostenerse todos los días con las cuotas disponibles. Si una cuota o una fuente falla, el agente detiene el lote; no compra capacidad ni cambia a un modelo de pago.
