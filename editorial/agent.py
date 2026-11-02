@@ -187,7 +187,10 @@ facts (lista de {label,value}; nacimiento, lugar, formación, aporte, proyectos 
 image_query (2-4 palabras clave en inglés para buscar una fotografía pertinente, no el titular completo),
 sections (5-6 objetos {heading,paragraphs:[texto]}), related_urls (2 URL del catálogo),
 Opcionalmente una sección puede incluir table:{caption,headers:[texto],rows:[[texto]]}
-o quote:{text,source_url,credit}. Las citas serán literales, breves y en idioma original.
+o quote:{text,source_url,credit}. Las citas publicadas serán literales y en idioma original,
+con un MÁXIMO TOTAL de 20 palabras por fuente en TODO el artículo. No son obligatorias;
+es preferible omitirlas y explicar con palabras propias. Este límite no afecta a claims,
+que son evidencia interna y no se publican.
 claims (lista de {claim,source_url,quote}; evidencia literal en idioma original de cada dato factual).
 Incluye hechos verificables de título, entradilla, ficha y cuerpo en claims. No inventes citas.
 Escribe en español claro, con contexto cotidiano, analogías identificadas como editoriales,
@@ -376,6 +379,8 @@ def slot(day, category):
 
 def run(mode):
     config, state = read('config.json'), read('data/state.json')
+    if mode == 'draft':
+        config['max_calls_per_day'] = config.get('max_validation_calls_per_day', config['max_calls_per_day'])
     require(config['categories'] == ['IA', 'Economía', 'Tecnología', 'Biografías'], 'Calendario alterado')
     require(not config['future_categories']['Herramientas de IA']['enabled'], 'Categoría futura debe permanecer inactiva')
     require(not config['image_generation_enabled'], 'Generación gratuita no validada')
@@ -412,6 +417,8 @@ def run(mode):
         sample = {'IA': 'post-3.html', 'Economía': 'post-2.html', 'Tecnología': 'post-1.html', 'Biografías': 'post-0.html'}[category]
         prompt += '\nEjemplo editorial: ' + (ROOT / 'evidence' / sample).read_text(encoding='utf-8')
         article = models.call(prompt)
+        if mode == 'draft':
+            save('data/proposals/' + day + '/' + key + '.json', {'article': article, 'sources': sources, 'category': category, 'topic': topic, 'status': 'unvalidated'})
         print('Redacción recibida: ' + category, flush=True)
         evidence_valid(article, sources)
         if category == 'Biografías':
