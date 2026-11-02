@@ -7,7 +7,15 @@
       "Biografías",
       "Tecnología"
     ],
-    "published": "2026-10-31T12:53:43.422-07:00"
+    "published": "2026-10-31T12:53:43.422-07:00",
+    "source_urls": [
+      "https://home.cern/science/computing/the-birth-of-the-web",
+      "https://home.cern/world-wide-web-35/",
+      "https://solidproject.org/team",
+      "https://theodi.org/news-and-events/blog/solid-open-call/",
+      "https://thisisforeveryone.timbl.com/index.html",
+      "https://www.w3.org/People/Berners-Lee/Longer.html"
+    ]
   },
   {
     "id": "3184628674311211295",
@@ -16,7 +24,12 @@
     "labels": [
       "Tecnología"
     ],
-    "published": "2026-10-31T12:53:05.725-07:00"
+    "published": "2026-10-31T12:53:05.725-07:00",
+    "source_urls": [
+      "https://www.itu.int/es/mediacentre/Pages/PR-2026-07-10-Submarine-cable-resilience-report.aspx",
+      "https://www.itu.int/itu-d/reports/statistics/2025/11/17/gcr-2025-chapter-3/",
+      "https://www.pm.gc.ca/en/news/news-releases/2026/10/30/canada-and-european-union-announce-new-alliance-future-create-greater"
+    ]
   },
   {
     "id": "3423027367950004005",
@@ -25,7 +38,12 @@
     "labels": [
       "Economía"
     ],
-    "published": "2026-10-31T12:52:23.605-07:00"
+    "published": "2026-10-31T12:52:23.605-07:00",
+    "source_urls": [
+      "https://bcn.gob.ni/publicaciones/perspectivas-macroeconomicas-octubre-2026",
+      "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp",
+      "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation"
+    ]
   },
   {
     "id": "3817718606035850428",
@@ -34,7 +52,11 @@
     "labels": [
       "IA"
     ],
-    "published": "2026-10-31T12:51:05.843-07:00"
+    "published": "2026-10-31T12:51:05.843-07:00",
+    "source_urls": [
+      "https://wikimediafoundation.org/news/2026/10/30/wikimedia-foundation-amicus-brief-new-york-times-v-open-ai-case/",
+      "https://www.ibm.com/think/topics/retrieval-augmented-generation"
+    ]
   },
   {
     "id": "5714974319844047882",
@@ -44,7 +66,15 @@
       "Economía",
       "Tecnología"
     ],
-    "published": "2026-10-30T22:28:03.675-07:00"
+    "published": "2026-10-30T22:28:03.675-07:00",
+    "source_urls": [
+      "https://apnews.com/article/883f18140c1e21ce0c38781e72cbe315",
+      "https://www.binance.com/en-GB/support/announcement/security-incident-recovery-update-3-90-of-stolen-assets-replenished-proof-of-reserves-snapshot-provided-2026-10-31-1fdf1f61559c401da0435895ffcccb62",
+      "https://www.binance.com/en-GB/support/announcement/security-incident-recovery-update-4-withdrawals-resume-in-phases-2026-11-01-73911fb819b240f88b88256bdd318eda",
+      "https://www.binance.com/en/square/post/10-30-2026-binance-deposits-are-no-longer-affected-pledges-to-cover-losses-related-to-the-incident-382683663031259",
+      "https://www.binance.com/en/support/announcement/detail/c5a8729a97ac486d963784d96c5642d7",
+      "https://www.binance.com/en/support/announcement/detail/d3306d9dca5243548c813b605e1d1751"
+    ]
   },
   {
     "id": "5493031791295186114",
@@ -54,7 +84,12 @@
       "Biografías",
       "Tecnología"
     ],
-    "published": "2026-10-29T09:34:45.367-07:00"
+    "published": "2026-10-29T09:34:45.367-07:00",
+    "source_urls": [
+      "https://computerhistory.org/profile/grace-murray-hopper/",
+      "https://president.yale.edu/biography-grace-murray-hopper",
+      "https://www.computer.org/profiles/grace-hopper"
+    ]
   },
   {
     "id": "7544313838314227251",
@@ -63,7 +98,10 @@
     "labels": [
       "Tecnología"
     ],
-    "published": "2026-10-29T09:33:33.769-07:00"
+    "published": "2026-10-29T09:33:33.769-07:00",
+    "source_urls": [
+      "https://support.microsoft.com/en-us/accounts-billing/security/passkeys-frequently-asked-questions-faq"
+    ]
   },
   {
     "id": "5110233356452676901",
@@ -72,7 +110,10 @@
     "labels": [
       "Economía"
     ],
-    "published": "2026-10-29T09:32:28.554-07:00"
+    "published": "2026-10-29T09:32:28.554-07:00",
+    "source_urls": [
+      "https://remittanceprices.worldbank.org/"
+    ]
   },
   {
     "id": "4387843253607612954",
@@ -81,7 +122,10 @@
     "labels": [
       "IA"
     ],
-    "published": "2026-10-29T09:31:12.269-07:00"
+    "published": "2026-10-29T09:31:12.269-07:00",
+    "source_urls": [
+      "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+    ]
   },
   {
     "id": "7979685935308496073",
@@ -91,7 +135,14 @@
       "Biografías",
       "Economía"
     ],
-    "published": "2026-10-27T09:28:52.118-07:00"
+    "published": "2026-10-27T09:28:52.118-07:00",
+    "source_urls": [
+      "https://berkshirehathaway.com/2025ar/2025ar.pdf",
+      "https://buffett.cnbc.com/about-buffett/",
+      "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+      "https://www.berkshirehathaway.com/meet01/2026proxystatement.pdf",
+      "https://www.berkshirehathaway.com/news/sep1826.pdf"
+    ]
   },
   {
     "id": "8190395139862386829",
@@ -101,7 +152,13 @@
       "Biografías",
       "IA"
     ],
-    "published": "2026-10-27T09:27:09.548-07:00"
+    "published": "2026-10-27T09:27:09.548-07:00",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Fei-Fei_Li",
+      "https://profiles.stanford.edu/fei-fei-li",
+      "https://www.worldlabs.ai/blog/amd-announcement",
+      "https://www.worldlabs.ai/blog/funding-2026"
+    ]
   },
   {
     "id": "4844654318804278803",
@@ -111,7 +168,13 @@
       "Biografías",
       "Tecnología"
     ],
-    "published": "2026-10-27T09:25:36.468-07:00"
+    "published": "2026-10-27T09:25:36.468-07:00",
+    "source_urls": [
+      "https://computerhistory.org/profile/jensen-huang/",
+      "https://nvidianews.nvidia.com/bios/jensen-huang",
+      "https://www.reuters.com/technology/nvidia-meta-partner-muse-agent-nvidia-invests-3-billion-2026-10-27/",
+      "https://www.worldlabs.ai/blog/funding-2026"
+    ]
   },
   {
     "id": "3735638702706286593",
@@ -120,7 +183,10 @@
     "labels": [
       "Tecnología"
     ],
-    "published": "2026-10-26T16:28:15.544-07:00"
+    "published": "2026-10-26T16:28:15.544-07:00",
+    "source_urls": [
+      "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+    ]
   },
   {
     "id": "2105212174126377",
@@ -129,7 +195,10 @@
     "labels": [
       "Tecnología"
     ],
-    "published": "2026-10-26T16:27:10.684-07:00"
+    "published": "2026-10-26T16:27:10.684-07:00",
+    "source_urls": [
+      "https://www.iea.org/reports/electricity-2026/supply"
+    ]
   },
   {
     "id": "2672019371397312352",
@@ -138,7 +207,10 @@
     "labels": [
       "Tecnología"
     ],
-    "published": "2026-10-26T16:26:21.280-07:00"
+    "published": "2026-10-26T16:26:21.280-07:00",
+    "source_urls": [
+      "https://www.nist.gov/pqc"
+    ]
   },
   {
     "id": "7607956434133785424",
@@ -147,7 +219,10 @@
     "labels": [
       "Economía"
     ],
-    "published": "2026-10-26T16:25:25.377-07:00"
+    "published": "2026-10-26T16:25:25.377-07:00",
+    "source_urls": [
+      "https://www.imf.org/en/blogs/articles/2026/10/06/blog-targeted-support-not-subsidies-can-best-protect-people-when-inflation-surges"
+    ]
   },
   {
     "id": "2099866932682412339",
@@ -156,7 +231,10 @@
     "labels": [
       "Economía"
     ],
-    "published": "2026-10-26T16:24:14.802-07:00"
+    "published": "2026-10-26T16:24:14.802-07:00",
+    "source_urls": [
+      "https://www.bls.gov/news.release/archives/cpi_10142026.htm"
+    ]
   },
   {
     "id": "3753205451036993319",
@@ -165,7 +243,10 @@
     "labels": [
       "Economía"
     ],
-    "published": "2026-10-26T16:23:21.211-07:00"
+    "published": "2026-10-26T16:23:21.211-07:00",
+    "source_urls": [
+      "https://www.worldbank.org/en/news/press-release/2026/10/06/latin-america-caribbean-economic-update"
+    ]
   },
   {
     "id": "6535025035590492709",
@@ -174,7 +255,10 @@
     "labels": [
       "IA"
     ],
-    "published": "2026-10-26T16:22:00.760-07:00"
+    "published": "2026-10-26T16:22:00.760-07:00",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/technology/health/amie-clinical-study-lancet/"
+    ]
   },
   {
     "id": "6355202101833488037",
@@ -183,7 +267,10 @@
     "labels": [
       "IA"
     ],
-    "published": "2026-10-26T16:20:04.902-07:00"
+    "published": "2026-10-26T16:20:04.902-07:00",
+    "source_urls": [
+      "https://www.worldbank.org/en/news/press-release/2026/10/06/latin-america-caribbean-economic-update"
+    ]
   },
   {
     "id": "502548008687709118",
@@ -192,7 +279,10 @@
     "labels": [
       "IA"
     ],
-    "published": "2026-10-26T16:06:26.511-07:00"
+    "published": "2026-10-26T16:06:26.511-07:00",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/technology/health/ai-health-research/"
+    ]
   },
   {
     "id": "6432674902134601723",
@@ -201,7 +291,10 @@
     "labels": [
       "IA"
     ],
-    "published": "2026-10-26T11:19:23.073-07:00"
+    "published": "2026-10-26T11:19:23.073-07:00",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/"
+    ]
   },
   {
     "id": "3339052886050099020",
@@ -210,7 +303,10 @@
     "labels": [
       "IA"
     ],
-    "published": "2026-10-26T11:19:23.072-07:00"
+    "published": "2026-10-26T11:19:23.072-07:00",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+    ]
   },
   {
     "id": "1443533360887453320",
@@ -219,7 +315,10 @@
     "labels": [
       "IA"
     ],
-    "published": "2026-10-26T11:19:23.071-07:00"
+    "published": "2026-10-26T11:19:23.071-07:00",
+    "source_urls": [
+      "https://blog.google/products-and-platforms/products/search/search-io-2026/"
+    ]
   },
   {
     "id": "449162066232243742",
@@ -228,7 +327,10 @@
     "labels": [
       "Economía"
     ],
-    "published": "2026-10-26T11:19:23.070-07:00"
+    "published": "2026-10-26T11:19:23.070-07:00",
+    "source_urls": [
+      "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026"
+    ]
   },
   {
     "id": "5298720895324543252",
@@ -237,7 +339,10 @@
     "labels": [
       "Economía"
     ],
-    "published": "2026-10-26T11:19:23.069-07:00"
+    "published": "2026-10-26T11:19:23.069-07:00",
+    "source_urls": [
+      "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html"
+    ]
   },
   {
     "id": "2695324672345929657",
@@ -246,7 +351,10 @@
     "labels": [
       "Economía"
     ],
-    "published": "2026-10-26T11:19:23.068-07:00"
+    "published": "2026-10-26T11:19:23.068-07:00",
+    "source_urls": [
+      "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2610~8e4898ad10.en.html"
+    ]
   },
   {
     "id": "7565913374076642919",
@@ -255,7 +363,10 @@
     "labels": [
       "Tecnología"
     ],
-    "published": "2026-10-26T11:19:23.067-07:00"
+    "published": "2026-10-26T11:19:23.067-07:00",
+    "source_urls": [
+      "https://www.nist.gov/pqc"
+    ]
   },
   {
     "id": "7111617061084542581",
@@ -264,7 +375,10 @@
     "labels": [
       "Tecnología"
     ],
-    "published": "2026-10-26T11:19:23.066-07:00"
+    "published": "2026-10-26T11:19:23.066-07:00",
+    "source_urls": [
+      "https://www.iea.org/reports/global-ev-outlook-2026/executive-summary"
+    ]
   },
   {
     "id": "7194802122896425267",
@@ -273,7 +387,11 @@
     "labels": [
       "Tecnología"
     ],
-    "published": "2026-10-26T11:19:23.065-07:00"
+    "published": "2026-10-26T11:19:23.065-07:00",
+    "source_urls": [
+      "https://www.eia.gov/analysis/studies/electricity/batterystorage/",
+      "https://www.eia.gov/energyexplained/electricity/energy-storage-for-electricity-generation.php"
+    ]
   },
   {
     "id": "3143313698067908110",
@@ -282,6 +400,10 @@
     "labels": [
       "IA"
     ],
-    "published": "2026-10-26T10:13:19.029-07:00"
+    "published": "2026-10-26T10:13:19.029-07:00",
+    "source_urls": [
+      "https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-brings-openai-models-to-customers",
+      "https://openai.com/index/openai-models-google-cloud/"
+    ]
   }
 ]

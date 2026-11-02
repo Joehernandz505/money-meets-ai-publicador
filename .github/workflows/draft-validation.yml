@@ -1,4 +1,5 @@
 name: Initial Gemini draft validation - NO PUBLICATION
+# Validation revision 2: current free-tier generation model and resumable preparation.
 on:
   push:
     branches: [main]
@@ -36,6 +37,7 @@ jobs:
           git config user.name "money-meets-ai-bot"
           git config user.email "money-meets-ai-bot@users.noreply.github.com"
           git add data/state.json
+          if [ -d data/prepared ]; then git add data/prepared; fi
           if ! git diff --cached --quiet; then
             git commit -m "Record initial draft-validation API usage"
             git push
@@ -49,4 +51,3 @@ jobs:
             cat run/result.json >> "$GITHUB_STEP_SUMMARY"
             echo '```' >> "$GITHUB_STEP_SUMMARY"
           fi
-
