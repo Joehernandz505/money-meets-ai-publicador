@@ -8,7 +8,7 @@
       "key": "91f0b92c574c4097137f524c",
       "day": "2026-11-01",
       "category": "IA",
-      "content_sha256": "98e40ada1fa922a4db683a2386b4b6fe201e1b933da23d09d222da61b5472fdc",
+      "content_sha256": "02e7e23aa0b542776769a9b5d74086c03e49046dbbce43d63dd5510800456a76",
       "sources": [
         {
           "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
@@ -24,14 +24,17 @@
         "author": "NOIRLab/NSF/AURA/T. Slovinský",
         "reviewed_by": "Codex: inspección visual y consulta de metadatos; sin revisión humana",
         "reviewed_at": "2026-11-01"
-      }
+      },
+      "editorial_corrections": [
+        "Se distinguió memoria de contexto de aprendizaje permanente, sin generalizar el comportamiento de todas las aplicaciones."
+      ]
     },
     {
       "id": "6180997457599458260",
       "key": "b1508182f85f8cd6a95c68e2",
       "day": "2026-11-01",
       "category": "Economía",
-      "content_sha256": "aedaeea8f2865be5fd1f04ec3e26050beabff6ff957e5359a4a8058903c2c9ad",
+      "content_sha256": "c6423d1c8e45d79b11e5e0a3a9e79176135ac0952ea1ecbca03cc96441ff8b1f",
       "sources": [
         {
           "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261030~08d9d540f0.en.html",
@@ -47,14 +50,17 @@
         "author": "DXR",
         "reviewed_by": "Codex: inspección visual y consulta de metadatos; sin revisión humana",
         "reviewed_at": "2026-11-01"
-      }
+      },
+      "editorial_corrections": [
+        "Se identificó el discurso y se limitaron los datos laborales a participantes de la encuesta, sin extrapolarlos a toda Europa."
+      ]
     },
     {
       "id": "7063370396731715399",
       "key": "00fdeb2099f899aa157396b9",
       "day": "2026-11-01",
       "category": "Tecnología",
-      "content_sha256": "9bbe8db7fe20fef1a1c46d657285b19a9f24382f94c75c705e772fb25489e98f",
+      "content_sha256": "6e0169b3032dbff2cf1f639536f0496b7661a7b05b2c0cdec6378006c36873e4",
       "sources": [
         {
           "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
@@ -70,15 +76,23 @@
         "author": "ProjectManhattan",
         "reviewed_by": "Codex: inspección visual y consulta de metadatos; sin revisión humana",
         "reviewed_at": "2026-11-01"
-      }
+      },
+      "editorial_corrections": [
+        "Se añadió fecha del anuncio y se atribuyeron los plazos al NIST y a su ámbito federal estadounidense; se incluyó el coste computacional de la opción híbrida."
+      ]
     },
     {
       "id": "748258695615951630",
       "key": "1900b4b5f266041df4abba01",
       "day": "2026-11-01",
       "category": "Biografías",
-      "content_sha256": "52217e5054bbe4562092235d4b80dd9a4e4952210879274ac2566e6f8e04b700",
+      "content_sha256": "72e464921c86c9d7e64ac5982c130593a948f1ab0b0e22e916e024ae64b88311",
       "sources": [
+        {
+          "url": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
+          "retrieved_at": "2026-11-02T00:38:46.817884+00:00",
+          "sha256": "45601f8647b7a6d8d248cebfb0633243a12c6ed4f6c57f5892860bff81229423"
+        },
         {
           "url": "https://science.nasa.gov/people/katherine-johnson/",
           "retrieved_at": "2026-11-02T00:33:19.508165+00:00",
@@ -98,7 +112,11 @@
         "author": "NASA",
         "reviewed_by": "Codex: inspección visual y consulta de metadatos; sin revisión humana",
         "reviewed_at": "2026-11-01"
-      }
+      },
+      "editorial_corrections": [
+        "Se corrigió el inicio laboral a verano de 1953: conocer la vacante en 1952 no equivale a comenzar el empleo.",
+        "Se añadió la biografía formal de NASA y se corrigió la actualización a la fecha local de Managua."
+      ]
     }
   ]
 }
