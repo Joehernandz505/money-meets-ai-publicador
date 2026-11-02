@@ -143,7 +143,7 @@ class Models:
     def __init__(self, config, state):
         self.config, self.state = config, state
 
-    def call(self, prompt, image=None):
+    def call(self, prompt, image=None, schema=None):
         require(os.getenv('FREE_TIER_CONFIRMED') == 'true', 'Falta comprobar cuenta gratuita sin facturación')
         key = os.environ.get('GEMINI_API_KEY')
         require(key, 'Falta GEMINI_API_KEY')
@@ -159,10 +159,13 @@ class Models:
         parts = [{'text': prompt}]
         if image:
             parts.append({'inlineData': {'mimeType': image[0], 'data': base64.b64encode(image[1]).decode()}})
+        generation = {'responseMimeType': 'application/json', 'temperature': 0.2, 'maxOutputTokens': 7000}
+        if schema:
+            generation['responseJsonSchema'] = schema
         response = SESSION.post('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent',
             headers={'x-goog-api-key': key}, timeout=90,
             json={'contents': [{'parts': parts}],
-                  'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.2, 'maxOutputTokens': 7000}})
+                  'generationConfig': generation})
         if not image and response.status_code in (429, 503) and os.getenv('GROQ_FREE_TIER_CONFIRMED') == 'true' and self.config['fallback_model']:
             require(os.getenv('GROQ_API_KEY'), 'Falta clave del respaldo')
             # One fallback attempt, counted in same local ceiling.
@@ -183,8 +186,12 @@ class Models:
 
 
 SCHEMA = '''Devuelve un objeto JSON, sin HTML, con title, lead, person (vacío salvo biografía),
+person SIEMPRE es un string; nunca un objeto. Usa facts:[] y person:"" en noticias.
+blocked es un string vacío cuando hay evidencia; si falta, escribe el motivo y deja
+las otras cadenas vacías y las listas vacías. No completes información inventada.
 facts (lista de {label,value}; nacimiento, lugar, formación, aporte, proyectos y actualización en biografías),
-image_query (2-4 palabras clave en inglés para buscar una fotografía pertinente, no el titular completo),
+image_query (2-4 palabras en inglés que describan un objeto fotografiable pertinente,
+como server rack o laptop desk; evita conceptos abstractos, diagramas y el titular completo),
 sections (5-6 objetos {heading,paragraphs:[texto]}), related_urls (2 URL del catálogo),
 Opcionalmente una sección puede incluir table:{caption,headers:[texto],rows:[[texto]]}
 o quote:{text,source_url,credit}. Las citas publicadas serán literales y en idioma original,
@@ -225,7 +232,7 @@ def image_for(topic, category):
         if image['topic'] != topic:
             continue
         require(image.get('reviewed_clean') is True and image.get('commercial_reuse') is True, 'Imagen sin revisión o permiso comercial')
-        require(image.get('license') in ['CC0', 'Public domain', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY-SA 2.0', 'Written permission'], 'Licencia no autorizada')
+        require(image.get('license') in ['CC0', 'Public domain', 'CC BY 3.0', 'CC BY 4.0', 'CC BY-SA 3.0', 'CC BY-SA 4.0', 'CC BY-SA 2.0', 'Written permission'], 'Licencia no autorizada')
         for field in ['url', 'source_url', 'license_url']:
             https(image[field])
         require(all(image.get(k) for k in ['author', 'alt', 'changes', 'reviewed_by', 'reviewed_at']), 'Crédito incompleto')
@@ -249,10 +256,10 @@ def commons_image(query, category, models, subject=None):
         def plain(key):
             return BeautifulSoup(metadata.get(key, {}).get('value', ''), 'html.parser').get_text(' ', strip=True)
         license_name = plain('LicenseShortName')
-        if license_name not in ['CC0', 'Public domain', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY-SA 2.0']:
+        if license_name not in ['CC0', 'Public domain', 'CC BY 3.0', 'CC BY 4.0', 'CC BY-SA 3.0', 'CC BY-SA 4.0', 'CC BY-SA 2.0']:
             continue
         url = info.get('thumburl') or info.get('url', '')
-        if urlparse(url).hostname != 'upload.wikimedia.org':
+        if urlparse(url).hostname not in ['upload.wikimedia.org', 'thumb.wikimedia.org']:
             continue
         image_response = SESSION.get(https(url), timeout=30, allow_redirects=False)
         mime = image_response.headers.get('Content-Type', '').split(';')[0]
@@ -416,11 +423,12 @@ def run(mode):
         prompt += '\nCatálogo de enlaces: ' + json.dumps(existing[-80:], ensure_ascii=False)
         sample = {'IA': 'post-3.html', 'Economía': 'post-2.html', 'Tecnología': 'post-1.html', 'Biografías': 'post-0.html'}[category]
         prompt += '\nEjemplo editorial: ' + (ROOT / 'evidence' / sample).read_text(encoding='utf-8')
-        article = models.call(prompt)
+        article = models.call(prompt, schema=read('editorial/article-schema.json'))
         if mode == 'draft':
             save('data/proposals/' + day + '/' + key + '.json', {'article': article, 'sources': sources, 'category': category, 'topic': topic, 'status': 'unvalidated'})
         print('Redacción recibida: ' + category, flush=True)
         evidence_valid(article, sources)
+        require(isinstance(article.get('person'), str), 'Campo de personaje no es texto')
         if category == 'Biografías':
             require(normalized(article.get('person', '')) == normalized(topic['person']), 'El modelo cambió de personaje')
         require(not duplicate(article['title'], existing, article.get('person', '')), 'Artículo o personaje repetido')

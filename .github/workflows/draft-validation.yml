@@ -1,5 +1,5 @@
 name: Initial Gemini draft validation - NO PUBLICATION
-# Validation revision 3: explicit short quotations and bounded development budget.
+# Validation revision 4: enforce typed article output and current Commons thumbnail host.
 on:
   push:
     branches: [main]
