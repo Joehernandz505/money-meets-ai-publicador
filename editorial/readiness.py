@@ -21,7 +21,9 @@ def main():
                                    headers={'x-goog-api-key': os.environ['GEMINI_API_KEY']}, timeout=30)
             result['gemini_models_http'] = response.status_code
             if response.ok:
-                result['configured_model_available'] = any(m['name'] == 'models/' + read('config.json')['gemini_model'] for m in response.json().get('models', []))
+                models = response.json().get('models', [])
+                result['configured_model_available'] = any(m['name'] == 'models/' + read('config.json')['gemini_model'] for m in models)
+                result['text_generation_models'] = [{'name': m['name'], 'methods': m.get('supportedGenerationMethods', [])} for m in models if 'generateContent' in m.get('supportedGenerationMethods', [])]
         except Exception:
             result['gemini_models_http'] = 'connection_failed'
     print(json.dumps(result, ensure_ascii=False, indent=2))
@@ -33,3 +35,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
