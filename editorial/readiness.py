@@ -12,6 +12,8 @@ def main():
     try:
         blogger = Blogger(read('config.json'))
         result['blogger'] = 'connected'
+        result['blogger_client_project_number'] = os.environ['BLOGGER_CLIENT_ID'].split('-')[0]
+        result['refresh_token_expires_in'] = blogger.refresh_token_expires_in
         posts = blogger.posts()
         result['existing_posts_including_drafts'] = len(posts)
         result['published_posts'] = sum(p.get('status') == 'LIVE' for p in posts)

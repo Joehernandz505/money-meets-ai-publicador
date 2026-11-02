@@ -1,14 +1,31 @@
 import json
 import os
 import unittest
+from datetime import datetime, timedelta, timezone
 from unittest.mock import patch, Mock
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
-                             Blogger, slot, official, render, image_for, read, Models, run)
+                             Blogger, slot, official, render, image_for, read, Models, run, news_current)
 from editorial.layout_drafts import build
 from editorial import apply_draft_corrections
 
 
 class SafetyTests(unittest.TestCase):
+    def test_news_age_boundary_and_missing_provenance(self):
+        now = datetime(2026, 11, 2, tzinfo=timezone.utc)
+        config = {'source_max_age_days': 5}
+        news_current('IA', (now - timedelta(days=5)).isoformat(), config, now)
+        for date in [None, 'invalid', (now - timedelta(days=5, seconds=1)).isoformat(),
+                     (now + timedelta(seconds=1)).isoformat(), '2026-11-01T00:00:00']:
+            with self.assertRaises(Blocked):
+                news_current('IA', date, config, now)
+        # Historical biographies are not breaking-news announcements.
+        news_current('Biografías', None, config, now)
+
+    def test_news_ceiling_cannot_exceed_five_days(self):
+        now = datetime(2026, 11, 2, tzinfo=timezone.utc)
+        with self.assertRaises(Blocked):
+            news_current('Economía', (now - timedelta(days=6)).isoformat(), {'source_max_age_days': 7}, now)
+
     def test_initial_publish_blocked(self):
         with self.assertRaises(Blocked):
             activation_valid(read('validation.json'))

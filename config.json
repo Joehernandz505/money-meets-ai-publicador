@@ -2,20 +2,63 @@
   "blog_id": "2588723661486266159",
   "blog_url": "https://moneymeets-ai.blogspot.com/",
   "timezone": "America/Managua",
-  "categories": ["IA", "Economía", "Tecnología", "Biografías"],
-  "future_categories": {"Herramientas de IA": {"enabled": false}},
+  "categories": [
+    "IA",
+    "Economía",
+    "Tecnología",
+    "Biografías"
+  ],
+  "future_categories": {
+    "Herramientas de IA": {
+      "enabled": false
+    }
+  },
   "gemini_model": "gemini-3.5-flash-lite",
   "fallback_model": "",
   "max_calls_per_day": 24,
   "max_validation_calls_per_day": 32,
   "max_source_chars": 24000,
-  "source_max_age_days": 7,
+  "source_max_age_days": 5,
   "feeds": {
-    "IA": ["https://blog.google/technology/ai/rss/", "https://research.google/blog/rss/"],
-    "Economía": ["https://www.ecb.europa.eu/rss/press.html", "https://www.federalreserve.gov/feeds/press_all.xml"],
-    "Tecnología": ["https://www.nist.gov/news-events/news/rss.xml"]
+    "IA": [
+      "https://blog.google/technology/ai/rss/",
+      "https://research.google/blog/rss/",
+      "https://openai.com/news/rss.xml",
+      "https://deepmind.google/blog/rss.xml",
+      "https://www.microsoft.com/en-us/research/feed/"
+    ],
+    "Economía": [
+      "https://www.ecb.europa.eu/rss/press.html",
+      "https://www.federalreserve.gov/feeds/press_all.xml"
+    ],
+    "Tecnología": [
+      "https://www.nist.gov/news-events/news/rss.xml",
+      "https://nvidianews.nvidia.com/releases.xml",
+      "https://www.microsoft.com/en-us/research/feed/"
+    ]
   },
-  "official_domains": ["blog.google", "research.google", "ecb.europa.eu", "federalreserve.gov", "nist.gov", "blogs.microsoft.com", "microsoft.com", "imf.org", "worldbank.org", "bcn.gob.ni", "w3.org", "home.cern", "computerhistory.org", "yale.edu", "stanford.edu", "nvidia.com", "nvidianews.nvidia.com", "nasa.gov"],
+  "official_domains": [
+    "blog.google",
+    "research.google",
+    "ecb.europa.eu",
+    "federalreserve.gov",
+    "nist.gov",
+    "blogs.microsoft.com",
+    "microsoft.com",
+    "imf.org",
+    "worldbank.org",
+    "bcn.gob.ni",
+    "w3.org",
+    "home.cern",
+    "computerhistory.org",
+    "yale.edu",
+    "stanford.edu",
+    "nvidia.com",
+    "nvidianews.nvidia.com",
+    "nasa.gov",
+    "openai.com",
+    "deepmind.google"
+  ],
   "image_generation_enabled": false,
   "commons_discovery_enabled": true
 }
