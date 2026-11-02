@@ -14,6 +14,7 @@ def main():
         result['blogger'] = 'connected'
         result['blogger_client_project_number'] = os.environ['BLOGGER_CLIENT_ID'].split('-')[0]
         result['refresh_token_expires_in'] = blogger.refresh_token_expires_in
+        result['refresh_token_short_lived'] = bool(blogger.refresh_token_expires_in and blogger.refresh_token_expires_in <= 7 * 86400)
         posts = blogger.posts()
         result['existing_posts_including_drafts'] = len(posts)
         result['published_posts'] = sum(p.get('status') == 'LIVE' for p in posts)
