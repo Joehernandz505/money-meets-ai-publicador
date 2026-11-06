@@ -65,7 +65,7 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
       "title": "Federal Reserve Board - Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
       "text": "Federal Reserve Board - Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc Skip to main content An official website of the United States Government Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Back to Home Board of Governors of the Federal Reserve System Stay Connected Federal Reserve Facebook Page Federal Reserve Instagram Page Federal Reserve YouTube Page Federal Reserve Flickr Page Federal Reserve LinkedIn Page Federal Reserve Threads Page Federal Reserve X Page Federal Reserve Bluesky Page Subscribe to RSS Subscribe to Email Recent Postings Calendar Publications Site Map A-Z index Careers FAQs Videos Contact Search Submit Search Button Advanced Toggle Dropdown Menu Main Menu Toggle Button Sections Search Toggle Button Search Search Submit Button Submit Home News & Events Press Releases Press Release November 05, 2026 Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc For release at 11:00 a.m. EST Share The Federal Reserve Board on Thursday announced the termination of the enforcement action listed below: Allegiant United Holdings, LLC, Irvine California, Nano Financial Holdings, Inc., Irvine, California, and Nano Banc, Irvine California Written Agreement dated February 24, 2021 (PDF) Terminated October 21, 2026 Additional enforcement actions can be searched for here . For media inquiries, please email [email protected] or call 202-452-2955. Last Update:\r\n            November 05, 2026",
-      "retrieved_at": "2026-11-06T01:59:49.496299+00:00",
+      "retrieved_at": "2026-11-06T02:06:30.415902+00:00",
       "sha256": "72174b3e5752bf08e908eefe615c6c885e80775a9e28817a8fd0bc7ee2a7cc15"
     }
   ],
@@ -77,11 +77,10 @@
     ],
     "date": "2026-11-05T16:00:00+00:00"
   },
-  "status": "evidence_checked",
-  "editorial_audit": {
-    "notes": [
-      "Se retiraron inferencias no documentadas sobre cumplimiento, solvencia y estatus regulatorio.",
-      "Se reemplazó la cita con puntos suspensivos por evidencia literal real."
-    ]
-  }
+  "review": {
+    "approved": true,
+    "issues": [],
+    "coverage_complete": true
+  },
+  "status": "reviewed"
 }
