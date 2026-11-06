@@ -8,7 +8,7 @@ from datetime import datetime, timedelta, timezone
 from unittest.mock import patch, Mock
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
                              Blogger, slot, official, render, image_for, read, Models, run, news_current,
-                             CATEGORIES, source_identity, discover, verified_topic, ROOT)
+                             CATEGORIES, source_identity, discover, verified_topic, commons_image, ROOT)
 from editorial.layout_drafts import build
 from editorial import apply_draft_corrections
 
@@ -78,6 +78,16 @@ class SafetyTests(unittest.TestCase):
     def test_source_reuse_blocks_tracking_variants(self):
         self.assertEqual(source_identity('https://www.ecb.europa.eu//press/a/?utm_source=test'),
                          source_identity('https://www.ecb.europa.eu/press/a'))
+
+    def test_empty_image_search_uses_one_broader_query_without_generation(self):
+        response = Mock()
+        response.json.return_value = {}
+        models = Mock()
+        with patch('editorial.agent.SESSION.get', return_value=response) as request, self.assertRaises(Blocked):
+            commons_image('smartwatch sensor heart pulse', 'IA', models)
+        self.assertEqual(request.call_count, 2)
+        self.assertEqual(request.call_args.kwargs['params']['gsrsearch'], 'smartwatch filetype:bitmap')
+        models.call.assert_not_called()
 
     def test_tools_selects_unused_announcements_not_research(self):
         config = read('config.json')

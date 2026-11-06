@@ -66,5 +66,22 @@
     "authentic_portrait": true,
     "generated": false,
     "context": "Retrato de Katherine Johnson en 1983, conservado por la NASA."
+  },
+  {
+    "topic": "Detecting signs of hypertension using wearable sensors",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Smartwatch-828786.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Smartwatch-828786.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Crew",
+    "alt": "Una persona utiliza un reloj inteligente en su muñeca. Fotografía de archivo; no muestra el sistema experimental de Google.",
+    "changes": "Sin recortes ni retoques adicionales.",
+    "context": "Fotografía de archivo de un Apple Watch utilizada para ilustrar dispositivos de muñeca; no muestra el sensor ni la investigación de Google y no acredita capacidad de diagnóstico del dispositivo retratado.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Codex: inspección visual y metadatos de Commons; sin revisión humana",
+    "reviewed_at": "2026-11-05",
+    "authentic_portrait": false,
+    "generated": false
   }
 ]
