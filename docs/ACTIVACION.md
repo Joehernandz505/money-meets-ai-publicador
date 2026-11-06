@@ -1,10 +1,12 @@
 # Activación de cinco categorías
 
+Estado actual: activación completada el 5 de noviembre de 2026; ver [evidencia y estado](ESTADO.md). Las instrucciones siguientes describen los controles exigidos y la recuperación.
+
 El propietario autorizó expresamente cinco artículos diarios: IA, Herramientas de IA, Tecnología, Biografías y Economía; sin redes sociales. Horario solicitado: 08:17 America/Managua, cron UTC `17 14 * * *`. No volver a solicitar la aprobación del alcance. Activar únicamente si se superan las comprobaciones siguientes.
 
 ## Estado y diseño
 
-La implementación admite las cinco categorías. Las cuatro plantillas anteriores se conservan; Herramientas de IA utiliza una copia idéntica de IA. El tema de Blogger sigue controlando cabecera, firma, fecha, navegación y modos claro/oscuro. Falta verificar visualmente la quinta categoría en el tema real.
+La implementación admite las cinco categorías. Las cuatro plantillas anteriores se conservan; Herramientas de IA utiliza una copia idéntica de IA. El tema de Blogger sigue controlando cabecera, firma, fecha, navegación y modos claro/oscuro. La quinta categoría y las otras cuatro se verificaron visualmente en el tema real el 5 de noviembre, con muestras de escritorio/móvil y claro/oscuro.
 
 OAuth: readiness del 5 de noviembre confirmó acceso al blog 2588723661486266159 y ausencia de refresh_token_expires_in. No es una garantía de acceso irrevocable. No solicitar ni imprimir secretos.
 
