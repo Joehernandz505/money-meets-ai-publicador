@@ -4,15 +4,11 @@
   "timezone": "America/Managua",
   "categories": [
     "IA",
-    "Economía",
+    "Herramientas de IA",
     "Tecnología",
-    "Biografías"
+    "Biografías",
+    "Economía"
   ],
-  "future_categories": {
-    "Herramientas de IA": {
-      "enabled": false
-    }
-  },
   "gemini_model": "gemini-3.5-flash-lite",
   "fallback_model": "",
   "max_calls_per_day": 24,
@@ -35,6 +31,11 @@
       "https://www.nist.gov/news-events/news/rss.xml",
       "https://nvidianews.nvidia.com/releases.xml",
       "https://www.microsoft.com/en-us/research/feed/"
+    ],
+    "Herramientas de IA": [
+      "https://blog.google/technology/ai/rss/",
+      "https://openai.com/news/rss.xml",
+      "https://deepmind.google/blog/rss.xml"
     ]
   },
   "official_domains": [
@@ -60,5 +61,23 @@
     "deepmind.google"
   ],
   "image_generation_enabled": false,
-  "commons_discovery_enabled": true
+  "commons_discovery_enabled": true,
+  "tool_announcement_terms": [
+    "gemini",
+    "chatgpt",
+    "claude",
+    "copilot",
+    "notebooklm",
+    "workspace",
+    "codex",
+    "sora",
+    "veo",
+    "flow",
+    "ai studio",
+    "developer",
+    "api",
+    "app",
+    "tool",
+    "herramienta"
+  ]
 }

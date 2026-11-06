@@ -1,10 +1,14 @@
 import json
 import os
 import unittest
+import shutil
+import tempfile
+from pathlib import Path
 from datetime import datetime, timedelta, timezone
 from unittest.mock import patch, Mock
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
-                             Blogger, slot, official, render, image_for, read, Models, run, news_current)
+                             Blogger, slot, official, render, image_for, read, Models, run, news_current,
+                             CATEGORIES, source_identity, discover, ROOT)
 from editorial.layout_drafts import build
 from editorial import apply_draft_corrections
 
@@ -44,11 +48,104 @@ class SafetyTests(unittest.TestCase):
             self.assertIn('No publicar', content)
 
     def test_publish_needs_runtime_switch(self):
+        flags = dict.fromkeys(['approved', 'template_review', 'five_blogger_drafts_reviewed',
+                              'duplicate_recovery_test', 'free_tier_account_checked', 'oauth_persistence_checked'], True)
+        flags.update(approved_by='owner', draft_ids=['1', '2', '3', '4', '5'], validated_categories=CATEGORIES)
+        with patch.dict(os.environ, {'ENABLE_PUBLISH': 'false'}), self.assertRaises(Blocked):
+            activation_valid(flags)
+
+    def test_old_four_article_approval_cannot_activate_five(self):
         flags = dict.fromkeys(['approved', 'template_review', 'four_blogger_drafts_reviewed',
                               'duplicate_recovery_test', 'free_tier_account_checked', 'oauth_persistence_checked'], True)
         flags.update(approved_by='owner', draft_ids=['1', '2', '3', '4'])
-        with patch.dict(os.environ, {'ENABLE_PUBLISH': 'false'}), self.assertRaises(Blocked):
+        with patch.dict(os.environ, {'ENABLE_PUBLISH': 'true'}), self.assertRaises(Blocked):
             activation_valid(flags)
+
+    def test_five_article_approval_requires_distinct_ids_and_categories(self):
+        flags = dict.fromkeys(['approved', 'template_review', 'five_blogger_drafts_reviewed',
+                              'duplicate_recovery_test', 'free_tier_account_checked', 'oauth_persistence_checked'], True)
+        flags.update(approved_by='owner', draft_ids=['1', '2', '3', '4', '5'], validated_categories=CATEGORIES)
+        with patch.dict(os.environ, {'ENABLE_PUBLISH': 'true'}):
+            activation_valid(flags)
+            flags['draft_ids'][-1] = '1'
+            with self.assertRaises(Blocked):
+                activation_valid(flags)
+
+    def test_tools_uses_same_template_as_ia(self):
+        self.assertEqual((ROOT / 'templates/Herramientas de IA.html').read_bytes(),
+                         (ROOT / 'templates/IA.html').read_bytes())
+
+    def test_source_reuse_blocks_tracking_variants(self):
+        self.assertEqual(source_identity('https://www.ecb.europa.eu//press/a/?utm_source=test'),
+                         source_identity('https://www.ecb.europa.eu/press/a'))
+
+    def test_tools_selects_unused_announcements_not_research(self):
+        config = read('config.json')
+        from email.utils import format_datetime
+        date = format_datetime(datetime.now(timezone.utc) - timedelta(hours=1))
+        feed = '<rss><channel>' + ''.join('<item><title>' + title + '</title><link>https://openai.com/' + path + '</link><pubDate>' + date + '</pubDate></item>'
+            for title, path in [('New ChatGPT app', 'used'), ('Memory research', 'research'), ('Codex new features', 'new')]) + '</channel></rss>'
+        with patch('editorial.agent.get_official', return_value=Mock(content=feed.encode())):
+            topic = discover('Herramientas de IA', config, [{'title': 'Unrelated', 'source_urls': ['https://openai.com/used/?utm_source=x']}])
+        self.assertEqual(topic['sources'], ['https://openai.com/new'])
+
+    def test_new_five_article_batch_recovery_never_republishes_old_posts(self):
+        from editorial import agent
+        titles = ['La memoria de las máquinas', 'Codex transforma el trabajo diario',
+                  'Comunicaciones cuánticas seguras', 'Grace Hopper y su legado', 'Inflación y decisiones monetarias']
+        old = [{'id': 'old-live', 'title': 'Katherine Johnson: matemáticas espaciales', 'status': 'LIVE', 'content': '<!-- mma-slot:old -->'},
+               {'id': 'old-draft', 'title': 'Antigua noticia NIST', 'status': 'DRAFT', 'content': '<!-- mma-slot:older -->'}]
+        posts = list(old)
+        blogger = Mock()
+        blogger.refresh_token_expires_in = None
+        blogger.posts.side_effect = lambda: list(posts)
+        def insert(article, category, content, key):
+            post = {'id': str(len(posts) + 1), 'title': article['title'], 'status': 'DRAFT',
+                    'content': content + '<!-- mma-slot:' + key + ' -->'}
+            posts.append(post)
+            return post
+        blogger.draft.side_effect = insert
+        text = 'literal evidence from the official primary source'
+        image = {'url': 'https://example.org/i.jpg', 'alt': 'Photo', 'author': 'Author', 'source_url': 'https://example.org/',
+                 'license_url': 'https://creativecommons.org/licenses/by/4.0/', 'license': 'CC BY 4.0', 'changes': 'Sin cambios',
+                 'reviewed_by': 'test', 'reviewed_at': '2026-11-05'}
+        catalog = [{'title': 'Other', 'url': 'https://moneymeets-ai.blogspot.com/a'}, {'title': 'Another', 'url': 'https://moneymeets-ai.blogspot.com/b'}]
+        replies = []
+        for i, category in enumerate(CATEGORIES):
+            url = 'https://openai.com/source-' + str(i)
+            article = {'title': titles[i], 'lead': 'Lead', 'person': 'Grace Hopper' if category == 'Biografías' else '',
+                       'sections': [{'heading': 'Section', 'paragraphs': ['Paragraph']} for _ in range(5)],
+                       'claims': [{'claim': 'Fact', 'quote': text, 'source_url': url} for _ in range(3)],
+                       'facts': [{'label': 'Dato', 'value': 'Valor'} for _ in range(6)],
+                       'related_urls': [e['url'] for e in catalog]}
+            replies.extend([article, {'approved': True, 'coverage_complete': True, 'issues': []}])
+        def topic(category, config, existing):
+            i = CATEGORIES.index(category)
+            return {'title': titles[i], 'person': 'Grace Hopper' if category == 'Biografías' else '',
+                    'sources': ['https://openai.com/source-' + str(i)], 'date': datetime.now(timezone.utc).isoformat()}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in ['templates', 'evidence', 'editorial']:
+                shutil.copytree(ROOT / name, root / name, ignore=shutil.ignore_patterns('__pycache__'))
+            shutil.copy(ROOT / 'config.json', root / 'config.json')
+            (root / 'data').mkdir()
+            (root / 'data/existing.json').write_text(json.dumps(catalog), encoding='utf-8')
+            (root / 'data/state.json').write_text('{"calls":{},"records":[]}', encoding='utf-8')
+            with patch.object(agent, 'ROOT', root), patch.object(agent, 'Blogger', return_value=blogger), \
+                 patch.object(agent, 'discover', side_effect=topic), patch.object(agent, 'image_for', return_value=image), \
+                 patch.object(agent, 'source', side_effect=lambda url, config: {'url': url, 'text': text, 'title': 'Official', 'retrieved_at': 'now', 'sha256': 'test'}), \
+                 patch.object(agent.Models, 'call', side_effect=replies) as model:
+                run('draft')
+                ids = [p['id'] for p in posts[2:]]
+                self.assertEqual(len(set(ids)), 5)
+                self.assertEqual(blogger.draft.call_count, 5)
+                self.assertEqual(model.call_count, 10)
+                run('draft')
+                self.assertEqual(blogger.draft.call_count, 5)
+                self.assertEqual(model.call_count, 10)
+                self.assertEqual(json.loads((root / 'run/result.json').read_text())['remote_posts'], ids)
+                blogger.publish.assert_not_called()
+                self.assertEqual(posts[:2], old)
 
     def test_no_biography_repetition(self):
         self.assertTrue(duplicate('Otra historia', [{'title': 'Tim Berners-Lee: el creador'}], 'Tim Berners Lee'))

@@ -23,8 +23,8 @@ Los artículos de IA y Tecnología usan noticias del 27 de octubre, y Economía 
 
 La autorización condicionada del propietario sigue vigente y ahora incluye expresamente Herramientas de IA. No hace falta solicitar otra aprobación del alcance.
 
-La implementación todavía exige cuatro categorías, mantiene Herramientas de IA deshabilitada y valida lotes/acta de cuatro IDs. Falta adaptar y probar descubrimiento, fuentes, plantilla y validación de la quinta categoría; comprobar un lote nuevo de cinco sin duplicados, y revisar cuotas para ese volumen.
+La implementación se adaptó a cinco categorías; Herramientas de IA utiliza el mismo HTML de la plantilla IA. La aprobación exige ahora cinco IDs distintos y sus categorías. Se añadieron exclusiones de fuentes ya usadas entre categorías y en Blogger. Las 26 pruebas locales pasan, incluida una prueba con Blogger y Gemini simulados que crea y recupera cinco borradores sin duplicados ni publicación de artículos antiguos. Esta prueba NO equivale a validar un lote real. Falta generar y revisar un lote real de cinco, verificar su diseño en Blogger y reconfirmar cuotas. El workflow draft-validation ahora consulta FREE_TIER_CONFIRMED de GitHub, sin true fijado en código; incluye preflight sin generación y segunda ejecución para recuperación.
 
 La evidencia de coste cero en CUOTAS.md es del 1 de noviembre, no una comprobación actual. Falta reconfirmar cuenta Gemini sin facturación, cuota disponible y bloqueo de gasto adicional en GitHub. No establecer FREE_TIER_CONFIRMED=true sin esa comprobación.
 
-Solo tras superar esas condiciones: cerrar validation.json, establecer las variables y habilitar el cron. El horario permanece comentado y approved=false. No se publica ningún contenido como parte de esta actualización de estado.
+Solo tras superar esas condiciones: cerrar validation.json, establecer las variables y habilitar el cron. El horario permanece comentado y approved=false. El conector rechazó la consulta directa a actions/variables; se leerá su efecto mediante el entorno real de Actions. No se publica ningún contenido como parte de esta actualización de estado.

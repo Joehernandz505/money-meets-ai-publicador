@@ -23,6 +23,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parents[1]
 SESSION = requests.Session()
 SESSION.headers['User-Agent'] = 'MoneyMeetsAI-editorial/0.1 (source-verification)'
+CATEGORIES = ['IA', 'Herramientas de IA', 'Tecnología', 'Biografías', 'Economía']
 
 
 class Blocked(RuntimeError):
@@ -116,14 +117,17 @@ def discover(category, config, existing):
                     date = parsedate_to_datetime(item.findtext('pubDate', ''))
                 except (ValueError, TypeError):
                     continue
-                if date.tzinfo and now - timedelta(days=config['source_max_age_days']) <= date <= now and official(url, config) and not duplicate(title, existing):
+                tool_terms = config.get('tool_announcement_terms', [])
+                is_tool = any(' ' + normalized(term) + ' ' in ' ' + normalized(title) + ' ' for term in tool_terms)
+                category_matches = (category != 'Herramientas de IA' or is_tool) and (category != 'IA' or not is_tool)
+                if category_matches and date.tzinfo and now - timedelta(days=min(config['source_max_age_days'], 5)) <= date <= now and official(url, config) and not duplicate(title, existing):
                     candidates.append({'title': title, 'sources': [url], 'date': date.isoformat()})
         except (requests.RequestException, ET.ParseError, Blocked):
             continue
     require(candidates, 'Sin noticia reciente verificable en los feeds oficiales')
-    used_urls = {s['url'] for r in read('data/state.json')['records'] for s in r.get('sources', [])}
-    used_urls.update(u for e in existing for u in e.get('source_urls', []))
-    candidates = [x for x in candidates if not any(u in used_urls for u in x['sources'])]
+    used_urls = {source_identity(s['url']) for r in read('data/state.json')['records'] for s in r.get('sources', [])}
+    used_urls.update(source_identity(u) for e in existing for u in e.get('source_urls', []))
+    candidates = [x for x in candidates if not any(source_identity(u) in used_urls for u in x['sources'])]
     require(candidates, 'Todas las fuentes recientes ya se utilizaron')
     return max(candidates, key=lambda x: datetime.fromisoformat(x['date']))
 
@@ -151,6 +155,22 @@ def duplicate(title, existing, person=''):
         if title == old_title or SequenceMatcher(None, title, old_title).ratio() >= 0.80:
             return True
     return False
+
+
+def source_identity(url):
+    """Compare sources across duplicate slashes and tracking parameters."""
+    from urllib.parse import parse_qsl, urlencode
+    parsed = urlparse(url)
+    query = urlencode([(k, v) for k, v in parse_qsl(parsed.query) if not k.lower().startswith('utm_')])
+    return (parsed.hostname or '').lower() + re.sub('/+', '/', parsed.path).rstrip('/') + ('?' + query if query else '')
+
+
+def remote_catalog(posts, config):
+    """Include cited primary sources from all remote statuses, not only titles."""
+    return [{'title': p['title'], 'url': p.get('url', ''),
+             'source_urls': [a['href'] for a in BeautifulSoup(p.get('content', ''), 'html.parser').select('a[href]')
+                             if a['href'].startswith('https://') and official(a['href'], config)]}
+            for p in posts]
 
 
 class Models:
@@ -358,9 +378,10 @@ def render(article, category, image, sources, existing):
 
 
 def activation_valid(validation):
-    flags = ['approved', 'template_review', 'four_blogger_drafts_reviewed', 'duplicate_recovery_test', 'free_tier_account_checked', 'oauth_persistence_checked']
+    flags = ['approved', 'template_review', 'five_blogger_drafts_reviewed', 'duplicate_recovery_test', 'free_tier_account_checked', 'oauth_persistence_checked']
     require(all(validation.get(k) is True for k in flags), 'Validación inicial pendiente; publicación bloqueada')
-    require(validation.get('approved_by') and len(set(validation.get('draft_ids', []))) == 4, 'Falta acta de validación con cuatro borradores')
+    require(validation.get('approved_by') and len(validation.get('draft_ids', [])) == 5 and len(set(validation['draft_ids'])) == 5
+            and validation.get('validated_categories') == CATEGORIES, 'Falta acta de validación con cinco categorías y cinco borradores distintos')
     require(os.getenv('ENABLE_PUBLISH') == 'true', 'Publicación no activada en GitHub')
 
 
@@ -420,17 +441,16 @@ def run(mode):
     config, state = read('config.json'), read('data/state.json')
     if mode == 'draft':
         config['max_calls_per_day'] = config.get('max_validation_calls_per_day', config['max_calls_per_day'])
-    require(config['categories'] == ['IA', 'Economía', 'Tecnología', 'Biografías'], 'Calendario alterado')
-    require(not config['future_categories']['Herramientas de IA']['enabled'], 'Categoría futura debe permanecer inactiva')
+    require(config['categories'] == CATEGORIES, 'Calendario debe incluir las cinco categorías autorizadas')
     require(not config['image_generation_enabled'], 'Generación gratuita no validada')
     if mode == 'publish':
         activation_valid(read('validation.json'))
     blogger = Blogger(config) if mode in ('draft', 'publish') else None
     if mode == 'publish':
-        require(not blogger.refresh_token_expires_in or blogger.refresh_token_expires_in > 7 * 86400,
+        require(blogger.refresh_token_expires_in is None,
                 'Permiso Blogger con caducidad corta: renovar en Producción antes de activar')
     remote = blogger.posts() if blogger else []
-    existing = read('data/existing.json') + [{'title': p['title'], 'url': p.get('url', '')} for p in remote]
+    existing = read('data/existing.json') + remote_catalog(remote, config)
     day = datetime.now(ZoneInfo(config['timezone'])).date().isoformat()
     models, prepared, retained = Models(config, state), [], []
     for category in config['categories']:
@@ -447,7 +467,7 @@ def run(mode):
             require(item['key'] == key and item['category'] == category, 'Borrador guardado no coincide con el lote')
             require(not duplicate(item['article']['title'], existing, item['article'].get('person', '')), 'Borrador guardado ya existe en Blogger')
             prepared.append(item)
-            existing.append({'title': item['article']['title'], 'url': ''})
+            existing.append({'title': item['article']['title'], 'url': '', 'source_urls': [s['url'] for s in item['sources']]})
             print('Recuperado contenido validado sin consumir otra llamada: ' + category, flush=True)
             continue
         topic = discover(category, config, existing)
@@ -457,8 +477,10 @@ def run(mode):
         prompt = SCHEMA + '\nFecha editorial local (America/Managua): ' + editorial_date() + '\nCategoría: ' + category + '\nTema: ' + json.dumps(topic, ensure_ascii=False)
         prompt += '\nFuentes: ' + json.dumps(sources, ensure_ascii=False)
         prompt += '\nCatálogo de enlaces: ' + json.dumps(existing[-80:], ensure_ascii=False)
-        sample = {'IA': 'post-3.html', 'Economía': 'post-2.html', 'Tecnología': 'post-1.html', 'Biografías': 'post-0.html'}[category]
+        sample = {'IA': 'post-3.html', 'Herramientas de IA': 'post-3.html', 'Economía': 'post-2.html', 'Tecnología': 'post-1.html', 'Biografías': 'post-0.html'}[category]
         prompt += '\nEjemplo editorial: ' + (ROOT / 'evidence' / sample).read_text(encoding='utf-8')
+        if category == 'Herramientas de IA':
+            prompt += '\nExplica la herramienta y su novedad, usos verificables, acceso y limitaciones. No afirmes haberla probado ni inventes precios, gratuidad, disponibilidad o resultados. Distingue anuncio de disponibilidad efectiva y cita la fecha original.'
         proposal_path = 'data/proposals/' + day + '/' + key + '.json'
         article = None
         if mode == 'draft' and (ROOT / proposal_path).exists():
@@ -520,9 +542,9 @@ def run(mode):
         print('Fuentes, imagen y revisión aprobadas: ' + category, flush=True)
         (ROOT / 'run' / (key + '.html')).write_text(content, encoding='utf-8')
         prepared.append(bundle)
-        existing.append({'title': article['title'], 'url': ''})
-    # All four categories must pass BEFORE the first remote write.
-    require(len(prepared) + len(retained) == 4, 'Lote diario incompleto')
+        existing.append({'title': article['title'], 'url': '', 'source_urls': [s['url'] for s in sources]})
+    # All five categories must pass BEFORE the first remote write.
+    require(len(prepared) + len(retained) == len(CATEGORIES), 'Lote diario incompleto')
     if mode == 'publish':
         # Validate the ENTIRE batch before any mutation. Old validation drafts lack
         # original-news provenance and must never be promoted on the strength of a hash.

@@ -39,6 +39,9 @@ def main():
     if summary:
         with open(summary, 'a', encoding='utf-8') as out:
             out.write('## Read-only readiness\n```json\n' + json.dumps(result, ensure_ascii=False, indent=2) + '\n```\n')
+    if (result['blogger'] != 'connected' or result.get('refresh_token_expires_in') is not None
+            or result.get('configured_model_available') is not True):
+        raise SystemExit('Readiness incompleto: revisar el resultado, no solo el estado del workflow')
 
 
 if __name__ == '__main__':

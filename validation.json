@@ -2,17 +2,12 @@
   "approved": false,
   "template_review": true,
   "four_blogger_drafts_reviewed": true,
-  "duplicate_recovery_test": true,
-  "free_tier_account_checked": true,
+  "duplicate_recovery_test": false,
+  "free_tier_account_checked": false,
   "oauth_persistence_checked": true,
   "approved_by": "",
-  "draft_ids": [
-    "8985266787281874156",
-    "6180997457599458260",
-    "7063370396731715399",
-    "748258695615951630"
-  ],
-  "notes": "Readiness del 5 de noviembre de 2026: Blogger conectado, refresh_token_expires_in=null; cuatro IDs iniciales ya LIVE. Autorización del propietario ampliada a cinco categorías, incluida Herramientas de IA. approved=false hasta adaptar y validar lote nuevo de cinco y reconfirmar cuotas gratuitas actuales. No republicar artículos antiguos. Ver docs/ESTADO.md.",
+  "draft_ids": [],
+  "notes": "Adaptación a cinco categorías solicitada por el propietario. 26 pruebas locales correctas, incluida recuperación simulada de cinco borradores sin duplicados. Falta lote real de cinco, revisión visual en Blogger y cuotas actuales. OAuth comprobado sin caducidad corta; publicación y cron desactivados. Los cuatro IDs históricos ya LIVE no deben republicarse.",
   "reviewed_by": "Codex, revisión delegada expresamente por Joe Hernández",
   "requested_categories": [
     "IA",
@@ -21,5 +16,13 @@
     "Biografías",
     "Economía"
   ],
-  "oauth_evidence_job_id": 127650824181
+  "oauth_evidence_job_id": 127650824181,
+  "five_blogger_drafts_reviewed": false,
+  "historical_validation_ids": [
+    "8985266787281874156",
+    "6180997457599458260",
+    "7063370396731715399",
+    "748258695615951630"
+  ],
+  "validated_categories": []
 }
