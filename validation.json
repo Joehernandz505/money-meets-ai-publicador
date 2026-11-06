@@ -4,7 +4,7 @@
   "four_blogger_drafts_reviewed": true,
   "duplicate_recovery_test": true,
   "free_tier_account_checked": true,
-  "oauth_persistence_checked": false,
+  "oauth_persistence_checked": true,
   "approved_by": "",
   "draft_ids": [
     "8985266787281874156",
@@ -12,6 +12,14 @@
     "7063370396731715399",
     "748258695615951630"
   ],
-  "notes": "Revisión de contenido y vistas previas de las cuatro categorías completada. Imágenes y créditos verificados; muestras escritorio/móvil y claro/oscuro. Noticias: máximo 120 horas, elegir la más reciente. No promover los borradores de validación vencidos. GitHub Free: facturable 0 USD, presupuesto Actions 0 USD con uso adicional bloqueado. Gemini sin cuenta de facturación. App OAuth money-meets-ai puesta en Producción con autorización del propietario; el refresh token anterior sigue venciendo en unas 26 horas y debe renovarse. approved=false y oauth_persistence_checked=false hasta probar el token nuevo. Horario desactivado; sin redes sociales.",
-  "reviewed_by": "Codex, revisión delegada expresamente por Joe Hernández"
+  "notes": "Readiness del 5 de noviembre de 2026: Blogger conectado, refresh_token_expires_in=null; cuatro IDs iniciales ya LIVE. Autorización del propietario ampliada a cinco categorías, incluida Herramientas de IA. approved=false hasta adaptar y validar lote nuevo de cinco y reconfirmar cuotas gratuitas actuales. No republicar artículos antiguos. Ver docs/ESTADO.md.",
+  "reviewed_by": "Codex, revisión delegada expresamente por Joe Hernández",
+  "requested_categories": [
+    "IA",
+    "Herramientas de IA",
+    "Tecnología",
+    "Biografías",
+    "Economía"
+  ],
+  "oauth_evidence_job_id": 127650824181
 }
