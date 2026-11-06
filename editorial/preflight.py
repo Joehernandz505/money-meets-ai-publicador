@@ -1,7 +1,7 @@
 """Read-only five-category topic preflight; no generation or Blogger writes."""
 import json
-from .agent import (Blogger, CATEGORIES, Blocked, discover, news_current,
-                    read, remote_catalog, source)
+from .agent import (Blogger, CATEGORIES, Blocked, verified_topic,
+                    read, remote_catalog)
 
 
 def main():
@@ -13,9 +13,7 @@ def main():
     topics, failures = [], []
     for category in CATEGORIES:
         try:
-            topic = discover(category, config, existing)
-            news_current(category, topic.get('date'), config)
-            sources = [source(url, config) for url in topic['sources']]
+            topic, sources = verified_topic(category, config, existing)
             topics.append({'category': category, 'title': topic['title'],
                            'original_date': topic.get('date'),
                            'source_urls': [s['url'] for s in sources]})

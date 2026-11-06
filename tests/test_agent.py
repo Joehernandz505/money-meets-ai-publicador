@@ -8,7 +8,7 @@ from datetime import datetime, timedelta, timezone
 from unittest.mock import patch, Mock
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
                              Blogger, slot, official, render, image_for, read, Models, run, news_current,
-                             CATEGORIES, source_identity, discover, ROOT)
+                             CATEGORIES, source_identity, discover, verified_topic, ROOT)
 from editorial.layout_drafts import build
 from editorial import apply_draft_corrections
 
@@ -88,6 +88,16 @@ class SafetyTests(unittest.TestCase):
         with patch('editorial.agent.get_official', return_value=Mock(content=feed.encode())):
             topic = discover('Herramientas de IA', config, [{'title': 'Unrelated', 'source_urls': ['https://openai.com/used/?utm_source=x']}])
         self.assertEqual(topic['sources'], ['https://openai.com/new'])
+
+    def test_unavailable_source_tries_next_topic_without_generation(self):
+        from requests import HTTPError
+        topics = [{'title': 'Unavailable tool', 'sources': ['https://openai.com/a'], 'date': datetime.now(timezone.utc).isoformat()},
+                  {'title': 'Accessible tool', 'sources': ['https://openai.com/b'], 'date': datetime.now(timezone.utc).isoformat()}]
+        with patch('editorial.agent.discover', side_effect=topics) as discovery, \
+             patch('editorial.agent.source', side_effect=[HTTPError(), {'url': 'https://openai.com/b'}]):
+            topic, sources = verified_topic('Herramientas de IA', read('config.json'), [])
+        self.assertEqual(topic['title'], 'Accessible tool')
+        self.assertEqual(discovery.call_args.args[2][0]['source_urls'], ['https://openai.com/a'])
 
     def test_new_five_article_batch_recovery_never_republishes_old_posts(self):
         from editorial import agent

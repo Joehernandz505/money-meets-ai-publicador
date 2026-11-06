@@ -23,8 +23,16 @@ Los artículos de IA y Tecnología usan noticias del 27 de octubre, y Economía 
 
 La autorización condicionada del propietario sigue vigente y ahora incluye expresamente Herramientas de IA. No hace falta solicitar otra aprobación del alcance.
 
-La implementación se adaptó a cinco categorías; Herramientas de IA utiliza el mismo HTML de la plantilla IA. La aprobación exige ahora cinco IDs distintos y sus categorías. Se añadieron exclusiones de fuentes ya usadas entre categorías y en Blogger. Las 26 pruebas locales pasan, incluida una prueba con Blogger y Gemini simulados que crea y recupera cinco borradores sin duplicados ni publicación de artículos antiguos. Esta prueba NO equivale a validar un lote real. Falta generar y revisar un lote real de cinco, verificar su diseño en Blogger y reconfirmar cuotas. El workflow draft-validation ahora consulta FREE_TIER_CONFIRMED de GitHub, sin true fijado en código; incluye preflight sin generación y segunda ejecución para recuperación.
+La implementación se adaptó a cinco categorías; Herramientas de IA utiliza el mismo HTML de la plantilla IA. La aprobación exige ahora cinco IDs distintos y sus categorías. Se añadieron exclusiones de fuentes ya usadas entre categorías y en Blogger. Las 27 pruebas locales pasan, incluida una prueba con Blogger y Gemini simulados que crea y recupera cinco borradores sin duplicados ni publicación de artículos antiguos. Esta prueba NO equivale a validar un lote real. Falta generar y revisar un lote real de cinco, verificar su diseño en Blogger y reconfirmar cuotas. El workflow draft-validation ahora consulta FREE_TIER_CONFIRMED de GitHub, sin true fijado en código; incluye preflight sin generación y segunda ejecución para recuperación.
 
 La evidencia de coste cero en CUOTAS.md es del 1 de noviembre, no una comprobación actual. Falta reconfirmar cuenta Gemini sin facturación, cuota disponible y bloqueo de gasto adicional en GitHub. No establecer FREE_TIER_CONFIRMED=true sin esa comprobación.
 
 Solo tras superar esas condiciones: cerrar validation.json, establecer las variables y habilitar el cron. El horario permanece comentado y approved=false. El conector rechazó la consulta directa a actions/variables; se leerá su efecto mediante el entorno real de Actions. No se publica ningún contenido como parte de esta actualización de estado.
+
+## Comprobación tras la adaptación
+
+Commit f2b0814f2806bc86dfae4cf3be21609562309a02: [pruebas correctas en Actions](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42145464258), [readiness correcto](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42145464095). Confirma nuevamente 49 LIVE y 6 DRAFT; OAuth sin vencimiento corto y modelo Gemini disponible. FREE_TIER_CONFIRMED y ENABLE_PUBLISH siguen vacías.
+
+[Primer preflight real](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42145464171): fuentes recientes disponibles para IA, Tecnología, Biografías y Economía; fallo de acceso a la fuente de Herramientas de IA. La ejecución no generó ni insertó artículos. Se añadió recuperación mediante el siguiente candidato oficial accesible, con prueba específica.
+
+La consulta alternativa de variables y facturación por el conector fue rechazada por endpoints no admitidos. Readiness sí comprueba el valor efectivo de las variables, pero no certifica la facturación. Los límites activos de Gemini se consultan por proyecto en [AI Studio](https://ai.google.dev/gemini-api/docs/rate-limits); la tarifa pública no sustituye esa comprobación.

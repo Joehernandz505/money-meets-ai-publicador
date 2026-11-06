@@ -1,42 +1,33 @@
 # Money Meets AI — agente editorial
 
-Implementación inicial para [moneymeets-ai.blogspot.com](https://moneymeets-ai.blogspot.com/), inspeccionado el 1 de noviembre de 2026.
+Publicador de [Money Meets AI](https://moneymeets-ai.blogspot.com/). Estado actual: [docs/ESTADO.md](docs/ESTADO.md).
 
-**Estado: publicación automática desactivada; validación inicial pendiente.**
+**Publicación automática desactivada hasta completar las comprobaciones de cuotas y un lote real de cinco artículos.**
 
-Implementado en GitHub. Gemini y Blogger están conectados; las 18 pruebas pasaron localmente y en Actions. Se crearon cuatro artículos completos en estado `DRAFT`, se repitió la ejecución sin duplicados y se aplicaron correcciones tras contrastar las fuentes. Siguen existiendo 31 artículos públicos, sin nuevas publicaciones. El modelo actual es Gemini 3.5 Flash-Lite, con cuota gratuita observada de 500 solicitudes diarias. La validación usó 13 intentos; la publicación y el horario siguen desactivados. Falta la revisión final del propietario y comprobar los minutos disponibles/bloqueo de gasto en GitHub.
+El propietario autorizó cinco categorías diarias: IA, Herramientas de IA, Tecnología, Biografías y Economía, a las 08:17 de Managua (cron UTC `17 14 * * *`). Sin redes sociales.
 
-Se indexaron 31 artículos y se estudiaron 11 ejemplos reales. Las cuatro plantillas proceden de su HTML, con las variantes documentadas en [el informe editorial](docs/PLANTILLAS.md). El tema de Blogger controla cabecera, firma, fecha, navegación y modo claro/oscuro; el agente solo inserta el cuerpo y las etiquetas.
+Las cuatro plantillas existentes se conservan. Herramientas de IA utiliza exactamente el HTML de IA. El tema de Blogger mantiene cabecera, firma, fecha, navegación y modos claro/oscuro. Falta revisar visualmente la quinta categoría con el tema real.
 
-El lote previsto contiene IA, Economía, Tecnología y una Biografía al día. Herramientas de IA permanece inactiva. No existen integraciones de redes sociales.
+## Controles
 
-## Qué está implementado
+- RSS oficiales, fuentes originales y noticias con máximo 120 horas; biografías con fechas históricas.
+- Exclusión de títulos, personajes y fuentes ya usados, consultando también borradores y entradas programadas en Blogger.
+- Cinco categorías revisadas antes de insertar; inserción siempre como borrador. Recuperación por marcadores de categoría/fecha, sin republicar entradas LIVE.
+- Evidencia literal, revisión factual automática, fotografía con licencia y atribución. Sin generación de imágenes ni respaldo de pago.
+- Topes persistentes de 24 llamadas de producción y 32 de validación por día del Pacífico; si falta cuota o evidencia el lote se bloquea.
+- Acta inicial de cinco IDs distintos y doble interruptor: approved y ENABLE_PUBLISH. La aprobación histórica de cuatro artículos no habilita cinco.
 
-- Descubrimiento en RSS oficiales, consulta de documentos originales y trazabilidad de fuentes.
-- Redacción con Gemini; evidencia literal y segunda revisión automática. Respaldo Groq opcional, desactivado.
-- Imágenes previamente autorizadas o búsqueda en Commons con licencia comercial compatible, atribución y revisión visual automática. Generación de imágenes desactivada.
-- Catálogo histórico, comparación de títulos y personajes, y marcadores por categoría/fecha para recuperar ejecuciones parciales.
-- Inserción siempre como borrador; publicación separada con acta inicial y doble interruptor.
-- Pruebas de conexión de solo lectura y cuatro borradores de maquetación explícitamente marcados «NO PUBLICAR».
-
-## Empezar
+## Verificación
 
 ```sh
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python -m editorial.agent --mode local
+python -m editorial.readiness
+python -m editorial.preflight
 ```
 
-El modo local necesita la clave Gemini y la confirmación de nivel gratuito. Sin ellas se detiene. Nunca simula una conexión exitosa.
+Readiness y preflight necesitan los secretos existentes de Blogger; readiness consulta también el catálogo Gemini. No crean ni publican artículos. Preflight solo verifica temas y acceso a fuentes, no valida cinco artículos redactados.
 
-En GitHub, las comprobaciones se ejecutan con los cambios y la prueba de maquetación crea cuatro borradores utilizando la autorización de Blogger existente si sigue vigente. La producción solo tiene disparo manual: el horario está comentado. Los borradores de maquetación reutilizan imágenes de sus artículos de referencia y conservan sus créditos; no son artículos nuevos ni validan la redacción Gemini.
+El workflow draft-validation consulta la variable real FREE_TIER_CONFIRMED antes de generar y repite el lote para comprobar recuperación. Las 27 pruebas locales incluyen una simulación de cinco artículos sin duplicados; no sustituyen la validación real de contenido y diseño.
 
-Consulta [conexiones, cuotas y puesta en marcha](docs/ACTIVACION.md) y [costes y limitaciones](docs/CUOTAS.md). Repositorio elegido: `Joehernandz505/money-meets-ai-publicador`, privado y previamente dedicado al proyecto.
-
-## Límites que deben conocerse
-
-Las revisiones con IA reducen errores, pero no garantizan veracidad. La prueba inicial exige revisión humana de cuatro artículos completos en Blogger. Si no hay evidencia, licencia, cuota o retrato auténtico, el lote se detiene; cuatro publicaciones diarias es el objetivo, no una garantía a costa de la calidad. El código no promete coste cero de una cuenta cuya facturación todavía no se ha inspeccionado.
-
-La cola biográfica inicial contiene cinco personajes nuevos con fuentes de NASA y CHM; al agotarse intenta descubrir perfiles en el listado oficial de premios de CHM. Si no hay un candidato verificable, solicita mantenimiento en lugar de repetir uno. Las fuentes institucionales antiguas pueden describir cargos de otra fecha: el agente debe fecharlos y no convertirlos en cargos actuales.
-
-Los artículos, fotografías y CSS de `evidence/` conservan los derechos originales. Son referencias del proyecto, no recursos con una licencia nueva de redistribución.
+Consultar [activación](docs/ACTIVACION.md), [cuotas históricas](docs/CUOTAS.md) y [plantillas originales](docs/PLANTILLAS.md). Las revisiones con IA reducen errores, pero no garantizan veracidad ni constituyen revisión humana independiente.

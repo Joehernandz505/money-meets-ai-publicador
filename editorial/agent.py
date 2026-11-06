@@ -146,6 +146,24 @@ def news_current(category, published_at, config, now=None):
             'Noticia supera cinco días o tiene fecha futura; no publicar')
 
 
+def verified_topic(category, config, existing):
+    """Try the next fresh official topic when a source page is unavailable."""
+    excluded = list(existing)
+    last_error = 'Sin fuente accesible'
+    for _ in range(8):
+        topic = discover(category, config, excluded)
+        news_current(category, topic.get('date'), config)
+        try:
+            sources = [source(url, config) for url in topic['sources']]
+            require(sources, 'No hay fuente primaria')
+            return topic, sources
+        except (requests.RequestException, Blocked) as error:
+            status = getattr(getattr(error, 'response', None), 'status_code', None)
+            last_error = str(error) if isinstance(error, Blocked) else ('Fuente HTTP ' + str(status) if status else type(error).__name__)
+            excluded.append({'title': topic['title'], 'source_urls': topic['sources']})
+    raise Blocked('Sin fuente accesible tras ocho candidatos: ' + last_error)
+
+
 def duplicate(title, existing, person=''):
     title = normalized(title)
     for old in existing:
@@ -470,10 +488,7 @@ def run(mode):
             existing.append({'title': item['article']['title'], 'url': '', 'source_urls': [s['url'] for s in item['sources']]})
             print('Recuperado contenido validado sin consumir otra llamada: ' + category, flush=True)
             continue
-        topic = discover(category, config, existing)
-        news_current(category, topic.get('date'), config)
-        sources = [source(u, config) for u in topic['sources']]
-        require(sources, 'No hay fuente primaria')
+        topic, sources = verified_topic(category, config, existing)
         prompt = SCHEMA + '\nFecha editorial local (America/Managua): ' + editorial_date() + '\nCategoría: ' + category + '\nTema: ' + json.dumps(topic, ensure_ascii=False)
         prompt += '\nFuentes: ' + json.dumps(sources, ensure_ascii=False)
         prompt += '\nCatálogo de enlaces: ' + json.dumps(existing[-80:], ensure_ascii=False)

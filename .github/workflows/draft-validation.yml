@@ -1,5 +1,5 @@
 name: Initial Gemini draft validation - NO PUBLICATION
-# Five-category validation; no publication, and no assumed free-tier account.
+# Five-category validation revision 2; no publication, and no assumed free-tier account.
 on:
   push:
     branches: [main]
