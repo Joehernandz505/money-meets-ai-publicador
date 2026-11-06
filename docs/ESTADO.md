@@ -1,6 +1,6 @@
 # Estado — validación completada el 5 de noviembre de 2026, Managua
 
-**Cinco categorías validadas; aprobación registrada. Cron diario configurado para las 08:17 de Managua (14:17 UTC). La comprobación final debe confirmar ENABLE_PUBLISH=true antes de declarar activación efectiva.**
+**Publicación automática activada para cinco categorías a las 08:17 de Managua (14:17 UTC), cron `17 14 * * *`. ENABLE_PUBLISH=true y FREE_TIER_CONFIRMED=true guardadas y verificadas en GitHub. Primera ejecución prevista: 6 de noviembre de 2026; todavía no observada.**
 
 Categorías: IA, Herramientas de IA, Tecnología, Biografías y Economía. Sin redes sociales. No se añadió una sexta categoría.
 
@@ -10,7 +10,7 @@ Categorías: IA, Herramientas de IA, Tecnología, Biografías y Economía. Sin r
 - [30 pruebas correctas](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42148430169).
 - OAuth: Blogger conectado; Google ya no devuelve refresh_token_expires_in. Modelo Gemini disponible y generación real comprobada.
 - Cuotas y cuentas verificadas en el navegador integrado: GitHub Free, Actions 0 USD facturables, cuota incluida disponible y presupuesto adicional 0 USD con Usage blocked. Gemini money meets ai en Nivel gratuito, sin cuenta de facturación; 15 RPM, 250K TPM, 500 RPD. Véase [CUOTAS.md](CUOTAS.md).
-- FREE_TIER_CONFIRMED=true guardada y comprobada. ENABLE_PUBLISH permaneció false durante toda la validación; solo se cambia al cerrar estas condiciones.
+- FREE_TIER_CONFIRMED=true y ENABLE_PUBLISH=true guardadas y verificadas en la tabla de variables de GitHub. ENABLE_PUBLISH permaneció false durante la validación y se cambió al terminar, después de que el propietario completara la confirmación de acceso exigida por GitHub.
 - Autorización condicionada del propietario y revisión editorial delegada registradas en validation.json; no se presenta como revisión humana independiente.
 
 ## Cinco borradores revisados
