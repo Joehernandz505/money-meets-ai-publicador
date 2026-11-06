@@ -1,0 +1,131 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Margaret Hamilton: ingeniería de software y misiones espaciales",
+    "lead": "Margaret Hamilton nació en Paoli, Indiana, y desarrolló el software de navegación para el programa Apolo de la NASA. Su labor sentó las bases para el concepto formal de la ingeniería de software.",
+    "person": "Margaret Hamilton",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "17 de agosto de 1936"
+      },
+      {
+        "label": "Lugar",
+        "value": "Paoli, Indiana, Estados Unidos"
+      },
+      {
+        "label": "Formación",
+        "value": "Matemáticas, Universidad de Michigan y Earlham College"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Creación del término ingeniería de software y desarrollo del software de vuelo del Apolo"
+      },
+      {
+        "label": "Proyectos",
+        "value": "SAGE, programa Apolo, Skylab, Universal Systems Language y Hamilton Technologies"
+      },
+      {
+        "label": "Perfil actualizado",
+        "value": "5 de noviembre de 2026."
+      }
+    ],
+    "image_query": "historic computer room",
+    "sections": [
+      {
+        "heading": "Primeros pasos en las matemáticas y el MIT",
+        "paragraphs": [
+          "Margaret H. Hamilton nació en Paoli, Indiana, y cursó sus estudios superiores en matemáticas en la Universidad de Michigan y Earlham College. Tras graduarse con un título de licenciatura en 1958, tenía la intención de continuar sus estudios de posgrado en la Universidad de Brandeis. Sin embargo, tomó un puesto temporal en el Instituto Tecnológico de Massachusetts (MIT).",
+          "En el MIT desarrolló programas de predicción meteorológica para el profesor Edward N. Lorenz utilizando computadoras como la Librascope LGP-30 y la PDP-1. En aquella época, los programadores aprendían su oficio de forma práctica debido a que todavía no existían carreras universitarias formales dedicadas a la informática."
+        ]
+      },
+      {
+        "heading": "De la defensa aérea al sistema SAGE",
+        "paragraphs": [
+          "Entre 1961 y 1963, Hamilton trabajó en el sistema de defensa aérea SAGE en Lincoln Laboratories. Fue en ese entorno donde comenzó a interesarse profundamente por la fiabilidad del software y la reacción de los equipos ante fallos inesperados.",
+          "Una analogía editorial para este tipo de control de errores es la de un tablero de mandos en una central eléctrica: ante una anomalía, las alertas deben activarse con la suficiente antelación para que el equipo humano pueda intervenir antes de que el fallo comprometa todo el sistema."
+        ]
+      },
+      {
+        "heading": "Al timón del software para el programa Apolo",
+        "paragraphs": [
+          "Durante la época de las misiones espaciales Apolo, Hamilton lideró el equipo encargado de crear el software de vuelo a bordo para los módulos de comando y los módulos lunares de la NASA. Desempeñó el cargo de directora de la División de Ingeniería de Software en el Laboratorio de Instrumentación del MIT.",
+          "Para lograr que su disciplina obtuviera el respeto equiparable al de otras ramas técnicas, acuñó el término ingeniería de software. Sus programas de detección y recuperación de errores con pantallas de prioridad permitieron que el ordenador se comunicara de forma asíncrona y en tiempo real con los astronautas, una característica decisiva durante el alunizaje del Apolo 11."
+        ]
+      },
+      {
+        "heading": "Teoría de sistemas y Universal Systems Language",
+        "paragraphs": [
+          "Al concluir su labor en la misión Apolo, Hamilton dirigió a su equipo en un análisis empírico basado en las lecciones aprendidas durante el desarrollo del software. Esas conclusiones se formalizaron en una teoría de sistemas que sirve como origen y fundamento del lenguaje USL (Universal Systems Language).",
+          "En la actualidad, Hamilton dirige Hamilton Technologies, Inc., donde promueve un paradigma preventivo en el ciclo de vida del software. En lugar de buscar errores de forma tardía, el enfoque busca evitar la entrada de fallos en las interfaces desde la propia definición del diseño."
+        ]
+      },
+      {
+        "heading": "Reconocimientos a una trayectoria sostenida",
+        "paragraphs": [
+          "A lo largo de más de cinco décadas, los métodos y conceptos introducidos por Hamilton han dejado una huella duradera en la industria tecnológica. Su aportación ha sido reconocida formalmente con galardones internacionales.",
+          "Entre los reconocimientos más destacados figuran el premio NASA Exceptional Space Act Award, recibido en 2003, y la Medalla Presidencial de la Libertad, que le fue otorgada por el presidente Barack Obama en 2016."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/fei-fei-li-la-cientifica-que-quiere-que.html"
+    ],
+    "claims": [
+      {
+        "claim": "Margaret Hamilton nació en Paoli, Indiana, y estudió matemáticas en la Universidad de Michigan y Earlham College.",
+        "source_url": "https://computerhistory.org/profile/margaret-hamilton/",
+        "quote": "Margaret H. Hamilton was born in Paoli, Indiana, and studied mathematics at the University of Michigan and Earlham College."
+      },
+      {
+        "claim": "Se graduó con un título de licenciatura en 1958 y posteriormente trabajó en el MIT desarrollando software meteorológico.",
+        "source_url": "https://computerhistory.org/profile/margaret-hamilton/",
+        "quote": "She graduated with a bachelor's degree in 1958 and planned to pursue graduate work at Brandeis University. Instead, Hamilton took a temporary position at Massachusetts Institute of Technology (MIT), where she developed weather prediction software"
+      },
+      {
+        "claim": "Entre 1961 y 1963 trabajó en el sistema SAGE en Lincoln Laboratories.",
+        "source_url": "https://computerhistory.org/profile/margaret-hamilton/",
+        "quote": "From 1961-63, Hamilton worked on the massive US SAGE air defense system at Lincoln Laboratories"
+      },
+      {
+        "claim": "Lideró el equipo que creó el software de vuelo a bordo para los módulos del programa Apolo de la NASA.",
+        "source_url": "https://computerhistory.org/profile/margaret-hamilton/",
+        "quote": "During the time of the Apollo space missions, Hamilton led the team that created the on-board flight software for NASA's Apollo command modules and lunar modules."
+      },
+      {
+        "claim": "Acuñó el término ingeniería de software para dar legitimidad a la disciplina.",
+        "source_url": "https://computerhistory.org/profile/margaret-hamilton/",
+        "quote": "she made up the term “software engineering” to distinguish it from other kinds of engineering."
+      },
+      {
+        "claim": "Recibió el premio NASA Exceptional Space Act Award en 2003 y la Medalla Presidencial de la Libertad en 2016.",
+        "source_url": "https://computerhistory.org/profile/margaret-hamilton/",
+        "quote": "Hamilton received the NASA Exceptional Space Act Award (2003) and the Presidential Medal of Freedom awarded by Barack Obama (2016)."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://computerhistory.org/profile/margaret-hamilton/",
+      "title": "Margaret Hamilton - CHM",
+      "text": "Margaret H. Hamilton was born in Paoli, Indiana, and studied mathematics at the University of Michigan and Earlham College. She graduated with a bachelor's degree in 1958 and planned to pursue graduate work at Brandeis University. Instead, Hamilton took a temporary position at Massachusetts Institute of Technology (MIT), where she developed weather prediction software for professor Edward N. Lorenz on the Librascope LGP-30 and PDP-1 computers, noting at the time that programmers learned their profession by hands-on training (there were no formal computer science programs at universities yet). From 1961-63, Hamilton worked on the massive US SAGE air defense system at Lincoln Laboratories, where she first began to take an interest in software reliability. “When the computer crashed during the execution of your program, there was no hiding. Lights would be flashing, bells would be ringing and everyone, the developers and computer operators, would come running to find out whose program was doing something bad to the system”. During the time of the Apollo space missions, Hamilton led the team that created the on-board flight software for NASA's Apollo command modules and lunar modules. She was in charge of the Apollo (and Skylab) on-board flight software effort while also serving as Director of the Software Engineering Division at MIT's Instrumentation Laboratory. During this time at MIT, she wanted to give their software “legitimacy”, just like with other engineering disciplines, so that it (and those building it) would be given its due respect; and, as a result she made up the term “software engineering” to distinguish it from other kinds of engineering. With her Priority Displays error detection and recovery programs, she created new man in the loop concepts that provided the ability for the on-board flight software to communicate asynchronously in real-time with the astronaut within a distributed system of systems environment. This allowed the software (running in parallel with the astronauts) to interrupt the astronauts and replace their normal displays with priority displays; in order to warn them in case of an emergency during an Apollo mission. Such was the case during the Apollo 11 landing. She culminated the Apollo effort by leading her team in performing an empirical analysis based on lessons learned from the development of the Apollo on-board flight software. These lessons were formalized into a theory for systems and software, which serves as the origin and much of the foundation of Hamilton's Universal Systems Language (USL). Hamilton is the founder and CEO of Hamilton Technologies, Inc. She is responsible for the development of the Universal Systems Language (USL) together with its integrated systems-to-software “Development Before the Fact” preventative life cycle and its automation, the 001 Tool Suite; all based on her mathematical theory of control for systems and software. Because of it's preventative paradigm, with USL, instead of looking for more ways to test for errors and continuing to test for errors late into the life cycle, the majority of errors including all interface errors are not allowed into a system, just by the way it is defined. For over five decades, Hamilton's methods have had a major impact on the field of software engineering up to and including the present day. Hamilton received the NASA Exceptional Space Act Award (2003) and the Presidential Medal of Freedom awarded by Barack Obama (2016).",
+      "retrieved_at": "2026-11-06T01:59:00.705343+00:00",
+      "sha256": "322204cc747a6754d3d3067f5896b12686fcdd52f68218e6960738f3e05ac51b"
+    }
+  ],
+  "category": "Biografías",
+  "topic": {
+    "person": "Margaret Hamilton",
+    "title": "Margaret Hamilton: ingeniería de software y misiones espaciales",
+    "sources": [
+      "https://computerhistory.org/profile/margaret-hamilton/"
+    ]
+  },
+  "review": {
+    "approved": true,
+    "issues": [],
+    "coverage_complete": true
+  },
+  "status": "reviewed"
+}

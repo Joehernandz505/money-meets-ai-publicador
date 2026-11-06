@@ -1,0 +1,96 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NVIDIA Vera: la CPU orientada a agentes de inteligencia artificial y eficiencia energética",
+    "lead": "NVIDIA ha presentado la CPU Vera, diseñada para maximizar el rendimiento por vatio en la ejecución de tareas de agentes de inteligencia artificial, combinando velocidad y alta capacidad en un único procesador.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack CPU",
+    "sections": [
+      {
+        "heading": "Una arquitectura única para agentes y potencia limitada",
+        "paragraphs": [
+          "El 5 de noviembre de 2026, NVIDIA dio a conocer los detalles sobre su CPU Vera, pensada para responder a las necesidades crecientes de los centros de datos donde operan los agentes de inteligencia artificial. A diferencia de las tareas tradicionales de generación de respuestas, estos sistemas buscan información, consultan bases de datos, escriben y prueban código, y ejecutan acciones que requieren una alternancia constante entre la capacidad de razonamiento de las unidades gráficas y la ejecución de los procesadores centrales.",
+          "Los centros de datos actuales enfrentan limitaciones estrictas de energía, lo que obliga a los operadores a elegir hardware que optimice cada vatio consumido. El proveedor señala que Vera integra un alto rendimiento de agentes y capacidad por vatio en una sola pieza de silicio, evitando la necesidad de combinar componentes x86 separados para velocidad y densidad."
+        ]
+      },
+      {
+        "heading": "Rendimiento en comparativas frente a la competencia",
+        "paragraphs": [
+          "En una simulación de un centro de datos de 100 megavatios realizada por NVIDIA, el procesador Vera demostró superar tanto a la CPU x86 más rápida como a la más eficiente energéticamente. La compañía detalla que Vera permite alcanzar hasta 1,6 veces más agentes por vatio en comparación con la opción x86 más veloz, y duplica la velocidad en la gestión de agentes manteniendo una alta eficiencia frente al modelo x86 más ahorrador.",
+          "Diversos socios tecnológicos han comenzado a probar la nueva arquitectura en entornos de producción. Por ejemplo, Perplexity ejecutó tareas de codificación con agentes 1,5 veces más rápido que en procesadores tradicionales y planea implementarla en un sistema futuro, mientras que DeepInfra logró hasta 2,2 veces la velocidad de los mejores procesadores x86 en tareas de orquestación."
+        ]
+      },
+      {
+        "heading": "Una analogía editorial sobre el equilibrio de recursos",
+        "paragraphs": [
+          "Una comparación editorial ayuda a entender el desafío: imaginar una flota de vehículos de reparto donde cada unidad necesita velocidad en las entregas urbanas pero también un consumo eficiente de combustible para recorrer largas distancias. En los centros de datos, separar la velocidad de la capacidad obliga a gestionar dos flotas distintas de componentes. Disponer de un procesador que combine ambas características reduce la complejidad logística de equilibrar cargas de trabajo intensas.",
+          "Sin embargo, evaluar el impacto real de una nueva arquitectura requiere analizar el comportamiento bajo cargas de trabajo sostenidas y la compatibilidad con el software existente. Aunque los resultados iniciales de las pruebas muestran un desempeño destacado, la adopción comercial general dependerá de la integración en la infraestructura de cada operador."
+        ]
+      },
+      {
+        "heading": "Pruebas tempranas y resultados en entornos de desarrollo",
+        "paragraphs": [
+          "Además de los resultados en orquestación y codificación, otros colaboradores han reportado avances significativos en sus respectivas plataformas. ClickHouse escaló su rendimiento de forma casi lineal a través de 176 núcleos sin ajustes específicos para Vera, situándose en la parte alta de la tabla de rendimiento de ClickBench.",
+          "Por su parte, Daytona informó de la puesta en marcha de 1.000 entornos aislados de agentes en 10,8 segundos, alcanzando 12,7 trabajos completados por segundo con 2.000 sandboxes concurrentes, frente a los 88,4 segundos necesarios con hardware x86 tradicional. Modal también registró un rendimiento superior en el rendimiento de sandboxes por núcleo bajo condiciones de alta exigencia."
+        ]
+      },
+      {
+        "heading": "Perspectivas y pasos siguientes para los centros de datos",
+        "paragraphs": [
+          "El avance de la infraestructura orientada a agentes marca un cambio en cómo se diseñan los servidores, priorizando la ejecución eficiente de múltiples tareas simultáneas sin incrementar de forma desproporcionada el consumo eléctrico. La llegada de Vera apunta a cubrir esa brecha en los proveedores de servicios en la nube y grandes instalaciones tecnológicas.",
+          "Para los próximos meses, la atención se centrará en la disponibilidad comercial de los sistemas basados en esta CPU y en la verificación de su estabilidad a gran escala en producción. Los analistas y operadores vigilarán de cerca cómo se consolida esta tecnología frente a las hojas de ruta de otros fabricantes de semiconductores."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/jensen-huang-de-los-videojuegos-al.html"
+    ],
+    "claims": [
+      {
+        "claim": "NVIDIA presentó la CPU Vera el 5 de noviembre de 2026 para ofrecer alta velocidad y capacidad por vatio en agentes de inteligencia artificial.",
+        "source_url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
+        "quote": "NVIDIA Vera delivers both fast agent performance and high capacity per watt within a single CPU."
+      },
+      {
+        "claim": "En una comparativa de un centro de datos de 100 megavatios, Vera superó al procesador x86 más rápido logrando 1,6x más agentes por vatio.",
+        "source_url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
+        "quote": "Vera delivers industry-leading agent speed while enabling 1.6x more agents per watt versus the fastest x86 CPU."
+      },
+      {
+        "claim": "Perplexity ejecutó tareas de codificación con agentes 1,5 veces más rápido con Vera que en CPUs tradicionales y planea desplegarla.",
+        "source_url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
+        "quote": "Perplexity : Ran agentic coding tasks 1.5x faster with Vera than on traditional CPUs. Perplexity plans to deploy Vera in an upcoming production system."
+      },
+      {
+        "claim": "Daytona puso en marcha 1.000 sandboxes de agentes en 10,8 segundos utilizando Vera frente a los 88,4 segundos necesarios con x86.",
+        "source_url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
+        "quote": "Daytona : Brought 1,000 agent sandboxes online in 10.8 seconds, and achieved 12.7 completed jobs per second at 2,000 concurrent sandboxes, using Vera versus 88.4 seconds with x86."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
+      "title": "NVIDIA Vera CPU Delivers the Highest-Throughput and Fastest Agents | NVIDIA Blog",
+      "text": "AI agents do more than generate answers. They search for information, query databases, write and test code and take action. Each of those steps relies on a CPU, with agents moving between GPU reasoning and CPU execution throughout a task. As businesses put more agents to work, AI factories need CPUs that can execute those steps quickly and support many agents at once, all within the limits of available power. What this means: AI infrastructure providers need to support more agents without making each one wait longer to get work done. And critically, AI factories are power limited. This means operators need to choose infrastructure that maximizes the work done for every watt. Why it matters: NVIDIA Vera delivers both fast agent performance and high capacity per watt within a single CPU. That gives providers one CPU for a range of agent workloads, rather than having to mix and match fast and dense x86 parts to balance speed and capacity. The data that proves it: In a 100-megawatt data center comparison, NVIDIA found that a single Vera CPU performs better than the fastest x86 CPU and the most energy-efficient x86 CPU. Vera delivers industry-leading agent speed while enabling 1.6x more agents per watt versus the fastest x86 CPU. Vera delivers 2x faster agent speed with leading energy efficiency compared with the most energy-efficient x86 CPU. Partners are already putting Vera to work. Early adopters see the same exceptional performance in production-style tests: Perplexity : Ran agentic coding tasks 1.5x faster with Vera than on traditional CPUs. Perplexity plans to deploy Vera in an upcoming production system. DeepInfra : Delivered up to 2.2x speed of the best x86 processor on agentic orchestration for its production agent workload, achieving the fastest of the four architectures tested. ClickHouse : Its standard binary, with no Vera-specific tuning, scaled near-linearly across 176 cores and topped the ClickBench hardware leaderboard. DuckLabs : Achieved about 1.5x the median TPC-H SF1000 performance of an Intel Xeon 6 baseline. Daytona : Brought 1,000 agent sandboxes online in 10.8 seconds, and achieved 12.7 completed jobs per second at 2,000 concurrent sandboxes, using Vera versus 88.4 seconds with x86. Modal : Achieved up to 2x sandbox throughput per core versus comparable x86 hardware, with gains that grow under heavy load. Learn more about the NVIDIA Vera CPU . Watch NVIDIA CEO Jensen Huang’s GTC Berlin Keynote Wednesday, Oct. 21 11 a.m.-1 p.m. CEST Add to Calendar Recent News Robotics Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents November 5, 2026 AI Infrastructure More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge November 5, 2026 Gaming ‘Hogwarts Legacy’ Gets a Magical NVIDIA DLSS 5 Upgrade on GeForce NOW November 5, 2026 AI AI Is Changing How Semiconductor Fabs Work — and Engineers Are Moving Faster Because of It November 3, 2026 View All Recent News Categories: AI Infrastructure Hardware Networking Software Tags: Agentic AI NVIDIA Vera Related News NVIDIA Life The Wizard of Open Weights: Chris Alexiuk Makes AI Easy With Open Models Nov 5, 2026 AI Cities Worldwide Build and Scale AI Services With NVIDIA Physical and Agentic AI Nov 2, 2026 AI Things That Go Beep in the Night: Agentic AI Joins the Search for Extraterrestrial Signals Oct 30, 2026 AI Thin, Light and Built for Everything: NVIDIA RTX Spark Windows Laptops Gain New Models, Agent Tools and Games Oct 28, 2026",
+      "retrieved_at": "2026-11-06T01:58:08.015934+00:00",
+      "sha256": "f30d332aea5bb3a4f6ef46be8b51c3454b15afefc89bd67fa60caced531a923e"
+    }
+  ],
+  "category": "Tecnología",
+  "topic": {
+    "title": "Vera Delivers the Best of Both Worlds: Highest Throughput and Fastest Agents",
+    "sources": [
+      "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/"
+    ],
+    "date": "2026-11-05T20:00:41+00:00"
+  },
+  "review": {
+    "approved": true,
+    "issues": [],
+    "coverage_complete": true
+  },
+  "status": "reviewed"
+}
