@@ -1,5 +1,5 @@
 name: Initial Gemini draft validation - NO PUBLICATION
-# Five-category validation revision 6: always recover the latest persisted budget.
+# Five-category validation revision 7: always recover the latest persisted budget.
 on:
   push:
     branches: [main]
