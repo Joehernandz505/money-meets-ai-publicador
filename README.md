@@ -2,11 +2,11 @@
 
 Publicador de [Money Meets AI](https://moneymeets-ai.blogspot.com/). Estado actual: [docs/ESTADO.md](docs/ESTADO.md).
 
-**Publicación automática desactivada hasta completar las comprobaciones de cuotas y un lote real de cinco artículos.**
+**Publicación automática activada: cinco artículos diarios a las 08:17 de Managua, desde el 6 de noviembre de 2026. Cron `17 14 * * *`; ENABLE_PUBLISH=true y FREE_TIER_CONFIRMED=true comprobadas.**
 
 El propietario autorizó cinco categorías diarias: IA, Herramientas de IA, Tecnología, Biografías y Economía, a las 08:17 de Managua (cron UTC `17 14 * * *`). Sin redes sociales.
 
-Las cuatro plantillas existentes se conservan. Herramientas de IA utiliza exactamente el HTML de IA. El tema de Blogger mantiene cabecera, firma, fecha, navegación y modos claro/oscuro. Falta revisar visualmente la quinta categoría con el tema real.
+Las cuatro plantillas existentes se conservan. Herramientas de IA utiliza exactamente el HTML de IA. El tema de Blogger mantiene cabecera, firma, fecha, navegación y modos claro/oscuro. Las cinco vistas previas se revisaron con el tema real, con muestras de escritorio/móvil y claro/oscuro.
 
 ## Controles
 
@@ -28,6 +28,6 @@ python -m editorial.preflight
 
 Readiness y preflight necesitan los secretos existentes de Blogger; readiness consulta también el catálogo Gemini. No crean ni publican artículos. Preflight solo verifica temas y acceso a fuentes, no valida cinco artículos redactados.
 
-El workflow draft-validation consulta la variable real FREE_TIER_CONFIRMED antes de generar y repite el lote para comprobar recuperación. Las 27 pruebas locales incluyen una simulación de cinco artículos sin duplicados; no sustituyen la validación real de contenido y diseño.
+El workflow draft-validation consulta la variable real FREE_TIER_CONFIRMED antes de generar y repite el lote para comprobar recuperación. Los borradores de validación del 5 de noviembre se conservan como pruebas; el horario prepara el lote de su propia fecha, sin republicar artículos antiguos. Las 30 pruebas pasan localmente y en GitHub. El lote real de cinco borradores y su recuperación sin duplicados se comprobaron en Actions; los cinco artículos se revisaron contra fuentes y con el tema real de Blogger. La primera ejecución por horario todavía no se ha observado.
 
 Consultar [activación](docs/ACTIVACION.md), [cuotas históricas](docs/CUOTAS.md) y [plantillas originales](docs/PLANTILLAS.md). Las revisiones con IA reducen errores, pero no garantizan veracidad ni constituyen revisión humana independiente.
