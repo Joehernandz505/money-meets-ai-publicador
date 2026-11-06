@@ -83,5 +83,22 @@
     "reviewed_at": "2026-11-05",
     "authentic_portrait": false,
     "generated": false
+  },
+  {
+    "topic": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg/1280px-NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "author": "NOIRLab/NSF/AURA/T. Slovinský",
+    "alt": "Servidores en la sala de computación de NOIRLab, usados como ilustración de infraestructura informática.",
+    "changes": "Miniatura de Commons; sin recortes ni retoques adicionales.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Codex: inspección visual y consulta de metadatos; sin revisión humana",
+    "reviewed_at": "2026-11-05",
+    "authentic_portrait": false,
+    "generated": false,
+    "context": "Fotografía de archivo de servidores en NOIRLab. No muestra la infraestructura utilizada por Gemini ni un resultado de generación de vídeo."
   }
 ]

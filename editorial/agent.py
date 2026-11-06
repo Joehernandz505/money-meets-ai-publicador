@@ -285,6 +285,17 @@ def evidence_valid(article, sources):
     require(all(n <= 25 for n in quote_words.values()), 'Citas publicadas demasiado extensas')
 
 
+def resolve_source_references(article, topic, sources):
+    """Use verified redirect destinations without changing claims or quotations."""
+    redirects = dict(zip(topic['sources'], [s['url'] for s in sources]))
+    for claim in article.get('claims', []):
+        claim['source_url'] = redirects.get(claim.get('source_url'), claim.get('source_url'))
+    for section in article.get('sections', []):
+        quote = section.get('quote')
+        if quote:
+            quote['source_url'] = redirects.get(quote.get('source_url'), quote.get('source_url'))
+
+
 def image_for(topic, category):
     for image in read('data/images.json'):
         if image['topic'] != topic:
@@ -519,13 +530,17 @@ def run(mode):
         if mode == 'draft':
             save('data/proposals/' + day + '/' + key + '.json', {'article': article, 'sources': sources, 'category': category, 'topic': topic, 'status': 'unvalidated'})
         print('Redacción recibida: ' + category, flush=True)
+        resolve_source_references(article, topic, sources)
         try:
             evidence_valid(article, sources)
         except Blocked as error:
             require(not article.get('blocked'), 'Fuentes insuficientes para este artículo')
             article = models.call(SCHEMA + '\nCorrige esta propuesta conservando el tema y usando SOLO las fuentes. Problema detectado: ' + str(error) + '\n' + json.dumps({'article': article, 'sources': sources, 'catalog': existing}, ensure_ascii=False), schema=read('editorial/article-schema.json'))
+            resolve_source_references(article, topic, sources)
             evidence_valid(article, sources)
             print('Mapa de evidencia corregido y comprobado: ' + category, flush=True)
+        if mode == 'draft':
+            save(proposal_path, {'article': article, 'sources': sources, 'category': category, 'topic': topic, 'status': 'evidence_checked'})
         require(isinstance(article.get('person'), str), 'Campo de personaje no es texto')
         if category == 'Biografías':
             require(normalized(article.get('person', '')) == normalized(topic['person']), 'El modelo cambió de personaje')

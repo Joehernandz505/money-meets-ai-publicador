@@ -8,7 +8,7 @@ from datetime import datetime, timedelta, timezone
 from unittest.mock import patch, Mock
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
                              Blogger, slot, official, render, image_for, read, Models, run, news_current,
-                             CATEGORIES, source_identity, discover, verified_topic, commons_image, ROOT)
+                             CATEGORIES, source_identity, discover, verified_topic, commons_image, resolve_source_references, ROOT)
 from editorial.layout_drafts import build
 from editorial import apply_draft_corrections
 
@@ -189,6 +189,16 @@ class SafetyTests(unittest.TestCase):
              'claims': [{'claim': 'test', 'quote': 'a quotation that is not present', 'source_url': 'https://nist.gov/a'}] * 3}
         with self.assertRaises(Blocked):
             evidence_valid(a, [{'url': 'https://nist.gov/a', 'text': 'Other content'}])
+
+    def test_redirect_mapping_keeps_literal_evidence_required(self):
+        article = {'title': 'Test', 'lead': 'Lead', 'sections': [{}] * 5,
+                   'claims': [{'source_url': 'https://deepmind.google/announcement', 'quote': 'verified literal primary evidence'}] * 3}
+        sources = [{'url': 'https://blog.google/announcement', 'text': 'verified literal primary evidence'}]
+        resolve_source_references(article, {'sources': ['https://deepmind.google/announcement']}, sources)
+        evidence_valid(article, sources)
+        article['claims'][0]['quote'] = 'invented claim still blocked'
+        with self.assertRaises(Blocked):
+            evidence_valid(article, sources)
 
     def test_valid_literal_evidence(self):
         a = {'title': 'Test', 'lead': 'Lead', 'sections': [{}] * 5,

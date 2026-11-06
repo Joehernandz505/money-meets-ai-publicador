@@ -50,17 +50,17 @@
     "claims": [
       {
         "claim": "Gemini Omni 1.2 Flash fue anunciado el 5 de noviembre de 2026 por Google DeepMind.",
-        "source_url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
         "quote": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips Nov 05, 2026"
       },
       {
         "claim": "El precio se redujo un 30% respecto a la versión anterior, situándose en $0.07 por segundo para 720p.",
-        "source_url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
         "quote": "We have dropped the price 30% from Gemini Omni 1.1 making it available at $0.07 per second for 720p video."
       },
       {
         "claim": "La duración de los vídeos generados de forma nativa alcanza hasta 15 segundos.",
-        "source_url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
         "quote": "Gemini Omni 1.2 Flash brings 15-second clips, stronger consistency, and faster, more cost-effective generation."
       }
     ]
@@ -82,5 +82,5 @@
     ],
     "date": "2026-11-05T17:05:16+00:00"
   },
-  "status": "unvalidated"
+  "status": "evidence_checked"
 }
