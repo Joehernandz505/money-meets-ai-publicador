@@ -1,14 +1,20 @@
 {
-  "approved": false,
+  "approved": true,
   "template_review": true,
   "four_blogger_drafts_reviewed": true,
-  "duplicate_recovery_test": false,
+  "duplicate_recovery_test": true,
   "free_tier_account_checked": true,
   "oauth_persistence_checked": true,
-  "approved_by": "",
-  "draft_ids": [],
-  "notes": "Gratuidad y bloqueo de gasto adicional reconfirmados en pantallas autenticadas el 5 de noviembre; FREE_TIER_CONFIRMED=true y ENABLE_PUBLISH=false guardadas. Preflight real de cinco temas distintos correcto. Primer intento de generación detenido por Gemini HTTP 503; contador persistido (1 intento). Sin nuevo lote insertado. approved=false hasta generar y revisar cinco artículos reales y comprobar recuperación y diseño.",
-  "reviewed_by": "Codex, revisión delegada expresamente por Joe Hernández",
+  "approved_by": "Joe Hernández: autorización condicionada del propietario; revisión editorial delegada a Codex",
+  "draft_ids": [
+    "6121527285150980065",
+    "4244223295925490648",
+    "3536074074322543130",
+    "5660537925392084358",
+    "6842645210787126583"
+  ],
+  "notes": "Cinco borradores nuevos revisados contra sus fuentes y vistos con el tema real de Blogger. Segunda ejecución: mismos cinco IDs, sin nuevas generaciones ni inserciones. 30 pruebas correctas en Actions. Coste gratuito y bloqueo adicional de gasto verificados; token sin caducidad corta. 17 intentos de validación persistidos. Se precisaron población clínica, atribución de pruebas NVIDIA, fallecimiento de Hamilton con fuente MIT y alcance del comunicado de la Fed. Fotografías y créditos comprobados. Los cuatro IDs históricos ya LIVE se conservan como históricos y no se republican. Este lote de validación del 5 de noviembre no se promociona como noticia de un día posterior. Sin redes sociales.",
+  "reviewed_by": "Codex: revisión delegada, sin revisión humana independiente",
   "requested_categories": [
     "IA",
     "Herramientas de IA",
@@ -17,13 +23,28 @@
     "Economía"
   ],
   "oauth_evidence_job_id": 127650824181,
-  "five_blogger_drafts_reviewed": false,
+  "five_blogger_drafts_reviewed": true,
   "historical_validation_ids": [
     "8985266787281874156",
     "6180997457599458260",
     "7063370396731715399",
     "748258695615951630"
   ],
-  "validated_categories": [],
-  "free_tier_checked_at": "2026-11-05"
+  "validated_categories": [
+    "IA",
+    "Herramientas de IA",
+    "Tecnología",
+    "Biografías",
+    "Economía"
+  ],
+  "free_tier_checked_at": "2026-11-05",
+  "reviewed_at": "2026-11-05",
+  "validation_run": "https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42148430219",
+  "visual_review": {
+    "real_blogger_theme": true,
+    "all_five_previews_opened": true,
+    "desktop_and_mobile_samples": true,
+    "light_and_dark_samples": true,
+    "tools_template_identical_to_ia": true
+  }
 }

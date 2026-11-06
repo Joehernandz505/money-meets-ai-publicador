@@ -7,9 +7,8 @@ on:
         type: choice
         options: [local, draft, publish]
         default: local
-  # Enable ONLY after docs/ACTIVACION.md is completed.
-  # schedule:
-  #   - cron: '17 14 * * *' # 08:17 America/Managua; five daily articles in one batch
+  schedule:
+    - cron: '17 14 * * *' # 08:17 America/Managua; five daily articles in one batch
 
 permissions:
   contents: write
