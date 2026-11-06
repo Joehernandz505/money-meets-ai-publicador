@@ -1,33 +1,30 @@
-# Estado verificado — 1 de noviembre de 2026, Managua
+# Estado verificado — 5 de noviembre de 2026, Managua
 
-**Cuatro borradores revisados y coste cero comprobado. App Google en Producción. Activación pendiente únicamente de renovar y guardar el permiso antiguo de Blogger, que conserva su caducidad corta.**
+**Publicación automática todavía no activada. El propietario solicita ahora cinco artículos diarios: IA, Herramientas de IA, Tecnología, Biografías y Economía, a las 08:17 de Managua (cron UTC `17 14 * * *`), sin redes sociales.**
 
-Noticias con máximo de cinco días exactos, priorizando las más recientes. El control vuelve a ejecutarse antes de publicar y bloquea borradores de validación sin fecha original registrada. Sin redes sociales; Herramientas de IA apagada.
+## Evidencia reciente
 
-La revisión detallada está en [REVISION-INICIAL.md](REVISION-INICIAL.md); los límites y evidencia de cuentas en [CUOTAS.md](CUOTAS.md). El horario sigue comentado y approved=false; no se publicó ningún artículo. Blogger mantiene 31 entradas publicadas y 9 borradores.
+Readiness reejecutado el 5 de noviembre a las 19:27 de Managua con los secretos actuales:
+[ejecución, intento 2](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/41371969618/attempts/2), job 127650824181.
 
-Repositorio: [Joehernandz505/money-meets-ai-publicador](https://github.com/Joehernandz505/money-meets-ai-publicador).
+- Blogger conectado al blog configurado; proyecto OAuth 20648587919.
+- Google devuelve `refresh_token_expires_in=null`; no se observa la caducidad corta anterior. Esto no garantiza que el permiso nunca pueda revocarse.
+- Gemini: catálogo HTTP 200 y modelo configurado disponible. Esta comprobación no genera texto ni certifica cuotas o facturación.
+- Blogger: 49 entradas LIVE y 6 DRAFT.
+- Los cuatro IDs de la revisión inicial figuran LIVE: 8985266787281874156 (IA), 6180997457599458260 (Economía), 7063370396731715399 (Tecnología), 748258695615951630 (Katherine Johnson). No fueron publicados por esta comprobación; no se debe afirmar quién los publicó sin evidencia adicional.
+- Las 20 pruebas locales pasan; agent.py, tests/test_agent.py y config.json coinciden por SHA de blob con la versión remota inspeccionada.
+- En el entorno de readiness, FREE_TIER_CONFIRMED y ENABLE_PUBLISH estaban vacíos: ambos controles resultan false.
 
-## Borradores completos actuales
+## Contenido antiguo
 
-| Categoría | Artículo | Estado |
-|---|---|---|
-| IA | [El marco de sueño: una nueva técnica para que los modelos de lenguaje conserven conocimientos](https://www.blogger.com/blog/post/edit/2588723661486266159/8985266787281874156) | DRAFT |
-| Economía | [La adopción de la inteligencia artificial en Europa: tendencias y financiación](https://www.blogger.com/blog/post/edit/2588723661486266159/6180997457599458260) | DRAFT |
-| Tecnología | [NIST publica su guía para adoptar estándares de criptografía poscuántica](https://www.blogger.com/blog/post/edit/2588723661486266159/7063370396731715399) | DRAFT |
-| Biografías | [Katherine Johnson: las matemáticas detrás de los vuelos espaciales](https://www.blogger.com/blog/post/edit/2588723661486266159/748258695615951630) | DRAFT |
+Los artículos de IA y Tecnología usan noticias del 27 de octubre, y Economía del 30 de octubre, según la revisión inicial: ya exceden 120 horas. Sus registros no incluyen news_published_at. No reutilizar, rejuvenecer ni republicar esos artículos. La biografía de Katherine Johnson ya está publicada y debe excluirse de nuevas selecciones.
 
-## Comprobaciones completadas
+## Pendientes para cinco artículos
 
-- Gemini: clave válida, generación real y Free Tier sin cuenta de facturación.
-- GitHub: plan Free; 0 USD facturables, cuota incluida disponible y gasto adicional de Actions bloqueado a 0 USD.
-- Cuatro borradores completos y corregidos revisados con el tema real; fotos, créditos, fuentes y enlaces comprobados.
-- Repetición del lote: mismos cuatro IDs, sin duplicados ni nuevas generaciones.
-- 20 pruebas correctas localmente; comprobaciones de seguridad y conexión también correctas en GitHub.
-- App OAuth money-meets-ai pasada a Producción con autorización explícita del propietario. No se amplió el alcance Blogger ni se activó facturación.
+La autorización condicionada del propietario sigue vigente y ahora incluye expresamente Herramientas de IA. No hace falta solicitar otra aprobación del alcance.
 
-## Paso que falta
+La implementación todavía exige cuatro categorías, mantiene Herramientas de IA deshabilitada y valida lotes/acta de cuatro IDs. Falta adaptar y probar descubrimiento, fuentes, plantilla y validación de la quinta categoría; comprobar un lote nuevo de cinco sin duplicados, y revisar cuotas para ese volumen.
 
-Google devolvió todavía refresh_token_expires_in para el permiso emitido en Prueba, incluso después de cambiar a Producción. Se debe obtener un token nuevo y guardarlo como GOOGLE_REFRESH_TOKEN en GitHub. No compartirlo en chats. El auxiliar de renovación de esta carpeta permite hacerlo con el JSON original del cliente de escritorio, sin escribir tokens en archivos ni publicar contenido.
+La evidencia de coste cero en CUOTAS.md es del 1 de noviembre, no una comprobación actual. Falta reconfirmar cuenta Gemini sin facturación, cuota disponible y bloqueo de gasto adicional en GitHub. No establecer FREE_TIER_CONFIRMED=true sin esa comprobación.
 
-Después: ejecutar readiness, comprobar que ya no existe caducidad corta, cerrar la validación y activar cuatro artículos al día a las 08:17 de Managua. La autorización del propietario para activar ya fue recibida; no necesita solicitarse de nuevo si se mantiene el alcance acordado.
+Solo tras superar esas condiciones: cerrar validation.json, establecer las variables y habilitar el cron. El horario permanece comentado y approved=false. No se publica ningún contenido como parte de esta actualización de estado.
