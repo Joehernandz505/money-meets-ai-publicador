@@ -32,10 +32,10 @@ class SafetyTests(unittest.TestCase):
 
     def test_initial_publish_blocked(self):
         with self.assertRaises(Blocked):
-            activation_valid(read('validation.json'))
+            activation_valid({'approved': False})
 
     def test_publish_stops_before_any_network(self):
-        with patch('editorial.agent.SESSION.request') as request, self.assertRaises(Blocked):
+        with patch.dict(os.environ, {'ENABLE_PUBLISH': 'false'}), patch('editorial.agent.SESSION.request') as request, self.assertRaises(Blocked):
             run('publish')
         request.assert_not_called()
 

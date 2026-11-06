@@ -3,11 +3,11 @@
   "template_review": true,
   "four_blogger_drafts_reviewed": true,
   "duplicate_recovery_test": false,
-  "free_tier_account_checked": false,
+  "free_tier_account_checked": true,
   "oauth_persistence_checked": true,
   "approved_by": "",
   "draft_ids": [],
-  "notes": "Adaptación a cinco categorías solicitada por el propietario. 26 pruebas locales correctas, incluida recuperación simulada de cinco borradores sin duplicados. Falta lote real de cinco, revisión visual en Blogger y cuotas actuales. OAuth comprobado sin caducidad corta; publicación y cron desactivados. Los cuatro IDs históricos ya LIVE no deben republicarse.",
+  "notes": "Gratuidad y bloqueo de gasto adicional reconfirmados en pantallas autenticadas el 5 de noviembre; FREE_TIER_CONFIRMED=true y ENABLE_PUBLISH=false guardadas. Preflight real de cinco temas distintos correcto. Primer intento de generación detenido por Gemini HTTP 503; contador persistido (1 intento). Sin nuevo lote insertado. approved=false hasta generar y revisar cinco artículos reales y comprobar recuperación y diseño.",
   "reviewed_by": "Codex, revisión delegada expresamente por Joe Hernández",
   "requested_categories": [
     "IA",
@@ -24,5 +24,6 @@
     "7063370396731715399",
     "748258695615951630"
   ],
-  "validated_categories": []
+  "validated_categories": [],
+  "free_tier_checked_at": "2026-11-05"
 }

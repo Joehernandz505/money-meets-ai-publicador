@@ -36,3 +36,11 @@ Commit f2b0814f2806bc86dfae4cf3be21609562309a02: [pruebas correctas en Actions](
 [Primer preflight real](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42145464171): fuentes recientes disponibles para IA, Tecnología, Biografías y Economía; fallo de acceso a la fuente de Herramientas de IA. La ejecución no generó ni insertó artículos. Se añadió recuperación mediante el siguiente candidato oficial accesible, con prueba específica.
 
 La consulta alternativa de variables y facturación por el conector fue rechazada por endpoints no admitidos. Readiness sí comprueba el valor efectivo de las variables, pero no certifica la facturación. Los límites activos de Gemini se consultan por proyecto en [AI Studio](https://ai.google.dev/gemini-api/docs/rate-limits); la tarifa pública no sustituye esa comprobación.
+
+## Cuotas y variables resueltas
+
+El navegador integrado permitió comprobar las cuentas autenticadas: GitHub Free, Actions 0 USD facturables, cuota incluida disponible y presupuesto adicional de 0 USD con Usage blocked. Gemini money meets ai: Nivel gratuito, sin cuenta de facturación; 15 RPM, 250K TPM y 500 RPD para Gemini 3.5 Flash Lite. Evidencia detallada actualizada en CUOTAS.md.
+
+Se crearon y verificaron FREE_TIER_CONFIRMED=true y ENABLE_PUBLISH=false. No se tocaron secretos, permisos ni límites de gasto.
+
+[Segundo preflight de cinco categorías correcto](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42145681703). El intento posterior con gratuidad confirmada llegó a Gemini y se detuvo con HTTP 503 en la primera redacción: 1 intento persistido en data/state.json, sin nuevas inserciones. Se reintentará sin reiniciar el contador; los workflows ahora consultan main actualizado al comenzar para recuperar el presupuesto y estado más recientes.
