@@ -118,6 +118,131 @@
         "Se corrigió el inicio laboral a verano de 1953: conocer la vacante en 1952 no equivale a comenzar el empleo.",
         "Se añadió la biografía formal de NASA y se corrigió la actualización a la fecha local de Managua."
       ]
+    },
+    {
+      "id": "6121527285150980065",
+      "key": "14c70f4f50ebffa0d875b857",
+      "day": "2026-11-05",
+      "category": "IA",
+      "news_published_at": "2026-11-05T16:01:08+00:00",
+      "content_sha256": "dff2d4e0563febe1c933ff48a4387afcded873ab05a5807c4dbd8e6c19f0a5c4",
+      "sources": [
+        {
+          "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
+          "retrieved_at": "2026-11-06T01:52:44.794237+00:00",
+          "sha256": "cdeb551cbf68779a6cddbb1eb6d464debfd2d45f0754ee7523b19c1e8dbcb4a9"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Smartwatch-828786.jpg/1280px-Smartwatch-828786.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Smartwatch-828786.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "author": "Crew",
+        "reviewed_by": "Codex: inspección visual y metadatos de Commons; sin revisión humana",
+        "reviewed_at": "2026-11-05"
+      }
+    },
+    {
+      "id": "4244223295925490648",
+      "key": "b19ed97b6d22854026bdec3c",
+      "day": "2026-11-05",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-11-05T17:05:16+00:00",
+      "content_sha256": "514cb4edcdf3a5657b737303e5cbebf6d53da460fbb5129d5aa9bcc3a975a5dc",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+          "retrieved_at": "2026-11-06T01:57:50.040769+00:00",
+          "sha256": "d8b7fee47f6646d39e0b8dbab5de9cfbce566df9b00482431b34b0aaa094296f"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg/1280px-NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "NOIRLab/NSF/AURA/T. Slovinský",
+        "reviewed_by": "Codex: inspección visual y consulta de metadatos; sin revisión humana",
+        "reviewed_at": "2026-11-05"
+      }
+    },
+    {
+      "id": "3536074074322543130",
+      "key": "7ec208f7f3e7aecadb73e289",
+      "day": "2026-11-05",
+      "category": "Tecnología",
+      "news_published_at": "2026-11-05T20:00:41+00:00",
+      "content_sha256": "35de9f140bf3ce0b778966d32ba019b5dc272fbe4cd7a000715be8b3114878b6",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
+          "retrieved_at": "2026-11-06T01:58:08.015934+00:00",
+          "sha256": "f30d332aea5bb3a4f6ef46be8b51c3454b15afefc89bd67fa60caced531a923e"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg/1280px-Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rack_of_Cisco_Hyperflex_HXAF_240c_M5_nodes.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Btrs",
+        "reviewed_by": "Codex: inspección visual y metadatos de Commons; sin revisión humana",
+        "reviewed_at": "2026-11-05"
+      }
+    },
+    {
+      "id": "5660537925392084358",
+      "key": "d746f47f43fbf87d6ea82d00",
+      "day": "2026-11-05",
+      "category": "Biografías",
+      "news_published_at": null,
+      "content_sha256": "3fb4c1432a12e8118740e5294b1231aa05bf108c18b6cad47eb4afa3fbee06bd",
+      "sources": [
+        {
+          "url": "https://computerhistory.org/profile/margaret-hamilton/",
+          "retrieved_at": "2026-11-06T01:59:00.705343+00:00",
+          "sha256": "322204cc747a6754d3d3067f5896b12686fcdd52f68218e6960738f3e05ac51b"
+        },
+        {
+          "url": "https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007",
+          "retrieved_at": "2026-11-06T02:03:15.828473+00:00",
+          "sha256": "4720f1eb0f183aa6e60cb63ba3ba459e0a628707105bb47f96e441f769c18c4e"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Margaret_Hamilton_-_restoration.jpg/1280px-Margaret_Hamilton_-_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "Fotografía histórica del Laboratorio de Instrumentación del MIT; restauración de Adam Cuerden",
+        "reviewed_by": "Codex: inspección visual, metadatos de Commons y contraste de procedencia en NASA/MIT; sin revisión humana",
+        "reviewed_at": "2026-11-05"
+      }
+    },
+    {
+      "id": "6842645210787126583",
+      "key": "96bd615bf19cdc1d4a8a3da8",
+      "day": "2026-11-05",
+      "category": "Economía",
+      "news_published_at": "2026-11-05T16:00:00+00:00",
+      "content_sha256": "cd8ba3a593a9c2a8f28f016b7f2243aa915938b623682caba964780052bc98c3",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+          "retrieved_at": "2026-11-06T01:59:49.496299+00:00",
+          "sha256": "72174b3e5752bf08e908eefe615c6c885e80775a9e28817a8fd0bc7ee2a7cc15"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/1280px-Eccles_Building_%2826088200676%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "Federalreserve (Reserva Federal de Estados Unidos)",
+        "reviewed_by": "Codex: inspección visual y metadatos de Commons; sin revisión humana",
+        "reviewed_at": "2026-11-05"
+      }
     }
   ]
 }
