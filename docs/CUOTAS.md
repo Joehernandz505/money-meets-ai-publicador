@@ -16,7 +16,7 @@ La [documentación oficial](https://ai.google.dev/gemini-api/docs/rate-limits) i
 
 ## Controles del repositorio
 
-Se creó y verificó FREE_TIER_CONFIRMED=true después de las comprobaciones anteriores. Se creó y verificó ENABLE_PUBLISH=false durante las pruebas; el cron permanece comentado. No se cambiaron secretos ni permisos OAuth.
+Se creó y verificó FREE_TIER_CONFIRMED=true después de las comprobaciones anteriores. Se creó y verificó ENABLE_PUBLISH=false durante las pruebas. Tras completar la revisión de cinco borradores y la recuperación sin duplicados, se guardó y verificó ENABLE_PUBLISH=true y se habilitó el cron 17 14 * * * (08:17 de Managua), con primera ejecución prevista el 6 de noviembre; aún no observada. No se cambiaron secretos ni permisos OAuth.
 
 Se mantienen 24 intentos diarios de producción y 32 de validación, contados antes de enviar, con pausa de 13 segundos. Sin generación de imágenes, búsqueda facturable, caché de pago ni respaldo Groq habilitado. Cinco artículos pueden requerir más correcciones de las que permita el tope; se detiene en lugar de comprar capacidad o omitir revisiones.
 
