@@ -100,5 +100,22 @@
     "authentic_portrait": false,
     "generated": false,
     "context": "Fotografía de archivo de servidores en NOIRLab. No muestra la infraestructura utilizada por Gemini ni un resultado de generación de vídeo."
+  },
+  {
+    "topic": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/1280px-Eccles_Building_%2826088200676%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "author": "Federalreserve (Reserva Federal de Estados Unidos)",
+    "alt": "Fachada del edificio Eccles de la Reserva Federal en Washington D. C.",
+    "changes": "Miniatura de Commons; sin recortes ni retoques adicionales.",
+    "context": "Fotografía de archivo de la sede de la Reserva Federal; no muestra a las entidades de Irvine ni documenta el acto de terminación del acuerdo.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Codex: inspección visual y metadatos de Commons; sin revisión humana",
+    "reviewed_at": "2026-11-05",
+    "authentic_portrait": false,
+    "generated": false
   }
 ]

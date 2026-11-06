@@ -58,7 +58,8 @@
     "nvidianews.nvidia.com",
     "nasa.gov",
     "openai.com",
-    "deepmind.google"
+    "deepmind.google",
+    "mit.edu"
   ],
   "image_generation_enabled": false,
   "commons_discovery_enabled": true,

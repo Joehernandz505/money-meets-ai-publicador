@@ -2,44 +2,39 @@
   "article": {
     "blocked": "",
     "title": "La Reserva Federal termina una acción de cumplimiento contra Nano Banc y otras entidades",
-    "lead": "La Junta de Gobernadores del Sistema de la Reserva Federal anunció la finalización formal de un acuerdo escrito con Allegiant United Holdings, Nano Financial Holdings y Nano Banc. La medida cierra un proceso de supervisión iniciado en 2021.",
+    "lead": "La Reserva Federal anunció el 5 de noviembre de 2026 la terminación de una acción de cumplimiento vinculada a un acuerdo escrito de 2021 con Allegiant United Holdings, Nano Financial Holdings y Nano Banc. El comunicado distingue la fecha del anuncio del cierre efectivo del acuerdo.",
     "person": "",
     "facts": [],
     "image_query": "bank building exterior",
     "sections": [
       {
-        "heading": "Qué anuncia la Reserva Federal",
+        "heading": "La decisión anunciada el 5 de noviembre",
         "paragraphs": [
-          "El 5 de noviembre de 2026, la Junta de Gobernadores del Sistema de la Reserva Federal informó la conclusión de una acción de cumplimiento regulatoria. La medida afecta a Allegiant United Holdings, Nano Financial Holdings y Nano Banc, entidades con sede en Irvine, California.",
-          "La finalización de este tipo de procedimientos oficiales indica que las instituciones involucradas han cumplido con los requisitos y condiciones exigidos previamente por el regulador bancario estadounidense, cerrando así un expediente específico de supervisión."
+          "La Junta de Gobernadores de la Reserva Federal publicó un aviso sobre la terminación de una acción de cumplimiento. La novedad de este artículo es la difusión de esa decisión el 5 de noviembre de 2026; el documento no sitúa el cierre jurídico en esa misma fecha."
         ]
       },
       {
-        "heading": "El origen de la medida regulatoria",
+        "heading": "Las tres entidades identificadas",
         "paragraphs": [
-          "El proceso que ahora concluye se originó en un acuerdo escrito formalizado el 24 de febrero de 2021. Estos acuerdos son herramientas habituales de los reguladores financieros para corregir deficiencias operativas o de gestión en entidades bancarias supervisadas.",
-          "Como analogía editorial, un acuerdo de este tipo funciona como un plan de mejora exigido a una empresa: detalla qué aspectos deben ajustarse y se mantiene activo hasta que los auditores comprueban que las correcciones se han completado satisfactoriamente."
+          "El aviso enumera a Allegiant United Holdings, LLC; Nano Financial Holdings, Inc.; y Nano Banc. En los tres casos, el regulador identifica Irvine, California, como ubicación. El comunicado se refiere a esas entidades concretas: no anuncia una medida general para todo el sector bancario estadounidense."
         ]
       },
       {
-        "heading": "Fechas clave del proceso",
+        "heading": "Un acuerdo de 2021 y una terminación en octubre",
         "paragraphs": [
-          "El anuncio oficial se emitió el 5 de noviembre de 2026. Sin embargo, la propia resolución detalla que el acuerdo escrito quedó formalmente terminado semanas antes, concretamente el 21 de octubre de 2026.",
-          "Separar la fecha en que se publica el comunicado de la fecha en que ocurrió jurídicamente el cierre evita confusiones sobre el momento exacto en que cambió la situación administrativa de las entidades financieras mencionadas."
+          "La acción se vincula a un acuerdo escrito fechado el 24 de febrero de 2021. Según el propio aviso, su terminación ocurrió el 21 de octubre de 2026. Son dos hitos distintos de la publicación del comunicado en noviembre: el origen del acuerdo, el cierre indicado por el regulador y la divulgación pública no deben confundirse."
         ]
       },
       {
-        "heading": "Cómo interpretar una acción de cumplimiento",
+        "heading": "Lo que el aviso no permite concluir",
         "paragraphs": [
-          "Una acción de cumplimiento no equivale necesariamente a una quiebra ni a una intervención de emergencia; representa un marco formal de supervisión correctiva. Su levantamiento marca el retorno de la entidad a un estatus regulatorio ordinario dentro del sistema financiero.",
-          "Para los clientes y el mercado, seguir estos avisos ayuda a distinguir entre problemas operativos puntuales ya resueltos y situaciones de inestabilidad en curso, un dato fundamental para evaluar el contexto económico local."
+          "El texto consultado es breve: identifica la acción, las entidades y las fechas. No desarrolla las razones de la terminación ni describe qué obligaciones concretas se cumplieron. Por ello, este artículo no interpreta el aviso como prueba de solvencia, de ausencia de otros expedientes o de un cambio general en las condiciones de los depósitos. Esas conclusiones necesitarían documentación adicional."
         ]
       },
       {
-        "heading": "Próximos pasos en la supervisión bancaria",
+        "heading": "Cómo leer el alcance de la información",
         "paragraphs": [
-          "Tras el cierre de este expediente, las entidades involucradas continúan bajo el escrutinio general que la Reserva Federal aplica a las instituciones financieras de su jurisdicción, asegurando el cumplimiento continuado de las normativas vigentes.",
-          "El monitoreo constante de los organismos reguladores busca prevenir riesgos sistémicos y proteger la estabilidad de los servicios bancarios ofrecidos a empresas y particulares en Estados Unidos."
+          "Como lectura editorial, la referencia al acuerdo concreto ayuda a seguir un expediente sin atribuirle consecuencias que el comunicado no expresa. Para comprobar la noticia, la fuente principal es el aviso enlazado de la Reserva Federal: allí se pueden contrastar los nombres, la fecha del acuerdo y la de su terminación. La distinción entre hecho documentado e interpretación evita convertir una actualización administrativa específica en una afirmación sobre todo el sistema financiero."
         ]
       }
     ],
@@ -49,17 +44,17 @@
     ],
     "claims": [
       {
-        "claim": "La Reserva Federal anunció la terminación de una acción de cumplimiento el 5 de noviembre de 2026.",
+        "claim": "El comunicado se publicó el 5 de noviembre de 2026.",
         "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
-        "quote": "Federal Reserve Board announces termination of enforcement action ... November 05, 2026"
+        "quote": "Press Release November 05, 2026"
       },
       {
-        "claim": "Las entidades afectadas son Allegiant United Holdings, Nano Financial Holdings y Nano Banc, ubicadas en Irvine, California.",
+        "claim": "El aviso identifica a las tres entidades de Irvine, California.",
         "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
         "quote": "Allegiant United Holdings, LLC, Irvine California, Nano Financial Holdings, Inc., Irvine, California, and Nano Banc, Irvine California"
       },
       {
-        "claim": "El acuerdo escrito original data del 24 de febrero de 2021 y se dio por terminado el 21 de octubre de 2026.",
+        "claim": "El acuerdo data del 24 de febrero de 2021 y se terminó el 21 de octubre de 2026.",
         "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
         "quote": "Written Agreement dated February 24, 2021 (PDF) Terminated October 21, 2026"
       }
@@ -82,5 +77,11 @@
     ],
     "date": "2026-11-05T16:00:00+00:00"
   },
-  "status": "unvalidated"
+  "status": "evidence_checked",
+  "editorial_audit": {
+    "notes": [
+      "Se retiraron inferencias no documentadas sobre cumplimiento, solvencia y estatus regulatorio.",
+      "Se reemplazó la cita con puntos suspensivos por evidencia literal real."
+    ]
+  }
 }

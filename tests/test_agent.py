@@ -89,6 +89,20 @@ class SafetyTests(unittest.TestCase):
         self.assertEqual(request.call_args.kwargs['params']['gsrsearch'], 'smartwatch filetype:bitmap')
         models.call.assert_not_called()
 
+    def test_commons_returns_the_image_url_actually_verified(self):
+        metadata = {k: {'value': v} for k, v in {'LicenseShortName': 'CC BY 4.0', 'Artist': 'Author',
+                    'LicenseUrl': 'https://creativecommons.org/licenses/by/4.0/', 'ImageDescription': 'Server'}.items()}
+        info = {'url': 'https://upload.wikimedia.org/original.jpg', 'thumburl': 'https://thumb.wikimedia.org/verified.jpg',
+                'descriptionurl': 'https://commons.wikimedia.org/wiki/File:Server.jpg', 'extmetadata': metadata}
+        api = Mock()
+        api.json.return_value = {'query': {'pages': {'1': {'title': 'File:Server.jpg', 'imageinfo': [info]}}}}
+        photo = Mock(ok=True, content=b'image', headers={'Content-Type': 'image/jpeg'})
+        models = Mock()
+        models.call.return_value = {'clean': True, 'relevant': True, 'alt': 'Servidor'}
+        with patch('editorial.agent.SESSION.get', side_effect=[api, photo]):
+            result = commons_image('server', 'IA', models)
+        self.assertEqual(result['url'], info['thumburl'])
+
     def test_tools_selects_unused_announcements_not_research(self):
         config = read('config.json')
         from email.utils import format_datetime
