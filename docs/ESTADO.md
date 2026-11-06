@@ -36,3 +36,9 @@ El lote nuevo de validación permanece DRAFT. El horario genera el lote de su fe
 ## Límites
 
 24 intentos diarios en producción y 32 en validación; pausa de 13 segundos, sin respaldo de pago, búsqueda facturable ni generación de imágenes. Si faltan fuentes, fotografías, cuota o revisión, el lote se detiene. Actions puede retrasar el horario; la primera ejecución programada todavía no se ha observado. ENABLE_PUBLISH=false permite detener publicaciones y comentar schedule detiene nuevas ejecuciones por horario.
+
+## Confirmación final de activación
+
+[Readiness posterior a la activación, intento 2](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42149081027/attempts/2), job 127669029426: FREE_TIER_CONFIRMED=true, ENABLE_PUBLISH=true, initial_validation=true, Blogger conectado, refresh_token_expires_in=null y modelo Gemini disponible. Blogger conserva 49 LIVE y 11 DRAFT; los cinco IDs nuevos siguen DRAFT.
+
+Se comprobó en GitHub que Money Meets AI editorial está habilitado (opción Run workflow disponible) y que el archivo remoto contiene schedule con cron 17 14 * * *. El workflow editorial aún muestra cero ejecuciones; la primera programada está prevista para el 6 de noviembre a las 08:17 de Managua. Activado no significa que esa ejecución futura ya se haya completado.
