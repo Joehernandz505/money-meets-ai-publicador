@@ -112,6 +112,12 @@ class GroundingTests(unittest.TestCase):
         self.assertEqual(result['url'], 'https://upload.wikimedia.org/laptop.jpg')
         self.assertEqual(models.call.call_count, 1)
 
+    def test_rejected_chart_query_becomes_a_photograph_query(self):
+        self.assertEqual(agent.photo_query('banking data charts', 'Economía'), 'bank building')
+        self.assertEqual(agent.photo_query('server rack code editor', 'IA'), 'computer laboratory')
+        self.assertEqual(agent.photo_query('server rack network cables', 'Tecnología'), 'server rack network cables')
+        self.assertEqual(agent.photo_query('Donald Knuth', 'Biografías'), 'Donald Knuth')
+
     def test_structured_refusal_cannot_become_a_fake_article(self):
         models = Mock()
         models.call.return_value = {'result': {'blocked': 'No evidence'}}

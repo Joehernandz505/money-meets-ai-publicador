@@ -21,7 +21,7 @@ jobs:
       BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN || secrets.GOOGLE_REFRESH_TOKEN }}
       FREE_TIER_CONFIRMED: ${{ vars.FREE_TIER_CONFIRMED }}
       ENABLE_PUBLISH: 'false'
-      EDITORIAL_VALIDATION_EXTRA_CALLS: '8' # One repair validation only; restore to zero afterwards.
+      EDITORIAL_VALIDATION_EXTRA_CALLS: '16' # Temporary repair validation; restore to zero afterwards.
     steps:
       - uses: actions/checkout@v4
         with:

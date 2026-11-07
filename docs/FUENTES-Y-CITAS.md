@@ -54,7 +54,7 @@ garantías de sus APIs nativas no se atribuyen a esta implementación sobre Gemi
 
 ## Pruebas
 
-54 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 23 nuevas de
+55 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 24 nuevas de
 fragmentos Unicode, offsets, IDs inventados, cambios de fuente, citas traducidas,
 esquema cerrado, revisión incompleta, rechazo semántico, feeds, HTTP 403, integridad
 y caducidad, y recuperación en modo publicación sin escrituras parciales.
@@ -110,3 +110,12 @@ se detuvo por un ReadTimeout de Gemini durante la revisión visual. Se añadió 
 solo reintento de conexión/timeout por solicitud al modelo, contado antes de
 enviarse dentro del límite diario. No se aplica a escrituras de Blogger ni a
 HTTP 400/401/403. La prueba de regresión verifica que se contabilicen ambos intentos.
+
+La siguiente ejecución mostró la causa de las imágenes de Economía: la propuesta
+pedía "banking data charts". Ahora el programa sustituye consultas de gráficos,
+logos, capturas o editores por consultas fotográficas de su categoría (por ejemplo,
+"bank building"), conservando licencia, revisión de pertinencia y retratos exactos
+en biografías. La validación final dispone temporalmente de hasta 16 llamadas
+adicionales acumuladas sobre 32 (48 como máximo del día), no 16 por ejecución.
+El límite normal de producción sigue en 24. Se retirará el margen temporal al cerrar
+esta comprobación.

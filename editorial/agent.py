@@ -431,8 +431,20 @@ def image_for(topic, category):
     raise Blocked('No hay imagen limpia con licencia revisada para el tema')
 
 
+def photo_query(query, category):
+    defaults = {'IA': 'computer laboratory', 'Herramientas de IA': 'laptop computer',
+                'Tecnología': 'server rack', 'Economía': 'bank building'}
+    forbidden = {'chart', 'charts', 'graph', 'graphs', 'diagram', 'diagrams', 'dashboard',
+                 'infographic', 'infographics', 'logo', 'screenshot', 'code', 'editor',
+                 'statistics', 'abstract'}
+    if category in defaults and forbidden.intersection(normalized(query).split()):
+        return defaults[category]
+    return query
+
+
 def commons_image(query, category, models, subject=None):
     """Discover reusable images; machine visual review is recorded as such."""
+    query = photo_query(query, category)
     words = query.split()
     queries = [(query, 3)]
     if category != 'Biografías' and len(words) > 1:
@@ -655,7 +667,7 @@ def run(mode):
     if mode == 'draft':
         config['max_calls_per_day'] = config.get('max_validation_calls_per_day', config['max_calls_per_day'])
         extra = int(os.getenv('EDITORIAL_VALIDATION_EXTRA_CALLS', '0'))
-        require(0 <= extra <= 8, 'Ampliación de validación fuera del límite de ocho llamadas')
+        require(0 <= extra <= 16, 'Ampliación de validación fuera del límite de dieciséis llamadas')
         config['_validation_extra_calls'] = extra
     require(config['categories'] == CATEGORIES, 'Calendario debe incluir las cinco categorías autorizadas')
     require(not config['image_generation_enabled'], 'Generación gratuita no validada')
