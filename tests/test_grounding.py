@@ -1,0 +1,185 @@
+from copy import deepcopy
+from datetime import datetime, timedelta, timezone
+import hashlib
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import Mock, patch
+
+from editorial import agent
+from editorial.grounding import (VERSION, GroundingError, bind, catalog,
+                                 generation_schema, review_valid)
+
+
+class GroundingTests(unittest.TestCase):
+    def setUp(self):
+        self.sources = [{'url': 'https://research.google/a',
+                         'text': 'The trial enrolled 100 adults.\u00a0No children participated. Café e\u0301. ' * 40}]
+        self.pointer = next(iter(catalog(self.sources)))
+        self.article = {'title': 'Ensayo con adultos', 'lead': 'Entradilla', 'person': '',
+                        'sections': [{'heading': 'Contexto', 'paragraphs': ['Texto.']} for _ in range(5)],
+                        'claims': [{'claim': 'Participaron 100 adultos.', 'evidence_id': self.pointer}
+                                   for _ in range(3)]}
+        self.review = {'approved': True, 'coverage_complete': True, 'issues': [],
+                       'claim_checks': [{'claim_index': i, 'supported': True} for i in range(3)]}
+
+    def test_all_source_characters_are_addressable_without_rewriting(self):
+        chunks = list(catalog(self.sources).values())
+        self.assertEqual(''.join(c['quote'] for c in chunks), self.sources[0]['text'])
+        for chunk in chunks:
+            self.assertEqual(chunk['quote'], self.sources[0]['text'][chunk['start']:chunk['end']])
+
+    def test_model_never_supplies_literal_evidence(self):
+        bind(self.article, self.sources)
+        agent.evidence_valid(self.article, self.sources)
+        self.assertEqual(self.article['claims'][0]['quote'], catalog(self.sources)[self.pointer]['quote'])
+
+    def test_unknown_and_other_document_pointers_fail(self):
+        for pointer in ['made-up', self.pointer.replace('e-', 'forged-', 1)]:
+            self.article['claims'][0]['evidence_id'] = pointer
+            with self.assertRaises(GroundingError):
+                bind(self.article, self.sources)
+        other = [{'url': 'https://research.google/b', 'text': self.sources[0]['text']}]
+        self.assertNotIn(self.pointer, catalog(other))
+
+    def test_no_fuzzy_repair_of_translated_or_changed_quote(self):
+        bind(self.article, self.sources)
+        self.article['claims'][0]['quote'] = 'El estudio incluyó a cien adultos.'
+        with self.assertRaises(GroundingError):
+            bind(self.article, self.sources)
+
+    def test_changed_source_invalidates_old_pointer(self):
+        self.sources[0]['text'] = self.sources[0]['text'].replace('100', '900')
+        with self.assertRaises(GroundingError):
+            bind(self.article, self.sources)
+
+    def test_generation_schema_constrains_pointer_and_does_not_mutate_base(self):
+        base = agent.read('editorial/article-schema.json')
+        before = deepcopy(base)
+        schema = generation_schema(base, catalog(self.sources))
+        claims = schema['properties']['claims']['items']
+        self.assertEqual(claims['required'], ['claim', 'evidence_id'])
+        self.assertEqual(claims['properties']['evidence_id']['enum'], list(catalog(self.sources)))
+        self.assertEqual(base, before)
+
+    def test_literal_quote_is_not_semantic_approval(self):
+        # A real quote about adults cannot automatically support a claim about children.
+        self.article['claims'][0]['claim'] = 'Participaron 100 niños.'
+        bind(self.article, self.sources)
+        agent.evidence_valid(self.article, self.sources)
+        self.review['claim_checks'][0]['supported'] = False
+        self.assertFalse(review_valid(self.review, self.article))
+
+    def test_review_must_cover_every_claim_once_and_every_published_fact(self):
+        self.assertTrue(review_valid(self.review, self.article))
+        variants = []
+        for field, value in [('coverage_complete', False), ('issues', ['Fecha ausente']), ('claim_checks', [])]:
+            review = deepcopy(self.review)
+            review[field] = value
+            variants.append(review)
+        review = deepcopy(self.review)
+        review['claim_checks'][1]['claim_index'] = 0
+        variants.append(review)
+        review = deepcopy(self.review)
+        review['claim_checks'][0]['claim_index'] = False
+        variants.append(review)
+        for review in variants:
+            self.assertFalse(review_valid(review, self.article))
+
+    def test_feed_downloads_are_not_repeated_for_candidate_retries(self):
+        from email.utils import format_datetime
+        config = {'feeds': {'IA': ['https://research.google/feed']}, 'official_domains': ['research.google'],
+                  'source_max_age_days': 5}
+        date = format_datetime(datetime.now(timezone.utc))
+        feed = ('<rss><channel><item><title>Research finding</title><link>https://research.google/new</link>'
+                '<pubDate>' + date + '</pubDate></item></channel></rss>').encode()
+        with patch.object(agent, 'get_official', return_value=Mock(content=feed)) as get:
+            agent.discover('IA', config, [])
+            agent.discover('IA', config, [])
+        self.assertEqual(get.call_count, 1)
+
+    def test_403_skips_denied_host_without_repeated_requests(self):
+        import requests
+        now = datetime.now(timezone.utc).isoformat()
+        topics = [{'title': str(i), 'sources': [url], 'date': now} for i, url in enumerate(
+            ['https://openai.com/a', 'https://openai.com/b', 'https://research.google/c'])]
+        response = requests.Response()
+        response.status_code, response.url = 403, topics[0]['sources'][0]
+        error = requests.HTTPError(response=response)
+        with patch.object(agent, 'discover', side_effect=topics), \
+             patch.object(agent, 'source', side_effect=[error, self.sources[0]]) as get:
+            topic, _ = agent.verified_topic('IA', {'source_max_age_days': 5}, [])
+        self.assertEqual(topic['sources'], ['https://research.google/c'])
+        self.assertEqual(get.call_count, 2)
+
+    def test_checkpoints_reject_tampering_stale_sources_and_changed_policy(self):
+        config = agent.read('config.json')
+        bind(self.article, self.sources)
+        src = self.sources[0]
+        src.update(sha256=hashlib.sha256(src['text'].encode()).hexdigest(),
+                   retrieved_at=datetime.now(timezone.utc).isoformat())
+        item = {'key': 'test', 'category': 'IA', 'pipeline_version': VERSION,
+                'policy_sha256': agent.policy_fingerprint(config, 'IA'), 'sources': self.sources,
+                'article': self.article, 'review': self.review,
+                'news_published_at': datetime.now(timezone.utc).isoformat()}
+        item['validation_sha256'] = agent.bundle_fingerprint(item)
+        self.assertTrue(agent.reusable_bundle(item, 'test', 'IA', config, []))
+        changed = deepcopy(item)
+        changed['article']['title'] = 'Changed after review'
+        self.assertFalse(agent.reusable_bundle(changed, 'test', 'IA', config, []))
+        changed = deepcopy(item)
+        changed['sources'][0]['retrieved_at'] = (datetime.now(timezone.utc) - timedelta(days=2)).isoformat()
+        changed['validation_sha256'] = agent.bundle_fingerprint(changed)
+        self.assertFalse(agent.reusable_bundle(changed, 'test', 'IA', config, []))
+        changed_config = dict(config, gemini_model='different-model')
+        self.assertFalse(agent.reusable_bundle(item, 'test', 'IA', changed_config, []))
+
+    def test_publish_mode_recovers_checkpoint_before_failed_later_category(self):
+        import shutil
+        bind(self.article, self.sources)
+        self.article['related_urls'] = [x['url'] for x in agent.read('data/existing.json')[:2]]
+        src = self.sources[0]
+        src.update(title='Official', sha256=hashlib.sha256(src['text'].encode()).hexdigest(),
+                   retrieved_at=datetime.now(timezone.utc).isoformat())
+        image = {'url': 'https://example.org/i.jpg', 'alt': 'Photo', 'author': 'Author',
+                 'source_url': 'https://example.org/', 'license_url': 'https://creativecommons.org/licenses/by/4.0/',
+                 'license': 'CC BY 4.0', 'changes': 'Sin cambios', 'reviewed_by': 'test', 'reviewed_at': 'now'}
+        blogger = Mock(refresh_token_expires_in=None)
+        blogger.posts.return_value = []
+        topic = {'title': 'Research adults', 'sources': [src['url']],
+                 'date': datetime.now(timezone.utc).isoformat()}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in ('templates', 'evidence', 'data', 'editorial'):
+                shutil.copytree(agent.ROOT / name, root / name)
+            previous = len(list((root / 'data/prepared').glob('*/*.json')))
+            shutil.copy(agent.ROOT / 'config.json', root / 'config.json')
+            shutil.copy(agent.ROOT / 'validation.json', root / 'validation.json')
+            with patch.object(agent, 'ROOT', root), patch.object(agent, 'activation_valid'), \
+                 patch.object(agent, 'Blogger', return_value=blogger), \
+                 patch.object(agent, 'verified_topic', side_effect=[(topic, self.sources), agent.Blocked('No source'), agent.Blocked('No source')]), \
+                 patch.object(agent, 'image_for', return_value=image), \
+                 patch.object(agent.Models, 'call', side_effect=[self.article, self.review]) as model:
+                with self.assertRaises(agent.Blocked):
+                    agent.run('publish')
+                self.assertEqual(model.call_count, 2)
+                self.assertEqual(len(list((root / 'data/prepared').glob('*/*.json'))), previous + 1)
+                blogger.draft.assert_not_called()
+                blogger.publish.assert_not_called()
+            # A second attempt must reuse IA and fail on the next category with
+            # zero generation calls and zero remote mutations.
+            with patch.object(agent, 'ROOT', root), patch.object(agent, 'activation_valid'), \
+                 patch.object(agent, 'Blogger', return_value=blogger), \
+                 patch.object(agent, 'verified_topic', side_effect=agent.Blocked('No source')) as discover, \
+                 patch.object(agent.Models, 'call') as model:
+                with self.assertRaises(agent.Blocked):
+                    agent.run('publish')
+                self.assertEqual(discover.call_args.args[0], 'Herramientas de IA')
+                model.assert_not_called()
+                blogger.draft.assert_not_called()
+                blogger.publish.assert_not_called()
+
+
+if __name__ == '__main__':
+    unittest.main()

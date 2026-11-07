@@ -9,6 +9,7 @@ from unittest.mock import patch, Mock
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
                              Blogger, slot, official, render, image_for, read, Models, run, news_current,
                              CATEGORIES, source_identity, discover, verified_topic, commons_image, resolve_source_references, ROOT)
+from editorial.grounding import catalog as evidence_catalog
 from editorial.layout_drafts import build
 from editorial import apply_draft_corrections
 
@@ -149,10 +150,11 @@ class SafetyTests(unittest.TestCase):
             url = 'https://openai.com/source-' + str(i)
             article = {'title': titles[i], 'lead': 'Lead', 'person': 'Grace Hopper' if category == 'Biografías' else '',
                        'sections': [{'heading': 'Section', 'paragraphs': ['Paragraph']} for _ in range(5)],
-                       'claims': [{'claim': 'Fact', 'quote': text, 'source_url': url} for _ in range(3)],
+                       'claims': [{'claim': 'Fact', 'evidence_id': next(iter(evidence_catalog([{'url': url, 'text': text}])))} for _ in range(3)],
                        'facts': [{'label': 'Dato', 'value': 'Valor'} for _ in range(6)],
                        'related_urls': [e['url'] for e in catalog]}
-            replies.extend([article, {'approved': True, 'coverage_complete': True, 'issues': []}])
+            replies.extend([article, {'approved': True, 'coverage_complete': True, 'issues': [],
+                                     'claim_checks': [{'claim_index': n, 'supported': True} for n in range(3)]}])
         def topic(category, config, existing):
             i = CATEGORIES.index(category)
             return {'title': titles[i], 'person': 'Grace Hopper' if category == 'Biografías' else '',
@@ -300,3 +302,4 @@ class SafetyTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+

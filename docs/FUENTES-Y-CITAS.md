@@ -1,0 +1,61 @@
+# Corrección de fuentes y citas — 7 de noviembre de 2026
+
+## Causa y decisión
+
+Los fallos de evidencia no eran errores de sintaxis JSON: se pedía al modelo que
+reconstruyera literalmente citas en inglés mientras redactaba en español. Los
+reintentos repetían esa tarea. Además, la búsqueda de ventanas usaba `r'\\b'`
+(barra literal) y palabras españolas contra fuentes inglesas. Eso no resolvía la
+causa. El nuevo flujo elimina ese mecanismo en lugar de flexibilizar la comparación.
+
+El programa divide el texto original en fragmentos con identificadores derivados de
+su URL, contenido y posición. Gemini devuelve `claim` y `evidence_id`; el esquema
+limita los IDs al catálogo realmente recuperado. Python asigna texto literal, URL
+y posiciones. Se rechazan IDs desconocidos, fuentes modificadas y citas alteradas.
+No se utiliza similitud difusa para aceptar citas.
+
+Que una cita exista no prueba que respalde una afirmación. Una segunda llamada
+revisa cada pareja afirmación/evidencia, enumera TODOS los índices y comprueba la
+cobertura de los hechos de título, entradilla, ficha, tablas y cuerpo. Deben pasar
+existencia literal, respaldo semántico y cobertura. Esta revisión automática sigue
+siendo probabilística; no se promete exactitud absoluta ni ausencia de fallos futuros.
+
+## Recuperación y acceso
+
+- Feeds consultados una sola vez por ejecución, también cuando fallan.
+- HTTP 403/429: se deja de solicitar artículos de ese servidor en esa ejecución.
+  No se usan proxies, rotación de identidad ni técnicas para evadir bloqueos.
+- Se conservan las cinco categorías y la exigencia de noticias de hasta cinco días.
+- Los lotes aprobados se guardan también en producción y el workflow los conserva
+  aunque falle una categoría posterior. No se insertan borradores hasta validar
+  todo el lote. Las publicaciones remotas conservan sus controles de duplicados.
+- La recuperación verifica versión, política, hashes, edad de las fuentes (24 h),
+  antigüedad de la noticia, citas, revisión y duplicados. El HTML se vuelve a renderizar.
+- Los hashes son controles de integridad accidental, no firmas contra un atacante
+  con permiso de escritura en el repositorio.
+- Continúan los mismos límites gratuitos. No se añadieron proveedores ni servicios
+  de búsqueda de pago. La nueva revisión utiliza la API ya configurada.
+- Compilación antes de los tests para detectar errores de sangría antes de generar.
+
+## Referencias primarias investigadas
+
+1. Google, Structured outputs: el JSON estructurado necesita validación semántica
+   en la aplicación: https://ai.google.dev/gemini-api/docs/structured-output?lang=rest
+2. Anthropic, Citations: división de documentos, referencias por posición y extracción
+   del texto citado desde el documento, en lugar de pedir que se copie en texto libre:
+   https://platform.claude.com/docs/en/build-with-claude/citations
+3. Cohere, RAG citations: identificadores de documentos y vínculos entre texto y fuente:
+   https://docs.cohere.com/docs/rag-citations
+4. Gao et al., ALCE (EMNLP 2023): distingue corrección, calidad de citas y cobertura:
+   https://arxiv.org/abs/2305.14627
+
+Se adaptó el patrón al proveedor actual. No se contrató Anthropic ni Cohere, y las
+garantías de sus APIs nativas no se atribuyen a esta implementación sobre Gemini.
+
+## Pruebas
+
+43 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 12 nuevas de
+fragmentos Unicode, offsets, IDs inventados, cambios de fuente, citas traducidas,
+esquema cerrado, revisión incompleta, rechazo semántico, feeds, HTTP 403, integridad
+y caducidad, y recuperación en modo publicación sin escrituras parciales.
+La validación real en Actions es independiente de las pruebas con respuestas simuladas.

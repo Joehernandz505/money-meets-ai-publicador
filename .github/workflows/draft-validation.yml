@@ -1,5 +1,5 @@
 name: Initial Gemini draft validation - NO PUBLICATION
-# Five-category validation revision 7: always recover the latest persisted budget.
+# Source-pointer validation: generate only after deterministic evidence extraction.
 on:
   push:
     branches: [main]
@@ -29,11 +29,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
+      - run: python -m compileall -q editorial tests
       - run: python -m unittest discover -s tests -v
       - name: Check connections and current variables without generation
         run: python -m editorial.readiness
-      - name: Find five fresh distinct topics without generation
-        run: python -m editorial.preflight
+      # The agent already checks source access before each generation. A separate
+      # preflight would download the same feeds/pages again and discard progress.
       - name: Require verified free tier before any generation
         run: test "$FREE_TIER_CONFIRMED" = "true"
       - name: Generate and validate five drafts only
@@ -61,3 +62,4 @@ jobs:
             cat run/result.json >> "$GITHUB_STEP_SUMMARY"
             echo '```' >> "$GITHUB_STEP_SUMMARY"
           fi
+
