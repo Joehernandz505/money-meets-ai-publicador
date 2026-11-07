@@ -44,6 +44,9 @@ jobs:
         env:
           MODE: ${{ inputs.mode || 'publish' }}
         run: python -m editorial.agent --mode "$MODE"
+      - name: Synchronize tools landing page with live articles
+        if: always() && (github.event_name == 'schedule' || inputs.mode == 'publish')
+        run: python -m editorial.tools_page
       - name: Preserve request budget even on failure
         if: always()
         run: |
