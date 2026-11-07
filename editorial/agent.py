@@ -280,7 +280,8 @@ class Models:
         # Pacific day matches Gemini RPD reset. Count attempts BEFORE sending.
         day = datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
         calls = self.state['calls'].get(day, 0)
-        require(calls < self.config['max_calls_per_day'], 'Presupuesto diario agotado')
+        ceiling = self.config['max_calls_per_day'] + self.config.get('_validation_extra_calls', 0)
+        require(calls < ceiling, 'Presupuesto diario agotado')
         self.state['calls'][day] = calls + 1
         save('data/state.json', self.state)
         model = self.config['gemini_model']
@@ -299,7 +300,7 @@ class Models:
         if not image and response.status_code in (429, 503) and os.getenv('GROQ_FREE_TIER_CONFIRMED') == 'true' and self.config['fallback_model']:
             require(os.getenv('GROQ_API_KEY'), 'Falta clave del respaldo')
             # One fallback attempt, counted in same local ceiling.
-            require(self.state['calls'][day] < self.config['max_calls_per_day'], 'Presupuesto agotado')
+            require(self.state['calls'][day] < ceiling, 'Presupuesto agotado')
             self.state['calls'][day] += 1
             save('data/state.json', self.state)
             response = SESSION.post('https://api.groq.com/openai/v1/chat/completions', timeout=90,
@@ -640,6 +641,9 @@ def run(mode):
     config, state = read('config.json'), read('data/state.json')
     if mode == 'draft':
         config['max_calls_per_day'] = config.get('max_validation_calls_per_day', config['max_calls_per_day'])
+        extra = int(os.getenv('EDITORIAL_VALIDATION_EXTRA_CALLS', '0'))
+        require(0 <= extra <= 8, 'Ampliación de validación fuera del límite de ocho llamadas')
+        config['_validation_extra_calls'] = extra
     require(config['categories'] == CATEGORIES, 'Calendario debe incluir las cinco categorías autorizadas')
     require(not config['image_generation_enabled'], 'Generación gratuita no validada')
     if mode == 'publish':

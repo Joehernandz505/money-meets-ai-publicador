@@ -2,9 +2,11 @@ from copy import deepcopy
 from datetime import datetime, timedelta, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
 import tempfile
 import unittest
+from zoneinfo import ZoneInfo
 from unittest.mock import Mock, patch
 
 from editorial import agent
@@ -128,6 +130,22 @@ class GroundingTests(unittest.TestCase):
                 agent.run('publish')
         self.assertEqual(topics.call_count, 1)
         blogger.draft.assert_not_called()
+
+    def test_temporary_validation_allowance_has_a_hard_ceiling(self):
+        day = datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
+        config = dict(agent.read('config.json'), max_calls_per_day=32, _validation_extra_calls=8)
+        reply = Mock(ok=True)
+        reply.json.return_value = {'candidates': [{'finishReason': 'STOP',
+            'content': {'parts': [{'text': '{"ok":true}'}]}}]}
+        with patch.dict(os.environ, {'FREE_TIER_CONFIRMED': 'true', 'GEMINI_API_KEY': 'unit-test'}), \
+             patch.object(agent.SESSION, 'post', return_value=reply) as post, \
+             patch.object(agent.time, 'sleep'), patch.object(agent, 'save'):
+            state = {'calls': {day: 32}}
+            self.assertEqual(agent.Models(config, state).call('test'), {'ok': True})
+            self.assertEqual(state['calls'][day], 33)
+            with self.assertRaises(agent.Blocked):
+                agent.Models(config, {'calls': {day: 40}}).call('test')
+            self.assertEqual(post.call_count, 1)
 
     def test_literal_quote_is_not_semantic_approval(self):
         # A real quote about adults cannot automatically support a claim about children.

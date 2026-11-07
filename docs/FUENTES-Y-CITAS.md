@@ -54,7 +54,7 @@ garantías de sus APIs nativas no se atribuyen a esta implementación sobre Gemi
 
 ## Pruebas
 
-52 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 21 nuevas de
+53 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 22 nuevas de
 fragmentos Unicode, offsets, IDs inventados, cambios de fuente, citas traducidas,
 esquema cerrado, revisión incompleta, rechazo semántico, feeds, HTTP 403, integridad
 y caducidad, y recuperación en modo publicación sin escrituras parciales.
@@ -94,3 +94,13 @@ Las biografías siguen exigiendo retratos auténticos del personaje.
 El catálogo largo de URLs produjo HTTP 400 en la API. Se sustituyó por IDs cortos
 r0, r1, etc., resueltos por código hacia URLs existentes. Los errores de servicio
 o contrato de Gemini ya no provocan un segundo intento con otro tema.
+
+## Validación real posterior
+
+El último intento aprobó IA, Herramientas de IA, Tecnología y Biografías con
+fuentes, imágenes y revisión factual. Economía se detuvo al alcanzar el contador
+interno de 32 llamadas del día. No fue un rechazo de evidencia ni HTTP 400.
+Se habilitó una ampliación temporal máxima de ocho llamadas solo para el workflow
+de validación, sin modificar el límite de 24 de producción ni los valores de
+configuración que identifican los cuatro artículos ya aprobados. La ampliación
+debe quedar desactivada después de esta prueba.
