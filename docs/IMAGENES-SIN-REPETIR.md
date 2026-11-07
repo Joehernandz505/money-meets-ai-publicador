@@ -49,3 +49,17 @@ mismo archivo, historial de borradores/manuales, bloqueo del lote antes de escri
 descarte antes de revisión visual, corrección sin editar el cuerpo, detección de
 ediciones externas e idempotencia del PATCH. La comprobación pública posterior
 es independiente de los tests con respuestas simuladas.
+
+## Resultado real
+
+Workflow 42411869876 completado correctamente. Las dos entradas permanecen LIVE,
+con las imágenes nuevas y el título de Gemini en español. El feed público confirma
+las cinco imágenes principales distintas, mismo cuerpo fuera de foto/créditos,
+mismas URLs y fecha/hora original hasta el segundo. Blogger normaliza la fracción
+de milisegundos al actualizar mediante su API; las entradas no se republicaron.
+
+Evidencia: `evidence/live-media-correction-2026-11-07.json` y
+`evidence/media-uniqueness-check-2026-11-07.json`. El contador de Gemini siguió en
+50: la corrección no consumió llamadas de generación. El workflow de corrección
+queda manual para evitar nuevas ejecuciones por edición de su archivo; el cron
+normal de publicación sigue activo y usa los nuevos controles.

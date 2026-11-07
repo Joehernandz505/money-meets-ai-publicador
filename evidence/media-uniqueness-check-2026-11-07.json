@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-11-07T14:39:44.866697-06:00",
+  "corrected_posts": [
+    {
+      "id": "555619855931325802",
+      "title": "Costo por tarea: cómo elegir modelos Gemini y niveles de razonamiento",
+      "url": "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Laptop_on_a_desk_%28Unsplash%29.jpg/1280px-Laptop_on_a_desk_%28Unsplash%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+      "same_url": true,
+      "same_publication_date_and_second": true,
+      "published_before": "2026-11-07T12:15:08.893-08:00",
+      "published_after": "2026-11-07T12:15:08.000-08:00",
+      "body_unchanged": true,
+      "thumbnail": null
+    },
+    {
+      "id": "5633923138893261892",
+      "title": "Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G",
+      "url": "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Cellular_base_station.jpg/1280px-Cellular_base_station.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+      "same_url": true,
+      "same_publication_date_and_second": true,
+      "published_before": "2026-11-07T12:15:09.682-08:00",
+      "published_after": "2026-11-07T12:15:09.000-08:00",
+      "body_unchanged": true,
+      "thumbnail": null
+    }
+  ],
+  "day_images_distinct": true,
+  "day_post_count": 5,
+  "image_keys": [
+    [
+      "commons:servers in a rack.jpg"
+    ],
+    [
+      "commons:laptop on a desk (unsplash).jpg"
+    ],
+    [
+      "commons:cellular base station.jpg"
+    ],
+    [
+      "commons:donald ervin knuth (cropped).jpg"
+    ],
+    [
+      "commons:european central bank (ezb), frankfurt, germany.jpg"
+    ]
+  ]
+}

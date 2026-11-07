@@ -1,8 +1,5 @@
 name: Correct approved live images and Spanish title
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/live-media-corrections.yml']
   workflow_dispatch:
 permissions:
   contents: write
