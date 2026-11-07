@@ -172,7 +172,8 @@ class GroundingTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             for name in ('templates', 'evidence', 'data', 'editorial'):
-                shutil.copytree(agent.ROOT / name, root / name)
+                shutil.copytree(agent.ROOT / name, root / name,
+                                ignore=shutil.ignore_patterns('prepared', 'proposals', '__pycache__'))
             previous = len(list((root / 'data/prepared').glob('*/*.json')))
             shutil.copy(agent.ROOT / 'config.json', root / 'config.json')
             shutil.copy(agent.ROOT / 'validation.json', root / 'validation.json')
