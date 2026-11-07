@@ -219,6 +219,18 @@ class SafetyTests(unittest.TestCase):
              'claims': [{'claim': 'test', 'quote': 'literal evidence from document', 'source_url': 'https://nist.gov/a'}] * 3}
         evidence_valid(a, [{'url': 'https://nist.gov/a', 'text': 'Here is literal evidence from document.'}])
 
+    def test_literal_evidence_normalizes_unicode_spaces_only(self):
+        a = {'title': 'Test', 'lead': 'Lead', 'sections': [{}] * 5,
+             'claims': [{'claim': 'test', 'quote': 'Un dato con espacio exacto',
+                         'source_url': 'https://nist.gov/a'}] * 3}
+        evidence_valid(a, [{'url': 'https://nist.gov/a',
+                            'text': 'Un dato con\\u00a0espacio exacto.'}])
+        a['claims'][0] = {'claim': 'test', 'quote': 'Un dato con espacio inventado',
+                          'source_url': 'https://nist.gov/a'}
+        with self.assertRaises(Blocked):
+            evidence_valid(a, [{'url': 'https://nist.gov/a',
+                                'text': 'Un dato con\\u00a0espacio exacto.'}])
+
     def test_blogger_insert_always_draft(self):
         blogger = object.__new__(Blogger)
         blogger.request = Mock(return_value={'id': '1', 'status': 'DRAFT'})
