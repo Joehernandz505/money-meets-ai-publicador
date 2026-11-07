@@ -1,0 +1,78 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Agile Deliberation: Cómo la inteligencia artificial ayuda a definir zonas grises",
+    "lead": "El 4 de noviembre de 2026, investigadores de Google Research presentaron Agile Deliberation, un marco de trabajo diseñado para entrenar clasificadores de imágenes en categorías subjetivas mediante una colaboración iterativa entre humanos y sistemas de inteligencia artificial.",
+    "person": "",
+    "facts": [],
+    "image_query": "computer server rack screen",
+    "sections": [
+      {
+        "heading": "El desafío de entrenar modelos en categorías subjetivas",
+        "paragraphs": [
+          "Los modelos de aprendizaje automático suelen aprender a reconocer el mundo a partir de ejemplos etiquetados por personas bajo el supuesto de que el etiquetador posee una definición clara y estable. Esto funciona bien con categorías objetivas como una señal de tráfico, pero falla en dominios subjetivos donde los límites cambian según el contexto cultural o la experiencia personal."
+        ]
+      },
+      {
+        "heading": "Las dos fases del marco de trabajo",
+        "paragraphs": [
+          "Para resolver esta ambigüedad, Agile Deliberation divide el proceso en dos etapas estructuradas: el alcance del concepto y la iteración del concepto. En la primera fase, el sistema ayuda al usuario a descomponer una idea amplia en subcategorías positivas y exclusiones explícitas para establecer una base sólida."
+        ]
+      },
+      {
+        "heading": "Iteración activa con modelos de lenguaje visual",
+        "paragraphs": [
+          "En la segunda fase, el sistema utiliza modelos de lenguaje visual para identificar y mostrar imágenes semánticas en la frontera que desafían las definiciones actuales. Esto obliga al usuario a reflexionar sobre supuestos ocultos y actualizar las reglas, alimentando un bucle automático de optimización de instrucciones."
+        ]
+      },
+      {
+        "heading": "Resultados de las pruebas en sesiones en vivo",
+        "paragraphs": [
+          "Los investigadores evaluaron el sistema en dieciocho sesiones en vivo de una hora y media en dominios como alimentos saludables y moderación de contenido. Los resultados mostraron que el método reduce la fatiga cognitiva y genera modelos con un rendimiento superior en comparación con las líneas base tradicionales."
+        ]
+      },
+      {
+        "heading": "Disponibilidad para la comunidad de investigación",
+        "paragraphs": [
+          "Para apoyar a la comunidad científica, los creadores han publicado el código y los algoritmos subyacentes en GitHub. El trabajo fue desarrollado mediante una estrecha colaboración entre Google Research y Google Ads."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "Agile Deliberation se presentó el 4 de noviembre de 2026 por Otilia Stretcu y Leijie Wang de Google Research.",
+        "evidence_id": "e-eea3bc0beb39-0"
+      },
+      {
+        "claim": "El marco de trabajo aborda los desafíos de construir clasificadores de IA para categorías subjetivas mediante un flujo interactivo.",
+        "evidence_id": "e-eea3bc0beb39-0"
+      },
+      {
+        "claim": "El sistema divide la definición de un concepto subjetivo en dos etapas estructuradas: alcance del concepto e iteración del concepto.",
+        "evidence_id": "e-eea3bc0beb39-2829"
+      },
+      {
+        "claim": "Se evaluó el marco mediante 18 sesiones en vivo de 1,5 horas con participantes humanos en lugar de pruebas simuladas.",
+        "evidence_id": "e-eea3bc0beb39-1849"
+      },
+      {
+        "claim": "El código y los algoritmos subyacentes se han publicado en GitHub para apoyar a la comunidad de investigación.",
+        "evidence_id": "e-eea3bc0beb39-1849"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Agile Deliberation: How AI helps humans define the gray areas",
+    "sources": [
+      "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/"
+    ],
+    "date": "2026-11-04T18:07:05+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
