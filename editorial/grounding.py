@@ -42,11 +42,16 @@ def catalog(sources):
     return result
 
 
-def generation_schema(base, evidence):
+def generation_schema(base, evidence, related_urls=None):
     schema = deepcopy(base)
     schema['properties']['blocked']['enum'] = ['']
     schema['properties']['sections'].update(minItems=5, maxItems=6)
     schema['properties']['related_urls'].update(minItems=2, maxItems=2)
+    if related_urls is not None:
+        allowed = sorted({url for url in related_urls if isinstance(url, str) and url.startswith('https://')})
+        if len(allowed) < 2:
+            raise GroundingError('Faltan dos enlaces existentes para lecturas relacionadas')
+        schema['properties']['related_urls']['items'] = {'type': 'string', 'enum': allowed}
     schema['properties']['claims']['minItems'] = 3
     schema['properties']['claims']['items'] = {
         'type': 'object', 'properties': {

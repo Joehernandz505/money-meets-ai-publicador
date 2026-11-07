@@ -75,6 +75,35 @@ class GroundingTests(unittest.TestCase):
         self.assertEqual(result, self.article)
         self.assertEqual(save.call_args.args[1]['status'], 'unvalidated')
 
+    def test_related_links_can_only_come_from_the_existing_catalog(self):
+        urls = ['https://moneymeets-ai.blogspot.com/a', 'https://moneymeets-ai.blogspot.com/b', '']
+        schema = generation_schema(agent.read('editorial/article-schema.json'), catalog(self.sources), urls)
+        article = schema['properties']['result']['anyOf'][0]
+        self.assertEqual(article['properties']['related_urls']['items']['enum'], urls[:2])
+        with self.assertRaises(GroundingError):
+            generation_schema(agent.read('editorial/article-schema.json'), catalog(self.sources), urls[:1])
+
+    def test_image_search_broadens_after_unusable_results_not_only_empty_results(self):
+        rejected = Mock()
+        rejected.json.return_value = {'query': {'pages': {'1': {'imageinfo': [
+            {'extmetadata': {'LicenseShortName': {'value': 'All rights reserved'}}}]}}}}
+        accepted = Mock()
+        accepted.json.return_value = {'query': {'pages': {'2': {'title': 'File:Laptop.jpg', 'imageinfo': [{
+            'url': 'https://upload.wikimedia.org/laptop.jpg',
+            'descriptionurl': 'https://commons.wikimedia.org/wiki/File:Laptop.jpg',
+            'extmetadata': {k: {'value': v} for k, v in {
+                'LicenseShortName': 'CC BY 4.0', 'Artist': 'Photographer',
+                'LicenseUrl': 'https://creativecommons.org/licenses/by/4.0/',
+                'ImageDescription': 'Laptop'}.items()}}]}}}}
+        photo = Mock(ok=True, content=b'photo', headers={'Content-Type': 'image/jpeg'})
+        models = Mock()
+        models.call.return_value = {'clean': True, 'relevant': True, 'alt': 'Portátil'}
+        with patch.object(agent.SESSION, 'get', side_effect=[rejected, accepted, photo]) as get:
+            result = agent.commons_image('laptop coding desk', 'Herramientas de IA', models)
+        self.assertEqual(get.call_args_list[1].kwargs['params']['gsrsearch'], 'laptop filetype:bitmap')
+        self.assertEqual(result['url'], 'https://upload.wikimedia.org/laptop.jpg')
+        self.assertEqual(models.call.call_count, 1)
+
     def test_structured_refusal_cannot_become_a_fake_article(self):
         models = Mock()
         models.call.return_value = {'result': {'blocked': 'No evidence'}}
