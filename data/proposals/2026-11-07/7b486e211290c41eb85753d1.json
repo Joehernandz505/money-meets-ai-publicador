@@ -1,77 +1,73 @@
 {
   "article": {
     "blocked": "",
-    "title": "El Banco Central Europeo publica los datos bancarios consolidados a junio de 2026",
-    "lead": "El Banco Central Europeo ha publicado el conjunto de datos consolidados del sistema bancario de la Unión Europea correspondientes al cierre de junio de 2026, ofreciendo una radiografía detallada del sector en el periodo.",
+    "title": "Isabel Schnabel: reflexiones sobre la política monetaria en un mundo menos predecible",
+    "lead": "En su intervención en la Conferencia sobre Mercados Monetarios del Banco Central Europeo celebrada en Fráncfort el 5 de noviembre de 2026, Isabel Schnabel analizó los aprendizajes de los últimos siete años y los desafíos futuros para la estabilidad de precios.",
     "person": "",
     "facts": [],
-    "image_query": "banking data charts",
+    "image_query": "central bank conference podium",
     "sections": [
       {
-        "heading": "Crecimiento de los activos totales",
+        "heading": "Un recorrido marcado por choques y transformaciones",
         "paragraphs": [
-          "El agregado de los activos totales de las instituciones de crédito con sede en la Unión Europea registró un incremento del 5,18 % al cierre de junio de 2026 en comparación con el mismo mes del año anterior. La cifra pasó de 33,27 billones de euros en junio de 2025 hasta los 34,99 billones de euros en junio de 2026.",
-          "Estos datos forman parte de la publicación estadística periódica del Banco Central Europeo, que compila la información de los veintisiete estados miembros para analizar la evolución y solidez del sector financiero europeo."
+          "El Banco Central Europeo ha atravesado en los últimos siete años una etapa calificada como extraordinaria. El entorno económico global ha basculado desde una fase de inflación persistentemente baja hacia un escenario caracterizado por recurrentes perturbaciones inflacionarias y un ciclo de endurecimiento monetario sin precedentes.",
+          "Asimismo, la economía internacional ha pasado de una profunda integración a un contexto configurado por la fragmentación comercial y las tensiones geopolíticas. Estas dinámicas ponen de manifiesto la necesidad de examinar cómo se debe conducir la política monetaria cuando la previsibilidad disminuye notablemente."
         ]
       },
       {
-        "heading": "Calidad de los activos y morosidad",
+        "heading": "Preservar margen de maniobra sin compromisos rígidos",
         "paragraphs": [
-          "Durante el mismo periodo analizado, el ratio agregado de préstamos dudosos de las entidades de crédito de la Unión Europea experimentó un ligero repunte de 0,03 puntos porcentuales en términos interanuales, situándose en el 1,99 % en junio de 2026.",
-          "Este indicador permite medir el volumen de créditos que presentan problemas de devolución en relación con el total de la cartera, un aspecto clave para vigilar la salud financiera de las entidades."
+          "La primera gran lección apunta a priorizar instrumentos que doten a los bancos centrales de la agilidad necesaria para adaptarse rápidamente a los cambios de circunstancias. La experiencia previa a la pandemia demostró que las previsiones y orientaciones a futuro pueden atar de manos a las instituciones si se basan en supuestos estructurales que terminan por quebrarse.",
+          "Frente a choques superpuestos derivados de la geopolítica, la energía y las necesidades fiscales, los modelos rígidos pierden eficacia. La flexibilidad operativa permite calibrar la respuesta institucional de manera oportuna sin depender de una única clase de modelos económicos."
         ]
       },
       {
-        "heading": "Rentabilidad y solvencia del sector",
+        "heading": "El enfoque en las perspectivas de inflación",
         "paragraphs": [
-          "En cuanto a la rentabilidad, el rendimiento sobre el capital agregado de las instituciones de crédito europeas se situó en el 5,31 % al cierre de junio de 2026, según reflejan las cifras oficiales publicadas por el organismo monetario.",
-          "Por otro lado, en el ámbito de la solvencia, el ratio de capital de nivel uno ordinario (Common Equity Tier 1) alcanzó el 16,43 %, mostrando el colchón de recursos propios con el que cuentan las entidades para afrontar posibles riesgos."
+          "Tradicionalmente, la respuesta monetaria solía guiarse por la naturaleza del choque, distinguiendo entre perturbaciones de demanda y de oferta. Sin embargo, en la práctica, los bancos centrales rara vez afrontan un solo factor de tensión de forma aislada.",
+          "El criterio rector debe ser el impacto efectivo que las perturbaciones proyectan sobre la trayectoria de la inflación a medio plazo. Cuando los choques de oferta adquieren carácter persistente, el riesgo de que las expectativas se desancaren exige una actuación firme y preventiva por parte de la autoridad monetaria."
         ]
       },
       {
-        "heading": "Alcance y metodología de la información",
+        "heading": "Dominancia monetaria y marcos regulatorios sólidos",
         "paragraphs": [
-          "La estadística publicada abarca un total de 336 grupos bancarios y 2.283 entidades de crédito independientes, además de filiales y sucursales controladas por entidades no comunitarias que operan dentro de la Unión Europea. El conjunto cubre prácticamente la totalidad del balance del sector bancario comunitario.",
-          "Las entidades informantes aplican de manera general las Normas Internacionales de Información Financiera y las normas técnicas elaboradas por la Autoridad Bancaria Europea, aunque algunas instituciones pequeñas y medianas pueden emplear normativas nacionales."
+          "La capacidad del Banco Central Europeo para cumplir su mandato principal descansa en la solidez de los marcos fiscales y regulatorios que garantizan la dominancia monetaria. La resiliencia demostrada por el sector bancario durante las recientes turbulencias confirma la utilidad de las reformas implementadas tras la crisis financiera mundial.",
+          "No obstante, persisten vulnerabilidades estructurales asociadas al incremento de la deuda pública en las economías avanzadas y al desplazamiento de servicios financieros hacia el sector no bancario. Fortalecer la supervisión resulta indispensable para evitar que la inestabilidad en los mercados de deuda soberana comprometa la independencia de la política monetaria."
         ]
       },
       {
-        "heading": "Contexto de las publicaciones y consultas",
+        "heading": "Eficiencia en el balance y operaciones de liquidez",
         "paragraphs": [
-          "Además de la información referida a junio de 2026, el informe incorpora revisiones puntuales de datos anteriores correspondientes a ejercicios pasados, un procedimiento habitual en las actualizaciones estadísticas del Banco Central Europeo.",
-          "Para la atención a medios de comunicación y consultas específicas sobre este conjunto de datos financieros, la institución facilita canales oficiales de contacto y portales especializados con las metodologías de compilación."
+          "La cuarta enseñanza destaca la conveniencia de implementar la política monetaria de manera eficiente, manteniendo un balance que no sea mayor de lo estrictamente necesario. Las compras masivas de activos realizadas en el pasado introdujeron abundante liquidez en el sistema, lo cual generó efectos secundarios en los mercados privados.",
+          "En el marco actual de normalización cuantitativa, la reducción paulatina de las carteras de legado permite que las entidades de crédito vuelvan a gestionar sus necesidades de liquidez recurriendo de forma ordinaria a las operaciones estándar de refinanciación del Eurosistema."
         ]
       }
     ],
     "related_urls": [
-      "https://moneymeets-ai.blogspot.com/2026/10/depositos-plazo-y-dinero-disponible-los.html",
-      "https://moneymeets-ai.blogspot.com/2026/10/el-bce-elevo-sus-tasas-en-septiembre.html"
+      "https://moneymeets-ai.blogspot.com/2026/10/el-bce-elevo-sus-tasas-en-septiembre.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/la-reserva-federal-termina-una-accion.html"
     ],
     "claims": [
       {
-        "claim": "El agregado de activos totales de las instituciones de crédito con sede en la UE aumentó un 5,18% hasta los 34,99 billones de euros en junio de 2026.",
-        "evidence_id": "e-9caf58e7b791-0"
+        "claim": "Isabel Schnabel intervino en la Conferencia sobre Mercados Monetarios del Banco Central Europeo en Fráncfort el 5 de noviembre de 2026.",
+        "evidence_id": "e-c54b4011af89-0"
       },
       {
-        "claim": "El ratio agregado de préstamos dudosos de las entidades de crédito de la UE se situó en el 1,99% en junio de 2026.",
-        "evidence_id": "e-9caf58e7b791-0"
+        "claim": "El Fondo Monetario Internacional proyecta que la deuda gubernamental en Estados Unidos aumentará hasta el 145 % del PIB en 2031.",
+        "evidence_id": "e-c54b4011af89-10977"
       },
       {
-        "claim": "El ratio Common Equity Tier 1 de las instituciones de crédito de la UE fue del 16,43% en junio de 2026.",
-        "evidence_id": "e-9caf58e7b791-0"
-      },
-      {
-        "claim": "Los datos publicados cubren 336 grupos bancarios y 2.283 entidades independientes y filiales en la UE.",
-        "evidence_id": "e-9caf58e7b791-1910"
+        "claim": "Las estimaciones del Banco Central Europeo indican que las barreras internas en el Mercado Único equivalen a aranceles del 96 % para los servicios y del 67 % para los bienes.",
+        "evidence_id": "e-c54b4011af89-16400"
       }
     ]
   },
   "topic": {
-    "title": " ECB publishes consolidated banking data for end-June 2026",
+    "title": " Isabel Schnabel: Navigating stormy waters: reflections on monetary policy",
     "sources": [
-      "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261106~356f2fc73a.en.html"
+      "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261105_1~5e97d9d5a0.en.html"
     ],
-    "date": "2026-11-06T10:00:00+01:00"
+    "date": "2026-11-05T09:00:00+01:00"
   },
   "category": "Economía",
   "status": "unvalidated",
