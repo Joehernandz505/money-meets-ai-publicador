@@ -224,12 +224,12 @@ class SafetyTests(unittest.TestCase):
              'claims': [{'claim': 'test', 'quote': 'Un dato con espacio exacto',
                          'source_url': 'https://nist.gov/a'}] * 3}
         evidence_valid(a, [{'url': 'https://nist.gov/a',
-                            'text': 'Un dato con\\u00a0espacio exacto.'}])
+                            'text': 'Un dato con\u00a0espacio exacto.'}])
         a['claims'][0] = {'claim': 'test', 'quote': 'Un dato con espacio inventado',
                           'source_url': 'https://nist.gov/a'}
         with self.assertRaises(Blocked):
             evidence_valid(a, [{'url': 'https://nist.gov/a',
-                                'text': 'Un dato con\\u00a0espacio exacto.'}])
+                                'text': 'Un dato con\u00a0espacio exacto.'}])
 
     def test_blogger_insert_always_draft(self):
         blogger = object.__new__(Blogger)
