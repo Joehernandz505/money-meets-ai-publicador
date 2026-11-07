@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Gemini Omni 1.2 Flash: creación de vídeo de 15 segundos y menor precio",
+    "lead": "El 5 de noviembre de 2026, Google DeepMind anunció el lanzamiento de Gemini Omni 1.2 Flash, una actualización orientada a la creación de vídeo con una reducción del 30% en su coste y soporte nativo para clips de hasta 15 segundos.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack workflow screen",
+    "sections": [
+      {
+        "heading": "Una novedad pensada para la creación de vídeo",
+        "paragraphs": [
+          "El 5 de noviembre de 2026, Google DeepMind comunicó el despliegue de Gemini Omni 1.2 Flash, una herramienta diseñada para la producción de contenidos audiovisuales. La actualización introduce la capacidad de generar de forma nativa vídeos de hasta 15 segundos, superando los 10 segundos que permitía la versión anterior Omni 1.1.",
+          "Entre las principales mejoras técnicas se encuentran una mayor consistencia visual en personajes, objetos y escenas, además de la incorporación de edición conversacional mediante múltiples turnos, lo que permite realizar ajustes graduales sin necesidad de reiniciar todo el proceso de generación."
+        ]
+      },
+      {
+        "heading": "Reducción de costes y disponibilidad en plataformas",
+        "paragraphs": [
+          "Google DeepMind indicó que esta versión reduce el precio en un 30% respecto a la edición previa, situándolo en 0,07 dólares por segundo para secuencias con resolución de 720p. Esta bajada de precio busca facilitar la producción de contenidos a escala tanto para desarrolladores como para empresas.",
+          "La disponibilidad de Gemini Omni 1.2 Flash se extiende a través de múltiples canales. Los desarrolladores pueden emplearla en la API de Gemini y prototipar en Google AI Studio, mientras que las empresas tienen acceso mediante la consola de Google Cloud. Para el público general, la herramienta se integra progresivamente en aplicaciones como Google Vids, la app de Gemini y Google Ads."
+        ]
+      },
+      {
+        "heading": "Detalles técnicos y referencias visuales",
+        "paragraphs": [
+          "El modelo permite un control más preciso de las referencias visuales al combinar imágenes de personajes, productos o estilos con pistas de audio y clips de movimiento breves. Esto ayuda a mantener la identidad y los detalles de los elementos a lo largo de toda la secuencia.",
+          "Asimismo, la herramienta facilita la edición interactiva de fotogramas mediante instrucciones conversacionales. Es posible modificar fondos, iluminación o encuadres manteniendo la coherencia de los elementos principales de la escena de un turno a otro."
+        ]
+      },
+      {
+        "heading": "Aplicaciones y resultados documentados",
+        "paragraphs": [
+          "La actualización está orientada a la creación de materiales comerciales, demostraciones de productos y secuencias explicativas. Las empresas y creadores pueden emplear la función de transiciones continuas y movimientos de cámara guiados para obtener resultados de aspecto cinematográfico.",
+          "El sistema también mejora la generación de diálogo sincronizado con expresiones faciales y soporte de múltiples voces, facilitando la producción de escenas conversacionales en aplicaciones orientadas a la formación y la comunicación corporativa."
+        ]
+      },
+      {
+        "heading": "Limitaciones actuales y perspectivas",
+        "paragraphs": [
+          "A pesar de los avances en consistencia y duración, el equipo de desarrollo señaló que continúan trabajando en optimizar aspectos específicos como la gestión de acciones deportivas rápidas, los cambios ágiles de guion y la simulación de físicas complejas.",
+          "Las salidas generadas por la herramienta incorporan marcas de agua de tipo SynthID para su identificación, respaldadas por la infraestructura de seguridad de Google Cloud y opciones de rendimiento garantizado mediante capacidad aprovisionada."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google DeepMind anunció el lanzamiento de Gemini Omni 1.2 Flash el 5 de noviembre de 2026.",
+        "evidence_id": "e-fa7d29821a96-0"
+      },
+      {
+        "claim": "Gemini Omni 1.2 Flash reduce el precio un 30% respecto a Omni 1.1, fijándolo en 0,07 dólares por segundo para 720p.",
+        "evidence_id": "e-fa7d29821a96-991"
+      },
+      {
+        "claim": "La duración máxima nativa de los clips generados se amplía hasta los 15 segundos.",
+        "evidence_id": "e-fa7d29821a96-1945"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+    "sources": [
+      "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/"
+    ],
+    "date": "2026-11-05T17:05:16+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
