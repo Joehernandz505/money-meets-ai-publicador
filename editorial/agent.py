@@ -533,14 +533,45 @@ def run(mode):
             save('data/proposals/' + day + '/' + key + '.json', {'article': article, 'sources': sources, 'category': category, 'topic': topic, 'status': 'unvalidated'})
         print('Redacción recibida: ' + category, flush=True)
         resolve_source_references(article, topic, sources)
-        try:
-            evidence_valid(article, sources)
-        except Blocked as error:
-            require(not article.get('blocked'), 'Fuentes insuficientes para este artículo')
-            article = models.call(SCHEMA + '\nCorrige esta propuesta conservando el tema y usando SOLO las fuentes. Problema detectado: ' + str(error) + '\n' + json.dumps({'article': article, 'sources': sources, 'catalog': existing}, ensure_ascii=False), schema=read('editorial/article-schema.json'))
-            resolve_source_references(article, topic, sources)
-            evidence_valid(article, sources)
-            print('Mapa de evidencia corregido y comprobado: ' + category, flush=True)
+        # Retry with deterministic, source-extracted evidence rather than asking
+        # the model to reconstruct quotations from memory.
+        for evidence_attempt in range(3):
+            try:
+                evidence_valid(article, sources)
+                if evidence_attempt:
+                    print('Evidencia corregida y comprobada: ' + category, flush=True)
+                break
+            except Blocked as error:
+                if article.get('blocked') or evidence_attempt == 2:
+                    raise
+                evidence_samples = []
+                for source in sources:
+                    raw = ' '.join(source['text'].split())
+                    excerpts = [raw[:1200]]
+                    for claim in article.get('claims', []):
+                        if claim.get('source_url') != source['url']:
+                            continue
+                        words = [w for w in normalized(claim.get('claim', '')).split() if len(w) >= 6][:8]
+                        normalized_raw = normalized(raw)
+                        for word in words:
+                            pos = normalized_raw.find(word)
+                            if pos >= 0:
+                                # Find a matching original-language term; never invent evidence.
+                                match = re.search(r'\\b' + re.escape(word) + r'\\b', raw, re.I)
+                                if match:
+                                    excerpts.append(raw[max(0, match.start()-180):match.start()+380])
+                                    break
+                    evidence_samples.append({'url': source['url'], 'verbatim_excerpts': excerpts[:4]})
+                correction = (SCHEMA + '\\nREPARACIÓN DE EVIDENCIA, intento ' + str(evidence_attempt + 1)
+                    + '. Problema: ' + str(error)
+                    + '\\nLas citas de claims deben copiarse LITERALMENTE de los fragmentos verificados, '
+                    + 'en el idioma original, sin traducción ni paráfrasis. '
+                    + 'Si no hay un fragmento exacto que respalde cada afirmación, devuelve blocked. '
+                    + 'No alteres el tema ni inventes citas.\\n'
+                    + json.dumps({'article': article, 'evidence': evidence_samples, 'sources': sources,
+                                  'catalog': existing[-40:]}, ensure_ascii=False))
+                article = models.call(correction, schema=read('editorial/article-schema.json'))
+                resolve_source_references(article, topic, sources)
         if mode == 'draft':
             save(proposal_path, {'article': article, 'sources': sources, 'category': category, 'topic': topic, 'status': 'evidence_checked'})
         require(isinstance(article.get('person'), str), 'Campo de personaje no es texto')
