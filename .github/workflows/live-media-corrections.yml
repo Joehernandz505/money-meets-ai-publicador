@@ -1,0 +1,42 @@
+name: Correct approved live images and Spanish title
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/live-media-corrections.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: money-meets-ai-editorial
+  cancel-in-progress: false
+jobs:
+  corrections:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m compileall -q editorial tests
+      - run: python -m unittest discover -s tests -v
+      - run: python -m editorial.apply_live_media_corrections
+        env:
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID || secrets.GOOGLE_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET || secrets.GOOGLE_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN || secrets.GOOGLE_REFRESH_TOKEN }}
+          APPLY_LIVE_MEDIA_CORRECTIONS: 'true'
+      - name: Preserve verified corrections
+        if: always()
+        run: |
+          git config user.name "money-meets-ai-bot"
+          git config user.email "money-meets-ai-bot@users.noreply.github.com"
+          git add data/state.json data/prepared
+          if [ -f evidence/live-media-correction-2026-11-07.json ]; then git add evidence/live-media-correction-2026-11-07.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Record verified live media corrections without republishing"
+            git push
+          fi

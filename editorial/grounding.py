@@ -112,17 +112,19 @@ def bind(article, sources):
 REVIEW_SCHEMA = {
     'type': 'object', 'properties': {
         'approved': {'type': 'boolean'}, 'coverage_complete': {'type': 'boolean'},
+        'title_in_spanish': {'type': 'boolean'},
         'issues': {'type': 'array', 'items': {'type': 'string'}},
         'claim_checks': {'type': 'array', 'items': {
             'type': 'object', 'properties': {
                 'claim_index': {'type': 'integer'}, 'supported': {'type': 'boolean'}},
             'required': ['claim_index', 'supported'], 'additionalProperties': False}}},
-    'required': ['approved', 'coverage_complete', 'issues', 'claim_checks'],
+    'required': ['approved', 'coverage_complete', 'title_in_spanish', 'issues', 'claim_checks'],
     'additionalProperties': False}
 
 
 def review_valid(review, article):
     if (not isinstance(review, dict) or review.get('approved') is not True
+            or review.get('title_in_spanish') is not True
             or review.get('coverage_complete') is not True or review.get('issues') != []):
         return False
     checks = review.get('claim_checks')

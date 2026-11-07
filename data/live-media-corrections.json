@@ -1,0 +1,22 @@
+[
+  {
+    "id": "555619855931325802",
+    "category": "Herramientas de IA",
+    "url": "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html",
+    "expected_title": "Cost per task: Usar clasificadores económicos para enrutar entre modelos Gemini y niveles de razonamiento",
+    "expected_content_sha256": "ab8db6dc938ceb19787cc0eacc2bb0ddc3801e932e9aba452b7804e2e2e4bfc9",
+    "new_title": "Costo por tarea: cómo elegir modelos Gemini y niveles de razonamiento",
+    "new_content_sha256": "ec216f2237ef5b5e13961b6eac8cbeb4c045e9d1496a40e3c23dae656cf2a432",
+    "image_topic": "Audited media 2026-11-07: Gemini routing laptop"
+  },
+  {
+    "id": "5633923138893261892",
+    "category": "Tecnología",
+    "url": "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html",
+    "expected_title": "Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G",
+    "expected_content_sha256": "890866c5199430b2612e2b6fba8f86c78ae85bec09f767c6e65882311ec2503a",
+    "new_title": "Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G",
+    "new_content_sha256": "e1c81070751d53f812ee641f4daa4522df9af6770d66b7c4ebbb6e1c831930af",
+    "image_topic": "Audited media 2026-11-07: NVIDIA cellular infrastructure"
+  }
+]

@@ -23,7 +23,7 @@ class GroundingTests(unittest.TestCase):
                         'sections': [{'heading': 'Contexto', 'paragraphs': ['Texto.']} for _ in range(5)],
                         'claims': [{'claim': 'Participaron 100 adultos.', 'evidence_id': self.pointer}
                                    for _ in range(3)]}
-        self.review = {'approved': True, 'coverage_complete': True, 'issues': [],
+        self.review = {'approved': True, 'coverage_complete': True, 'title_in_spanish': True, 'issues': [],
                        'claim_checks': [{'claim_index': i, 'supported': True} for i in range(3)]}
 
     def test_all_source_characters_are_addressable_without_rewriting(self):

@@ -153,7 +153,7 @@ class SafetyTests(unittest.TestCase):
                        'claims': [{'claim': 'Fact', 'evidence_id': next(iter(evidence_catalog([{'url': url, 'text': text}])))} for _ in range(3)],
                        'facts': [{'label': 'Dato', 'value': 'Valor'} for _ in range(6)],
                        'related_urls': [e['url'] for e in catalog]}
-            replies.extend([article, {'approved': True, 'coverage_complete': True, 'issues': [],
+            replies.extend([article, {'approved': True, 'coverage_complete': True, 'title_in_spanish': True, 'issues': [],
                                      'claim_checks': [{'claim_index': n, 'supported': True} for n in range(3)]}])
         def topic(category, config, existing):
             i = CATEGORIES.index(category)
@@ -168,7 +168,7 @@ class SafetyTests(unittest.TestCase):
             (root / 'data/existing.json').write_text(json.dumps(catalog), encoding='utf-8')
             (root / 'data/state.json').write_text('{"calls":{},"records":[]}', encoding='utf-8')
             with patch.object(agent, 'ROOT', root), patch.object(agent, 'Blogger', return_value=blogger), \
-                 patch.object(agent, 'discover', side_effect=topic), patch.object(agent, 'image_for', return_value=image), \
+                 patch.object(agent, 'discover', side_effect=topic), patch.object(agent, 'image_for', side_effect=lambda topic, category, *args, **kwargs: dict(image, url='https://example.org/photo-' + str(CATEGORIES.index(category)) + '.jpg')), \
                  patch.object(agent, 'source', side_effect=lambda url, config: {'url': url, 'text': text, 'title': 'Official', 'retrieved_at': 'now', 'sha256': 'test'}), \
                  patch.object(agent.Models, 'call', side_effect=replies) as model:
                 run('draft')

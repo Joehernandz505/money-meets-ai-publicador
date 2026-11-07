@@ -140,5 +140,39 @@
     "reviewed_at": "2026-11-07",
     "authentic_portrait": false,
     "generated": false
+  },
+  {
+    "changes": "Miniatura publicada por Commons; sin recortes ni retoques adicionales.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Codex: inspección visual y comprobación de ficha y licencia; revisión de IA, no humana",
+    "reviewed_at": "2026-11-07",
+    "authentic_portrait": false,
+    "generated": false,
+    "topic": "Audited media 2026-11-07: Gemini routing laptop",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Laptop_on_a_desk_%28Unsplash%29.jpg/1280px-Laptop_on_a_desk_%28Unsplash%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Laptop_on_a_desk_(Unsplash).jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Aleksi Tappura",
+    "alt": "Portátil sobre un escritorio de trabajo.",
+    "context": "Fotografía de archivo para ilustrar el uso de herramientas informáticas; no muestra la interfaz de Gemini ni resultados de una prueba propia."
+  },
+  {
+    "changes": "Miniatura publicada por Commons; sin recortes ni retoques adicionales.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Codex: inspección visual y comprobación de ficha y licencia; revisión de IA, no humana",
+    "reviewed_at": "2026-11-07",
+    "authentic_portrait": false,
+    "generated": false,
+    "topic": "Audited media 2026-11-07: NVIDIA cellular infrastructure",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Cellular_base_station.jpg/1280px-Cellular_base_station.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cellular_base_station.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Deavmi",
+    "alt": "Estación base de telefonía móvil en Brandwacht, Sudáfrica.",
+    "context": "Fotografía de archivo tomada en 2016 para ilustrar infraestructura celular; no muestra una red 6G ni equipos de NVIDIA."
   }
 ]
