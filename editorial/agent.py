@@ -271,18 +271,33 @@ Si falta evidencia devuelve {"blocked":"motivo"}.'''
 
 
 def evidence_valid(article, sources):
+    """Require verifiable original-language evidence; tolerate only whitespace and Unicode differences."""
     require(not article.get('blocked'), 'Modelo no pudo fundamentar el artículo')
     require(article.get('title') and article.get('lead') and 5 <= len(article.get('sections', [])) <= 6, 'Estructura incompleta')
     require(len(article.get('claims', [])) >= 3, 'Falta mapa de afirmaciones')
     by_url = {s['url']: s['text'] for s in sources}
+
+    def exact_excerpt(quote, source_text):
+        # HTML text extraction can change nonbreaking spaces and Unicode forms.
+        # Do not accept translated, paraphrased, or merely similar quotations.
+        import unicodedata
+        def canon(value):
+            return ' '.join(unicodedata.normalize('NFKC', value).split())
+        return canon(quote) in canon(source_text)
+
     for claim in article['claims']:
-        quote = ' '.join(claim.get('quote', '').split())
-        require(len(quote) >= 15 and claim.get('source_url') in by_url and quote in ' '.join(by_url[claim['source_url']].split()), 'Evidencia textual inexistente')
+        quote = claim.get('quote', '')
+        require(isinstance(quote, str) and len(quote.strip()) >= 15
+                and claim.get('source_url') in by_url
+                and exact_excerpt(quote, by_url[claim['source_url']]),
+                'Evidencia textual inexistente')
     quote_words = {}
     for section in article['sections']:
         if section.get('quote'):
             q = section['quote']
-            require(q.get('source_url') in by_url and q.get('text') and q['text'] in by_url[q['source_url']], 'Cita publicada no aparece en fuente')
+            require(q.get('source_url') in by_url and isinstance(q.get('text'), str)
+                    and q['text'] and exact_excerpt(q['text'], by_url[q['source_url']]),
+                    'Cita publicada no aparece en fuente')
             quote_words[q['source_url']] = quote_words.get(q['source_url'], 0) + len(q['text'].split())
     require(all(n <= 25 for n in quote_words.values()), 'Citas publicadas demasiado extensas')
 
@@ -552,14 +567,16 @@ def run(mode):
                         if claim.get('source_url') != source['url']:
                             continue
                         words = [w for w in normalized(claim.get('claim', '')).split() if len(w) >= 6][:8]
-                        normalized_raw = normalized(raw)
+                        # The initial passage and additional literal windows are copied
+                        # from the actual fetched page, never reconstructed by Gemini.
                         for word in words:
-                            pos = normalized_raw.find(word)
-                            if pos >= 0:
-                                # Find a matching original-language term; never invent evidence.
-                                match = re.search(r'\\b' + re.escape(word) + r'\\b', raw, re.I)
-                                if match:
-                                    excerpts.append(raw[max(0, match.start()-180):match.start()+380])
+                            match = re.search(r'\\b' + re.escape(word) + r'\\b', normalized(raw), re.I)
+                            if match:
+                                # Normalization changes offsets, so search original text
+                                # for the same token before extracting an original window.
+                                original = re.search(re.escape(word), raw, re.I)
+                                if original:
+                                    excerpts.append(raw[max(0, original.start()-180):original.start()+380])
                                     break
                     evidence_samples.append({'url': source['url'], 'verbatim_excerpts': excerpts[:4]})
                 correction = (SCHEMA + '\\nREPARACIÓN DE EVIDENCIA, intento ' + str(evidence_attempt + 1)
