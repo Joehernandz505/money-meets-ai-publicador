@@ -117,5 +117,28 @@
     "reviewed_at": "2026-11-05",
     "authentic_portrait": false,
     "generated": false
+  },
+  {
+    "topic": "Banco Central Europeo: fotografía institucional de archivo 2019",
+    "categories": [
+      "Economía"
+    ],
+    "source_hosts": [
+      "ecb.europa.eu"
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/European_Central_Bank_%28EZB%29%2C_Frankfurt%2C_Germany.jpg/1280px-European_Central_Bank_%28EZB%29%2C_Frankfurt%2C_Germany.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "source_url": "https://commons.wikimedia.org/wiki/File:European_Central_Bank_(EZB),_Frankfurt,_Germany.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Hartmut Schmidt Heidelberg",
+    "alt": "Sede del Banco Central Europeo en Fráncfort, con el puente Flößerbrücke en primer plano.",
+    "changes": "Miniatura publicada por Commons; sin recortes ni retoques adicionales.",
+    "context": "Fotografía de archivo tomada en abril de 2019 para identificar la institución; no documenta la publicación de los datos de 2026.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Codex: inspección visual y verificación de la ficha y licencia en Commons; revisión de IA, no humana",
+    "reviewed_at": "2026-11-07",
+    "authentic_portrait": false,
+    "generated": false
   }
 ]

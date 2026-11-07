@@ -415,9 +415,14 @@ def resolve_source_references(article, topic, sources):
             quote['source_url'] = redirects.get(quote.get('source_url'), quote.get('source_url'))
 
 
-def image_for(topic, category):
+def image_for(topic, category, source_urls=None):
+    hosts = {urlparse(url).hostname.removeprefix('www.') for url in (source_urls or [])}
+    used = {source_identity(r['image']['url']) for r in read('data/state.json')['records'] if r.get('image', {}).get('url')}
     for image in read('data/images.json'):
-        if image['topic'] != topic:
+        institution = (category in image.get('categories', []) and bool(hosts)
+            and hosts.issubset(set(image.get('source_hosts', [])))
+            and source_identity(image['url']) not in used)
+        if image['topic'] != topic and not institution:
             continue
         require(image.get('reviewed_clean') is True and image.get('commercial_reuse') is True, 'Imagen sin revisión o permiso comercial')
         require(image.get('license') in ['CC0', 'Public domain', 'CC BY 3.0', 'CC BY 4.0', 'CC BY-SA 3.0', 'CC BY-SA 4.0', 'CC BY-SA 2.0', 'Written permission'], 'Licencia no autorizada')
@@ -431,7 +436,12 @@ def image_for(topic, category):
     raise Blocked('No hay imagen limpia con licencia revisada para el tema')
 
 
-def photo_query(query, category):
+def photo_query(query, category, subject=None):
+    subject_words = normalized(subject or '').split()
+    if category == 'Economía' and ('ecb' in subject_words or 'banco central europeo' in normalized(subject or '')):
+        return 'European Central Bank Frankfurt'
+    if category == 'Economía' and 'federal reserve' in normalized(subject or ''):
+        return 'Federal Reserve building'
     defaults = {'IA': 'computer laboratory', 'Herramientas de IA': 'laptop computer',
                 'Tecnología': 'server rack', 'Economía': 'bank building'}
     forbidden = {'chart', 'charts', 'graph', 'graphs', 'diagram', 'diagrams', 'dashboard',
@@ -444,7 +454,7 @@ def photo_query(query, category):
 
 def commons_image(query, category, models, subject=None):
     """Discover reusable images; machine visual review is recorded as such."""
-    query = photo_query(query, category)
+    query = photo_query(query, category, subject)
     words = query.split()
     queries = [(query, 3)]
     if category != 'Biografías' and len(words) > 1:
@@ -667,7 +677,7 @@ def run(mode):
     if mode == 'draft':
         config['max_calls_per_day'] = config.get('max_validation_calls_per_day', config['max_calls_per_day'])
         extra = int(os.getenv('EDITORIAL_VALIDATION_EXTRA_CALLS', '0'))
-        require(0 <= extra <= 16, 'Ampliación de validación fuera del límite de dieciséis llamadas')
+        require(0 <= extra <= 20, 'Ampliación de validación fuera del límite de veinte llamadas')
         config['_validation_extra_calls'] = extra
     require(config['categories'] == CATEGORIES, 'Calendario debe incluir las cinco categorías autorizadas')
     require(not config['image_generation_enabled'], 'Generación gratuita no validada')
@@ -744,7 +754,7 @@ def run(mode):
                 require(not duplicate(article['title'], existing, article.get('person', '')), 'Artículo o personaje repetido')
                 image_topic = topic.get('person') or topic['title']
                 try:
-                    image = image_for(image_topic, category)
+                    image = image_for(image_topic, category, [s['url'] for s in sources])
                 except Blocked:
                     require(config.get('commons_discovery_enabled'), 'Falta imagen autorizada')
                     query = topic.get('person') or article.get('image_query', '')

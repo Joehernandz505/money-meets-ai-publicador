@@ -117,6 +117,19 @@ class GroundingTests(unittest.TestCase):
         self.assertEqual(agent.photo_query('server rack code editor', 'IA'), 'computer laboratory')
         self.assertEqual(agent.photo_query('server rack network cables', 'Tecnología'), 'server rack network cables')
         self.assertEqual(agent.photo_query('Donald Knuth', 'Biografías'), 'Donald Knuth')
+        self.assertEqual(agent.photo_query('banking data charts', 'Economía', 'ECB publishes banking data'),
+                         'European Central Bank Frankfurt')
+
+    def test_curated_institution_photo_requires_matching_source_and_is_not_reused(self):
+        image = next(i for i in agent.read('data/images.json') if i.get('source_hosts') == ['ecb.europa.eu'])
+        with patch.object(agent, 'read', side_effect=lambda name: [image] if name == 'data/images.json' else {'records': []}):
+            self.assertEqual(agent.image_for('A new ECB release', 'Economía', ['https://www.ecb.europa.eu/press/a'])['url'], image['url'])
+            with self.assertRaises(agent.Blocked):
+                agent.image_for('Other institution', 'Economía', ['https://www.federalreserve.gov/a'])
+        with patch.object(agent, 'read', side_effect=lambda name: [image] if name == 'data/images.json'
+                          else {'records': [{'image': {'url': image['url']}}]}):
+            with self.assertRaises(agent.Blocked):
+                agent.image_for('Another ECB release', 'Economía', ['https://www.ecb.europa.eu/press/b'])
 
     def test_structured_refusal_cannot_become_a_fake_article(self):
         models = Mock()

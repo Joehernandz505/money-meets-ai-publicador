@@ -54,7 +54,7 @@ garantías de sus APIs nativas no se atribuyen a esta implementación sobre Gemi
 
 ## Pruebas
 
-55 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 24 nuevas de
+56 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 25 nuevas de
 fragmentos Unicode, offsets, IDs inventados, cambios de fuente, citas traducidas,
 esquema cerrado, revisión incompleta, rechazo semántico, feeds, HTTP 403, integridad
 y caducidad, y recuperación en modo publicación sin escrituras parciales.
@@ -119,3 +119,15 @@ en biografías. La validación final dispone temporalmente de hasta 16 llamadas
 adicionales acumuladas sobre 32 (48 como máximo del día), no 16 por ejecución.
 El límite normal de producción sigue en 24. Se retirará el margen temporal al cerrar
 esta comprobación.
+
+Se verificó visualmente una fotografía distinta de la sede del BCE: Hartmut Schmidt
+Heidelberg, abril de 2019, CC BY-SA 4.0. Fuente y créditos en data/images.json.
+El registro institucional solo se activa si la fuente pertenece a ecb.europa.eu,
+la categoría es Economía y la foto no se usó en un registro anterior. No sustituye
+la revisión factual ni la licencia y no puede usarse para otras instituciones.
+https://commons.wikimedia.org/wiki/File:European_Central_Bank_(EZB),_Frankfurt,_Germany.jpg
+
+El margen temporal final es de 20 sobre 32 (52 llamadas acumuladas del día como
+máximo), para terminar la revisión de Economía con la imagen ya aprobada. Se
+retirará al finalizar; producción sigue en 24. La búsqueda posterior también usa
+el nombre de la institución cuando está identificado, en lugar de "bank" genérico.
