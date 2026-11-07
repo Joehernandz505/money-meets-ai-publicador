@@ -131,3 +131,16 @@ El margen temporal final es de 20 sobre 32 (52 llamadas acumuladas del día como
 máximo), para terminar la revisión de Economía con la imagen ya aprobada. Se
 retirará al finalizar; producción sigue en 24. La búsqueda posterior también usa
 el nombre de la institución cuando está identificado, en lugar de "bank" genérico.
+
+## Resultado observado y cierre
+
+Actions 42409949837 terminó correctamente: las cinco categorías aprobaron fuentes,
+imagen y revisión factual; se crearon cinco borradores de Blogger. La segunda
+ejecución reconoció los mismos cinco, sin inserciones duplicadas ni nuevas llamadas
+de redacción. El contador del día quedó en 50 intentos de Gemini, incluidos fallos.
+La ampliación temporal fue retirada. Permanecen 24 de producción y 32 de validación.
+La validación inicial queda disponible por workflow_dispatch; ya no se dispara
+por editar su propio YAML. El cron diario de producción permanece activo.
+La ejecución de producción 42402887078 terminó correctamente en modo publish.
+Se comprobaron los cinco IDs en el feed público de Blogger: los cinco están LIVE
+y contienen una imagen. Evidencia: evidence/live-publication-check-2026-11-07.json.

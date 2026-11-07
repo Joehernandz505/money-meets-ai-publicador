@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-11-07T14:17:02.310544-06:00",
+  "public_feed": "https://moneymeets-ai.blogspot.com/feeds/posts/default?alt=json&max-results=10",
+  "count": 5,
+  "posts": [
+    {
+      "id": "8792810882072421034",
+      "title": "Christine Lagarde y las perspectivas económicas del Banco Central Europeo",
+      "url": "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html",
+      "has_image": true
+    },
+    {
+      "id": "5714094139695287902",
+      "title": "Donald Knuth: algoritmos, enseñanza y tipografía digital",
+      "url": "https://moneymeets-ai.blogspot.com/2026/11/donald-knuth-algoritmos-ensenanza-y.html",
+      "has_image": true
+    },
+    {
+      "id": "5633923138893261892",
+      "title": "Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G",
+      "url": "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html",
+      "has_image": true
+    },
+    {
+      "id": "555619855931325802",
+      "title": "Cost per task: Usar clasificadores económicos para enrutar entre modelos Gemini y niveles de razonamiento",
+      "url": "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html",
+      "has_image": true
+    },
+    {
+      "id": "5479109941735355400",
+      "title": "Verificación formal de aplicaciones web completas escritas por agentes con PDD Kit",
+      "url": "https://moneymeets-ai.blogspot.com/2026/11/verificacion-formal-de-aplicaciones-web.html",
+      "has_image": true
+    }
+  ]
+}

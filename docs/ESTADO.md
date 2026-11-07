@@ -1,3 +1,21 @@
+# Estado — 7 de noviembre de 2026, Managua
+
+**Agente corregido y publicación real completada para las cinco categorías.**
+
+- [Validación y recuperación reales correctas](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42409949837): cinco borradores; segunda ejecución sin duplicados ni nuevas llamadas de redacción.
+- [Producción completada](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42402887078): las cinco entradas pasaron a publicación. Sus cinco IDs aparecen en el feed público, todos con imagen.
+- 56 pruebas y compilación correctas. Conexiones con Blogger y Gemini comprobadas.
+- Fuentes por fragmentos y IDs deterministas, revisión factual por afirmación, enlaces relacionados por IDs, detección de redirecciones duplicadas y recuperación de progreso.
+- Foto institucional del BCE con licencia verificada y control de institución y reutilización. Continúan las plantillas anteriores y la separación de imágenes de Blogger/redes.
+- Los márgenes temporales de diagnóstico fueron retirados: 24 intentos de producción y 32 de validación; 50 intentos acumulados durante las pruebas de hoy. No se reinició el contador.
+- La validación inicial queda manual; ya no se dispara al editar su propio YAML. El cron de producción sigue en `17 14 * * *`, 08:17 America/Managua. Sin redes sociales.
+
+Detalles: [FUENTES-Y-CITAS.md](FUENTES-Y-CITAS.md). Evidencia pública en `evidence/live-publication-check-2026-11-07.json`.
+
+## Registro histórico del 5 de noviembre
+
+Lo siguiente conserva el diagnóstico y la activación originales; sus conteos y estados de borradores corresponden al 5 de noviembre, no al estado actual.
+
 # Estado — validación completada el 5 de noviembre de 2026, Managua
 
 **Publicación automática activada para cinco categorías a las 08:17 de Managua (14:17 UTC), cron `17 14 * * *`. ENABLE_PUBLISH=true y FREE_TIER_CONFIRMED=true guardadas y verificadas en GitHub. Primera ejecución prevista: 6 de noviembre de 2026; todavía no observada.**
@@ -42,3 +60,4 @@ El lote nuevo de validación permanece DRAFT. El horario genera el lote de su fe
 [Readiness posterior a la activación, intento 2](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42149081027/attempts/2), job 127669029426: FREE_TIER_CONFIRMED=true, ENABLE_PUBLISH=true, initial_validation=true, Blogger conectado, refresh_token_expires_in=null y modelo Gemini disponible. Blogger conserva 49 LIVE y 11 DRAFT; los cinco IDs nuevos siguen DRAFT.
 
 Se comprobó en GitHub que Money Meets AI editorial está habilitado (opción Run workflow disponible) y que el archivo remoto contiene schedule con cron 17 14 * * *. El workflow editorial aún muestra cero ejecuciones; la primera programada está prevista para el 6 de noviembre a las 08:17 de Managua. Activado no significa que esa ejecución futura ya se haya completado.
+
