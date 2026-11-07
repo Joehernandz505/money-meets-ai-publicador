@@ -54,7 +54,7 @@ garantías de sus APIs nativas no se atribuyen a esta implementación sobre Gemi
 
 ## Pruebas
 
-53 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 22 nuevas de
+54 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 23 nuevas de
 fragmentos Unicode, offsets, IDs inventados, cambios de fuente, citas traducidas,
 esquema cerrado, revisión incompleta, rechazo semántico, feeds, HTTP 403, integridad
 y caducidad, y recuperación en modo publicación sin escrituras parciales.
@@ -104,3 +104,9 @@ Se habilitó una ampliación temporal máxima de ocho llamadas solo para el work
 de validación, sin modificar el límite de 24 de producción ni los valores de
 configuración que identifican los cuatro artículos ya aprobados. La ampliación
 debe quedar desactivada después de esta prueba.
+
+La recuperación real reutilizó los cuatro artículos sin nuevas llamadas; Economía
+se detuvo por un ReadTimeout de Gemini durante la revisión visual. Se añadió un
+solo reintento de conexión/timeout por solicitud al modelo, contado antes de
+enviarse dentro del límite diario. No se aplica a escrituras de Blogger ni a
+HTTP 400/401/403. La prueba de regresión verifica que se contabilicen ambos intentos.

@@ -147,6 +147,21 @@ class GroundingTests(unittest.TestCase):
                 agent.Models(config, {'calls': {day: 40}}).call('test')
             self.assertEqual(post.call_count, 1)
 
+    def test_timed_out_model_request_retries_once_and_counts_both_attempts(self):
+        import requests
+        day = datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
+        config = dict(agent.read('config.json'), max_calls_per_day=3)
+        reply = Mock(ok=True)
+        reply.json.return_value = {'candidates': [{'finishReason': 'STOP',
+            'content': {'parts': [{'text': '{"ok":true}'}]}}]}
+        with patch.dict(os.environ, {'FREE_TIER_CONFIRMED': 'true', 'GEMINI_API_KEY': 'unit-test'}), \
+             patch.object(agent.SESSION, 'post', side_effect=[requests.ReadTimeout(), reply]) as post, \
+             patch.object(agent.time, 'sleep'), patch.object(agent, 'save'):
+            state = {'calls': {day: 0}}
+            self.assertEqual(agent.Models(config, state).call('test'), {'ok': True})
+            self.assertEqual(state['calls'][day], 2)
+            self.assertEqual(post.call_count, 2)
+
     def test_literal_quote_is_not_semantic_approval(self):
         # A real quote about adults cannot automatically support a claim about children.
         self.article['claims'][0]['claim'] = 'Participaron 100 niños.'

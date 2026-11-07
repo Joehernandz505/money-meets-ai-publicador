@@ -293,10 +293,23 @@ class Models:
         generation = {'responseMimeType': 'application/json', 'temperature': 0.2, 'maxOutputTokens': 7000}
         if schema:
             generation['responseJsonSchema'] = schema
-        response = SESSION.post('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent',
-            headers={'x-goog-api-key': key}, timeout=90,
-            json={'contents': [{'parts': parts}],
-                  'generationConfig': generation})
+        for attempt in range(2):
+            try:
+                response = SESSION.post('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent',
+                    headers={'x-goog-api-key': key}, timeout=90,
+                    json={'contents': [{'parts': parts}],
+                          'generationConfig': generation})
+                break
+            except (requests.Timeout, requests.ConnectionError):
+                if attempt:
+                    raise ModelUnavailable('Gemini: conexión o tiempo de espera agotado tras dos intentos')
+                require(self.state['calls'][day] < ceiling, 'Presupuesto diario agotado')
+                # The timed-out request may have reached the provider. Count both
+                # attempts; never retry a Blogger write through this path.
+                self.state['calls'][day] += 1
+                save('data/state.json', self.state)
+                print('Gemini: un reintento de conexión dentro del límite diario', flush=True)
+                time.sleep(13)
         if not image and response.status_code in (429, 503) and os.getenv('GROQ_FREE_TIER_CONFIRMED') == 'true' and self.config['fallback_model']:
             require(os.getenv('GROQ_API_KEY'), 'Falta clave del respaldo')
             # One fallback attempt, counted in same local ceiling.
