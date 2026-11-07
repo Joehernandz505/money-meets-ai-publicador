@@ -119,6 +119,34 @@ class GroundingTests(unittest.TestCase):
             agent.discover('IA', config, [])
         self.assertEqual(get.call_count, 1)
 
+    def test_original_day_precision_does_not_invent_an_hour(self):
+        now = datetime(2026, 11, 7, 18, tzinfo=timezone.utc)
+        agent.news_current('Herramientas de IA', '2026-11-03', {'source_max_age_days': 5}, now)
+        for date in ['2026-11-02', '2026-11-08']:
+            with self.assertRaises(agent.Blocked):
+                agent.news_current('Herramientas de IA', date, {'source_max_age_days': 5}, now)
+
+    def test_modification_date_never_replaces_original_publication(self):
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup('<script type="application/ld+json">'
+            '{"@type":"Article","datePublished":"2026-11-03","dateModified":"2026-11-07"}'
+            '</script>', 'html.parser')
+        self.assertEqual(agent.publication_date(soup), '2026-11-03')
+        soup = BeautifulSoup('<script type="application/ld+json">'
+            '{"@type":"Article","dateModified":"2026-11-07"}</script>', 'html.parser')
+        self.assertIsNone(agent.publication_date(soup))
+
+    def test_undated_official_feed_uses_article_original_date(self):
+        config = {'feeds': {'Herramientas de IA': ['https://research.google/feed']},
+                  'official_domains': ['research.google'], 'source_max_age_days': 5,
+                  'tool_announcement_terms': ['gemini']}
+        feed = b'<rss><channel><item><title>Gemini routing</title><link>https://research.google/new</link></item></channel></rss>'
+        original = datetime.now(timezone.utc).date().isoformat()
+        with patch.object(agent, 'get_official', return_value=Mock(content=feed)), \
+             patch.object(agent, 'source', return_value={'published_at': original}):
+            topic = agent.discover('Herramientas de IA', config, [])
+        self.assertEqual(topic['date'], original)
+
     def test_403_skips_denied_host_without_repeated_requests(self):
         import requests
         now = datetime.now(timezone.utc).isoformat()
@@ -132,6 +160,17 @@ class GroundingTests(unittest.TestCase):
             topic, _ = agent.verified_topic('IA', {'source_max_age_days': 5}, [])
         self.assertEqual(topic['sources'], ['https://research.google/c'])
         self.assertEqual(get.call_count, 2)
+
+    def test_redirected_duplicate_is_rejected_before_generation(self):
+        now = datetime.now(timezone.utc).isoformat()
+        topics = [{'title': 'Redirect', 'sources': ['https://deepmind.google/new'], 'date': now},
+                  {'title': 'Distinct', 'sources': ['https://research.google/distinct'], 'date': now}]
+        existing = [{'title': 'Unrelated headline', 'source_urls': ['https://blog.google/used/']}]
+        with patch.object(agent, 'discover', side_effect=topics), \
+             patch.object(agent, 'source', side_effect=[{'url': 'https://blog.google/used/?utm_source=test'},
+                                                       {'url': 'https://research.google/distinct'}]):
+            topic, _ = agent.verified_topic('Herramientas de IA', {'source_max_age_days': 5}, existing)
+        self.assertEqual(topic['title'], 'Distinct')
 
     def test_checkpoints_reject_tampering_stale_sources_and_changed_policy(self):
         config = agent.read('config.json')

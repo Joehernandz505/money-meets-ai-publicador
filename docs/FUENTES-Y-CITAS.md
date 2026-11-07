@@ -54,7 +54,7 @@ garantías de sus APIs nativas no se atribuyen a esta implementación sobre Gemi
 
 ## Pruebas
 
-45 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 14 nuevas de
+49 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 18 nuevas de
 fragmentos Unicode, offsets, IDs inventados, cambios de fuente, citas traducidas,
 esquema cerrado, revisión incompleta, rechazo semántico, feeds, HTTP 403, integridad
 y caducidad, y recuperación en modo publicación sin escrituras parciales.
@@ -69,3 +69,16 @@ ausencia de otra noticia reciente. La siguiente revisión del esquema exige 5–
 secciones, dos enlaces y tres claims, con una alternativa explícita de rechazo
 para que el modelo no fabrique contenido para cumplir el formato. Se conservan
 propuestas sin validar para diagnóstico; nunca se reutilizan como aprobadas.
+
+La prueba posterior recuperó IA sin otra llamada y recibió un artículo de herramientas
+con cinco secciones, pero detectó que repetía una publicación. Se corrigió la
+comprobación de duplicados tras redirecciones ANTES de llamar al modelo.
+
+Se verificó HTTP 200 en el RSS de Google Developers y en un artículo del 3/11/2026.
+El RSS omite pubDate; su página aporta datePublished en JSON-LD. Se añadió ese
+feed oficial y la extracción de fecha original, sin sustituirla por dateModified ni
+por la hora de descarga. Las fechas de precisión diaria se conservan como tales y
+se limitan conservadoramente a cinco fechas del calendario. Máximo tres consultas
+de artículos sin fecha por feed y caché de fuentes dentro de la misma ejecución.
+Fuente oficial: https://developers.googleblog.com/ y
+https://developers.googleblog.com/feeds/posts/default/?alt=rss

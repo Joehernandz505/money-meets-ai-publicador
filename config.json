@@ -35,7 +35,8 @@
     "Herramientas de IA": [
       "https://blog.google/technology/ai/rss/",
       "https://openai.com/news/rss.xml",
-      "https://deepmind.google/blog/rss.xml"
+      "https://deepmind.google/blog/rss.xml",
+      "https://developers.googleblog.com/feeds/posts/default/?alt=rss"
     ]
   },
   "official_domains": [
@@ -59,7 +60,8 @@
     "nasa.gov",
     "openai.com",
     "deepmind.google",
-    "mit.edu"
+    "mit.edu",
+    "developers.googleblog.com"
   ],
   "image_generation_enabled": false,
   "commons_discovery_enabled": true,

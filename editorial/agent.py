@@ -78,19 +78,43 @@ def get_official(url, config):
     raise Blocked('Demasiadas redirecciones')
 
 
+def publication_date(soup):
+    for node in soup.select('meta[property="article:published_time"], meta[itemprop="datePublished"]'):
+        if node.get('content'):
+            return node['content']
+    for node in soup.select('script[type="application/ld+json"]'):
+        try:
+            data = json.loads(node.get_text())
+        except (ValueError, TypeError):
+            continue
+        entries = data if isinstance(data, list) else [data]
+        for entry in entries:
+            if isinstance(entry, dict) and entry.get('@type') in ('Article', 'NewsArticle', 'BlogPosting'):
+                if isinstance(entry.get('datePublished'), str):
+                    return entry['datePublished']
+    return None
+
+
 def source(url, config):
+    cached = config.setdefault('_source_cache', {})
+    if url in cached:
+        return cached[url]
     response = get_official(url, config)
     require('html' in response.headers.get('Content-Type', ''), 'Fuente no HTML: revisión manual necesaria')
     soup = BeautifulSoup(response.content, 'html.parser')
     title = soup.title.get_text(' ', strip=True) if soup.title else url
+    original_date = publication_date(soup)
     for node in soup(['script', 'style', 'nav', 'footer', 'header', 'noscript']):
         node.decompose()
     body = soup.find('article') or soup.find('main') or soup
     text = body.get_text(' ', strip=True)[:config['max_source_chars']]
     require(len(text) >= 400, 'Fuente vacía o acceso bloqueado')
-    return {'url': response.url, 'title': title, 'text': text,
+    result = {'url': response.url, 'title': title, 'text': text, 'published_at': original_date,
             'retrieved_at': datetime.now(timezone.utc).isoformat(),
             'sha256': hashlib.sha256(text.encode()).hexdigest()}
+    cached[url] = result
+    cached[response.url] = result
+    return result
 
 
 def discover(category, config, existing):
@@ -110,6 +134,7 @@ def discover(category, config, existing):
     candidates = []
     now = datetime.now(timezone.utc)
     for feed in config['feeds'][category]:
+        undated_checks = 0
         try:
             # One fetch per feed per execution, including failed feeds. Candidate
             # retries must not download every feed eight more times.
@@ -128,12 +153,26 @@ def discover(category, config, existing):
                 try:
                     date = parsedate_to_datetime(item.findtext('pubDate', ''))
                 except (ValueError, TypeError):
-                    continue
+                    date = None
                 tool_terms = config.get('tool_announcement_terms', [])
                 is_tool = any(' ' + normalized(term) + ' ' in ' ' + normalized(title) + ' ' for term in tool_terms)
                 category_matches = (category != 'Herramientas de IA' or is_tool) and (category != 'IA' or not is_tool)
-                if category_matches and date.tzinfo and now - timedelta(days=min(config['source_max_age_days'], 5)) <= date <= now and official(url, config) and urlparse(url).hostname not in config.get('_blocked_source_hosts', []) and not duplicate(title, existing):
-                    candidates.append({'title': title, 'sources': [url], 'date': date.isoformat()})
+                if not category_matches or not official(url, config) or urlparse(url).hostname in config.get('_blocked_source_hosts', []) or duplicate(title, existing):
+                    continue
+                original_date = date.isoformat() if date else None
+                if date is None and undated_checks < 3:
+                    # Some official RSS feeds omit dates. Read the article's
+                    # datePublished, never its update time or our retrieval time.
+                    undated_checks += 1
+                    try:
+                        original_date = source(url, config).get('published_at')
+                    except (requests.RequestException, Blocked):
+                        continue
+                try:
+                    news_current(category, original_date, config, now)
+                except Blocked:
+                    continue
+                candidates.append({'title': title, 'sources': [url], 'date': original_date})
         except (requests.RequestException, ET.ParseError, Blocked):
             continue
     require(candidates, 'Sin noticia reciente verificable en los feeds oficiales')
@@ -141,7 +180,8 @@ def discover(category, config, existing):
     used_urls.update(source_identity(u) for e in existing for u in e.get('source_urls', []))
     candidates = [x for x in candidates if not any(source_identity(u) in used_urls for u in x['sources'])]
     require(candidates, 'Todas las fuentes recientes ya se utilizaron')
-    return max(candidates, key=lambda x: datetime.fromisoformat(x['date']))
+    return max(candidates, key=lambda x: datetime.fromisoformat(
+        x['date'] + ('T00:00:00+00:00' if len(x['date']) == 10 else '')).timestamp())
 
 
 def news_current(category, published_at, config, now=None):
@@ -154,6 +194,12 @@ def news_current(category, published_at, config, now=None):
     except (ValueError, TypeError):
         raise Blocked('Fecha original de noticia inválida')
     now = now or datetime.now(timezone.utc)
+    if re.fullmatch(r'\d{4}-\d{2}-\d{2}', published_at):
+        # Preserve day precision. Five calendar dates is conservative; do not
+        # invent a publication hour or extend freshness using dateModified.
+        require(now.date() - timedelta(days=min(config['source_max_age_days'], 5) - 1) <= date.date() <= now.date(),
+                'Fecha original de día fuera de los últimos cinco días')
+        return
     require(date.tzinfo and now - timedelta(days=min(config['source_max_age_days'], 5)) <= date <= now,
             'Noticia supera cinco días o tiene fecha futura; no publicar')
 
@@ -161,6 +207,8 @@ def news_current(category, published_at, config, now=None):
 def verified_topic(category, config, existing):
     """Try the next fresh official topic when a source page is unavailable."""
     excluded = list(existing)
+    used_urls = {source_identity(s['url']) for r in read('data/state.json')['records'] for s in r.get('sources', [])}
+    used_urls.update(source_identity(u) for e in existing for u in e.get('source_urls', []))
     last_error = 'Sin fuente accesible'
     for _ in range(8):
         topic = discover(category, config, excluded)
@@ -172,6 +220,8 @@ def verified_topic(category, config, existing):
         try:
             sources = [source(url, config) for url in topic['sources']]
             require(sources, 'No hay fuente primaria')
+            require(not any(source_identity(s['url']) in used_urls for s in sources),
+                    'La fuente redirige a una noticia ya utilizada')
             return topic, sources
         except (requests.RequestException, Blocked) as error:
             status = getattr(getattr(error, 'response', None), 'status_code', None)
