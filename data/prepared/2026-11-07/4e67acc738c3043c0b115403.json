@@ -1,0 +1,200 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Cost per task: Usar clasificadores económicos para enrutar entre modelos Gemini y niveles de razonamiento",
+    "lead": "El 3 de noviembre de 2026, Sergio Villani publicó en el Google Developers Blog un análisis sobre cómo optimizar la economía de producción en agentes de código autónomo mediante clasificadores de enrutamiento.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack network switch",
+    "sections": [
+      {
+        "heading": "El coste real de las tareas en agentes autónomos",
+        "paragraphs": [
+          "El precio por millón de tokens ya no es la métrica principal que gobierna la economía de producción en los agentes de codificación autónomos. La métrica dominante actual es el costo por tarea exitosa, el cual calcula el gasto total acumulado en cada iteración de bucle, llamada a herramienta, reintento y pase de razonamiento interno dividido entre el número de tareas que superan la verificación.",
+          "Cuando un agente invoca una configuración de razonamiento profundo para cada microdecisión dentro de su estructura, se pagan precios elevados por preguntas que una configuración ligera puede responder con precisión."
+        ]
+      },
+      {
+        "heading": "La capa de enrutamiento ligero con clasificadores",
+        "paragraphs": [
+          "Para evitar este gasto innecesario, se puede añadir una capa de enrutamiento ligera que intercepte las decisiones rutinarias antes de que alcancen un modelo de razonamiento costoso. Esto se ilustra al colocar un clasificador estructurado como Jev de TypeSafe frente a las llamadas de modelos de Google Antigravity.",
+          "A diferencia de generar texto token por token, un clasificador de este tipo evalúa primitivas de clasificación estructurada en una sola pasada directa, obteniendo una elección entre opciones, una puntuación numérica o una probabilidad binaria."
+        ]
+      },
+      {
+        "heading": "Pruebas de rendimiento y lecciones sobre enrutadores",
+        "paragraphs": [
+          "En las pruebas realizadas con un banco de pruebas de 50 preguntas para agentes de codificación, se evaluó si un clasificador casi gratuito podía enrutar cada tarea hacia el modelo más económico que obtuviera la respuesta correcta. Los enrutadores basados en expresiones regulares y longitud de tokens mostraron fallos al enfrentarse a tareas no vistas previamente en el agente.",
+          "Al descomponer las consultas generales en preguntas atómicas y específicas, la separación mejoró de forma inmediata, logrando que el clasificador enrutara correctamente las tareas según la dificultad real de cada planteamiento."
+        ]
+      },
+      {
+        "heading": "Límites en los límites de salida y alternativas",
+        "paragraphs": [
+          "Un error común al construir un enrutador rápido es asumir que establecer un límite bajo de tokens de salida en un modelo de razonamiento hará que gaste menos en tareas sencillas. Las pruebas demostraron que limitar la salida no reduce el esfuerzo de pensamiento en tareas fáciles y puede llegar a romper el funcionamiento en tareas complejas.",
+          "Asimismo, se evaluaron opciones más ligeras como Flash-Lite sin razonamiento predeterminado y Gemini 3.8 Flash con un nivel de razonamiento configurado en bajo, logrando resolver la totalidad de las tareas del banco de pruebas evaluado."
+        ]
+      },
+      {
+        "heading": "Consideraciones sobre caché de contexto y reglas prácticas",
+        "paragraphs": [
+          "Las estrategias de enrutamiento y el almacenamiento en caché de contexto operan en direcciones opuestas. Si un agente alterna entre modelos distintos de un turno a otro, se pierde el descuento del caché, por lo que se recomienda mantener los turnos largos y pesados de contexto en un solo modelo y enrutar únicamente tareas cortas y autónomas.",
+          "A partir de las mediciones, se derivan reglas prácticas que sugieren iniciar con modelos rápidos en configuraciones ligeras, integrar clasificadores pequeños para derivar tareas complejas hacia modelos superiores y medir siempre el consumo real mediante herramientas de registro."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html"
+    ],
+    "claims": [
+      {
+        "claim": "El costo por tarea exitosa se define como el gasto total dividido por el número de tareas que superan la verificación.",
+        "evidence_id": "e-6e7c3855559c-0",
+        "source_url": "https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/",
+        "quote": "Cost per task: Using cheap classifiers to route across Gemini models and thinking levels\n            \n            \n            - Google Developers Blog Cost per task: Using cheap classifiers to route across Gemini models and thinking levels NOV. 3, 2026 Sergio Villani Technical Solutions Google Cloud AI Share Facebook Twitter LinkedIn Mail Per-token API prices keep falling, yet engineering bills for autonomous coding agents keep climbing. Price per million tokens isn't the metric that actually governs production economics anymore. The dominating metric is now cost per successful task: total spend across every loop iteration, tool call, retry and internal thinking pass divided by the number of tasks that pass verification. When an agent calls a high-thinking reasoning configuration for every micro-decision in its harness, you're paying deep-reasoning prices for questions a lightweight configuration already answers accurately. ",
+        "source_start": 0,
+        "source_end": 939
+      },
+      {
+        "claim": "Jev es un clasificador de salida estructurada diseñado para evaluar primitivas de clasificación en una sola pasada directa.",
+        "evidence_id": "e-6e7c3855559c-939",
+        "source_url": "https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/",
+        "quote": "To prevent this unnecessary overhead, consider adding a lightweight routing layer that can intercept routine decisions before they ever reach an expensive reasoning model. That is the premise behind wiring TypeSafe's Jev classifier in front of Google Antigravity's model calls. Rather than generating text token by token, Jev—a specialized structured-output classifier designed for high-throughput decision pipelines—evaluates structured classification primitives in a single forward pass: a Choice from a list, a numeric Score or a Noul, which returns a 0 to 1 probability for a binary statement. For full disclosure, Google has no partnership with TypeSafe, and this article is not an endorsement of TypeSafe or its products. Jev is used here as one example of a lightweight classifier, and the same routing pattern can be built with other classifiers, including Google-native ones. ",
+        "source_start": 939,
+        "source_end": 1824
+      },
+      {
+        "claim": "El banco de pruebas evaluado consistió en 50 preguntas automáticas de codificación para agentes.",
+        "evidence_id": "e-6e7c3855559c-1824",
+        "source_url": "https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/",
+        "quote": "The Getting started with discriminative models codelab, for example, runs the same kind of classifier on DiffusionGemma, Google DeepMind's open-weights model, in your own Google Cloud project. We ran a 50-question, auto-graded, coding-agent benchmark against live Gemini and Jev APIs to test whether a near-free classifier can route each task to the cheapest model that still gets it right. Here's what we learned: 1. Regex and token-length harness routers collapse on unseen agent tasks The naive way to ask Jev to route a coding task is a single broad Choice question: simple or complex . When we tested that first on 16 coding-agent tasks, Jev routed nearly everything to simple , even tasks requiring an LRU cache trace or modular exponentiation. TypeSafe's documentation warns against this exact anti-pattern. If a question weighs multiple factors or requires a meta-judgment, decompose it into an atomic check. ",
+        "source_start": 1824,
+        "source_end": 2741
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "4e67acc738c3043c0b115403",
+  "sources": [
+    {
+      "url": "https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/",
+      "title": "Cost per task: Using cheap classifiers to route across Gemini models and thinking levels\n            \n            \n            - Google Developers Blog",
+      "text": "Cost per task: Using cheap classifiers to route across Gemini models and thinking levels\n            \n            \n            - Google Developers Blog Cost per task: Using cheap classifiers to route across Gemini models and thinking levels NOV. 3, 2026 Sergio Villani Technical Solutions Google Cloud AI Share Facebook Twitter LinkedIn Mail Per-token API prices keep falling, yet engineering bills for autonomous coding agents keep climbing. Price per million tokens isn't the metric that actually governs production economics anymore. The dominating metric is now cost per successful task: total spend across every loop iteration, tool call, retry and internal thinking pass divided by the number of tasks that pass verification. When an agent calls a high-thinking reasoning configuration for every micro-decision in its harness, you're paying deep-reasoning prices for questions a lightweight configuration already answers accurately. To prevent this unnecessary overhead, consider adding a lightweight routing layer that can intercept routine decisions before they ever reach an expensive reasoning model. That is the premise behind wiring TypeSafe's Jev classifier in front of Google Antigravity's model calls. Rather than generating text token by token, Jev—a specialized structured-output classifier designed for high-throughput decision pipelines—evaluates structured classification primitives in a single forward pass: a Choice from a list, a numeric Score or a Noul, which returns a 0 to 1 probability for a binary statement. For full disclosure, Google has no partnership with TypeSafe, and this article is not an endorsement of TypeSafe or its products. Jev is used here as one example of a lightweight classifier, and the same routing pattern can be built with other classifiers, including Google-native ones. The Getting started with discriminative models codelab, for example, runs the same kind of classifier on DiffusionGemma, Google DeepMind's open-weights model, in your own Google Cloud project. We ran a 50-question, auto-graded, coding-agent benchmark against live Gemini and Jev APIs to test whether a near-free classifier can route each task to the cheapest model that still gets it right. Here's what we learned: 1. Regex and token-length harness routers collapse on unseen agent tasks The naive way to ask Jev to route a coding task is a single broad Choice question: simple or complex . When we tested that first on 16 coding-agent tasks, Jev routed nearly everything to simple , even tasks requiring an LRU cache trace or modular exponentiation. TypeSafe's documentation warns against this exact anti-pattern. If a question weighs multiple factors or requires a meta-judgment, decompose it into an atomic check. When we replaced the broad Choice question with one atomic Noul question, it fixed the separation immediately. The question was: does answering this require performing more than one sequential calculation, simulation step or logical deduction, rather than a single direct lookup, format check or one-step classification? def call_jev(question_text):\r\n    body = {\r\n        \"state\": question_text,\r\n        \"model\": \"jev-latest\",\r\n        \"questions\": {\r\n            \"multi_step\": {\r\n                \"type\": \"noul\",\r\n                \"instructions\": (\r\n                    \"Answering this requires performing more than one \"\r\n                    \"sequential calculation, simulation step, or logical \"\r\n                    \"deduction, rather than a single direct lookup, format \"\r\n                    \"check, or one-step classification.\"\r\n                ),\r\n            }\r\n        },\r\n    }\r\n    # Send the request above to the classifier's API.\r\n    # response.answers[\"multi_step\"].noul is the probability used to route. Python Copied On those initial 16 tasks, Jev routed 13 of 16 in agreement with our hand-labeled difficulty on the first run and 14 of 16 on the second pass. Many engineering teams ask whether they even need a classifier API when they can write a zero-cost regex and prompt-length heuristic in Python, matching words like sequence , modulo and race condition or escalating any prompt over 35 words. On the 16 development questions used to write those exact rules, the local heuristic scored 15 of 16, or 93.8%. To test whether that heuristic survived contact with realistic coding-agent traffic, we froze its code without changing a character and added 34 unseen held-out tasks across seven coding-agent buckets: fact extraction, schema validation, short classification, single-hop code checks, state simulation traces, math or logic chains and subtle language-semantics bugs. On the 34 held-out questions, the frozen heuristic dropped 23.2 percentage points to 70.6%. Realistic simple tasks such as extracting a port from a Kubernetes YAML manifest, a file path from a unified git diff header or a line number from a Python traceback exceeded 35 words and triggered false escalations. Conversely, concise multi-step code traces such as mutable default arguments across calls, Python dictionary key hashing on {1: \"a\", True: \"b\", 1.0: \"c\"} and C short-circuit evaluation lacked the heuristic's hardcoded puzzle words and were falsely routed to the simple path. Jev classified all 34 unseen tasks with 100.0% agreement, 34 of 34, reaching 48 of 50, or 96.0%, across the full suite. 2. MaxOutputTokens is a ceiling, not a thinking-budget dial A common mistake when building a fast-path router is assuming that setting a low maxOutputTokens cap on a reasoning model will make it spend less on easy tasks. Our 50-question data shows why that assumption fails. When we compared gemini-3.8-flash with maxOutputTokens=300 against gemini-3.8-flash with maxOutputTokens=4096 while leaving thinkingConfig at the API default, both configurations spent almost identical thinking tokens on the 27 tasks Jev labeled SIMPLE : Note: Figures reflect single-run experimental measurements on a sample test suite; actual latencies, token counts, and billed costs will vary based on prompt length, context caching, and production load. Capping the model's output at 300 tokens didn't save any money on easy tasks. The cap is only a ceiling, and easy answers never came close to it. On the easy tasks, the capped version actually cost slightly more than the uncapped one. All the cap did was break 7 of the 25 hard tasks. On six of them, the model ran out of room while still reasoning and never gave an answer. On the seventh, it squeezed its reasoning to fit, finished on time and got the answer wrong. So a Jev router that sends easy tasks to the capped model and hard ones to normal Flash got all 50 right. It still cost slightly more than skipping the router and using normal Flash for everything, and it was slower. If your cheap option doesn't actually make the model think less on easy tasks, no router can save you money. Not even a perfect one that costs nothing. 3. Benchmark Jev against the strongest setup without a router The obvious way to spend less on thinking is to ask the model to think less. So we ran a second round of tests with two lighter options: Flash-Lite, which doesn't think at all by default, and Gemini 3.8 Flash with its thinking level set to low. We added those results to the same results file, matched question by question. A note on timing. Most of the router's time per task is spent in Flash-Lite and Flash calls, which we measured in the same run and time window as the plain Flash baseline, so the speed comparison between them is fair. Jev's own decision is a small share of the total and comes from the first round. Speed comparisons against default Flash or Pro mix the two rounds, so read those as approximate. Note : Figures reflect single-run experimental measurements on a sample test suite; actual latencies, token counts, and billed costs will vary based on prompt length, context caching, and production load. The 7-bucket breakdown shows where gemini-3.5-flash-lite and the heuristic router missed tasks and how Router Jev: Flash-Lite to 3.8 LOW recovered 100% accuracy: The strongest setup without a router was Gemini 3.8 Flash on low thinking. It solved all 50 tasks. That's the number a router had to beat. The Jev router beat it. It sends every task to Flash-Lite first and escalates only what Jev flags as complex. It also solved all 50 tasks, and it can help reduce both cost and response time compared with running low thinking on everything. On prompts this short the cost difference per task is small, so for an interactive agent the shorter wait is the bigger benefit. Why it works. On its own, Flash-Lite answered every simple task in half a second but missed 6 of the 25 hard ones. Jev flagged all 6 as complex with high confidence and escalated them. That brought its cost close to what a perfect router would achieve. The keyword heuristic was cheaper , but only because it got things wrong. It sent 5 hard tasks to Flash-Lite, and 2 of them failed, for 48 of 50. Escalating to a heavier setting didn't pay here . Routing hard tasks to Flash on default thinking was cheaper than running default thinking everywhere. It still cost more than running low thinking on everything, which already solved all 50. A heavier escalation target only makes sense when the low setting starts failing. Limits: one run per setup, 50 prompts with hand-assigned difficulty and simple automatic grading. 4. Price per token doesn't tell the whole story Two things in our results only show up once you look past it. Routing and caching pull in opposite directions. Our test prompts were short, standalone tasks, and on those the Jev router helped reduce both cost and response time. Real coding agents often look different. They send the same big block of context on every turn, such as a map of the repository and the tool definitions. Agent Platform Context Caching stores that block so you pay 75% to 90% less to resend it. The catch is that a cache belongs to one model. If your agent switches between Flash-Lite and Flash from turn to turn, it either keeps two caches or loses the discount. The practical split: route short, self-contained tasks like log parsing or schema checks, and keep long, context-heavy turns on one model. Match the model to the workload. Gemini 3.1 Pro is built for deep, multi-step reasoning, and it brings that same depth to every request, including short lookups that don't need it. For a workload made mostly of quick checks and extractions, a Flash configuration is the better fit, and Pro is best saved for the tasks that need its reasoning depth. Model configurations can also apply different safety settings to security-related prompts. In our run, the Pro configuration declined two short code-security review prompts that Flash answered. If your agent performs security reviews, test those prompts on the configuration you plan to use. Cost per successful task needs the right denominator Other ways to build the router. Jev is one way to get a fast classifier, but not the only one. The Getting started with discriminative models codelab runs the same Choice, Score and Noul questions on DiffusionGemma, Google DeepMind's open-weights model, hosted on a Compute Engine GPU VM or on Cloud Run in your own Google Cloud project. An open-source server exposes the same API in front of it, so the routing code in this article only needs a different endpoint. Our results come from Jev, so measure accuracy and latency on your own tasks before switching, and keep in mind that a self-hosted model is billed by the GPU-hour rather than by the token. Taken together, the results give three practical rules. Start with Flash on low thinking before you build a router. It solved all 50 tasks and cost considerably less than the default setting. Lowering the output token limit is not a substitute, because it doesn't reduce how much the model thinks on easy tasks. Set the thinking level directly, with thinkingLevel: \"LOW\". Use Jev to route short, standalone tasks. Send simple tasks to Flash-Lite and hard ones to Flash on low thinking. Ask Jev one simple yes-or-no question per factor. In our test, this helped reduce cost and response time compared with running Flash on low thinking for everything, and came close to what a perfect router would achieve. Keep long, context-heavy turns on a single model so caching keeps working. For high-volume warehouse workloads, Jeff Nelson's BigQuery and Cloud Run cascade pattern applies the same idea. Measure what your agent actually spends. Send your agent's traces and thinking-token counts to Cloud Logging and BigQuery, so you can see which tasks drive your spend and catch truncation or retries that inflate it. The benchmark code will be published after open-source review. In summary, the most cost-effective way to run an agent is to match each task to the model that fits it. Start with a fast model on a light setting. You'll often find it already gets the job done. Then add a small, almost free classifier like Jev to send only the hard tasks to a stronger model, and ask simple yes-or-no questions rather than one broad one. Judge every option by what it costs per task done right, not per token. posted in: AI Cloud How-To Guides Industry Trends Learn Resources Previous Next Related Posts Mobile Web Tutorials How-To Guides Build Generative UI Apps with A2UI & CopilotKit Agents OCT. 29, 2026 Mobile AI How-To Guides Announcements Smaller apps and faster GPU inference with LiteRT in Google Play services OCT. 28, 2026 AI Problem-Solving Learn Agent Distraction NOV. 6, 2026",
+      "published_at": "2026-11-03",
+      "retrieved_at": "2026-11-07T19:49:03.720051+00:00",
+      "sha256": "0afecd96a07eac30256a9d9882c40dbdf57551c4bbc8727dabd8d400d2438bfe"
+    }
+  ],
+  "image": {
+    "topic": "Cost per task: Using cheap classifiers to route across Gemini models and thinking levels",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "author": "Federal Bureau of Investigation",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Rack de servidores desordenado con cables de red de colores naranja, amarillo y azul conectado a equipos de telecomunicaciones.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-07T19:49:39.342387+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2025-12-22 02:02:36",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "EFTA00002522 - Cluttered server rack filled with colorful cables and networking equipment",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Computer racks|PD US Government|Ubiquiti|Uploaded with pattypan|PD US DOJ|CC-PD-Mark|Network switches|2019 FBI raid on Epstein's private island",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Part of Epstein Files released by the DOJ on December 19 2025",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "12 August 2019 (FBI search of Jeffrey Epstein's private island of Little St. James)",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.justice.gov/epstein/doj-disclosures\">https://www.justice.gov/epstein/doj-disclosures</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/Category:Federal_Bureau_of_Investigation\" title=\"Category:Federal Bureau of Investigation\">Federal Bureau of Investigation</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "86ac2b4373451e8fa1f8cd6b438d779356276ac5c9aa36d102e512927310211d"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 3 de noviembre de 2026, Sergio Villani publicó en el Google Developers Blog un análisis sobre cómo optimizar la economía de producción en agentes de código autónomo mediante clasificadores de enrutamiento.</p><figure style=\"margin:30px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"Rack de servidores desordenado con cables de red de colores naranja, amarillo y azul conectado a equipos de telecomunicaciones.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Federal Bureau of Investigation, vía <a href=\"https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>El coste real de las tareas en agentes autónomos</h2><p>El precio por millón de tokens ya no es la métrica principal que gobierna la economía de producción en los agentes de codificación autónomos. La métrica dominante actual es el costo por tarea exitosa, el cual calcula el gasto total acumulado en cada iteración de bucle, llamada a herramienta, reintento y pase de razonamiento interno dividido entre el número de tareas que superan la verificación.</p><p>Cuando un agente invoca una configuración de razonamiento profundo para cada microdecisión dentro de su estructura, se pagan precios elevados por preguntas que una configuración ligera puede responder con precisión.</p><h2>La capa de enrutamiento ligero con clasificadores</h2><p>Para evitar este gasto innecesario, se puede añadir una capa de enrutamiento ligera que intercepte las decisiones rutinarias antes de que alcancen un modelo de razonamiento costoso. Esto se ilustra al colocar un clasificador estructurado como Jev de TypeSafe frente a las llamadas de modelos de Google Antigravity.</p><p>A diferencia de generar texto token por token, un clasificador de este tipo evalúa primitivas de clasificación estructurada en una sola pasada directa, obteniendo una elección entre opciones, una puntuación numérica o una probabilidad binaria.</p><h2>Pruebas de rendimiento y lecciones sobre enrutadores</h2><p>En las pruebas realizadas con un banco de pruebas de 50 preguntas para agentes de codificación, se evaluó si un clasificador casi gratuito podía enrutar cada tarea hacia el modelo más económico que obtuviera la respuesta correcta. Los enrutadores basados en expresiones regulares y longitud de tokens mostraron fallos al enfrentarse a tareas no vistas previamente en el agente.</p><p>Al descomponer las consultas generales en preguntas atómicas y específicas, la separación mejoró de forma inmediata, logrando que el clasificador enrutara correctamente las tareas según la dificultad real de cada planteamiento.</p><h2>Límites en los límites de salida y alternativas</h2><p>Un error común al construir un enrutador rápido es asumir que establecer un límite bajo de tokens de salida en un modelo de razonamiento hará que gaste menos en tareas sencillas. Las pruebas demostraron que limitar la salida no reduce el esfuerzo de pensamiento en tareas fáciles y puede llegar a romper el funcionamiento en tareas complejas.</p><p>Asimismo, se evaluaron opciones más ligeras como Flash-Lite sin razonamiento predeterminado y Gemini 3.8 Flash con un nivel de razonamiento configurado en bajo, logrando resolver la totalidad de las tareas del banco de pruebas evaluado.</p><h2>Consideraciones sobre caché de contexto y reglas prácticas</h2><p>Las estrategias de enrutamiento y el almacenamiento en caché de contexto operan en direcciones opuestas. Si un agente alterna entre modelos distintos de un turno a otro, se pierde el descuento del caché, por lo que se recomienda mantener los turnos largos y pesados de contexto en un solo modelo y enrutar únicamente tareas cortas y autónomas.</p><p>A partir de las mediciones, se derivan reglas prácticas que sugieren iniciar con modelos rápidos en configuraciones ligeras, integrar clasificadores pequeños para derivar tareas complejas hacia modelos superiores y medir siempre el consumo real mediante herramientas de registro.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/\">Cost per task: Using cheap classifiers to route across Gemini models and thinking levels\n            \n            \n            - Google Developers Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-07.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html\">Ingeniería de contexto: por qué darle más información a la IA no siempre ayuda</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html\">Los centros de datos podrían consumir 950 TWh en 2030: la IA también necesita enchufes</a></li></ul></div>",
+  "news_published_at": "2026-11-03",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "c47840df23ad794d3a829592d386bc9e56707180d7aa82383d4a1b1cd20e5d61",
+  "validation_sha256": "1bd941504a585278b3b3c6bc7a20db372668aca124be0e214ec6d8a5f07b2ad6"
+}

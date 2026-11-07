@@ -1,76 +1,68 @@
 {
   "article": {
     "blocked": "",
-    "title": "Agile Deliberation: Cómo la inteligencia artificial ayuda a definir zonas grises",
-    "lead": "El 4 de noviembre de 2026, investigadores de Google Research presentaron Agile Deliberation, un marco de trabajo diseñado para entrenar clasificadores de imágenes en categorías subjetivas mediante una colaboración iterativa entre humanos y sistemas de inteligencia artificial.",
+    "title": "Verificación formal de aplicaciones web completas escritas por agentes con PDD Kit",
+    "lead": "Microsoft Research ha presentado PDD Kit, un kit de herramientas para el desarrollo impulsado por pruebas (Proof-Driven Development) diseñado para verificar formalmente el código generado por agentes de inteligencia artificial en aplicaciones web de pila completa.",
     "person": "",
     "facts": [],
-    "image_query": "computer server rack screen",
+    "image_query": "server rack code editor",
     "sections": [
       {
-        "heading": "El desafío de entrenar modelos en categorías subjetivas",
+        "heading": "El desafío de revisar código generado por IA",
         "paragraphs": [
-          "Los modelos de aprendizaje automático suelen aprender a reconocer el mundo a partir de ejemplos etiquetados por personas bajo el supuesto de que el etiquetador posee una definición clara y estable. Esto funciona bien con categorías objetivas como una señal de tráfico, pero falla en dominios subjetivos donde los límites cambian según el contexto cultural o la experiencia personal."
+          "A medida que los agentes de inteligencia artificial generan grandes volúmenes de código para aplicaciones completas, la revisión tradicional línea por línea se vuelve insostenible. Aunque los desarrolladores suelen establecer un plan en lenguaje natural como contrato, los agentes pueden desviarse de él, implementando soluciones distintas y añadiendo pruebas que solo validan su propio código en lugar de la intención original del usuario."
         ]
       },
       {
-        "heading": "Las dos fases del marco de trabajo",
+        "heading": "¿Qué es el desarrollo impulsado por pruebas?",
         "paragraphs": [
-          "Para resolver esta ambigüedad, Agile Deliberation divide el proceso en dos etapas estructuradas: el alcance del concepto y la iteración del concepto. En la primera fase, el sistema ayuda al usuario a descomponer una idea amplia en subcategorías positivas y exclusiones explícitas para establecer una base sólida."
+          "Para cerrar la brecha entre la intención del usuario y el código final, Microsoft introduce el Proof-Driven Development (PDD). El kit de herramientas PDD Kit opera dentro de entornos de planificación colaborativa como Chopin, guiando a los equipos para estructurar la intención en artefactos claros y verificables."
         ]
       },
       {
-        "heading": "Iteración activa con modelos de lenguaje visual",
+        "heading": "Verificación formal frente a verificación empírica",
         "paragraphs": [
-          "En la segunda fase, el sistema utiliza modelos de lenguaje visual para identificar y mostrar imágenes semánticas en la frontera que desafían las definiciones actuales. Esto obliga al usuario a reflexionar sobre supuestos ocultos y actualizar las reglas, alimentando un bucle automático de optimización de instrucciones."
+          "El enfoque combina dos mecanismos de validación. La verificación formal utiliza pruebas matemáticas en Verus para asegurar que el código cumple con su especificación ante cualquier entrada posible. Por otro lado, la verificación empírica recurre a pruebas tradicionales para cubrir aspectos que una demostración matemática no alcanza, como interfaces de usuario o bibliotecas de terceros."
         ]
       },
       {
-        "heading": "Resultados de las pruebas en sesiones en vivo",
+        "heading": "Aplicación práctica en una tienda en Rust",
         "paragraphs": [
-          "Los investigadores evaluaron el sistema en dieciocho sesiones en vivo de una hora y media en dominios como alimentos saludables y moderación de contenido. Los resultados mostraron que el método reduce la fatiga cognitiva y genera modelos con un rendimiento superior en comparación con las líneas base tradicionales."
+          "Para demostrar su integración, los investigadores probaron PDD Kit en Pet Store, una aplicación web de pila completa escrita en Rust que incluye gestión de inventario, pedidos y autenticación de usuarios. El proceso se centró en verificar rigurosamente la lógica de inicio de sesión para evitar vulnerabilidades críticas de acceso."
         ]
       },
       {
-        "heading": "Disponibilidad para la comunidad de investigación",
+        "heading": "Del plan en lenguaje natural al contrato matemático",
         "paragraphs": [
-          "Para apoyar a la comunidad científica, los creadores han publicado el código y los algoritmos subyacentes en GitHub. El trabajo fue desarrollado mediante una estrecha colaboración entre Google Research y Google Ads."
+          "Durante el flujo de trabajo, PDD Kit plantea preguntas estructuradas antes de generar código, ayudando a resolver ambigüedades. El resultado se traduce en especificaciones formales con cláusulas de garantía que el sistema comprueba automáticamente durante la compilación, asegurando que las reglas de negocio se cumplan sin requerir conocimientos avanzados en métodos formales."
         ]
       }
     ],
     "related_urls": [
-      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-los.html",
-      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
     ],
     "claims": [
       {
-        "claim": "Agile Deliberation se presentó el 4 de noviembre de 2026 por Otilia Stretcu y Leijie Wang de Google Research.",
-        "evidence_id": "e-eea3bc0beb39-0"
+        "claim": "PDD Kit ayuda a los ingenieros a convertir su intención en una especificación formal para probar el código escrito por un agente.",
+        "evidence_id": "e-b6f9419dbb19-0"
       },
       {
-        "claim": "El marco de trabajo aborda los desafíos de construir clasificadores de IA para categorías subjetivas mediante un flujo interactivo.",
-        "evidence_id": "e-eea3bc0beb39-0"
+        "claim": "Verus es un lenguaje de pruebas para Rust codesarrollado por Microsoft Research y otras instituciones académicas.",
+        "evidence_id": "e-b6f9419dbb19-4704"
       },
       {
-        "claim": "El sistema divide la definición de un concepto subjetivo en dos etapas estructuradas: alcance del concepto e iteración del concepto.",
-        "evidence_id": "e-eea3bc0beb39-2829"
-      },
-      {
-        "claim": "Se evaluó el marco mediante 18 sesiones en vivo de 1,5 horas con participantes humanos en lugar de pruebas simuladas.",
-        "evidence_id": "e-eea3bc0beb39-1849"
-      },
-      {
-        "claim": "El código y los algoritmos subyacentes se han publicado en GitHub para apoyar a la comunidad de investigación.",
-        "evidence_id": "e-eea3bc0beb39-1849"
+        "claim": "Pet Store es una aplicación web de pila completa escrita en Rust que utiliza Axum y SQLite en el backend.",
+        "evidence_id": "e-b6f9419dbb19-5703"
       }
     ]
   },
   "topic": {
-    "title": "Agile Deliberation: How AI helps humans define the gray areas",
+    "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
     "sources": [
-      "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/"
+      "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/"
     ],
-    "date": "2026-11-04T18:07:05+00:00"
+    "date": "2026-11-05T16:00:00+00:00"
   },
   "category": "IA",
   "status": "unvalidated",

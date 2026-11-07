@@ -1,0 +1,96 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Donald Knuth: algoritmos, enseñanza y tipografía digital",
+    "lead": "Donald Knuth es una figura central en la informática por su trabajo fundacional en algoritmos, la creación de la tipografía TeX y su obra pedagógica sobre programación.",
+    "person": "Donald Knuth",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "1938"
+      },
+      {
+        "label": "Lugar",
+        "value": "Milwaukee, Wisconsin"
+      },
+      {
+        "label": "Formación",
+        "value": "BS y MS en matemáticas de Case Institute of Technology (1960); PhD en matemáticas de Caltech (1963)"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Creación de la tipografía TeX y la serie The Art of Computer Programming"
+      },
+      {
+        "label": "Proyectos",
+        "value": "The Art of Computer Programming, TeX"
+      },
+      {
+        "label": "Actualización",
+        "value": "7 de noviembre de 2026"
+      }
+    ],
+    "image_query": "historic computer desk",
+    "sections": [
+      {
+        "heading": "Los cimientos de la informática y la matemática",
+        "paragraphs": [
+          "Donald Knuth nació en Milwaukee, Wisconsin, en 1938. Su formación académica se desarrolló en el ámbito de las matemáticas, obteniendo su licenciatura y maestría en el Case Institute of Technology en 1960, y posteriormente completando su doctorado en Caltech en 1963."
+        ]
+      },
+      {
+        "heading": "La obra de referencia en la pedagogía de la computación",
+        "paragraphs": [
+          "A lo largo de su carrera de publicaciones, Knuth es reconocido por escribir la clásica serie en varios volúmenes titulada The Art of Computer Programming, considerada una guía fundamental en la enseñanza de las ciencias de la computación. Su enfoque combina la rigorosa teoría matemática con el análisis detallado de los algoritmos utilizados por los sistemas informáticos."
+        ]
+      },
+      {
+        "heading": "El desarrollo de la tipografía digital con TeX",
+        "paragraphs": [
+          "En 1977, Knuth ideó el lenguaje de composición tipográfica TeX ante su descontento con la calidad del diseño propuesto para un nuevo volumen de su obra principal. Este sistema se consolidó con el tiempo como un estándar mundial para la edición de documentos técnicos y científicos."
+        ]
+      },
+      {
+        "heading": "Docencia e influencia en Stanford",
+        "paragraphs": [
+          "Desde 1968, Knuth se desempeñó como profesor de planta en la Universidad de Stanford, donde influyó en el pensamiento de generaciones de estudiantes y profesionales del sector mediante su labor docente e investigadora."
+        ]
+      },
+      {
+        "heading": "Reconocimientos a una trayectoria destacada",
+        "paragraphs": [
+          "El trabajo de Knuth ha sido reconocido con múltiples galardones a nivel internacional, entre los que figuran el Premio Turing de la ACM en 1974, la Medalla Nacional de Ciencia en 1979 y el Premio Kyoto en 1996, reflejando su impacto duradero en la disciplina."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/tim-berners-lee-el-creador-de-la-web.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/douglas-engelbart-el-inventor-que.html"
+    ],
+    "claims": [
+      {
+        "claim": "Donald Knuth nació en 1938 en Milwaukee, Wisconsin.",
+        "evidence_id": "e-f9ee4f8e9b45-0"
+      },
+      {
+        "claim": "Knuth obtuvo su doctorado en matemáticas de Caltech en 1963.",
+        "evidence_id": "e-f9ee4f8e9b45-0"
+      },
+      {
+        "claim": "En 1977, Knuth inventó el lenguaje de composición tipográfica TeX.",
+        "evidence_id": "e-f9ee4f8e9b45-850"
+      }
+    ]
+  },
+  "topic": {
+    "person": "Donald Knuth",
+    "title": "Donald Knuth: algoritmos, enseñanza y tipografía digital",
+    "sources": [
+      "https://computerhistory.org/profile/donald-knuth/",
+      "https://computerhistory.org/profile/donald-e-knuth/"
+    ]
+  },
+  "category": "Biografías",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

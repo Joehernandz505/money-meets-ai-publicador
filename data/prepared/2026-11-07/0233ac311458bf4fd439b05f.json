@@ -1,0 +1,200 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G",
+    "lead": "Durante el último año, el uso global del software NVIDIA AI Aerial y Sionna se ha multiplicado por diez, superando el millón de descargas en herramientas de código abierto para 5G y 6G.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack network cables",
+    "sections": [
+      {
+        "heading": "Crecimiento de las herramientas abiertas",
+        "paragraphs": [
+          "Hace un año, NVIDIA liberó bajo código abierto su software inalámbrico Aerial, sumándose a Sionna y a un conjunto más amplio de herramientas destinadas a acelerar la creación de redes 6G de próxima generación. Estas plataformas combinan la simulación y el entrenamiento de inteligencia artificial con experimentos en sistemas inalámbricos reales.",
+          "En la actualidad, instituciones académicas y de investigación de todo el mundo emplean estas soluciones para diseñar redes preparadas para la tecnología 6G. El objetivo va más allá de la simple transmisión de datos, abarcando la recepción eficaz de señales y la adaptación en tiempo real."
+        ]
+      },
+      {
+        "heading": "Comunicaciones orientadas a objetivos para robots",
+        "paragraphs": [
+          "Una de las aplicaciones prácticas explora cómo mejorar el tiempo de respuesta de los robots móviles en entornos dinámicos, como almacenes o espacios de trabajo industriales. En lugar de transmitir imágenes completas de forma continua, el sistema emplea comunicaciones semánticas para enviar descripciones compactas de objetos y posiciones.",
+          "En pruebas realizadas en King's College London utilizando un brazo robótico conectado a un NVIDIA Jetson AGX Orin con Sionna, este enfoque redujo el tiempo de finalización de tareas hasta en un 52,6 % frente al envío periódico de imágenes."
+        ]
+      },
+      {
+        "heading": "Receptores neuronales frente a interferencias",
+        "paragraphs": [
+          "Las condiciones cambiantes del radio y las interferencias dificultan a veces la decodificación de las señales inalámbricas. Para resolverlo, los receptores basados en inteligencia artificial aprenden a recuperar información de manera más eficiente.",
+          "SoftBank demostró la integración de un receptor neuronal en la plataforma NVIDIA Aerial CUDA-Accelerated RAN, logrando una mayor velocidad de enlace ascendente en pruebas controladas con teléfonos inteligentes comerciales frente a receptores convencionales."
+        ]
+      },
+      {
+        "heading": "Eficiencia energética y predicción de demanda",
+        "paragraphs": [
+          "A medida que las redes 6G conecten un mayor volumen de dispositivos, la gestión del consumo eléctrico será crítica. En la Universidad de Leeds, los investigadores desarrollaron un sistema capaz de predecir la demanda de red con diez minutos de antelación para optimizar el apagado temporal de estaciones base.",
+          "Utilizando un entorno portátil basado en NVIDIA DGX Spark, el equipo registró una reducción del 45,6 % en el consumo de energía de la red de acceso radioeléctrico, manteniendo la conectividad de los dispositivos."
+        ]
+      },
+      {
+        "heading": "Aceleración de simulaciones en radiofrecuencia",
+        "paragraphs": [
+          "El Centro Tecnològic de Telecomunicacions de Catalunya ha integrado modelos de canales de radio acelerados por GPU en su simulador de red 5G-LENA. Esta mejora redujo los tiempos de simulación de tres horas a un intervalo de entre 10 y 20 minutos.",
+          "Esta optimización permite a los equipos de ingeniería ensayar y comparar un mayor número de diseños de red antes de llevar a cabo costosos despliegues en entornos reales."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-electricidad-de-bajas-emisiones.html"
+    ],
+    "claims": [
+      {
+        "claim": "El uso global del software NVIDIA AI Aerial y NVIDIA Sionna se ha multiplicado por diez durante el último año.",
+        "evidence_id": "e-eccafdac15d6-0",
+        "source_url": "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks/",
+        "quote": "A year ago, NVIDIA open sourced its Aerial wireless software , joining Sionna and a broader suite of open source tools for accelerating next-generation 6G network development. Together, they give researchers a foundation for testing ideas, comparing results and building on each other’s work — connecting simulation and AI training with experiments on real over-the-air wireless systems. Today, researchers and developers are using these tools to build 6G-ready networks that do more than just transmit data — receiving signals more effectively, keeping robots and autonomous systems connected when it matters most, and adapting in real time as devices move through the world. Over the past year, global developer adoption of NVIDIA AI Aerial and NVIDIA Sionna software has grown 10x, while NVIDIA’s open source 5G/6G tools have surpassed 1 million downloads. More than 8,000 research and academic institutions worldwide are using these platforms. ",
+        "source_start": 0,
+        "source_end": 948
+      },
+      {
+        "claim": "En las pruebas de King's College London con un brazo robótico, el enfoque redujo el tiempo de tarea hasta en un 52,6 %.",
+        "evidence_id": "e-eccafdac15d6-1921",
+        "source_url": "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks/",
+        "quote": "At King’s College London , researchers connected a camera-equipped robot arm to an NVIDIA Jetson AGX Orin running NVIDIA Sionna, which supports both software-defined 5G network and edge AI processing. In fruit-packing and cube-stacking experiments with deliberately introduced faults, the approach reduced robot task completion time by up to 52.6% and improved task success compared with sending periodic images. In addition to quicker responses and less processing overhead, the system also proved more resilient — detecting dropped objects, recovering from unsuccessful actions and, in configurations using a digital twin, checking planned movements for potential collisions before execution. Networks That Learn to Receive Signals Better For a firefighter receiving live drone footage or a rescue team searching for a missing person, timely images can help guide urgent decisions. ",
+        "source_start": 1921,
+        "source_end": 2805
+      },
+      {
+        "claim": "Investigadores de la Universidad de Leeds lograron una reducción del 45,6 % en el consumo de energía de la red de acceso radioeléctrico.",
+        "evidence_id": "e-eccafdac15d6-4615",
+        "source_url": "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks/",
+        "quote": "The team tested their approach using a portable, NVIDIA DGX Spark -powered 5G “network-in-a-box” alongside a digital twin for validating decisions against real wireless equipment. The result: researchers reported a 45.6% reduction in RAN power consumption relative to a full-power baseline while maintaining device connectivity. Networks That Can Be Tested Faster — Before They’re Built Before deploying a network, researchers need to know how it will perform when hundreds of devices compete for connections or radio signals run into interference. Simulating these conditions helps teams evaluate designs before committing to costly equipment and field trials. But realistic simulations can take hours, limiting how many ideas researchers can explore. The Centre Tecnològic de Telecomunicacions de Catalunya (CTTC) is accelerating that process by bringing GPU-accelerated radio channel models, running on ACAR, into CTTC’s open source 5G-LENA network simulator. ",
+        "source_start": 4615,
+        "source_end": 5578
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "0233ac311458bf4fd439b05f",
+  "sources": [
+    {
+      "url": "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks/",
+      "title": "How NVIDIA Open Source Tools Are Helping Researchers Build Next-Generation 6G Networks | NVIDIA Blog",
+      "text": "A year ago, NVIDIA open sourced its Aerial wireless software , joining Sionna and a broader suite of open source tools for accelerating next-generation 6G network development. Together, they give researchers a foundation for testing ideas, comparing results and building on each other’s work — connecting simulation and AI training with experiments on real over-the-air wireless systems. Today, researchers and developers are using these tools to build 6G-ready networks that do more than just transmit data — receiving signals more effectively, keeping robots and autonomous systems connected when it matters most, and adapting in real time as devices move through the world. Over the past year, global developer adoption of NVIDIA AI Aerial and NVIDIA Sionna software has grown 10x, while NVIDIA’s open source 5G/6G tools have surpassed 1 million downloads. More than 8,000 research and academic institutions worldwide are using these platforms. The projects emerging today offer a view of how future networks could look. Each addresses a different challenge, but together point toward a broader ambition for building AI-native 6G networks that deliver connectivity, computing and sensing over a converged software-defined platform for billions of people, machines and agents. Networks That Help Robots React Faster A robot picking up an object needs to understand its surroundings and act before they change. When the AI powering that decision runs on a nearby server or in the cloud, the wireless connection becomes part of the response time. Researchers are exploring a more efficient approach called goal-oriented semantic communications. Instead of sending full images, robots transmit compact descriptions of objects, their positions and their relationships. Transmitting just as much information as needed allows robots to more quickly respond, especially in dynamic environments like workplaces and warehouses. At King’s College London , researchers connected a camera-equipped robot arm to an NVIDIA Jetson AGX Orin running NVIDIA Sionna, which supports both software-defined 5G network and edge AI processing. In fruit-packing and cube-stacking experiments with deliberately introduced faults, the approach reduced robot task completion time by up to 52.6% and improved task success compared with sending periodic images. In addition to quicker responses and less processing overhead, the system also proved more resilient — detecting dropped objects, recovering from unsuccessful actions and, in configurations using a digital twin, checking planned movements for potential collisions before execution. Networks That Learn to Receive Signals Better For a firefighter receiving live drone footage or a rescue team searching for a missing person, timely images can help guide urgent decisions. But interference and changing radio conditions can make wireless signals harder to decode, causing errors and retransmissions that delay information from the field. AI receivers address this challenge by learning to recover information from incoming signals more effectively. Better reception could help responders maintain a clearer, more current view of a fire scene or search area. SoftBank demonstrated this by integrating a neural receiver into NVIDIA Aerial CUDA-Accelerated RAN (ACAR) and testing it with a commercial 5G smartphone. In controlled tests with interference, the neural receiver delivered higher uplink throughput than a conventional receiver at all 15 tested settings, with a maximum gain of roughly 60% . Another way to improve reception is to teach receivers about the environments where they operate. Using NVIDIA Aerial Testbed, ETH Zurich researchers found that tuning neural receivers using local measurements reduced block error rates by more than one-third compared with selected pretrained versions. Networks That Learn When to Save Power As 6G connects more devices and supports more AI applications, managing energy demand will become increasingly important. For example, a network may need enough capacity to serve a busy stadium, but demand changes when the crowd leaves. AI can help identify when spare capacity can power down — and when it needs to come back online — so operators can reduce electricity use without dropping connections. At the University of Leeds , researchers developed a system that predicts network demand 10 minutes ahead and uses those forecasts to guide base station sleep decisions. Before powering down, it checks that neighboring active stations can continue serving affected devices and monitors for changes that require capacity to be restored. The team tested their approach using a portable, NVIDIA DGX Spark -powered 5G “network-in-a-box” alongside a digital twin for validating decisions against real wireless equipment. The result: researchers reported a 45.6% reduction in RAN power consumption relative to a full-power baseline while maintaining device connectivity. Networks That Can Be Tested Faster — Before They’re Built Before deploying a network, researchers need to know how it will perform when hundreds of devices compete for connections or radio signals run into interference. Simulating these conditions helps teams evaluate designs before committing to costly equipment and field trials. But realistic simulations can take hours, limiting how many ideas researchers can explore. The Centre Tecnològic de Telecomunicacions de Catalunya (CTTC) is accelerating that process by bringing GPU-accelerated radio channel models, running on ACAR, into CTTC’s open source 5G-LENA network simulator. These models calculate how wireless signals travel between antennas and devices — a computation that grows increasingly demanding as simulated networks grow. In an early evaluation, the approach reduced simulation runtime from approximately three hours to 10-20 minutes, depending on the integration, while preserving the expected statistical behavior and network performance. Faster simulations let researchers compare more designs, investigate more demanding scenarios and refine ideas sooner. As the industry develops 6G, this could shorten the path from a proposed innovation to a thoroughly evaluated network design — helping teams build better connectivity before deploying it in the real world. At NVIDIA GTC Washington, D.C., attend 6G Developer Sessions where researchers and developers will showcase more innovations shaping the future of wireless networks. NVIDIA AI Aerial and NVIDIA Sionna are available on GitHub. The Best of GTC Berlin Deep dive on tech advances. Watch On Demand Recent News AI Infrastructure Vera Delivers the Best of Both Worlds: Highest Throughput and Fastest Agents November 5, 2026 Robotics Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents November 5, 2026 AI Infrastructure More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge November 5, 2026 Gaming ‘Hogwarts Legacy’ Gets a Magical NVIDIA DLSS 5 Upgrade on GeForce NOW November 5, 2026 View All Recent News Categories: AI AI Infrastructure Software Tags: 6G Open Source Telecommunications Related News Gaming Slice Into GFN Thursday: ‘Phantom Blade Zero’ Launches on GeForce NOW Oct 29, 2026 Gaming Cloud Deployment Incoming: ‘Call of Duty: Modern Warfare 4’ Arrives on GeForce NOW Oct 22, 2026 Gaming Dial Up the Cloud: NVIDIA DLSS 4.5 Controls Arrive on GeForce NOW Oct 15, 2026 Gaming Rally Up: ‘Gears of War: E-Day’ Launches on GeForce NOW Oct 8, 2026",
+      "published_at": "2026-11-06T16:00:35+00:00",
+      "retrieved_at": "2026-11-07T19:49:54.912494+00:00",
+      "sha256": "5c4a90d8f6435b43972944ff6e5a274ec5072ea8dd16c2715d1a4ca006774a1c"
+    }
+  ],
+  "image": {
+    "topic": "How NVIDIA Open Source Tools Are Helping Researchers Build Next-Generation 6G Networks",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "author": "Federal Bureau of Investigation",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Rack de servidores desordenado con cables de fibra óptica y red de colores",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-07T19:50:26.560069+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2025-12-22 02:02:36",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "EFTA00002522 - Cluttered server rack filled with colorful cables and networking equipment",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Computer racks|PD US Government|Ubiquiti|Uploaded with pattypan|PD US DOJ|CC-PD-Mark|Network switches|2019 FBI raid on Epstein's private island",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Part of Epstein Files released by the DOJ on December 19 2025",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "12 August 2019 (FBI search of Jeffrey Epstein's private island of Little St. James)",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.justice.gov/epstein/doj-disclosures\">https://www.justice.gov/epstein/doj-disclosures</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/Category:Federal_Bureau_of_Investigation\" title=\"Category:Federal Bureau of Investigation\">Federal Bureau of Investigation</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "86ac2b4373451e8fa1f8cd6b438d779356276ac5c9aa36d102e512927310211d"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">Durante el último año, el uso global del software NVIDIA AI Aerial y Sionna se ha multiplicado por diez, superando el millón de descargas en herramientas de código abierto para 5G y 6G.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"Rack de servidores desordenado con cables de fibra óptica y red de colores\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Federal Bureau of Investigation, vía <a href=\"https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Crecimiento de las herramientas abiertas</h2><p>Hace un año, NVIDIA liberó bajo código abierto su software inalámbrico Aerial, sumándose a Sionna y a un conjunto más amplio de herramientas destinadas a acelerar la creación de redes 6G de próxima generación. Estas plataformas combinan la simulación y el entrenamiento de inteligencia artificial con experimentos en sistemas inalámbricos reales.</p><p>En la actualidad, instituciones académicas y de investigación de todo el mundo emplean estas soluciones para diseñar redes preparadas para la tecnología 6G. El objetivo va más allá de la simple transmisión de datos, abarcando la recepción eficaz de señales y la adaptación en tiempo real.</p><h2>Comunicaciones orientadas a objetivos para robots</h2><p>Una de las aplicaciones prácticas explora cómo mejorar el tiempo de respuesta de los robots móviles en entornos dinámicos, como almacenes o espacios de trabajo industriales. En lugar de transmitir imágenes completas de forma continua, el sistema emplea comunicaciones semánticas para enviar descripciones compactas de objetos y posiciones.</p><p>En pruebas realizadas en King&#x27;s College London utilizando un brazo robótico conectado a un NVIDIA Jetson AGX Orin con Sionna, este enfoque redujo el tiempo de finalización de tareas hasta en un 52,6 % frente al envío periódico de imágenes.</p><h2>Receptores neuronales frente a interferencias</h2><p>Las condiciones cambiantes del radio y las interferencias dificultan a veces la decodificación de las señales inalámbricas. Para resolverlo, los receptores basados en inteligencia artificial aprenden a recuperar información de manera más eficiente.</p><p>SoftBank demostró la integración de un receptor neuronal en la plataforma NVIDIA Aerial CUDA-Accelerated RAN, logrando una mayor velocidad de enlace ascendente en pruebas controladas con teléfonos inteligentes comerciales frente a receptores convencionales.</p><h2>Eficiencia energética y predicción de demanda</h2><p>A medida que las redes 6G conecten un mayor volumen de dispositivos, la gestión del consumo eléctrico será crítica. En la Universidad de Leeds, los investigadores desarrollaron un sistema capaz de predecir la demanda de red con diez minutos de antelación para optimizar el apagado temporal de estaciones base.</p><p>Utilizando un entorno portátil basado en NVIDIA DGX Spark, el equipo registró una reducción del 45,6 % en el consumo de energía de la red de acceso radioeléctrico, manteniendo la conectividad de los dispositivos.</p><h2>Aceleración de simulaciones en radiofrecuencia</h2><p>El Centro Tecnològic de Telecomunicacions de Catalunya ha integrado modelos de canales de radio acelerados por GPU en su simulador de red 5G-LENA. Esta mejora redujo los tiempos de simulación de tres horas a un intervalo de entre 10 y 20 minutos.</p><p>Esta optimización permite a los equipos de ingeniería ensayar y comparar un mayor número de diseños de red antes de llevar a cabo costosos despliegues en entornos reales.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks/\">How NVIDIA Open Source Tools Are Helping Researchers Build Next-Generation 6G Networks | NVIDIA Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-07.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html\">Los centros de datos podrían consumir 950 TWh en 2030: la IA también necesita enchufes</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-electricidad-de-bajas-emisiones.html\">La electricidad de bajas emisiones apunta al 50 % mundial en 2030: la red decide cuánto se aprovecha</a></li></ul></div>",
+  "news_published_at": "2026-11-06T16:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "ea0640ab0facc5bfdc257ff15f4dd0aa48847440ded6246bf53b2a1894f7abfe",
+  "validation_sha256": "96c120dd2be30a2b8d2c22c08792bda96794667991f849a5e2b909794b52af3f"
+}

@@ -1,73 +1,73 @@
 {
   "article": {
     "blocked": "",
-    "title": "Gemini Omni 1.2 Flash: creación de vídeo de 15 segundos y menor precio",
-    "lead": "El 5 de noviembre de 2026, Google DeepMind anunció el lanzamiento de Gemini Omni 1.2 Flash, una actualización orientada a la creación de vídeo con una reducción del 30% en su coste y soporte nativo para clips de hasta 15 segundos.",
+    "title": "Cost per task: Usar clasificadores económicos para enrutar entre modelos Gemini y niveles de razonamiento",
+    "lead": "El 3 de noviembre de 2026, Sergio Villani publicó en el Google Developers Blog un análisis sobre cómo optimizar la economía de producción en agentes de código autónomo mediante clasificadores de enrutamiento.",
     "person": "",
     "facts": [],
-    "image_query": "server rack workflow screen",
+    "image_query": "server rack network switch",
     "sections": [
       {
-        "heading": "Una novedad pensada para la creación de vídeo",
+        "heading": "El coste real de las tareas en agentes autónomos",
         "paragraphs": [
-          "El 5 de noviembre de 2026, Google DeepMind comunicó el despliegue de Gemini Omni 1.2 Flash, una herramienta diseñada para la producción de contenidos audiovisuales. La actualización introduce la capacidad de generar de forma nativa vídeos de hasta 15 segundos, superando los 10 segundos que permitía la versión anterior Omni 1.1.",
-          "Entre las principales mejoras técnicas se encuentran una mayor consistencia visual en personajes, objetos y escenas, además de la incorporación de edición conversacional mediante múltiples turnos, lo que permite realizar ajustes graduales sin necesidad de reiniciar todo el proceso de generación."
+          "El precio por millón de tokens ya no es la métrica principal que gobierna la economía de producción en los agentes de codificación autónomos. La métrica dominante actual es el costo por tarea exitosa, el cual calcula el gasto total acumulado en cada iteración de bucle, llamada a herramienta, reintento y pase de razonamiento interno dividido entre el número de tareas que superan la verificación.",
+          "Cuando un agente invoca una configuración de razonamiento profundo para cada microdecisión dentro de su estructura, se pagan precios elevados por preguntas que una configuración ligera puede responder con precisión."
         ]
       },
       {
-        "heading": "Reducción de costes y disponibilidad en plataformas",
+        "heading": "La capa de enrutamiento ligero con clasificadores",
         "paragraphs": [
-          "Google DeepMind indicó que esta versión reduce el precio en un 30% respecto a la edición previa, situándolo en 0,07 dólares por segundo para secuencias con resolución de 720p. Esta bajada de precio busca facilitar la producción de contenidos a escala tanto para desarrolladores como para empresas.",
-          "La disponibilidad de Gemini Omni 1.2 Flash se extiende a través de múltiples canales. Los desarrolladores pueden emplearla en la API de Gemini y prototipar en Google AI Studio, mientras que las empresas tienen acceso mediante la consola de Google Cloud. Para el público general, la herramienta se integra progresivamente en aplicaciones como Google Vids, la app de Gemini y Google Ads."
+          "Para evitar este gasto innecesario, se puede añadir una capa de enrutamiento ligera que intercepte las decisiones rutinarias antes de que alcancen un modelo de razonamiento costoso. Esto se ilustra al colocar un clasificador estructurado como Jev de TypeSafe frente a las llamadas de modelos de Google Antigravity.",
+          "A diferencia de generar texto token por token, un clasificador de este tipo evalúa primitivas de clasificación estructurada en una sola pasada directa, obteniendo una elección entre opciones, una puntuación numérica o una probabilidad binaria."
         ]
       },
       {
-        "heading": "Detalles técnicos y referencias visuales",
+        "heading": "Pruebas de rendimiento y lecciones sobre enrutadores",
         "paragraphs": [
-          "El modelo permite un control más preciso de las referencias visuales al combinar imágenes de personajes, productos o estilos con pistas de audio y clips de movimiento breves. Esto ayuda a mantener la identidad y los detalles de los elementos a lo largo de toda la secuencia.",
-          "Asimismo, la herramienta facilita la edición interactiva de fotogramas mediante instrucciones conversacionales. Es posible modificar fondos, iluminación o encuadres manteniendo la coherencia de los elementos principales de la escena de un turno a otro."
+          "En las pruebas realizadas con un banco de pruebas de 50 preguntas para agentes de codificación, se evaluó si un clasificador casi gratuito podía enrutar cada tarea hacia el modelo más económico que obtuviera la respuesta correcta. Los enrutadores basados en expresiones regulares y longitud de tokens mostraron fallos al enfrentarse a tareas no vistas previamente en el agente.",
+          "Al descomponer las consultas generales en preguntas atómicas y específicas, la separación mejoró de forma inmediata, logrando que el clasificador enrutara correctamente las tareas según la dificultad real de cada planteamiento."
         ]
       },
       {
-        "heading": "Aplicaciones y resultados documentados",
+        "heading": "Límites en los límites de salida y alternativas",
         "paragraphs": [
-          "La actualización está orientada a la creación de materiales comerciales, demostraciones de productos y secuencias explicativas. Las empresas y creadores pueden emplear la función de transiciones continuas y movimientos de cámara guiados para obtener resultados de aspecto cinematográfico.",
-          "El sistema también mejora la generación de diálogo sincronizado con expresiones faciales y soporte de múltiples voces, facilitando la producción de escenas conversacionales en aplicaciones orientadas a la formación y la comunicación corporativa."
+          "Un error común al construir un enrutador rápido es asumir que establecer un límite bajo de tokens de salida en un modelo de razonamiento hará que gaste menos en tareas sencillas. Las pruebas demostraron que limitar la salida no reduce el esfuerzo de pensamiento en tareas fáciles y puede llegar a romper el funcionamiento en tareas complejas.",
+          "Asimismo, se evaluaron opciones más ligeras como Flash-Lite sin razonamiento predeterminado y Gemini 3.8 Flash con un nivel de razonamiento configurado en bajo, logrando resolver la totalidad de las tareas del banco de pruebas evaluado."
         ]
       },
       {
-        "heading": "Limitaciones actuales y perspectivas",
+        "heading": "Consideraciones sobre caché de contexto y reglas prácticas",
         "paragraphs": [
-          "A pesar de los avances en consistencia y duración, el equipo de desarrollo señaló que continúan trabajando en optimizar aspectos específicos como la gestión de acciones deportivas rápidas, los cambios ágiles de guion y la simulación de físicas complejas.",
-          "Las salidas generadas por la herramienta incorporan marcas de agua de tipo SynthID para su identificación, respaldadas por la infraestructura de seguridad de Google Cloud y opciones de rendimiento garantizado mediante capacidad aprovisionada."
+          "Las estrategias de enrutamiento y el almacenamiento en caché de contexto operan en direcciones opuestas. Si un agente alterna entre modelos distintos de un turno a otro, se pierde el descuento del caché, por lo que se recomienda mantener los turnos largos y pesados de contexto en un solo modelo y enrutar únicamente tareas cortas y autónomas.",
+          "A partir de las mediciones, se derivan reglas prácticas que sugieren iniciar con modelos rápidos en configuraciones ligeras, integrar clasificadores pequeños para derivar tareas complejas hacia modelos superiores y medir siempre el consumo real mediante herramientas de registro."
         ]
       }
     ],
     "related_urls": [
-      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
-      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html"
     ],
     "claims": [
       {
-        "claim": "Google DeepMind anunció el lanzamiento de Gemini Omni 1.2 Flash el 5 de noviembre de 2026.",
-        "evidence_id": "e-fa7d29821a96-0"
+        "claim": "El costo por tarea exitosa se define como el gasto total dividido por el número de tareas que superan la verificación.",
+        "evidence_id": "e-6e7c3855559c-0"
       },
       {
-        "claim": "Gemini Omni 1.2 Flash reduce el precio un 30% respecto a Omni 1.1, fijándolo en 0,07 dólares por segundo para 720p.",
-        "evidence_id": "e-fa7d29821a96-991"
+        "claim": "Jev es un clasificador de salida estructurada diseñado para evaluar primitivas de clasificación en una sola pasada directa.",
+        "evidence_id": "e-6e7c3855559c-939"
       },
       {
-        "claim": "La duración máxima nativa de los clips generados se amplía hasta los 15 segundos.",
-        "evidence_id": "e-fa7d29821a96-1945"
+        "claim": "El banco de pruebas evaluado consistió en 50 preguntas automáticas de codificación para agentes.",
+        "evidence_id": "e-6e7c3855559c-1824"
       }
     ]
   },
   "topic": {
-    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+    "title": "Cost per task: Using cheap classifiers to route across Gemini models and thinking levels",
     "sources": [
-      "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/"
+      "https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/"
     ],
-    "date": "2026-11-05T17:05:16+00:00"
+    "date": "2026-11-03"
   },
   "category": "Herramientas de IA",
   "status": "unvalidated",

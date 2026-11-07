@@ -1,0 +1,237 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Donald Knuth: algoritmos, enseñanza y tipografía digital",
+    "lead": "Donald Knuth es una figura central en la informática por su trabajo fundacional en algoritmos, la creación de la tipografía TeX y su obra pedagógica sobre programación.",
+    "person": "Donald Knuth",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "1938"
+      },
+      {
+        "label": "Lugar",
+        "value": "Milwaukee, Wisconsin"
+      },
+      {
+        "label": "Formación",
+        "value": "BS y MS en matemáticas de Case Institute of Technology (1960); PhD en matemáticas de Caltech (1963)"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Creación de la tipografía TeX y la serie The Art of Computer Programming"
+      },
+      {
+        "label": "Proyectos",
+        "value": "The Art of Computer Programming, TeX"
+      },
+      {
+        "label": "Actualización",
+        "value": "7 de noviembre de 2026."
+      }
+    ],
+    "image_query": "historic computer desk",
+    "sections": [
+      {
+        "heading": "Los cimientos de la informática y la matemática",
+        "paragraphs": [
+          "Donald Knuth nació en Milwaukee, Wisconsin, en 1938. Su formación académica se desarrolló en el ámbito de las matemáticas, obteniendo su licenciatura y maestría en el Case Institute of Technology en 1960, y posteriormente completando su doctorado en Caltech en 1963."
+        ]
+      },
+      {
+        "heading": "La obra de referencia en la pedagogía de la computación",
+        "paragraphs": [
+          "A lo largo de su carrera de publicaciones, Knuth es reconocido por escribir la clásica serie en varios volúmenes titulada The Art of Computer Programming, considerada una guía fundamental en la enseñanza de las ciencias de la computación. Su enfoque combina la rigorosa teoría matemática con el análisis detallado de los algoritmos utilizados por los sistemas informáticos."
+        ]
+      },
+      {
+        "heading": "El desarrollo de la tipografía digital con TeX",
+        "paragraphs": [
+          "En 1977, Knuth ideó el lenguaje de composición tipográfica TeX ante su descontento con la calidad del diseño propuesto para un nuevo volumen de su obra principal. Este sistema se consolidó con el tiempo como un estándar mundial para la edición de documentos técnicos y científicos."
+        ]
+      },
+      {
+        "heading": "Docencia e influencia en Stanford",
+        "paragraphs": [
+          "Desde 1968, Knuth se desempeñó como profesor de planta en la Universidad de Stanford, donde influyó en el pensamiento de generaciones de estudiantes y profesionales del sector mediante su labor docente e investigadora."
+        ]
+      },
+      {
+        "heading": "Reconocimientos a una trayectoria destacada",
+        "paragraphs": [
+          "El trabajo de Knuth ha sido reconocido con múltiples galardones a nivel internacional, entre los que figuran el Premio Turing de la ACM en 1974, la Medalla Nacional de Ciencia en 1979 y el Premio Kyoto en 1996, reflejando su impacto duradero en la disciplina."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/tim-berners-lee-el-creador-de-la-web.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/douglas-engelbart-el-inventor-que.html"
+    ],
+    "claims": [
+      {
+        "claim": "Donald Knuth nació en 1938 en Milwaukee, Wisconsin.",
+        "evidence_id": "e-f9ee4f8e9b45-0",
+        "source_url": "https://computerhistory.org/profile/donald-knuth/",
+        "quote": "Donald Knuth - CHM Skip to main content Donald Knuth 1998 Fellow For his fundamental early work in the history of computing algorithms, development of the TeX typesetting language, and for major contributions to mathematics and computer science \"Email is a wonderful thing for those people whose role in life is to be on top of things, but not for me: my role is to be on the bottom of things. What I do takes long hours of studying and uninterruptible concentration.\" — Donald Knuth Donald Knuth was born in 1938 in Milwaukee, Wisconsin, and holds a BS and MS in mathematics from the Case Institute of Technology (1960) and a PhD in mathematics (1963) from Caltech. Over a prolific publishing career, Knuth is best known for having written the classic, multivolume series, The Art of Computer Programming , the \"Bible\" of computer science pedagogy. ",
+        "source_start": 0,
+        "source_end": 850
+      },
+      {
+        "claim": "Knuth obtuvo su doctorado en matemáticas de Caltech en 1963.",
+        "evidence_id": "e-f9ee4f8e9b45-0",
+        "source_url": "https://computerhistory.org/profile/donald-knuth/",
+        "quote": "Donald Knuth - CHM Skip to main content Donald Knuth 1998 Fellow For his fundamental early work in the history of computing algorithms, development of the TeX typesetting language, and for major contributions to mathematics and computer science \"Email is a wonderful thing for those people whose role in life is to be on top of things, but not for me: my role is to be on the bottom of things. What I do takes long hours of studying and uninterruptible concentration.\" — Donald Knuth Donald Knuth was born in 1938 in Milwaukee, Wisconsin, and holds a BS and MS in mathematics from the Case Institute of Technology (1960) and a PhD in mathematics (1963) from Caltech. Over a prolific publishing career, Knuth is best known for having written the classic, multivolume series, The Art of Computer Programming , the \"Bible\" of computer science pedagogy. ",
+        "source_start": 0,
+        "source_end": 850
+      },
+      {
+        "claim": "En 1977, Knuth inventó el lenguaje de composición tipográfica TeX.",
+        "evidence_id": "e-f9ee4f8e9b45-850",
+        "source_url": "https://computerhistory.org/profile/donald-knuth/",
+        "quote": "Through his writing and teaching at Stanford University, where he was a long-time professor (beginning in 1968), Knuth has influenced the thinking of countless computer science students and professionals. Knuth's lifelong love affair with computers began as an undergraduate when he discovered the IBM 650 computer system at Case. He quickly mastered the inner workings of the machine and developed a novel program to automate coaching of the school's basketball team, earning him an appearance on the CBS Evening News with Walter Cronkite. In 1977, Knuth invented the typesetting language TeX when he grew frustrated with the poor quality of typography proposed for an upcoming new volume of The Art of Computer Programming. TeX remains a worldwide standard for technical publishing. Knuth has won dozens of awards, including the ACM Turing Award (1974), the National Medal of Science (1979), and the Kyoto Prize (1996). ",
+        "source_start": 850,
+        "source_end": 1772
+      }
+    ]
+  },
+  "category": "Biografías",
+  "key": "913e325433c9b45f5f6bd929",
+  "sources": [
+    {
+      "url": "https://computerhistory.org/profile/donald-knuth/",
+      "title": "Donald Knuth - CHM",
+      "text": "Donald Knuth - CHM Skip to main content Donald Knuth 1998 Fellow For his fundamental early work in the history of computing algorithms, development of the TeX typesetting language, and for major contributions to mathematics and computer science \"Email is a wonderful thing for those people whose role in life is to be on top of things, but not for me: my role is to be on the bottom of things. What I do takes long hours of studying and uninterruptible concentration.\" — Donald Knuth Donald Knuth was born in 1938 in Milwaukee, Wisconsin, and holds a BS and MS in mathematics from the Case Institute of Technology (1960) and a PhD in mathematics (1963) from Caltech. Over a prolific publishing career, Knuth is best known for having written the classic, multivolume series, The Art of Computer Programming , the \"Bible\" of computer science pedagogy. Through his writing and teaching at Stanford University, where he was a long-time professor (beginning in 1968), Knuth has influenced the thinking of countless computer science students and professionals. Knuth's lifelong love affair with computers began as an undergraduate when he discovered the IBM 650 computer system at Case. He quickly mastered the inner workings of the machine and developed a novel program to automate coaching of the school's basketball team, earning him an appearance on the CBS Evening News with Walter Cronkite. In 1977, Knuth invented the typesetting language TeX when he grew frustrated with the poor quality of typography proposed for an upcoming new volume of The Art of Computer Programming. TeX remains a worldwide standard for technical publishing. Knuth has won dozens of awards, including the ACM Turing Award (1974), the National Medal of Science (1979), and the Kyoto Prize (1996). Related Articles View All CHM BLOG Sphere: A Pioneering Early Microcomputer, Rediscovered October 10, 2026 CHM BLOG Computer History Museum × Meta's Project Aria: Building an AI-Guided Tour for Everyone October 08, 2026 CHM BLOG In Conversation with Boris Cherny, Creator of Claude Code September 29, 2026 View All Share",
+      "published_at": null,
+      "retrieved_at": "2026-11-07T19:50:40.760335+00:00",
+      "sha256": "292650ba3cdaee48e0d8e409ebfae41fc57ab1c95dd098a7c315cb7bb7f14ad9"
+    },
+    {
+      "url": "https://computerhistory.org/profile/donald-e-knuth/",
+      "title": "Donald E. Knuth - CHM",
+      "text": "Donald E. Knuth - CHM Skip to main content Donald E. Knuth Donald Knuth is perhaps best known for having written the classic, multi-volume series, The Art of Computer Programming, the \"Bible\" of computer science pedagogy. He has written dozens of books and hundreds of articles on mathematics and computer science, and has influenced the thinking of countless students of computer science. He also invented the typesetting language TeX (pronounced \"tech,\" using the ch sound from \"loch\"), which remains a worldwide standard for technical publishing. In The Art of Computer Programming, Knuth wryly compares a computer program to a recipe by quoting from McCall's Cookbook. He received his Ph.D. degree in mathematics from Caltech in 1963. Related Articles View All CHM BLOG Sphere: A Pioneering Early Microcomputer, Rediscovered October 10, 2026 CHM BLOG Computer History Museum × Meta's Project Aria: Building an AI-Guided Tour for Everyone October 08, 2026 CHM BLOG In Conversation with Boris Cherny, Creator of Claude Code September 29, 2026 View All Share",
+      "published_at": null,
+      "retrieved_at": "2026-11-07T19:50:40.863834+00:00",
+      "sha256": "e1db175780f1b49d65a63e8de6e38197986cf9c5d19178dacfd532d7a5516fe5"
+    }
+  ],
+  "image": {
+    "topic": "Donald Knuth",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Donald_Ervin_Knuth_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Donald_Ervin_Knuth_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "author": "Alex Handy",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Retrato fotográfico de Donald Knuth sonriendo con gafas y un suéter gris con cuello rojo.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-07T19:51:12.398279+00:00",
+    "authentic_portrait": true,
+    "metadata": {
+      "DateTime": {
+        "value": "2018-12-03 23:30:37",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Donald Ervin Knuth (cropped)",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Donald Ervin Knuth|Extracted images|Flickr images uploaded by Flickr upload bot|People at Computer History Museum",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Donald Knuth at the opening event of Computer History Museum's Revolution exhibition",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2011-01-11 13:46:52",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/44451574@N00/5347112697\">DSC_0098</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/44451574@N00\">Alex Handy</a>",
+        "source": "commons-desc-page"
+      },
+      "Permission": {
+        "value": "<table id=\"FlickrReview\" style=\"width:100%; margin:0.3em auto; text-align:start; background-color:var(--background-color-success-subtle,#d5fdf4); padding: 3px; border:1px solid var(--border-color-base,#a2a9b1); color:inherit;\" dir=\"ltr\" lang=\"en\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><a href=\"https://en.wikipedia.org/wiki/Flickr\" class=\"extiw\" title=\"en:Flickr\">Flickr</a></b>, was uploaded to Commons using <b><a href=\"//commons.wikimedia.org/wiki/User:Flickr_upload_bot\" title=\"User:Flickr upload bot\">Flickr upload bot</a></b> on 25 January 2011, 19:41 by <span id=\"flickr_upload_bot_reviewer\"><b><a href=\"//commons.wikimedia.org/w/index.php?title=User:AgaTron&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:AgaTron (page does not exist)\">AgaTron</a></b></span>. On that date, it was confirmed to be licensed under the terms of the license indicated.\n</td>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/60px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/120px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></span></span>\n</td></tr></tbody></table>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/2.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/2.0/deed.en\">Attribution-Share Alike 2.0 Generic</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/2.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 2.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 2.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 2.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 2.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-2.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "1099d46657e35af20df27f026ec244749b11691e366d6c669f3e95bb47ce8fbf"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:22px;line-height:1.55\">Donald Knuth es una figura central en la informática por su trabajo fundacional en algoritmos, la creación de la tipografía TeX y su obra pedagógica sobre programación.</p><figure style=\"margin:30px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/a/a5/Donald_Ervin_Knuth_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"Retrato fotográfico de Donald Knuth sonriendo con gafas y un suéter gris con cuello rojo.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Alex Handy, vía <a href=\"https://commons.wikimedia.org/wiki/File:Donald_Ervin_Knuth_(cropped).jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. </figcaption></figure><div style=\"background:#17201b;color:#f6f7f2;border-radius:16px;padding:26px;margin:28px 0;border-top:3px solid #c8f750\"><p style=\"letter-spacing:2px;color:#c8f750;font-size:12px\">BIOGRAFÍAS · FICHA ESENCIAL</p><p><strong>Nacimiento:</strong> 1938</p><p><strong>Lugar:</strong> Milwaukee, Wisconsin</p><p><strong>Formación:</strong> BS y MS en matemáticas de Case Institute of Technology (1960); PhD en matemáticas de Caltech (1963)</p><p><strong>Aporte principal:</strong> Creación de la tipografía TeX y la serie The Art of Computer Programming</p><p><strong>Proyectos:</strong> The Art of Computer Programming, TeX</p><p><strong>Actualización:</strong> 7 de noviembre de 2026.</p></div><h2>Los cimientos de la informática y la matemática</h2><p>Donald Knuth nació en Milwaukee, Wisconsin, en 1938. Su formación académica se desarrolló en el ámbito de las matemáticas, obteniendo su licenciatura y maestría en el Case Institute of Technology en 1960, y posteriormente completando su doctorado en Caltech en 1963.</p><h2>La obra de referencia en la pedagogía de la computación</h2><p>A lo largo de su carrera de publicaciones, Knuth es reconocido por escribir la clásica serie en varios volúmenes titulada The Art of Computer Programming, considerada una guía fundamental en la enseñanza de las ciencias de la computación. Su enfoque combina la rigorosa teoría matemática con el análisis detallado de los algoritmos utilizados por los sistemas informáticos.</p><h2>El desarrollo de la tipografía digital con TeX</h2><p>En 1977, Knuth ideó el lenguaje de composición tipográfica TeX ante su descontento con la calidad del diseño propuesto para un nuevo volumen de su obra principal. Este sistema se consolidó con el tiempo como un estándar mundial para la edición de documentos técnicos y científicos.</p><h2>Docencia e influencia en Stanford</h2><p>Desde 1968, Knuth se desempeñó como profesor de planta en la Universidad de Stanford, donde influyó en el pensamiento de generaciones de estudiantes y profesionales del sector mediante su labor docente e investigadora.</p><h2>Reconocimientos a una trayectoria destacada</h2><p>El trabajo de Knuth ha sido reconocido con múltiples galardones a nivel internacional, entre los que figuran el Premio Turing de la ACM en 1974, la Medalla Nacional de Ciencia en 1979 y el Premio Kyoto en 1996, reflejando su impacto duradero en la disciplina.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://computerhistory.org/profile/donald-knuth/\">Donald Knuth - CHM</a>; <a href=\"https://computerhistory.org/profile/donald-e-knuth/\">Donald E. Knuth - CHM</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-07.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/tim-berners-lee-el-creador-de-la-web.html\">Tim Berners-Lee: el creador de la Web que quiere devolver el control de los datos a las personas</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/douglas-engelbart-el-inventor-que.html\">Douglas Engelbart: el inventor que imaginó la computadora como un espacio para pensar juntos</a></li></ul></div>",
+  "news_published_at": null,
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "f4767d0100f1b608c5a595460923377dd0d1937337d13e7579c3fce1cfe1c9fd",
+  "validation_sha256": "0618a2d8fd008ad2c7c2305af5f746f5879a2e104d7645b0254813398294767d"
+}

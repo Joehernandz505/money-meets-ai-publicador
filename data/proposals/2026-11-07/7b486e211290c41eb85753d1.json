@@ -1,0 +1,76 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Christine Lagarde analiza las perspectivas de la economía global, la inflación y los retos digitales",
+    "lead": "En una entrevista publicada el 7 de noviembre de 2026, la presidenta del Banco Central Europeo, Christine Lagarde, abordó el panorama de la inflación, el impacto de la energía y la cooperación internacional.",
+    "person": "",
+    "facts": [],
+    "image_query": "banking conference table documents",
+    "sections": [
+      {
+        "heading": "Perspectivas de inflación y energía",
+        "paragraphs": [
+          "La inflación general en octubre se situó en el 4 %, un nivel superior al anticipado hace unos meses pero alineado con las expectativas del mercado. El Banco Central Europeo atribuye este repunte principalmente a la energía, cuya inflación aumentó al 20,8 % desde el 18,9 % registrado en septiembre, impulsada por el conflicto en el Medio Oriente y una menor capacidad de refinación mundial.",
+          "Por su parte, los indicadores subyacentes se mantienen estables. La inflación núcleo, que excluye energía, alimentos, alcohol y tabaco, se mantuvo sin cambios en el 2,5 % respecto a septiembre."
+        ]
+      },
+      {
+        "heading": "Desafíos geopolíticos y monetarios",
+        "paragraphs": [
+          "Lagarde señaló que el entorno económico actual está marcado por la incertidumbre, la imprevisibilidad y la fragmentación global. Las interrupciones en el comercio y en las cadenas de suministro han cambiado el panorama operativo, lo que lleva al Banco Central Europeo a decidir su política monetaria reunión por reunión y basándose en los datos disponibles."
+        ],
+        "quote": {
+          "text": "It’s always challenging to be in a minority.",
+          "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261107~e7b86fc4ce.en.html",
+          "credit": "Christine Lagarde, ECB"
+        }
+      },
+      {
+        "heading": "La salida anticipada y la defensa de principios",
+        "paragraphs": [
+          "La presidenta del Banco Central Europeo se refirió a su decisión de dejar el cargo unos nueve meses antes de lo previsto, cumpliendo siete años de intensa labor en la institución. Explicó que este paso responde a una profunda urgencia por alzar la voz y defender principios y valores que considera amenazados a nivel global, como el estado de derecho, la cooperación internacional y el libre comercio."
+        ]
+      },
+      {
+        "heading": "Cooperación digital y monedas de bancos centrales",
+        "paragraphs": [
+          "En el ámbito de las monedas digitales de bancos centrales, Lagarde destacó que el euro se encuentra en una etapa avanzada con su proyecto digital enfocado primero en los ciudadanos europeos. Asimismo, señaló la disposición de la institución para comparar experiencias y colaborar con el Banco de Japón en materia de interoperabilidad y pagos transfronterizos."
+        ]
+      },
+      {
+        "heading": "Lecciones del pasado y el futuro económico",
+        "paragraphs": [
+          "Al reflexionar sobre las crisis recientes, Lagarde reconoció que en 2021 se interpretó erróneamente el choque de oferta como un fenómeno puramente transitorio, sin anticipar el choque de demanda simultáneo derivado de la reapertura económica. De cara al futuro, enfatizó la importancia de mantener la estabilidad y fortalecer la cooperación entre potencias y socios estratégicos."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/depositos-plazo-y-dinero-disponible-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/el-fmi-preve-un-crecimiento-mundial-del.html"
+    ],
+    "claims": [
+      {
+        "claim": "La inflación general en octubre se situó en el 4 %.",
+        "evidence_id": "e-3a98987ae053-1945"
+      },
+      {
+        "claim": "La inflación de la energía aumentó al 20,8 % en octubre frente al 18,9 % de septiembre.",
+        "evidence_id": "e-3a98987ae053-1945"
+      },
+      {
+        "claim": "La inflación núcleo se mantuvo sin cambios en el 2,5 % en septiembre.",
+        "evidence_id": "e-3a98987ae053-1945"
+      }
+    ]
+  },
+  "topic": {
+    "title": " Christine Lagarde: Interview with Yomiuri Shimbun",
+    "sources": [
+      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261107~e7b86fc4ce.en.html"
+    ],
+    "date": "2026-11-07T15:00:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
