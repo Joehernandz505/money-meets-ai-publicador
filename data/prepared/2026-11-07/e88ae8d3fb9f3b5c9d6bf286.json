@@ -1,0 +1,334 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Deliberación ágil: cómo la IA ayuda a definir las áreas grises",
+    "lead": "El 4 de noviembre de 2026, investigadores de Google Research presentaron Agile Deliberation, un marco de trabajo iterativo diseñado para entrenar clasificadores visuales en categorías subjetivas.",
+    "person": "",
+    "facts": [],
+    "image_query": "machine learning server rack",
+    "sections": [
+      {
+        "heading": "El desafío de las categorías subjetivas en la inteligencia artificial",
+        "paragraphs": [
+          "Los modelos de aprendizaje automático suelen aprender a reconocer el entorno a partir de ejemplos etiquetados por humanos, bajo la premisa de que existe una definición clara y estable antes de comenzar. Este enfoque funciona bien en categorías objetivas como una señal de stop o un perro golden retriever, donde los límites son universales.",
+          "Sin embargo, las aplicaciones del mundo real exigen sistemas de visión capaces de navegar por las áreas grises de la experiencia humana, como identificar comida saludable o curar arte inspirador. En estos dominios, los límites no son estáticos y cambian según el contexto cultural o las políticas operativas, obligando a los usuarios a proporcionar etiquetas rígidas a pesar de que su modelo mental sigue evolucionando."
+        ]
+      },
+      {
+        "heading": "Un marco colaborativo en dos etapas",
+        "paragraphs": [
+          "Para cerrar esta brecha, Agile Deliberation trata la creación de clasificadores subjetivos como una conversación iterativa donde la inteligencia artificial actúa como un socio colaborador. El sistema divide la tarea en dos fases estructuradas: la delimitación de conceptos y la iteración de conceptos.",
+          "En la primera etapa, el usuario desglosa un tema amplio en subcategorías positivas y exclusiones explícitas para crear un modelo de referencia estructurado. En la segunda etapa, el sistema utiliza modelos de lenguaje visual para buscar y mostrar imágenes limítrofes que desafíen las definiciones textuales iniciales, ayudando al usuario a refinar su intención real."
+        ]
+      },
+      {
+        "heading": "Evaluación empírica en sesiones de usuario",
+        "paragraphs": [
+          "Dado que los puntos de referencia estáticos no pueden capturar conceptos subjetivos, los investigadores evaluaron el marco mediante 18 sesiones en vivo de una hora y media con participantes humanos. Se probaron dos dominios complejos y altamente subjetivos: la comida saludable, afectada por restricciones dietéticas y antecedentes culturales, y la moderación de contenido en juegos o entretenimiento en línea.",
+          "Los resultados mostraron que el proceso de deliberación estructurada redujo drásticamente la fatiga cognitiva y la ansiedad de los usuarios en comparación con la ingeniería manual de comandos, obteniendo modelos de clasificación más consistentes y de mayor rendimiento."
+        ]
+      },
+      {
+        "heading": "Superación de puntos ciegos y carga mental",
+        "paragraphs": [
+          "Los participantes expertos informaron que el sistema funcionó como una herramienta de diagnóstico eficaz al presentar deliberadamente imágenes confusas y limítrofes. Esto permitió descubrir puntos ciegos que no habían anticipado al definir inicialmente los conceptos de forma general.",
+          "Asimismo, se observaron reducciones estadísticamente significativas en el esfuerzo y el estrés en comparación con la ingeniería de comandos tradicional, ya que los usuarios no necesitan adivinar términos de búsqueda complejos, sino simplemente revisar una galería curada y proporcionar retroalimentación natural."
+        ]
+      },
+      {
+        "heading": "Perspectivas para la alineación entre humanos y sistemas",
+        "paragraphs": [
+          "Esta propuesta transforma la interacción humano-computadora en el aprendizaje automático en una colaboración bidireccional donde las personas y la inteligencia artificial refinan los conceptos de manera conjunta. La iniciativa busca ofrecer una base sólida para equipos de confianza y seguridad, curadores digitales y científicos.",
+          "Para apoyar a la comunidad científica, los autores han publicado el código y los algoritmos subyacentes en GitHub, facilitando que investigadores y desarrolladores implementen estas técnicas de aprendizaje activo en sus propios dominios de especialización."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "Agile Deliberation fue presentado el 4 de noviembre de 2026 por investigadores de Google Research.",
+        "evidence_id": "e-eea3bc0beb39-0",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "Agile Deliberation: How AI helps humans define the gray areas November 4, 2026 Otilia Stretcu, Research Scientist, and Leijie Wang, Student Researcher, Google Research Agile Deliberation addresses the challenges of building AI image classifiers for subjective categories by guiding users through an interactive deliberation workflow, from scoping sub-categories to resolving edge cases, using an LLM-driven optimization loop to automatically build an accurate, aligned classifier. Quick links Paper GitHub Share Copy link × Machine learning models learn to recognize the world around us from examples labeled by humans. Underlying this process is an assumption that the person doing the labeling has a clear and stable definition of the category in mind before they begin. This assumption holds well when training a model on objective categories, like a stop sign or a golden retriever, where boundaries are clear and universally recognized. ",
+        "source_start": 0,
+        "source_end": 942
+      },
+      {
+        "claim": "El marco aborda los desafíos en la construcción de clasificadores de imágenes para categorías subjetivas mediante un flujo de trabajo interactivo.",
+        "evidence_id": "e-eea3bc0beb39-0",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "Agile Deliberation: How AI helps humans define the gray areas November 4, 2026 Otilia Stretcu, Research Scientist, and Leijie Wang, Student Researcher, Google Research Agile Deliberation addresses the challenges of building AI image classifiers for subjective categories by guiding users through an interactive deliberation workflow, from scoping sub-categories to resolving edge cases, using an LLM-driven optimization loop to automatically build an accurate, aligned classifier. Quick links Paper GitHub Share Copy link × Machine learning models learn to recognize the world around us from examples labeled by humans. Underlying this process is an assumption that the person doing the labeling has a clear and stable definition of the category in mind before they begin. This assumption holds well when training a model on objective categories, like a stop sign or a golden retriever, where boundaries are clear and universally recognized. ",
+        "source_start": 0,
+        "source_end": 942
+      },
+      {
+        "claim": "Las categorías subjetivas como la comida saludable o el arte inspirador tienen límites que pueden cambiar con el contexto cultural o personal.",
+        "evidence_id": "e-eea3bc0beb39-942",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "In practice, however, real-world applications often require vision systems to navigate the subjective \"gray areas\" of human experience. For example, consider training a vision classifier to identify \"healthy food\", curate \"inspiring artwork”, or assist in content moderation. In such domains, category boundaries may not be universal or static, since they can shift with cultural context, personal philosophies, or evolving operational policies. Furthermore, people rarely start with a complete specification for subjective concepts, even in their own minds. Instead, they begin with an intuitive idea of a concept and only discover the concept’s true boundaries, exceptions, and nuances as they encounter real-world examples. Traditional training workflows don’t account for this concept evolution , forcing users to provide rigid labels to an AI system even when their own mental model is still shifting. ",
+        "source_start": 942,
+        "source_end": 1849
+      },
+      {
+        "claim": "Agile Deliberation trata la creación de clasificadores como una conversación iterativa y colaborativa con la inteligencia artificial.",
+        "evidence_id": "e-eea3bc0beb39-1849",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "To bridge this gap, we introduce Agile Deliberation , a framework that treats the creation of subjective AI classifiers as an iterative conversation. Rather than requiring humans to act as static data labelers, Agile Deliberation turns the AI system into a collaborative partner that helps users \"deliberate\" and sharpen their own definitions. By resolving human ambiguity first, the framework systematically builds more effective, robust, and aligned AI systems. To support the wider research community, we have also open-sourced the underlying code and algorithms on GitHub . A key differentiator of this work is its focus on the live user experience. Because standard, static AI benchmarks can’t capture subjective concepts, we bypassed simulated testing and evaluated Agile Deliberation across 18 live, 1.5-hour sessions with human participants. This allowed us to directly observe and measure how a person's intent dynamically evolves when paired with an intelligent system. ",
+        "source_start": 1849,
+        "source_end": 2829
+      },
+      {
+        "claim": "El sistema fue evaluado a través de 18 sesiones en vivo de 1.5 horas de duración con participantes humanos.",
+        "evidence_id": "e-eea3bc0beb39-1849",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "To bridge this gap, we introduce Agile Deliberation , a framework that treats the creation of subjective AI classifiers as an iterative conversation. Rather than requiring humans to act as static data labelers, Agile Deliberation turns the AI system into a collaborative partner that helps users \"deliberate\" and sharpen their own definitions. By resolving human ambiguity first, the framework systematically builds more effective, robust, and aligned AI systems. To support the wider research community, we have also open-sourced the underlying code and algorithms on GitHub . A key differentiator of this work is its focus on the live user experience. Because standard, static AI benchmarks can’t capture subjective concepts, we bypassed simulated testing and evaluated Agile Deliberation across 18 live, 1.5-hour sessions with human participants. This allowed us to directly observe and measure how a person's intent dynamically evolves when paired with an intelligent system. ",
+        "source_start": 1849,
+        "source_end": 2829
+      },
+      {
+        "claim": "El marco reduce drásticamente la fatiga y la ansiedad del usuario al reemplazar la ingeniería manual de comandos por comentarios directos sobre imágenes limítrofes.",
+        "evidence_id": "e-eea3bc0beb39-2829",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "We found that Agile Deliberation drastically reduced user fatigue and anxiety by replacing manual prompt engineering with direct feedback on borderline images, which resulted in more consistent, higher-performing AI models that outperform standard baselines. How it works: The two stages of deliberation Agile Deliberation splits the complex task of defining a subjective concept into two structured stages: concept scoping and concept iteration . Together, these two phases transform a fuzzy idea into a highly precise instructional blueprint for an AI model. The Agile Deliberation workflow. ",
+        "source_start": 2829,
+        "source_end": 3423
+      },
+      {
+        "claim": "La fase de delimitación de conceptos ayuda a descomponer un tema amplio en subcategorías positivas y exclusiones explícitas.",
+        "evidence_id": "e-eea3bc0beb39-3423",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "The framework decomposes a broad target concept into in-scope (i.e., positive examples that the classifier should recognize and flag as matching the user's intent) and out-of-scope (i.e., explicit negative boundaries or \"false alarms\" that the user wants the classifier not to flag) definitions, retrieves borderline images to expose edge cases, and guides human feedback into an automatic prompt refinement loop to generate ready-to-use image classifiers. Stage 1: Concept scoping When confronted with a broad topic like \"Healthy Food,\" human intuition naturally struggles to list every rule upfront. In the concept scoping stage, the system guides the user to break down their overarching concept into a structured hierarchy of sub-concepts and explicit exclusions. ",
+        "source_start": 3423,
+        "source_end": 4191
+      },
+      {
+        "claim": "La etapa de iteración utiliza modelos de visión y lenguaje para extraer y mostrar imágenes semánticamente limítrofes.",
+        "evidence_id": "e-eea3bc0beb39-5072",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "However, instead of selecting examples purely to minimize machine uncertainty as in active learning, Agile Deliberation uses vision-language models (VLMs) to actively mine and surface semantically borderline images that challenge the current text-based definitions. For instance, the system might present an image of a fruit smoothie to challenge a \"healthy diet\" concept, forcing the user to decide: Is this a healthy beverage because it contains raw fruit, or is it an excluded processed food due to high sugar content? Confronting these ambiguous edge cases drives users to reflect on their own hidden assumptions, clarify their true intent, and update the policy rules accordingly. This human feedback is then routed directly into an automatic prompt optimization loop, ensuring the VLM's classification boundaries shift in tandem with the user’s refined definitions. ",
+        "source_start": 5072,
+        "source_end": 5944
+      },
+      {
+        "claim": "Los dominios elegidos para las pruebas fueron alimentos saludables y moderación de contenido en juegos o entretenimiento.",
+        "evidence_id": "e-eea3bc0beb39-5944",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "Experiments Evaluating subjective visual classifiers presents a fundamental challenge: there is no static, objective ground truth to measure performance against and therefore, offline evaluation on pre-labeled datasets can’t measure how well the framework adapts as a person's mental model of a concept shifts during the deliberation process. To capture this dynamic, we built a functional prototype and evaluated it through a live user study. We conducted 18 live user sessions, each lasting 1.5 hours, where participants interacted with our system and alternative baselines in a randomized order to prevent learning bias. We chose two complex, highly subjective domains to test the limits of these systems: Healthy Food : A domain where personal health philosophies, dietary restrictions, and cultural backgrounds can produce highly diverse, subjective viewpoints. Pay-to-Play : A real-world content moderation challenge that requires capturing expert-level nuance and specific context. ",
+        "source_start": 5944,
+        "source_end": 6933
+      },
+      {
+        "claim": "Los participantes del estudio mostraron una consistencia de etiquetado significativamente mayor a lo largo del tiempo.",
+        "evidence_id": "e-eea3bc0beb39-7898",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "Improving consistency and performance We found that study participants who went through the structured deliberation process demonstrated significantly higher labeling consistency over time. By resolving boundary ambiguities early on, they built classifiers that substantially outperformed all standard baselines. These performance gains were most dramatic on the most challenging subjective images — the exact areas where traditional classifiers typically fail because they rely on default, generic AI assumptions rather than the user's explicit, nuanced intent. Eliminating blind spots Expert participants reported that the system acted as an effective diagnostic tool. By intentionally serving up confusing, borderline images, the AI system helped them uncover \"blind spots\" in their initial definitions — uncovering scenarios they hadn't anticipated until presented with ambiguous real-world examples. Classifier performance gains across tasks . ",
+        "source_start": 7898,
+        "source_end": 8847
+      },
+      {
+        "claim": "Los usuarios reportaron reducciones estadísticamente significativas en el esfuerzo, el estrés y la demanda mental en comparación con los métodos manuales.",
+        "evidence_id": "e-eea3bc0beb39-9647",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "Compared to traditional manual prompt engineering, participants using Agile Deliberation reported statistically significant reductions in required effort and stress, alongside lower mental demand and higher perceived success and ease of use. Agile Deliberation addresses this friction by handling the heavy computational lifting. Users don't need to be prompt engineers; they simply look at a curated gallery of borderline images and provide natural feedback. The system seamlessly absorbs their intent and updates the underlying model automatically. As a result, participants using Agile Deliberation reported feeling significantly less stressed, less frustrated, and less mentally drained, with every participant expressing a preference for Agile Deliberation over the manual methods. ",
+        "source_start": 9647,
+        "source_end": 10434
+      },
+      {
+        "claim": "El código y los algoritmos subyacentes se encuentran disponibles como código abierto en GitHub.",
+        "evidence_id": "e-eea3bc0beb39-1849",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "To bridge this gap, we introduce Agile Deliberation , a framework that treats the creation of subjective AI classifiers as an iterative conversation. Rather than requiring humans to act as static data labelers, Agile Deliberation turns the AI system into a collaborative partner that helps users \"deliberate\" and sharpen their own definitions. By resolving human ambiguity first, the framework systematically builds more effective, robust, and aligned AI systems. To support the wider research community, we have also open-sourced the underlying code and algorithms on GitHub . A key differentiator of this work is its focus on the live user experience. Because standard, static AI benchmarks can’t capture subjective concepts, we bypassed simulated testing and evaluated Agile Deliberation across 18 live, 1.5-hour sessions with human participants. This allowed us to directly observe and measure how a person's intent dynamically evolves when paired with an intelligent system. ",
+        "source_start": 1849,
+        "source_end": 2829
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "e88ae8d3fb9f3b5c9d6bf286",
+  "sources": [
+    {
+      "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+      "title": "Agile Deliberation: How AI helps humans define the gray areas",
+      "text": "Agile Deliberation: How AI helps humans define the gray areas November 4, 2026 Otilia Stretcu, Research Scientist, and Leijie Wang, Student Researcher, Google Research Agile Deliberation addresses the challenges of building AI image classifiers for subjective categories by guiding users through an interactive deliberation workflow, from scoping sub-categories to resolving edge cases, using an LLM-driven optimization loop to automatically build an accurate, aligned classifier. Quick links Paper GitHub Share Copy link × Machine learning models learn to recognize the world around us from examples labeled by humans. Underlying this process is an assumption that the person doing the labeling has a clear and stable definition of the category in mind before they begin. This assumption holds well when training a model on objective categories, like a stop sign or a golden retriever, where boundaries are clear and universally recognized. In practice, however, real-world applications often require vision systems to navigate the subjective \"gray areas\" of human experience. For example, consider training a vision classifier to identify \"healthy food\", curate \"inspiring artwork”, or assist in content moderation. In such domains, category boundaries may not be universal or static, since they can shift with cultural context, personal philosophies, or evolving operational policies. Furthermore, people rarely start with a complete specification for subjective concepts, even in their own minds. Instead, they begin with an intuitive idea of a concept and only discover the concept’s true boundaries, exceptions, and nuances as they encounter real-world examples. Traditional training workflows don’t account for this concept evolution , forcing users to provide rigid labels to an AI system even when their own mental model is still shifting. To bridge this gap, we introduce Agile Deliberation , a framework that treats the creation of subjective AI classifiers as an iterative conversation. Rather than requiring humans to act as static data labelers, Agile Deliberation turns the AI system into a collaborative partner that helps users \"deliberate\" and sharpen their own definitions. By resolving human ambiguity first, the framework systematically builds more effective, robust, and aligned AI systems. To support the wider research community, we have also open-sourced the underlying code and algorithms on GitHub . A key differentiator of this work is its focus on the live user experience. Because standard, static AI benchmarks can’t capture subjective concepts, we bypassed simulated testing and evaluated Agile Deliberation across 18 live, 1.5-hour sessions with human participants. This allowed us to directly observe and measure how a person's intent dynamically evolves when paired with an intelligent system. We found that Agile Deliberation drastically reduced user fatigue and anxiety by replacing manual prompt engineering with direct feedback on borderline images, which resulted in more consistent, higher-performing AI models that outperform standard baselines. How it works: The two stages of deliberation Agile Deliberation splits the complex task of defining a subjective concept into two structured stages: concept scoping and concept iteration . Together, these two phases transform a fuzzy idea into a highly precise instructional blueprint for an AI model. The Agile Deliberation workflow. The framework decomposes a broad target concept into in-scope (i.e., positive examples that the classifier should recognize and flag as matching the user's intent) and out-of-scope (i.e., explicit negative boundaries or \"false alarms\" that the user wants the classifier not to flag) definitions, retrieves borderline images to expose edge cases, and guides human feedback into an automatic prompt refinement loop to generate ready-to-use image classifiers. Stage 1: Concept scoping When confronted with a broad topic like \"Healthy Food,\" human intuition naturally struggles to list every rule upfront. In the concept scoping stage, the system guides the user to break down their overarching concept into a structured hierarchy of sub-concepts and explicit exclusions. For instance, instead of just using a single broad label, a user might decompose \"Healthy Food\" into positive sub-categories like \"Salads,\" \"Grain Bowls,\" and \"Lean Proteins.\" Simultaneously, they might define explicit exclusions, such as \"Processed Foods\" or \"Raw, Unprepared Ingredients.\" This creates an initial structured baseline that grounds the model's understanding. Stage 2: Concept iteration With the initial structure established, the framework moves from static planning to active testing. Traditional machine learning assumes the human annotator is an \"oracle\" with a complete set of fully defined rules already in mind. Agile Deliberation upends this premise, focusing instead on collaborative refinement. This stage draws inspiration from active learning , a method traditionally used to retrieve informative data points to maximize a machine's training efficiency. However, instead of selecting examples purely to minimize machine uncertainty as in active learning, Agile Deliberation uses vision-language models (VLMs) to actively mine and surface semantically borderline images that challenge the current text-based definitions. For instance, the system might present an image of a fruit smoothie to challenge a \"healthy diet\" concept, forcing the user to decide: Is this a healthy beverage because it contains raw fruit, or is it an excluded processed food due to high sugar content? Confronting these ambiguous edge cases drives users to reflect on their own hidden assumptions, clarify their true intent, and update the policy rules accordingly. This human feedback is then routed directly into an automatic prompt optimization loop, ensuring the VLM's classification boundaries shift in tandem with the user’s refined definitions. Experiments Evaluating subjective visual classifiers presents a fundamental challenge: there is no static, objective ground truth to measure performance against and therefore, offline evaluation on pre-labeled datasets can’t measure how well the framework adapts as a person's mental model of a concept shifts during the deliberation process. To capture this dynamic, we built a functional prototype and evaluated it through a live user study. We conducted 18 live user sessions, each lasting 1.5 hours, where participants interacted with our system and alternative baselines in a randomized order to prevent learning bias. We chose two complex, highly subjective domains to test the limits of these systems: Healthy Food : A domain where personal health philosophies, dietary restrictions, and cultural backgrounds can produce highly diverse, subjective viewpoints. Pay-to-Play : A real-world content moderation challenge that requires capturing expert-level nuance and specific context. This involves identifying clickbait images in online entertainment or gaming that promise misleading financial or digital rewards. We evaluated Agile Deliberation against three common distinct paradigms: Zero-shot classifiers : The standard \"one-and-done\" approach. Users write an initial prompt, but have no way to see edge cases or adapt when the model misinterprets the boundary. Modeling collaborator : An automated, top-down approach where an AI agent tries to decompose the concept on its own. While it generates criteria automatically, it removes the user from the loop, leaving no way to guide or correct its logic. Manual deliberation : The tedious, brute-force status quo process, where users examine data in spreadsheets, guess search queries to find anomalies, and rewrite raw prompts by hand. Results The live user sessions revealed that Agile Deliberation yields higher-performing classifier models, while substantially improving the user experience. Improving consistency and performance We found that study participants who went through the structured deliberation process demonstrated significantly higher labeling consistency over time. By resolving boundary ambiguities early on, they built classifiers that substantially outperformed all standard baselines. These performance gains were most dramatic on the most challenging subjective images — the exact areas where traditional classifiers typically fail because they rely on default, generic AI assumptions rather than the user's explicit, nuanced intent. Eliminating blind spots Expert participants reported that the system acted as an effective diagnostic tool. By intentionally serving up confusing, borderline images, the AI system helped them uncover \"blind spots\" in their initial definitions — uncovering scenarios they hadn't anticipated until presented with ambiguous real-world examples. Classifier performance gains across tasks . Across both \"Pay-to-Play\" and \"Healthy Food\" evaluation groups, the Agile Deliberation framework yields consistent performance gains over zero-shot baselines, whereas manual deliberation methods often fail to improve or even degrade classifier accuracy. Alleviating cognitive fatigue A key finding of our live study was the cognitive toll of manual prompt engineering. Our study showed that users experienced pronounced cognitive fatigue when trying to predict search terms that might uncover edge cases during manual concept deliberation. Furthermore, they reported experiencing persistent anxiety that manually tweaking a text prompt to fix one mistake might unintentionally degrade performance for other parts of the classifier they had already fixed. User experience and cognitive load metrics . Compared to traditional manual prompt engineering, participants using Agile Deliberation reported statistically significant reductions in required effort and stress, alongside lower mental demand and higher perceived success and ease of use. Agile Deliberation addresses this friction by handling the heavy computational lifting. Users don't need to be prompt engineers; they simply look at a curated gallery of borderline images and provide natural feedback. The system seamlessly absorbs their intent and updates the underlying model automatically. As a result, participants using Agile Deliberation reported feeling significantly less stressed, less frustrated, and less mentally drained, with every participant expressing a preference for Agile Deliberation over the manual methods. Conclusion Ultimately, Agile Deliberation shifts the paradigm of human-in-the-loop machine learning from a one-way street — where the AI system simply learns from human labels — to a two-way collaboration where humans and AI refine concepts together. As machine learning systems are increasingly deployed to handle complex, real-world societal tasks, ensuring that their boundaries reflect nuanced subjective concepts is essential. Whether empowering trust and safety teams to build safer content moderation filters, helping curators shape digital collections, or assisting scientists in categorizing complex visual data, Agile Deliberation provides a foundation for human-AI alignment. To learn more about the underlying active learning techniques and the technical implementation of our scoping and clustering algorithms, read our paper and check out the open-source implementation on GitHub . To get started, see our interactive Colab/Jupyter demo to walk through the \"Healthy Food\" example featured in this post. From there, you can adapt it to any domain where you are a subject-matter expert (e.g., flagging misleading clickbait) or use it to build a personalized classifier around your own subjective taste and standards (e.g., curating \"inspiring artwork”). Acknowledgements We would like to thank our collaborators — Wei Qiao, Thomas Denby, Krishnamurthy Viswanathan, Enming Luo, Chun-Ta Lu, Tushar Dogra, Ranjay Krishna, and Ariel Fuxman — for their valuable insights and contributions to this work and the accompanying paper. This research was made possible through a close partnership between Google Research and Google Ads. Labels: Data Mining & Modeling Generative AI Human-Computer Interaction and Visualization Machine Intelligence Quick links Paper GitHub Share Copy link × Other posts of interest November 5, 2026 Detecting signs of hypertension using wearable sensors Health & Bioscience · Machine Intelligence October 27, 2026 The sleep framework: A new way for LLMs to retain knowledge in continual learning Education Innovation · General Science · Machine Intelligence · Natural Language Processing October 23, 2026 Bringing foundational models to the front lines of TB screening Generative AI · Health & Bioscience × ❮ ❯ Horizontal bar chart comparing user experience metrics between Agile and Manual systems. Bar chart displaying percentage gains versus zero-shot baselines across two user groups and intervention types. Flowchart illustrating a multi-stage AI concept scoping and refinement workflow for image classification.",
+      "retrieved_at": "2026-11-07T19:28:12.872557+00:00",
+      "sha256": "673e4a49909da87633f2f6597f27fb1d65b6c6331efbf6bf0f5b991e238768bc"
+    }
+  ],
+  "image": {
+    "topic": "Agile Deliberation: How AI helps humans define the gray areas",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Duisburg%2C_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg/1280px-Duisburg%2C_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Dietmar Rabich",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Primer plano de tuberías oxidadas y válvulas industriales de colores en el Landschaftspark Duisburg-Nord, representando complejidad y sistemas interconectados.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-07T19:28:50.263290+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2020-09-01 04:34:35",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Duisburg, Landschaftspark Duisburg-Nord -- 2020 -- 7824-6",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Museums in Germany photographed in 2020|Photographs by Dietmar Rabich/Featured pictures of Germany|Winners of Wiki Loves Monuments 2020 in Germany|Rusty objects in Germany|Images from Wiki Loves Monuments 2020 in Germany|Taken with Canon EOS 5D Mark IV|Taken with Canon EF 70-300mm F4-5.6 IS II USM|Valves|Landschaftspark Duisburg-Nord|Industrial photography|Photographs with aspect ratio of 3:2|ISO speed rating 100|Self-published work|Photographs by Dietmar Rabich/Long exposure|Photographs by Dietmar Rabich/Tone-mapped HDR images|Photographs by Dietmar Rabich/Featured pictures|Photographs by Dietmar Rabich/Quality images|Photographs by Dietmar Rabich/Duisburg|Information field template with formatting|Exposure time 1/2 sec|Parallel objects|Buildings with addresses|Changes of XRay's photographs of the recent weeks|Images by XRay (flat list)|Photographs by Dietmar Rabich/Quality images of gardens and parks|Uploaded with LrMediaWiki|Tone-mapped HDR images of Duisburg|Pipes in North Rhine-Westphalia|Images from Wiki Loves Monuments 2020|Metal pipes|Duisburg photographs taken on 2020-06-09|Featured pictures of machines|Featured pictures of objects in Germany|Photographs by Dietmar Rabich/Featured pictures on Wikimedia Commons|Long exposure photographs of Duisburg|Photographs by Dietmar Rabich/Industrial photography|Photographs by Dietmar Rabich/Quality images of North Rhine-Westphalia|F-number f/18|Photographs by Dietmar Rabich/Quality images of museums|Rusty pipes|Photographs by Dietmar Rabich/Quality images from Wiki Loves Monuments|Photographs by Dietmar Rabich/Featured pictures from Wiki Loves Monuments|Photographs by Dietmar Rabich/Quality images of industry buildings|Photographs by Dietmar Rabich/Quality images of machines|Lens focal length 151 mm|Photographs by Dietmar Rabich/Year/2020|Images from Wiki Loves Monuments 2020, DE-NW|Photographs by Dietmar Rabich/Wiki Loves Monuments/2020|Featured pictures from Wiki Loves Monuments Germany 2020|Images from Wiki Loves Monuments 2020 in Germany/selected by prejury|Photographs by Dietmar Rabich/Wiki Loves Monuments/Winners|Photographs by Dietmar Rabich/Quality images of pipes|Featured pictures of Landschaftspark Duisburg-Nord|Tone-mapped HDR images of buildings in North Rhine-Westphalia",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "quality|featured|potd",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "GPSLatitude": {
+        "value": "51.480278",
+        "source": "commons-desc-page"
+      },
+      "GPSLongitude": {
+        "value": "6.780000",
+        "source": "commons-desc-page"
+      },
+      "GPSMapDatum": {
+        "value": "WGS-84",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Valves at in the steam generation at <a href=\"https://en.wikipedia.org/wiki/Landschaftspark_Duisburg-Nord\" class=\"extiw\" title=\"en:Landschaftspark Duisburg-Nord\">Landschaftspark Duisburg-Nord</a>, <a href=\"https://en.wikipedia.org/wiki/Duisburg\" class=\"extiw\" title=\"en:Duisburg\">Duisburg</a>, <a href=\"https://en.wikipedia.org/wiki/North_Rhine-Westphalia\" class=\"extiw\" title=\"en:North Rhine-Westphalia\">North Rhine-Westphalia</a>, Germany<br><small>The Landschaftspark Duisburg-Nord (also known as “LaPaNo” or “LaPaDu” for short) is a landscape park covering around 180 hectares surrounding a disused <a href=\"https://en.wikipedia.org/wiki/Steel_mill\" class=\"extiw\" title=\"en:Steel mill\">steelworks</a> in Duisburg-Meiderich. The former plant was founded in 1902 by <a href=\"https://en.wikipedia.org/wiki/August_Thyssen\" class=\"extiw\" title=\"en:August Thyssen\">August Thyssen</a> as a “joint-stock company for metallurgical operations” to supply his Siemens-Martin steelworks in Bruckhausen and Styrum, and went into operation on May 16, 1903, with the firing up of <a href=\"https://en.wikipedia.org/wiki/Blast_Furnace\" class=\"extiw\" title=\"en:Blast Furnace\">blast furnace</a> 1. In 1985, blast furnace 5 was shut down after just twelve years of operation due to overcapacity on the European steel market, making it the last remaining blast furnace. In the 1990s, the halls, buildings, and outdoor areas were redesigned according to plans by architects Peter Latz + Partner. In 1994, the park was opened to the public.</small>",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "Taken on 9 June 2020, 17:31",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q34788025\" class=\"extiw\" title=\"d:Q34788025\"><span title=\"German photographer and mathematician\">Dietmar Rabich</span></a></bdi>",
+        "source": "commons-desc-page"
+      },
+      "Permission": {
+        "value": "<table class=\"layouttemplate navigation-not-searchable\" style=\"margin:.25em;padding:.25em .5em;background-color:var(--background-color-base,#ffffff);color:inherit;border:1px solid var(--background-color-disabled,#eeeeee)\" data-nosnippet=\"\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/40px-Flag_of_Germany.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"14\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/60px-Flag_of_Germany.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1000\" data-file-height=\"600\"></span></span>\n</td>\n<td>Dieser Text und viele andere auch sind ebenso in deutscher Sprache verfügbar. Um diese sehen zu können, wähle bitte auf dieser Webseite die Spracheinstellung „Deutsch“.\n</td></tr></tbody></table><div style=\"clear:both;border:1px solid var(--background-color-disabled,#eeeeee);margin:.25em;padding:.25em .5em;background-color:var(--background-color-base,#ffffff);color:inherit;font-size:90%;\" class=\"searchaux\" data-nosnippet=\"\">\n<figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:HSSection_sign.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/HSSection_sign.svg/120px-HSSection_sign.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"100\" height=\"100\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/HSSection_sign.svg/250px-HSSection_sign.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"156\" data-file-height=\"156\"></a><figcaption></figcaption></figure><figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Cc_by-sa_(1).svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cc_by-sa_%281%29.svg/120px-Cc_by-sa_%281%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"100\" height=\"35\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cc_by-sa_%281%29.svg/250px-Cc_by-sa_%281%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"120\" data-file-height=\"42\"></a><figcaption></figcaption></figure><div><b>I. Licence</b></div>\n<div style=\"margin-top:0.5em;\">This photograph is protected by copyright law. However, it may be used for free by anyone, provided it is used in accordance with the license <b>Creative Commons License <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed\">“Attribution-ShareAlike 4.0 International”</a></b> (CC BY-SA 4.0). These include, among other things, the naming of the author and the license, as well as the setting of a link to the license text or its complete imprint. The attribution should be done as follows:</div>\n<div style=\"margin-top:0.5em; text-align:center;\"><i><a href=\"//commons.wikimedia.org/wiki/User:XRay\" title=\"User:XRay\">Dietmar Rabich</a> / <a href=\"//commons.wikimedia.org/wiki/Main_Page\" title=\"Main Page\">Wikimedia Commons</a> / <span class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg\" href=\"https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg\">“Duisburg, Landschaftspark Duisburg-Nord -- 2020 -- 7824-6”</a></span> / <span class=\"plainlinks noprint\"><a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a></span></i></div>\n<div style=\"margin-top:0.5em;\">Please read the text of the license carefully before using the photograph. If you do not agree with the conditions of the license or if you do not understand these conditions, please refrain from using the photo. If you have any questions regarding the license or the reuse of the image, please contact me before using it. If you do not comply with the terms of the license, you do not acquire any right to use the image. If you need another license to use, please contact the author <b>before</b> using.</div>\n<div style=\"margin-top:0.5em;\">For informations about the licence see section <a class=\"mw-selflink-fragment\" href=\"#ImgLic\">Licensing</a> or as <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">human-readable summary</a> or as <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/legalcode\">full licence text</a> at Creative Commons. In addition to the above, a link to the source - so this page with the descriptions and license terms - is appreciated. More information or examples of use can be found at <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">re-use (with example file)</a>. The <a rel=\"nofollow\" class=\"external text\" href=\"https://lizenzhinweisgenerator.de/?lang=en&amp;url=https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg\">Attribution Generator</a> is helpful in licensing matters.</div>\n<div style=\"margin:0.5em auto 1em;text-align:center;\" class=\"plainlinks\"><span class=\"plainlinks\"><a rel=\"nofollow\" class=\"external text\" href=\"https://lizenzhinweisgenerator.de/?lang=en&amp;url=https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg\"><span class=\"submit ui-button ui-widget ui-state-default ui-corner-all ui-button-text-icon-secondary ui-button-blue\" role=\"button\"><span class=\"ui-button-text\">Generate License <b>Attribution</b></span><span class=\"ui-button-icon-secondary ui-icon ui-icon-extlink\"> </span></span></a></span></div>\n<div style=\"margin-top:0.5em;\">As an alternative to the Creative Commons License <i>CC BY-SA 4.0</i>, the <i><a href=\"https://en.wikipedia.org/wiki/Free_Art_License\" class=\"extiw\" title=\"en:Free Art License\">Free Art License</a></i> (<a rel=\"nofollow\" class=\"external text\" href=\"http://artlibre.org/licence/lal/en/\">from version 1.3</a>) may also be used.</div>\n<div style=\"margin-top:0.75em;\"><b>II. Fairness</b></div>\n<div style=\"margin-top:0.5em;\">From printed materials and other tangible products that use that work, the user is asked to send a copy to the author as thank you. However, this is not a condition for the use of the photo, but a voluntary service. The mailing address can be requested via the contact options.</div>\n<div style=\"margin-top:0.5em;\">Please note that the author had quite considerable effort to draw up this file. Thus, it is only fair to comply with the conditions of <a href=\"https://en.wikipedia.org/wiki/Free_license\" class=\"extiw\" title=\"en:Free license\">free licenses</a> listed here. In the case of violation of the license conditions, the rights granted hereunder will expire automatically.</div>\n<div style=\"margin-top:0.75em; clear: both;\"><b>III. Disclaimer</b></div>\n<div style=\"margin-top:0.5em;\">Please note that the rights granted under the license apply exclusively to the photograph itself, but not to the rights of third parties — such as copyrights or property rights in the object depicted or the personal rights of any individuals who may be depicted. (See <a href=\"//commons.wikimedia.org/wiki/Commons:L\" class=\"mw-redirect\" title=\"Commons:L\">licences</a> and <a href=\"//commons.wikimedia.org/wiki/Commons:SOSUMI\" class=\"mw-redirect\" title=\"Commons:SOSUMI\">non-copyright restrictions</a>.) I do not grant any warranty that the subsequent use of the photograph is legally possible concerning the object or person shown in the photograph. You are responsible to check and respect these rights in the publication in the respective medium or country.</div>\n<div style=\"margin-top:0.5em;\">The author is not responsible for the accuracy of the information contained herein (description, title, etc.). Likewise, the author assumes no liability for further use. Please note the <a href=\"//commons.wikimedia.org/wiki/Commons:General_disclaimer\" title=\"Commons:General disclaimer\">general disclaimer</a> and please read <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">reusing content outside Wikimedia</a> too.</div>\n<div style=\"margin-top:0.75em;\"><b>IV. Contact</b></div>\n<div style=\"margin-top:0.5em;\"><b><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:UserIconMail.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/UserIconMail.svg/40px-UserIconMail.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/UserIconMail.svg/60px-UserIconMail.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"700\" data-file-height=\"700\"></a></span> <a href=\"//commons.wikimedia.org/wiki/Special:EmailUser/XRay\" title=\"Special:EmailUser/XRay\">E-mail to the author</a></b> or the <a href=\"//commons.wikimedia.org/wiki/User_talk:XRay\" title=\"User talk:XRay\">author's talk page</a> <small>or the <a rel=\"nofollow\" class=\"external text\" href=\"http://www.rabich.de/\">author's website</a></small></div></div>",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Attribution": {
+        "value": "<b><a href=\"//commons.wikimedia.org/wiki/User:XRay\" title=\"User:XRay\">Dietmar Rabich</a></b>",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "aa49b4d406e7987669076df6a67f361ed11d711c16c7a5d3579dea6907d4b8c3"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      },
+      {
+        "claim_index": 4,
+        "supported": true
+      },
+      {
+        "claim_index": 5,
+        "supported": true
+      },
+      {
+        "claim_index": 6,
+        "supported": true
+      },
+      {
+        "claim_index": 7,
+        "supported": true
+      },
+      {
+        "claim_index": 8,
+        "supported": true
+      },
+      {
+        "claim_index": 9,
+        "supported": true
+      },
+      {
+        "claim_index": 10,
+        "supported": true
+      },
+      {
+        "claim_index": 11,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 4 de noviembre de 2026, investigadores de Google Research presentaron Agile Deliberation, un marco de trabajo iterativo diseñado para entrenar clasificadores visuales en categorías subjetivas.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Duisburg%2C_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg/1280px-Duisburg%2C_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Primer plano de tuberías oxidadas y válvulas industriales de colores en el Landschaftspark Duisburg-Nord, representando complejidad y sistemas interconectados.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Dietmar Rabich, vía <a href=\"https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>El desafío de las categorías subjetivas en la inteligencia artificial</h2><p>Los modelos de aprendizaje automático suelen aprender a reconocer el entorno a partir de ejemplos etiquetados por humanos, bajo la premisa de que existe una definición clara y estable antes de comenzar. Este enfoque funciona bien en categorías objetivas como una señal de stop o un perro golden retriever, donde los límites son universales.</p><p>Sin embargo, las aplicaciones del mundo real exigen sistemas de visión capaces de navegar por las áreas grises de la experiencia humana, como identificar comida saludable o curar arte inspirador. En estos dominios, los límites no son estáticos y cambian según el contexto cultural o las políticas operativas, obligando a los usuarios a proporcionar etiquetas rígidas a pesar de que su modelo mental sigue evolucionando.</p><h2>Un marco colaborativo en dos etapas</h2><p>Para cerrar esta brecha, Agile Deliberation trata la creación de clasificadores subjetivos como una conversación iterativa donde la inteligencia artificial actúa como un socio colaborador. El sistema divide la tarea en dos fases estructuradas: la delimitación de conceptos y la iteración de conceptos.</p><p>En la primera etapa, el usuario desglosa un tema amplio en subcategorías positivas y exclusiones explícitas para crear un modelo de referencia estructurado. En la segunda etapa, el sistema utiliza modelos de lenguaje visual para buscar y mostrar imágenes limítrofes que desafíen las definiciones textuales iniciales, ayudando al usuario a refinar su intención real.</p><h2>Evaluación empírica en sesiones de usuario</h2><p>Dado que los puntos de referencia estáticos no pueden capturar conceptos subjetivos, los investigadores evaluaron el marco mediante 18 sesiones en vivo de una hora y media con participantes humanos. Se probaron dos dominios complejos y altamente subjetivos: la comida saludable, afectada por restricciones dietéticas y antecedentes culturales, y la moderación de contenido en juegos o entretenimiento en línea.</p><p>Los resultados mostraron que el proceso de deliberación estructurada redujo drásticamente la fatiga cognitiva y la ansiedad de los usuarios en comparación con la ingeniería manual de comandos, obteniendo modelos de clasificación más consistentes y de mayor rendimiento.</p><h2>Superación de puntos ciegos y carga mental</h2><p>Los participantes expertos informaron que el sistema funcionó como una herramienta de diagnóstico eficaz al presentar deliberadamente imágenes confusas y limítrofes. Esto permitió descubrir puntos ciegos que no habían anticipado al definir inicialmente los conceptos de forma general.</p><p>Asimismo, se observaron reducciones estadísticamente significativas en el esfuerzo y el estrés en comparación con la ingeniería de comandos tradicional, ya que los usuarios no necesitan adivinar términos de búsqueda complejos, sino simplemente revisar una galería curada y proporcionar retroalimentación natural.</p><h2>Perspectivas para la alineación entre humanos y sistemas</h2><p>Esta propuesta transforma la interacción humano-computadora en el aprendizaje automático en una colaboración bidireccional donde las personas y la inteligencia artificial refinan los conceptos de manera conjunta. La iniciativa busca ofrecer una base sólida para equipos de confianza y seguridad, curadores digitales y científicos.</p><p>Para apoyar a la comunidad científica, los autores han publicado el código y los algoritmos subyacentes en GitHub, facilitando que investigadores y desarrolladores implementen estas técnicas de aprendizaje activo en sus propios dominios de especialización.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/\">Agile Deliberation: How AI helps humans define the gray areas</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-07.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html\">Ingeniería de contexto: por qué darle más información a la IA no siempre ayuda</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li></ul></div>",
+  "news_published_at": "2026-11-04T18:07:05+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "ee4cb7247e642ff88b5b9885cb88bc00f208c0f6c78cd8688bd160375edbb7b8",
+  "validation_sha256": "7b17287840c209afae3ca99030fb20cfd5bf15b47e02c53f0b61b850bc3e5672"
+}
