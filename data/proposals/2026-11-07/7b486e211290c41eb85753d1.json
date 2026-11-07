@@ -1,73 +1,77 @@
 {
   "article": {
     "blocked": "",
-    "title": "Christine Lagarde analiza las perspectivas de inflación y los retos geopolíticos globales",
-    "lead": "En una entrevista publicada el 7 de noviembre de 2026, la presidenta del Banco Central Europeo, Christine Lagarde, abordó las perspectivas de inflación en la zona del euro, la evolución de los precios de la energía y los desafíos derivados de la fragmentación global y la inteligencia artificial.",
+    "title": "El Banco Central Europeo publica los datos bancarios consolidados a junio de 2026",
+    "lead": "El Banco Central Europeo ha publicado el conjunto de datos consolidados del sistema bancario de la Unión Europea correspondientes al cierre de junio de 2026, ofreciendo una radiografía detallada del sector en el periodo.",
     "person": "",
     "facts": [],
-    "image_query": "conference room microphones and chairs",
+    "image_query": "banking data charts",
     "sections": [
       {
-        "heading": "La inflación y el papel de la energía",
+        "heading": "Crecimiento de los activos totales",
         "paragraphs": [
-          "Durante la entrevista realizada el 4 de noviembre de 2026 y divulgada el 7 de noviembre, Christine Lagarde explicó que la inflación general en octubre se situó en el 4 %. Este dato superó las previsiones de meses anteriores, aunque se mantuvo en línea con las expectativas del mercado.",
-          "El incremento está impulsado fundamentalmente por el sector energético, donde la inflación aumentó hasta el 20,8 % frente al 18,9 % de septiembre. Este repunte responde al conflicto en Oriente Medio y a la menor capacidad de refinación global. En contraste, la inflación subyacente —que excluye energía, alimentos, alcohol y tabaco— se mantuvo estable en el 2,5 %."
+          "El agregado de los activos totales de las instituciones de crédito con sede en la Unión Europea registró un incremento del 5,18 % al cierre de junio de 2026 en comparación con el mismo mes del año anterior. La cifra pasó de 33,27 billones de euros en junio de 2025 hasta los 34,99 billones de euros en junio de 2026.",
+          "Estos datos forman parte de la publicación estadística periódica del Banco Central Europeo, que compila la información de los veintisiete estados miembros para analizar la evolución y solidez del sector financiero europeo."
         ]
       },
       {
-        "heading": "Proyecciones y lecciones de crisis pasadas",
+        "heading": "Calidad de los activos y morosidad",
         "paragraphs": [
-          "Al ser consultada sobre una posible revisión al alza de las previsiones, la presidenta del BCE señaló que no es adecuado anticiparse a los pronósticos, aunque reconoció cambios importantes como curvas de futuros de energía más elevadas y tasas de interés a largo plazo más altas.",
-          "Al reflexionar sobre el choque energético de 2021 y la invasión rusa de Ucrania, Lagarde indicó que las principales instituciones, incluidas la Reserva Federal, el Banco de Inglaterra, el Banco de Japón y el propio BCE, evaluaron erróneamente que se trataba de un choque de oferta transitorio, sin anticipar el simultáneo choque de demanda por la reapertura económica."
+          "Durante el mismo periodo analizado, el ratio agregado de préstamos dudosos de las entidades de crédito de la Unión Europea experimentó un ligero repunte de 0,03 puntos porcentuales en términos interanuales, situándose en el 1,99 % en junio de 2026.",
+          "Este indicador permite medir el volumen de créditos que presentan problemas de devolución en relación con el total de la cartera, un aspecto clave para vigilar la salud financiera de las entidades."
         ]
       },
       {
-        "heading": "Retos fiscales y el impacto de la inteligencia artificial",
+        "heading": "Rentabilidad y solvencia del sector",
         "paragraphs": [
-          "Lagarde también se refirió al aumento de las tasas de interés a largo plazo a nivel global, señalando que este fenómeno responde a una mayor emisión de deuda soberana y a la competencia por la financiación entre los estados y el sector de la inteligencia artificial y los centros de datos.",
-          "Asimismo, advirtió sobre los riesgos crecientes de ciberataques propulsados por inteligencia artificial, destacando la necesidad de que los bancos centrales y las autoridades financieras refuercen la cooperación internacional a través de instituciones como el Consejo de Estabilidad Financiera y el Banco de Pagos Internacionales."
+          "En cuanto a la rentabilidad, el rendimiento sobre el capital agregado de las instituciones de crédito europeas se situó en el 5,31 % al cierre de junio de 2026, según reflejan las cifras oficiales publicadas por el organismo monetario.",
+          "Por otro lado, en el ámbito de la solvencia, el ratio de capital de nivel uno ordinario (Common Equity Tier 1) alcanzó el 16,43 %, mostrando el colchón de recursos propios con el que cuentan las entidades para afrontar posibles riesgos."
         ]
       },
       {
-        "heading": "Decisión de salida anticipada y cooperación internacional",
+        "heading": "Alcance y metodología de la información",
         "paragraphs": [
-          "La máxima autoridad monetaria europea confirmó su decisión de dejar su cargo con una antelación de casi nueve meses respecto al final previsto de su mandato, señalando su deseo de alzar la voz en defensa de valores fundamentales como el Estado de derecho y la cooperación internacional.",
-          "Finalmente, destacó la importancia de mantener la cooperación económica y el diálogo institucional con socios internacionales como Japón, incluyendo el intercambio de experiencias sobre monedas digitales de bancos centrales y la interoperabilidad de los sistemas de pago."
+          "La estadística publicada abarca un total de 336 grupos bancarios y 2.283 entidades de crédito independientes, además de filiales y sucursales controladas por entidades no comunitarias que operan dentro de la Unión Europea. El conjunto cubre prácticamente la totalidad del balance del sector bancario comunitario.",
+          "Las entidades informantes aplican de manera general las Normas Internacionales de Información Financiera y las normas técnicas elaboradas por la Autoridad Bancaria Europea, aunque algunas instituciones pequeñas y medianas pueden emplear normativas nacionales."
         ]
       },
       {
-        "heading": "Contexto de las declaraciones y perspectivas futuras",
+        "heading": "Contexto de las publicaciones y consultas",
         "paragraphs": [
-          "La entrevista detalla la postura del Banco Central Europeo ante un entorno internacional marcado por la incertidumbre, la fragmentación comercial y los cambios en las cadenas de suministro.",
-          "El análisis de los datos económicos y la evolución de los indicadores prospectivos continuarán determinando las decisiones de política monetaria que adopte la institución de forma gradual y reunión a reunión."
+          "Además de la información referida a junio de 2026, el informe incorpora revisiones puntuales de datos anteriores correspondientes a ejercicios pasados, un procedimiento habitual en las actualizaciones estadísticas del Banco Central Europeo.",
+          "Para la atención a medios de comunicación y consultas específicas sobre este conjunto de datos financieros, la institución facilita canales oficiales de contacto y portales especializados con las metodologías de compilación."
         ]
       }
     ],
     "related_urls": [
       "https://moneymeets-ai.blogspot.com/2026/10/depositos-plazo-y-dinero-disponible-los.html",
-      "https://moneymeets-ai.blogspot.com/2026/11/la-adopcion-de-la-inteligencia.html"
+      "https://moneymeets-ai.blogspot.com/2026/10/el-bce-elevo-sus-tasas-en-septiembre.html"
     ],
     "claims": [
       {
-        "claim": "La inflación general en octubre se situó en el 4 por ciento en la zona del euro.",
-        "evidence_id": "e-3a98987ae053-1945"
+        "claim": "El agregado de activos totales de las instituciones de crédito con sede en la UE aumentó un 5,18% hasta los 34,99 billones de euros en junio de 2026.",
+        "evidence_id": "e-9caf58e7b791-0"
       },
       {
-        "claim": "La inflación de la energía aumentó hasta el 20,8 por ciento en octubre.",
-        "evidence_id": "e-3a98987ae053-1945"
+        "claim": "El ratio agregado de préstamos dudosos de las entidades de crédito de la UE se situó en el 1,99% en junio de 2026.",
+        "evidence_id": "e-9caf58e7b791-0"
       },
       {
-        "claim": "La inflación subyacente se mantuvo sin cambios en el 2,5 por ciento en septiembre y octubre.",
-        "evidence_id": "e-3a98987ae053-1945"
+        "claim": "El ratio Common Equity Tier 1 de las instituciones de crédito de la UE fue del 16,43% en junio de 2026.",
+        "evidence_id": "e-9caf58e7b791-0"
+      },
+      {
+        "claim": "Los datos publicados cubren 336 grupos bancarios y 2.283 entidades independientes y filiales en la UE.",
+        "evidence_id": "e-9caf58e7b791-1910"
       }
     ]
   },
   "topic": {
-    "title": " Christine Lagarde: Interview with Yomiuri Shimbun",
+    "title": " ECB publishes consolidated banking data for end-June 2026",
     "sources": [
-      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261107~e7b86fc4ce.en.html"
+      "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261106~356f2fc73a.en.html"
     ],
-    "date": "2026-11-07T15:00:00+01:00"
+    "date": "2026-11-06T10:00:00+01:00"
   },
   "category": "Economía",
   "status": "unvalidated",
