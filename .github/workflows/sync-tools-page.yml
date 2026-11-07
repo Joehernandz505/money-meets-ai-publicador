@@ -1,8 +1,6 @@
 name: Synchronize tools landing page
 on:
   workflow_dispatch:
-  push:
-    paths: ['.github/workflows/sync-tools-page.yml']
 permissions:
   contents: read
 concurrency:
