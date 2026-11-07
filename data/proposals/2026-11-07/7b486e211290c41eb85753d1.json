@@ -1,64 +1,63 @@
 {
   "article": {
     "blocked": "",
-    "title": "Christine Lagarde analiza las perspectivas de la economía global, la inflación y los retos digitales",
-    "lead": "En una entrevista publicada el 7 de noviembre de 2026, la presidenta del Banco Central Europeo, Christine Lagarde, abordó el panorama de la inflación, el impacto de la energía y la cooperación internacional.",
+    "title": "Christine Lagarde analiza las perspectivas de inflación y los retos geopolíticos globales",
+    "lead": "En una entrevista publicada el 7 de noviembre de 2026, la presidenta del Banco Central Europeo, Christine Lagarde, abordó las perspectivas de inflación en la zona del euro, la evolución de los precios de la energía y los desafíos derivados de la fragmentación global y la inteligencia artificial.",
     "person": "",
     "facts": [],
-    "image_query": "banking conference table documents",
+    "image_query": "conference room microphones and chairs",
     "sections": [
       {
-        "heading": "Perspectivas de inflación y energía",
+        "heading": "La inflación y el papel de la energía",
         "paragraphs": [
-          "La inflación general en octubre se situó en el 4 %, un nivel superior al anticipado hace unos meses pero alineado con las expectativas del mercado. El Banco Central Europeo atribuye este repunte principalmente a la energía, cuya inflación aumentó al 20,8 % desde el 18,9 % registrado en septiembre, impulsada por el conflicto en el Medio Oriente y una menor capacidad de refinación mundial.",
-          "Por su parte, los indicadores subyacentes se mantienen estables. La inflación núcleo, que excluye energía, alimentos, alcohol y tabaco, se mantuvo sin cambios en el 2,5 % respecto a septiembre."
+          "Durante la entrevista realizada el 4 de noviembre de 2026 y divulgada el 7 de noviembre, Christine Lagarde explicó que la inflación general en octubre se situó en el 4 %. Este dato superó las previsiones de meses anteriores, aunque se mantuvo en línea con las expectativas del mercado.",
+          "El incremento está impulsado fundamentalmente por el sector energético, donde la inflación aumentó hasta el 20,8 % frente al 18,9 % de septiembre. Este repunte responde al conflicto en Oriente Medio y a la menor capacidad de refinación global. En contraste, la inflación subyacente —que excluye energía, alimentos, alcohol y tabaco— se mantuvo estable en el 2,5 %."
         ]
       },
       {
-        "heading": "Desafíos geopolíticos y monetarios",
+        "heading": "Proyecciones y lecciones de crisis pasadas",
         "paragraphs": [
-          "Lagarde señaló que el entorno económico actual está marcado por la incertidumbre, la imprevisibilidad y la fragmentación global. Las interrupciones en el comercio y en las cadenas de suministro han cambiado el panorama operativo, lo que lleva al Banco Central Europeo a decidir su política monetaria reunión por reunión y basándose en los datos disponibles."
-        ],
-        "quote": {
-          "text": "It’s always challenging to be in a minority.",
-          "source_url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261107~e7b86fc4ce.en.html",
-          "credit": "Christine Lagarde, ECB"
-        }
-      },
-      {
-        "heading": "La salida anticipada y la defensa de principios",
-        "paragraphs": [
-          "La presidenta del Banco Central Europeo se refirió a su decisión de dejar el cargo unos nueve meses antes de lo previsto, cumpliendo siete años de intensa labor en la institución. Explicó que este paso responde a una profunda urgencia por alzar la voz y defender principios y valores que considera amenazados a nivel global, como el estado de derecho, la cooperación internacional y el libre comercio."
+          "Al ser consultada sobre una posible revisión al alza de las previsiones, la presidenta del BCE señaló que no es adecuado anticiparse a los pronósticos, aunque reconoció cambios importantes como curvas de futuros de energía más elevadas y tasas de interés a largo plazo más altas.",
+          "Al reflexionar sobre el choque energético de 2021 y la invasión rusa de Ucrania, Lagarde indicó que las principales instituciones, incluidas la Reserva Federal, el Banco de Inglaterra, el Banco de Japón y el propio BCE, evaluaron erróneamente que se trataba de un choque de oferta transitorio, sin anticipar el simultáneo choque de demanda por la reapertura económica."
         ]
       },
       {
-        "heading": "Cooperación digital y monedas de bancos centrales",
+        "heading": "Retos fiscales y el impacto de la inteligencia artificial",
         "paragraphs": [
-          "En el ámbito de las monedas digitales de bancos centrales, Lagarde destacó que el euro se encuentra en una etapa avanzada con su proyecto digital enfocado primero en los ciudadanos europeos. Asimismo, señaló la disposición de la institución para comparar experiencias y colaborar con el Banco de Japón en materia de interoperabilidad y pagos transfronterizos."
+          "Lagarde también se refirió al aumento de las tasas de interés a largo plazo a nivel global, señalando que este fenómeno responde a una mayor emisión de deuda soberana y a la competencia por la financiación entre los estados y el sector de la inteligencia artificial y los centros de datos.",
+          "Asimismo, advirtió sobre los riesgos crecientes de ciberataques propulsados por inteligencia artificial, destacando la necesidad de que los bancos centrales y las autoridades financieras refuercen la cooperación internacional a través de instituciones como el Consejo de Estabilidad Financiera y el Banco de Pagos Internacionales."
         ]
       },
       {
-        "heading": "Lecciones del pasado y el futuro económico",
+        "heading": "Decisión de salida anticipada y cooperación internacional",
         "paragraphs": [
-          "Al reflexionar sobre las crisis recientes, Lagarde reconoció que en 2021 se interpretó erróneamente el choque de oferta como un fenómeno puramente transitorio, sin anticipar el choque de demanda simultáneo derivado de la reapertura económica. De cara al futuro, enfatizó la importancia de mantener la estabilidad y fortalecer la cooperación entre potencias y socios estratégicos."
+          "La máxima autoridad monetaria europea confirmó su decisión de dejar su cargo con una antelación de casi nueve meses respecto al final previsto de su mandato, señalando su deseo de alzar la voz en defensa de valores fundamentales como el Estado de derecho y la cooperación internacional.",
+          "Finalmente, destacó la importancia de mantener la cooperación económica y el diálogo institucional con socios internacionales como Japón, incluyendo el intercambio de experiencias sobre monedas digitales de bancos centrales y la interoperabilidad de los sistemas de pago."
+        ]
+      },
+      {
+        "heading": "Contexto de las declaraciones y perspectivas futuras",
+        "paragraphs": [
+          "La entrevista detalla la postura del Banco Central Europeo ante un entorno internacional marcado por la incertidumbre, la fragmentación comercial y los cambios en las cadenas de suministro.",
+          "El análisis de los datos económicos y la evolución de los indicadores prospectivos continuarán determinando las decisiones de política monetaria que adopte la institución de forma gradual y reunión a reunión."
         ]
       }
     ],
     "related_urls": [
       "https://moneymeets-ai.blogspot.com/2026/10/depositos-plazo-y-dinero-disponible-los.html",
-      "https://moneymeets-ai.blogspot.com/2026/10/el-fmi-preve-un-crecimiento-mundial-del.html"
+      "https://moneymeets-ai.blogspot.com/2026/11/la-adopcion-de-la-inteligencia.html"
     ],
     "claims": [
       {
-        "claim": "La inflación general en octubre se situó en el 4 %.",
+        "claim": "La inflación general en octubre se situó en el 4 por ciento en la zona del euro.",
         "evidence_id": "e-3a98987ae053-1945"
       },
       {
-        "claim": "La inflación de la energía aumentó al 20,8 % en octubre frente al 18,9 % de septiembre.",
+        "claim": "La inflación de la energía aumentó hasta el 20,8 por ciento en octubre.",
         "evidence_id": "e-3a98987ae053-1945"
       },
       {
-        "claim": "La inflación núcleo se mantuvo sin cambios en el 2,5 % en septiembre.",
+        "claim": "La inflación subyacente se mantuvo sin cambios en el 2,5 por ciento en septiembre y octubre.",
         "evidence_id": "e-3a98987ae053-1945"
       }
     ]
