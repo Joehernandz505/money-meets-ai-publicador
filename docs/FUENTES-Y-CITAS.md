@@ -54,8 +54,18 @@ garantías de sus APIs nativas no se atribuyen a esta implementación sobre Gemi
 
 ## Pruebas
 
-43 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 12 nuevas de
+45 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 14 nuevas de
 fragmentos Unicode, offsets, IDs inventados, cambios de fuente, citas traducidas,
 esquema cerrado, revisión incompleta, rechazo semántico, feeds, HTTP 403, integridad
 y caducidad, y recuperación en modo publicación sin escrituras parciales.
 La validación real en Actions es independiente de las pruebas con respuestas simuladas.
+
+## Primera validación real
+
+Actions 42406309774: compilación, pruebas y conexiones correctas. El agente aprobó
+un artículo de IA con referencias deterministas y revisión factual; quedó
+preservado. Después se bloqueó Herramientas de IA por estructura incompleta y
+ausencia de otra noticia reciente. La siguiente revisión del esquema exige 5–6
+secciones, dos enlaces y tres claims, con una alternativa explícita de rechazo
+para que el modelo no fabrique contenido para cumplir el formato. Se conservan
+propuestas sin validar para diagnóstico; nunca se reutilizan como aprobadas.

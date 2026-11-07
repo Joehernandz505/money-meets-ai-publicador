@@ -58,10 +58,30 @@ class GroundingTests(unittest.TestCase):
         base = agent.read('editorial/article-schema.json')
         before = deepcopy(base)
         schema = generation_schema(base, catalog(self.sources))
-        claims = schema['properties']['claims']['items']
+        article_schema, blocked = schema['properties']['result']['anyOf']
+        claims = article_schema['properties']['claims']['items']
+        self.assertEqual(article_schema['properties']['sections']['minItems'], 5)
+        self.assertEqual(article_schema['properties']['sections']['maxItems'], 6)
+        self.assertEqual(blocked['required'], ['blocked'])
         self.assertEqual(claims['required'], ['claim', 'evidence_id'])
         self.assertEqual(claims['properties']['evidence_id']['enum'], list(catalog(self.sources)))
         self.assertEqual(base, before)
+
+    def test_wrapped_article_is_extracted_and_saved_as_unvalidated(self):
+        models = Mock()
+        models.call.return_value = {'result': self.article}
+        with patch.object(agent, 'save') as save:
+            result = agent.generate_article(models, 'prompt', {}, 'proposal.json', {}, 'IA')
+        self.assertEqual(result, self.article)
+        self.assertEqual(save.call_args.args[1]['status'], 'unvalidated')
+
+    def test_structured_refusal_cannot_become_a_fake_article(self):
+        models = Mock()
+        models.call.return_value = {'result': {'blocked': 'No evidence'}}
+        with patch.object(agent, 'save'):
+            result = agent.generate_article(models, 'prompt', {}, 'proposal.json', {}, 'IA')
+        with self.assertRaises(agent.Blocked):
+            agent.evidence_valid(result, self.sources)
 
     def test_literal_quote_is_not_semantic_approval(self):
         # A real quote about adults cannot automatically support a claim about children.

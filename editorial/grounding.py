@@ -44,13 +44,22 @@ def catalog(sources):
 
 def generation_schema(base, evidence):
     schema = deepcopy(base)
+    schema['properties']['blocked']['enum'] = ['']
+    schema['properties']['sections'].update(minItems=5, maxItems=6)
+    schema['properties']['related_urls'].update(minItems=2, maxItems=2)
+    schema['properties']['claims']['minItems'] = 3
     schema['properties']['claims']['items'] = {
         'type': 'object', 'properties': {
             'claim': {'type': 'string', 'description': 'Una afirmación factual concreta en español.'},
             'evidence_id': {'type': 'string', 'enum': list(evidence),
                             'description': 'ID del fragmento que respalda TODA la afirmación.'}},
         'required': ['claim', 'evidence_id'], 'additionalProperties': False}
-    return schema
+    # A refusal must remain possible without manufacturing five empty sections.
+    # Keep the union nested: this is the documented Gemini conditional shape.
+    blocked = {'type': 'object', 'properties': {'blocked': {'type': 'string'}},
+               'required': ['blocked'], 'additionalProperties': False}
+    return {'type': 'object', 'properties': {'result': {'anyOf': [schema, blocked]}},
+            'required': ['result'], 'additionalProperties': False}
 
 
 def bind(article, sources):

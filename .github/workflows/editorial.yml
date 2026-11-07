@@ -51,6 +51,7 @@ jobs:
           git config user.email "money-meets-ai-bot@users.noreply.github.com"
           git add data/state.json
           if [ -d data/prepared ]; then git add data/prepared; fi
+          if [ -d data/proposals ]; then git add data/proposals; fi
           if ! git diff --cached --quiet; then
             git commit -m "Record editorial API usage"
             git push

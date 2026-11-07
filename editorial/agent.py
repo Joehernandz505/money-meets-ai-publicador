@@ -300,7 +300,10 @@ Si falta evidencia devuelve {"blocked":"motivo"}.'''
 def evidence_valid(article, sources):
     """Require verifiable original-language evidence; tolerate only whitespace and Unicode differences."""
     require(not article.get('blocked'), 'Modelo no pudo fundamentar el artículo')
-    require(article.get('title') and article.get('lead') and 5 <= len(article.get('sections', [])) <= 6, 'Estructura incompleta')
+    require(article.get('title') and article.get('lead') and 5 <= len(article.get('sections', [])) <= 6,
+            'Estructura incompleta: título=' + str(bool(article.get('title')))
+            + ', entradilla=' + str(bool(article.get('lead')))
+            + ', secciones=' + str(len(article.get('sections', []))))
     require(len(article.get('claims', [])) >= 3, 'Falta mapa de afirmaciones')
     if any('evidence_id' in c for c in article['claims']):
         bind(article, sources)
@@ -555,6 +558,19 @@ def reusable_bundle(item, key, category, config, existing):
         return False
 
 
+def generate_article(models, prompt, schema, proposal_path, topic, category):
+    response = models.call(prompt + '\nFORMATO EXTERNO: {"result": articulo}. '
+        'result contiene el artículo completo con 5-6 secciones y al menos 3 claims. '
+        'Si falta evidencia, result debe ser SOLO {"blocked":"motivo concreto"}; '
+        'no rellenes secciones vacías ni inventes hechos para satisfacer la estructura.', schema=schema)
+    require(isinstance(response, dict), 'Respuesta de redacción no es un objeto')
+    article = response.get('result', response)
+    require(isinstance(article, dict), 'result no contiene un artículo')
+    save(proposal_path, {'article': article, 'topic': topic, 'category': category,
+                         'status': 'unvalidated', 'pipeline_version': VERSION})
+    return article
+
+
 def run(mode):
     config, state = read('config.json'), read('data/state.json')
     if mode == 'draft':
@@ -602,7 +618,8 @@ def run(mode):
                 prompt += '\nEjemplo editorial: ' + (ROOT / 'evidence' / sample).read_text(encoding='utf-8')
                 if category == 'Herramientas de IA':
                     prompt += '\nExplica la herramienta y su novedad, usos verificables, acceso y limitaciones. No afirmes haberla probado ni inventes precios, gratuidad, disponibilidad o resultados. Distingue anuncio de disponibilidad efectiva y cita la fecha original.'
-                article = models.call(prompt, schema=article_schema)
+                proposal_path = 'data/proposals/' + day + '/' + key + '.json'
+                article = generate_article(models, prompt, article_schema, proposal_path, topic, category)
                 print('Redacción recibida: ' + category, flush=True)
                 # No copy-and-retry loop: source text is resolved by deterministic IDs.
                 # A single bounded repair can select a valid ID or remove an unsupported fact.
@@ -619,7 +636,7 @@ def run(mode):
                             + 'no sustituyas una cita inventada por un fragmento del mismo tema. '
                             + 'Cada fragmento debe demostrar la afirmación completa.\n'
                             + json.dumps(article, ensure_ascii=False))
-                        article = models.call(correction, schema=article_schema)
+                        article = generate_article(models, correction, article_schema, proposal_path, topic, category)
                 require(isinstance(article.get('person'), str), 'Campo de personaje no es texto')
                 if category == 'Biografías':
                     require(normalized(article.get('person', '')) == normalized(topic['person']), 'El modelo cambió de personaje')
@@ -646,7 +663,7 @@ def run(mode):
                 if not review_valid(review, article):
                     print('Observaciones de revisión: ' + json.dumps(review, ensure_ascii=False), flush=True)
                     # One bounded correction; the same factual checks remain mandatory.
-                    article = models.call(prompt + '\nCorrige todas las observaciones usando únicamente las fuentes. Si no se puede, devuelve blocked. No cambies de tema ni personaje.\n' + review_input(article) + '\nObservaciones: ' + json.dumps(review, ensure_ascii=False), schema=article_schema)
+                    article = generate_article(models, prompt + '\nCorrige todas las observaciones usando únicamente las fuentes. Si no se puede, devuelve blocked. No cambies de tema ni personaje.\n' + review_input(article) + '\nObservaciones: ' + json.dumps(review, ensure_ascii=False), article_schema, proposal_path, topic, category)
                     bind(article, sources)
                     evidence_valid(article, sources)
                     require(not duplicate(article['title'], existing, article.get('person', '')), 'La corrección repite contenido existente')
