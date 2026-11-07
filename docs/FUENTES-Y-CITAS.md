@@ -54,7 +54,7 @@ garantías de sus APIs nativas no se atribuyen a esta implementación sobre Gemi
 
 ## Pruebas
 
-51 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 20 nuevas de
+52 pruebas locales pasan: 31 previas adaptadas al nuevo contrato y 21 nuevas de
 fragmentos Unicode, offsets, IDs inventados, cambios de fuente, citas traducidas,
 esquema cerrado, revisión incompleta, rechazo semántico, feeds, HTTP 403, integridad
 y caducidad, y recuperación en modo publicación sin escrituras parciales.
@@ -90,3 +90,7 @@ cuando los primeros resultados no sirven, además de cuando está vacía. Mantie
 licencias, revisión visual y un máximo de tres revisiones visuales por búsqueda;
 acepta imágenes de archivo pertinentes identificadas expresamente como ilustración.
 Las biografías siguen exigiendo retratos auténticos del personaje.
+
+El catálogo largo de URLs produjo HTTP 400 en la API. Se sustituyó por IDs cortos
+r0, r1, etc., resueltos por código hacia URLs existentes. Los errores de servicio
+o contrato de Gemini ya no provocan un segundo intento con otro tema.

@@ -51,7 +51,10 @@ def generation_schema(base, evidence, related_urls=None):
         allowed = sorted({url for url in related_urls if isinstance(url, str) and url.startswith('https://')})
         if len(allowed) < 2:
             raise GroundingError('Faltan dos enlaces existentes para lecturas relacionadas')
-        schema['properties']['related_urls']['items'] = {'type': 'string', 'enum': allowed}
+        # Long URL enums multiply the provider's constrained-decoding states.
+        # Short pointers preserve the closed set without URL-shaped generation.
+        schema['properties']['related_urls']['items'] = {'type': 'string',
+            'enum': list(link_catalog(allowed))}
     schema['properties']['claims']['minItems'] = 3
     schema['properties']['claims']['items'] = {
         'type': 'object', 'properties': {
@@ -65,6 +68,23 @@ def generation_schema(base, evidence, related_urls=None):
                'required': ['blocked'], 'additionalProperties': False}
     return {'type': 'object', 'properties': {'result': {'anyOf': [schema, blocked]}},
             'required': ['result'], 'additionalProperties': False}
+
+
+def link_catalog(urls):
+    return {f'r{i}': url for i, url in enumerate(sorted({u for u in urls
+            if isinstance(u, str) and u.startswith('https://')}))}
+
+
+def bind_links(article, links):
+    if article.get('blocked'):
+        return
+    values = article.get('related_urls')
+    if not isinstance(values, list) or len(values) != 2:
+        raise GroundingError('Se requieren dos referencias de lecturas relacionadas')
+    resolved = [links.get(value, value) for value in values]
+    if len(set(resolved)) != 2 or any(url not in links.values() for url in resolved):
+        raise GroundingError('Referencia relacionada desconocida o repetida')
+    article['related_urls'] = resolved
 
 
 def bind(article, sources):

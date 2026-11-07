@@ -9,7 +9,7 @@ from unittest.mock import Mock, patch
 
 from editorial import agent
 from editorial.grounding import (VERSION, GroundingError, bind, catalog,
-                                 generation_schema, review_valid)
+                                 generation_schema, review_valid, link_catalog, bind_links)
 
 
 class GroundingTests(unittest.TestCase):
@@ -79,7 +79,13 @@ class GroundingTests(unittest.TestCase):
         urls = ['https://moneymeets-ai.blogspot.com/a', 'https://moneymeets-ai.blogspot.com/b', '']
         schema = generation_schema(agent.read('editorial/article-schema.json'), catalog(self.sources), urls)
         article = schema['properties']['result']['anyOf'][0]
-        self.assertEqual(article['properties']['related_urls']['items']['enum'], urls[:2])
+        self.assertEqual(article['properties']['related_urls']['items']['enum'], ['r0', 'r1'])
+        links = link_catalog(urls)
+        sample = {'related_urls': ['r1', 'r0']}
+        bind_links(sample, links)
+        self.assertEqual(sample['related_urls'], [urls[1], urls[0]])
+        with self.assertRaises(GroundingError):
+            bind_links({'related_urls': ['r1', 'invented']}, links)
         with self.assertRaises(GroundingError):
             generation_schema(agent.read('editorial/article-schema.json'), catalog(self.sources), urls[:1])
 
@@ -111,6 +117,17 @@ class GroundingTests(unittest.TestCase):
             result = agent.generate_article(models, 'prompt', {}, 'proposal.json', {}, 'IA')
         with self.assertRaises(agent.Blocked):
             agent.evidence_valid(result, self.sources)
+
+    def test_api_contract_failure_does_not_retry_another_topic(self):
+        blogger = Mock(refresh_token_expires_in=None)
+        blogger.posts.return_value = []
+        with patch.object(agent, 'activation_valid'), \
+             patch.object(agent, 'Blogger', return_value=blogger), \
+             patch.object(agent, 'verified_topic', side_effect=agent.ModelUnavailable('HTTP 400')) as topics:
+            with self.assertRaises(agent.ModelUnavailable):
+                agent.run('publish')
+        self.assertEqual(topics.call_count, 1)
+        blogger.draft.assert_not_called()
 
     def test_literal_quote_is_not_semantic_approval(self):
         # A real quote about adults cannot automatically support a claim about children.
