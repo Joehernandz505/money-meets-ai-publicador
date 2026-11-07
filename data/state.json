@@ -276,7 +276,7 @@
       "day": "2026-11-07",
       "category": "Herramientas de IA",
       "news_published_at": "2026-11-03",
-      "content_sha256": "ab8db6dc938ceb19787cc0eacc2bb0ddc3801e932e9aba452b7804e2e2e4bfc9",
+      "content_sha256": "ec216f2237ef5b5e13961b6eac8cbeb4c045e9d1496a40e3c23dae656cf2a432",
       "sources": [
         {
           "url": "https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/",
@@ -285,14 +285,24 @@
         }
       ],
       "image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "source_url": "https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
-        "license": "Public domain",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "author": "Federal Bureau of Investigation",
-        "reviewed_by": "Gemini: revisión automática, no humana",
-        "reviewed_at": "2026-11-07T19:49:39.342387+00:00"
-      }
+        "changes": "Miniatura publicada por Commons; sin recortes ni retoques adicionales.",
+        "reviewed_clean": true,
+        "commercial_reuse": true,
+        "reviewed_by": "Codex: inspección visual y comprobación de ficha y licencia; revisión de IA, no humana",
+        "reviewed_at": "2026-11-07",
+        "authentic_portrait": false,
+        "generated": false,
+        "topic": "Audited media 2026-11-07: Gemini routing laptop",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Laptop_on_a_desk_%28Unsplash%29.jpg/1280px-Laptop_on_a_desk_%28Unsplash%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Laptop_on_a_desk_(Unsplash).jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "author": "Aleksi Tappura",
+        "alt": "Portátil sobre un escritorio de trabajo.",
+        "context": "Fotografía de archivo para ilustrar el uso de herramientas informáticas; no muestra la interfaz de Gemini ni resultados de una prueba propia."
+      },
+      "title": "Costo por tarea: cómo elegir modelos Gemini y niveles de razonamiento",
+      "media_corrected_at": "2026-11-07T14:36:39.968321-06:00"
     },
     {
       "id": "5633923138893261892",
@@ -300,7 +310,7 @@
       "day": "2026-11-07",
       "category": "Tecnología",
       "news_published_at": "2026-11-06T16:00:00+00:00",
-      "content_sha256": "890866c5199430b2612e2b6fba8f86c78ae85bec09f767c6e65882311ec2503a",
+      "content_sha256": "e1c81070751d53f812ee641f4daa4522df9af6770d66b7c4ebbb6e1c831930af",
       "sources": [
         {
           "url": "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks/",
@@ -309,14 +319,24 @@
         }
       ],
       "image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "source_url": "https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
-        "license": "Public domain",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "author": "Federal Bureau of Investigation",
-        "reviewed_by": "Gemini: revisión automática, no humana",
-        "reviewed_at": "2026-11-07T19:50:26.560069+00:00"
-      }
+        "changes": "Miniatura publicada por Commons; sin recortes ni retoques adicionales.",
+        "reviewed_clean": true,
+        "commercial_reuse": true,
+        "reviewed_by": "Codex: inspección visual y comprobación de ficha y licencia; revisión de IA, no humana",
+        "reviewed_at": "2026-11-07",
+        "authentic_portrait": false,
+        "generated": false,
+        "topic": "Audited media 2026-11-07: NVIDIA cellular infrastructure",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Cellular_base_station.jpg/1280px-Cellular_base_station.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cellular_base_station.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "author": "Deavmi",
+        "alt": "Estación base de telefonía móvil en Brandwacht, Sudáfrica.",
+        "context": "Fotografía de archivo tomada en 2016 para ilustrar infraestructura celular; no muestra una red 6G ni equipos de NVIDIA."
+      },
+      "title": "Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G",
+      "media_corrected_at": "2026-11-07T14:36:42.229781-06:00"
     },
     {
       "id": "5714094139695287902",

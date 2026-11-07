@@ -1,7 +1,7 @@
 {
   "article": {
     "blocked": "",
-    "title": "Cost per task: Usar clasificadores económicos para enrutar entre modelos Gemini y niveles de razonamiento",
+    "title": "Costo por tarea: cómo elegir modelos Gemini y niveles de razonamiento",
     "lead": "El 3 de noviembre de 2026, Sergio Villani publicó en el Google Developers Blog un análisis sobre cómo optimizar la economía de producción en agentes de código autónomo mediante clasificadores de enrutamiento.",
     "person": "",
     "facts": [],
@@ -87,91 +87,21 @@
     }
   ],
   "image": {
-    "topic": "Cost per task: Using cheap classifiers to route across Gemini models and thinking levels",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "source_url": "https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg",
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "author": "Federal Bureau of Investigation",
-    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
-    "alt": "Rack de servidores desordenado con cables de red de colores naranja, amarillo y azul conectado a equipos de telecomunicaciones.",
+    "changes": "Miniatura publicada por Commons; sin recortes ni retoques adicionales.",
     "reviewed_clean": true,
     "commercial_reuse": true,
-    "reviewed_by": "Gemini: revisión automática, no humana",
-    "reviewed_at": "2026-11-07T19:49:39.342387+00:00",
+    "reviewed_by": "Codex: inspección visual y comprobación de ficha y licencia; revisión de IA, no humana",
+    "reviewed_at": "2026-11-07",
     "authentic_portrait": false,
-    "metadata": {
-      "DateTime": {
-        "value": "2025-12-22 02:02:36",
-        "source": "mediawiki-metadata",
-        "hidden": ""
-      },
-      "ObjectName": {
-        "value": "EFTA00002522 - Cluttered server rack filled with colorful cables and networking equipment",
-        "source": "mediawiki-metadata"
-      },
-      "CommonsMetadataExtension": {
-        "value": 1.2,
-        "source": "extension",
-        "hidden": ""
-      },
-      "Categories": {
-        "value": "Computer racks|PD US Government|Ubiquiti|Uploaded with pattypan|PD US DOJ|CC-PD-Mark|Network switches|2019 FBI raid on Epstein's private island",
-        "source": "commons-categories",
-        "hidden": ""
-      },
-      "Assessments": {
-        "value": "",
-        "source": "commons-categories",
-        "hidden": ""
-      },
-      "ImageDescription": {
-        "value": "Part of Epstein Files released by the DOJ on December 19 2025",
-        "source": "commons-desc-page"
-      },
-      "DateTimeOriginal": {
-        "value": "12 August 2019 (FBI search of Jeffrey Epstein's private island of Little St. James)",
-        "source": "commons-desc-page"
-      },
-      "Credit": {
-        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.justice.gov/epstein/doj-disclosures\">https://www.justice.gov/epstein/doj-disclosures</a>",
-        "source": "commons-desc-page"
-      },
-      "Artist": {
-        "value": "<a href=\"//commons.wikimedia.org/wiki/Category:Federal_Bureau_of_Investigation\" title=\"Category:Federal Bureau of Investigation\">Federal Bureau of Investigation</a>",
-        "source": "commons-desc-page"
-      },
-      "LicenseShortName": {
-        "value": "Public domain",
-        "source": "commons-desc-page",
-        "hidden": ""
-      },
-      "UsageTerms": {
-        "value": "Public domain",
-        "source": "commons-desc-page"
-      },
-      "AttributionRequired": {
-        "value": "false",
-        "source": "commons-desc-page",
-        "hidden": ""
-      },
-      "Copyrighted": {
-        "value": "False",
-        "source": "commons-desc-page",
-        "hidden": ""
-      },
-      "Restrictions": {
-        "value": "",
-        "source": "commons-desc-page",
-        "hidden": ""
-      },
-      "License": {
-        "value": "pd",
-        "source": "commons-templates",
-        "hidden": ""
-      }
-    },
-    "sha256": "86ac2b4373451e8fa1f8cd6b438d779356276ac5c9aa36d102e512927310211d"
+    "generated": false,
+    "topic": "Audited media 2026-11-07: Gemini routing laptop",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Laptop_on_a_desk_%28Unsplash%29.jpg/1280px-Laptop_on_a_desk_%28Unsplash%29.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Laptop_on_a_desk_(Unsplash).jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "Aleksi Tappura",
+    "alt": "Portátil sobre un escritorio de trabajo.",
+    "context": "Fotografía de archivo para ilustrar el uso de herramientas informáticas; no muestra la interfaz de Gemini ni resultados de una prueba propia."
   },
   "review": {
     "approved": true,
@@ -190,11 +120,19 @@
         "claim_index": 2,
         "supported": true
       }
-    ]
+    ],
+    "title_in_spanish": true
   },
-  "content": "<p style=\"font-size:20px;line-height:1.6\">El 3 de noviembre de 2026, Sergio Villani publicó en el Google Developers Blog un análisis sobre cómo optimizar la economía de producción en agentes de código autónomo mediante clasificadores de enrutamiento.</p><figure style=\"margin:30px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/5/57/EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"Rack de servidores desordenado con cables de red de colores naranja, amarillo y azul conectado a equipos de telecomunicaciones.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Federal Bureau of Investigation, vía <a href=\"https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Cluttered_server_rack_filled_with_colorful_cables_and_networking_equipment.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>El coste real de las tareas en agentes autónomos</h2><p>El precio por millón de tokens ya no es la métrica principal que gobierna la economía de producción en los agentes de codificación autónomos. La métrica dominante actual es el costo por tarea exitosa, el cual calcula el gasto total acumulado en cada iteración de bucle, llamada a herramienta, reintento y pase de razonamiento interno dividido entre el número de tareas que superan la verificación.</p><p>Cuando un agente invoca una configuración de razonamiento profundo para cada microdecisión dentro de su estructura, se pagan precios elevados por preguntas que una configuración ligera puede responder con precisión.</p><h2>La capa de enrutamiento ligero con clasificadores</h2><p>Para evitar este gasto innecesario, se puede añadir una capa de enrutamiento ligera que intercepte las decisiones rutinarias antes de que alcancen un modelo de razonamiento costoso. Esto se ilustra al colocar un clasificador estructurado como Jev de TypeSafe frente a las llamadas de modelos de Google Antigravity.</p><p>A diferencia de generar texto token por token, un clasificador de este tipo evalúa primitivas de clasificación estructurada en una sola pasada directa, obteniendo una elección entre opciones, una puntuación numérica o una probabilidad binaria.</p><h2>Pruebas de rendimiento y lecciones sobre enrutadores</h2><p>En las pruebas realizadas con un banco de pruebas de 50 preguntas para agentes de codificación, se evaluó si un clasificador casi gratuito podía enrutar cada tarea hacia el modelo más económico que obtuviera la respuesta correcta. Los enrutadores basados en expresiones regulares y longitud de tokens mostraron fallos al enfrentarse a tareas no vistas previamente en el agente.</p><p>Al descomponer las consultas generales en preguntas atómicas y específicas, la separación mejoró de forma inmediata, logrando que el clasificador enrutara correctamente las tareas según la dificultad real de cada planteamiento.</p><h2>Límites en los límites de salida y alternativas</h2><p>Un error común al construir un enrutador rápido es asumir que establecer un límite bajo de tokens de salida en un modelo de razonamiento hará que gaste menos en tareas sencillas. Las pruebas demostraron que limitar la salida no reduce el esfuerzo de pensamiento en tareas fáciles y puede llegar a romper el funcionamiento en tareas complejas.</p><p>Asimismo, se evaluaron opciones más ligeras como Flash-Lite sin razonamiento predeterminado y Gemini 3.8 Flash con un nivel de razonamiento configurado en bajo, logrando resolver la totalidad de las tareas del banco de pruebas evaluado.</p><h2>Consideraciones sobre caché de contexto y reglas prácticas</h2><p>Las estrategias de enrutamiento y el almacenamiento en caché de contexto operan en direcciones opuestas. Si un agente alterna entre modelos distintos de un turno a otro, se pierde el descuento del caché, por lo que se recomienda mantener los turnos largos y pesados de contexto en un solo modelo y enrutar únicamente tareas cortas y autónomas.</p><p>A partir de las mediciones, se derivan reglas prácticas que sugieren iniciar con modelos rápidos en configuraciones ligeras, integrar clasificadores pequeños para derivar tareas complejas hacia modelos superiores y medir siempre el consumo real mediante herramientas de registro.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/\">Cost per task: Using cheap classifiers to route across Gemini models and thinking levels\n            \n            \n            - Google Developers Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-07.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html\">Ingeniería de contexto: por qué darle más información a la IA no siempre ayuda</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html\">Los centros de datos podrían consumir 950 TWh en 2030: la IA también necesita enchufes</a></li></ul></div>",
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 3 de noviembre de 2026, Sergio Villani publicó en el Google Developers Blog un análisis sobre cómo optimizar la economía de producción en agentes de código autónomo mediante clasificadores de enrutamiento.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Laptop_on_a_desk_%28Unsplash%29.jpg/1280px-Laptop_on_a_desk_%28Unsplash%29.jpg?utm_campaign=index&amp;utm_content=thumbnail&amp;utm_source=commons.wikimedia.org\" alt=\"Portátil sobre un escritorio de trabajo.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Aleksi Tappura, vía <a href=\"https://commons.wikimedia.org/wiki/File:Laptop_on_a_desk_(Unsplash).jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>. Miniatura publicada por Commons; sin recortes ni retoques adicionales. Fotografía de archivo para ilustrar el uso de herramientas informáticas; no muestra la interfaz de Gemini ni resultados de una prueba propia.</figcaption></figure><h2>El coste real de las tareas en agentes autónomos</h2><p>El precio por millón de tokens ya no es la métrica principal que gobierna la economía de producción en los agentes de codificación autónomos. La métrica dominante actual es el costo por tarea exitosa, el cual calcula el gasto total acumulado en cada iteración de bucle, llamada a herramienta, reintento y pase de razonamiento interno dividido entre el número de tareas que superan la verificación.</p><p>Cuando un agente invoca una configuración de razonamiento profundo para cada microdecisión dentro de su estructura, se pagan precios elevados por preguntas que una configuración ligera puede responder con precisión.</p><h2>La capa de enrutamiento ligero con clasificadores</h2><p>Para evitar este gasto innecesario, se puede añadir una capa de enrutamiento ligera que intercepte las decisiones rutinarias antes de que alcancen un modelo de razonamiento costoso. Esto se ilustra al colocar un clasificador estructurado como Jev de TypeSafe frente a las llamadas de modelos de Google Antigravity.</p><p>A diferencia de generar texto token por token, un clasificador de este tipo evalúa primitivas de clasificación estructurada en una sola pasada directa, obteniendo una elección entre opciones, una puntuación numérica o una probabilidad binaria.</p><h2>Pruebas de rendimiento y lecciones sobre enrutadores</h2><p>En las pruebas realizadas con un banco de pruebas de 50 preguntas para agentes de codificación, se evaluó si un clasificador casi gratuito podía enrutar cada tarea hacia el modelo más económico que obtuviera la respuesta correcta. Los enrutadores basados en expresiones regulares y longitud de tokens mostraron fallos al enfrentarse a tareas no vistas previamente en el agente.</p><p>Al descomponer las consultas generales en preguntas atómicas y específicas, la separación mejoró de forma inmediata, logrando que el clasificador enrutara correctamente las tareas según la dificultad real de cada planteamiento.</p><h2>Límites en los límites de salida y alternativas</h2><p>Un error común al construir un enrutador rápido es asumir que establecer un límite bajo de tokens de salida en un modelo de razonamiento hará que gaste menos en tareas sencillas. Las pruebas demostraron que limitar la salida no reduce el esfuerzo de pensamiento en tareas fáciles y puede llegar a romper el funcionamiento en tareas complejas.</p><p>Asimismo, se evaluaron opciones más ligeras como Flash-Lite sin razonamiento predeterminado y Gemini 3.8 Flash con un nivel de razonamiento configurado en bajo, logrando resolver la totalidad de las tareas del banco de pruebas evaluado.</p><h2>Consideraciones sobre caché de contexto y reglas prácticas</h2><p>Las estrategias de enrutamiento y el almacenamiento en caché de contexto operan en direcciones opuestas. Si un agente alterna entre modelos distintos de un turno a otro, se pierde el descuento del caché, por lo que se recomienda mantener los turnos largos y pesados de contexto en un solo modelo y enrutar únicamente tareas cortas y autónomas.</p><p>A partir de las mediciones, se derivan reglas prácticas que sugieren iniciar con modelos rápidos en configuraciones ligeras, integrar clasificadores pequeños para derivar tareas complejas hacia modelos superiores y medir siempre el consumo real mediante herramientas de registro.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/\">Cost per task: Using cheap classifiers to route across Gemini models and thinking levels\n            \n            \n            - Google Developers Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-07.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html\">Ingeniería de contexto: por qué darle más información a la IA no siempre ayuda</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html\">Los centros de datos podrían consumir 950 TWh en 2030: la IA también necesita enchufes</a></li></ul></div>",
   "news_published_at": "2026-11-03",
   "pipeline_version": "source-pointers-v1",
   "policy_sha256": "c47840df23ad794d3a829592d386bc9e56707180d7aa82383d4a1b1cd20e5d61",
-  "validation_sha256": "1bd941504a585278b3b3c6bc7a20db372668aca124be0e214ec6d8a5f07b2ad6"
+  "validation_sha256": "629b6be7f2a453a02266fef972b39ac7f5390de66e1d53a845b9197acafd0caf",
+  "editorial_audit": {
+    "reviewed_by": "Codex: revisión de IA, no humana",
+    "notes": [
+      "Imagen y créditos verificados; texto del cuerpo y enlace preservados.",
+      "Título comprobado en español; hechos del artículo sin cambios."
+    ]
+  }
 }
