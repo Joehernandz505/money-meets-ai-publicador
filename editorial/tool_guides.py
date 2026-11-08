@@ -53,7 +53,7 @@ def main():
     print(json.dumps(result,ensure_ascii=False))
 def publish_with_backoff(blogger, post_id):
     for attempt in range(4):
-        current = blogger.request('GET', '/posts/' + post_id)
+        current = next(p for p in blogger.posts() if p['id'] == post_id)
         if current['status'] == 'LIVE':
             return current
         if current['status'] != 'DRAFT':
