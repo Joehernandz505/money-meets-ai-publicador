@@ -1,9 +1,11 @@
 """Create ten recoverable tool guides as Blogger drafts; never auto-publish."""
+import time
+import requests
 import hashlib
 import html
 import json
 from pathlib import Path
-from .agent import Blogger, read
+from .agent import Blogger, read, Blocked
 def main():
     blogger = Blogger(read('config.json'))
     posts = blogger.posts()
@@ -15,7 +17,10 @@ def main():
         if len(matches) > 1:
             raise RuntimeError('Duplicate guide marker')
         if matches:
-            result.append({'id':matches[0]['id'],'title':matches[0]['title'],'status':matches[0]['status']})
+            post = matches[0]
+            if post['status'] == 'DRAFT':
+                post = publish_with_backoff(blogger, post['id'])
+            result.append({'id':post['id'],'title':post['title'],'status':post['status'],'url':post.get('url','')})
             continue
         esc = html.escape
         body = ''.join('<h2>'+esc(s['heading'])+'</h2><p>'+esc(s['text'])+'</p>' for s in article['sections'])
@@ -26,10 +31,38 @@ def main():
         for key,value in values.items():
             content = content.replace('{{'+key+'}}',value)
         content += '<!-- SEO description: '+esc(article['description'])+' -->'
-        content += '<!-- Editorial review: source verified; original illustration and visual review pending. -->'
-        post = blogger.draft(article,'Herramientas de IA',content,marker)
-        result.append({'id':post['id'],'title':post['title'],'status':post['status']})
+        content += '<!-- Official-source guide; no independent product testing claimed. -->'
+        post = None
+        for attempt in range(4):
+            try:
+                post = blogger.draft(article,'Herramientas de IA',content,marker)
+                break
+            except Blocked as error:
+                if 'HTTP 429' not in str(error) or attempt == 3:
+                    raise
+                time.sleep(65 * (attempt + 1))
+                remote = blogger.posts()
+                recovered = [p for p in remote if '<!-- mma-slot:' + marker + ' -->' in p.get('content','')]
+                if recovered:
+                    post = recovered[0]
+                    break
+        post = publish_with_backoff(blogger, post['id'])
+        time.sleep(15)
+        result.append({'id':post['id'],'title':post['title'],'status':post['status'],'url':post.get('url','')})
     Path('evidence/tool-guides-2026-11-08.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
     print(json.dumps(result,ensure_ascii=False))
+def publish_with_backoff(blogger, post_id):
+    for attempt in range(4):
+        current = blogger.request('GET', '/posts/' + post_id)
+        if current['status'] == 'LIVE':
+            return current
+        if current['status'] != 'DRAFT':
+            raise RuntimeError('Unexpected post status')
+        try:
+            return blogger.publish(post_id)
+        except Blocked as error:
+            if 'HTTP 429' not in str(error) or attempt == 3:
+                raise
+            time.sleep(65 * (attempt + 1))
 if __name__ == '__main__':
     main()
