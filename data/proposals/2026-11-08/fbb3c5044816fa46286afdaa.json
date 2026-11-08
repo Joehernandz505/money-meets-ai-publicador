@@ -1,0 +1,74 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Agile Deliberation: Cómo la inteligencia artificial ayuda a definir conceptos subjetivos y matices humanos",
+    "lead": "El 4 de noviembre de 2026, investigadores de Google Research presentaron Agile Deliberation, un marco de trabajo colaborativo que transforma la creación de clasificadores de imágenes visuales subjetivas en un proceso iterativo de conversación entre humanos y modelos de lenguaje.",
+    "person": "",
+    "facts": [],
+    "image_query": "AI image classifier workspace dashboard",
+    "sections": [
+      {
+        "heading": "El desafío de las categorías subjetivas en visión artificial",
+        "paragraphs": [
+          "Los modelos de aprendizaje automático suelen aprender a reconocer el entorno a partir de ejemplos etiquetados por personas bajo la premisa de que existe una definición clara y estable, como ocurre al identificar una señal de tráfico o una raza canina. Sin embargo, en la práctica, aplicaciones del mundo real como clasificar comida saludable, curar arte inspirador o moderar contenidos requieren navegar por las zonas grises de la experiencia humana, donde los límites varían según el contexto cultural o las políticas operativas."
+        ]
+      },
+      {
+        "heading": "Las dos etapas del flujo de trabajo interactivo",
+        "paragraphs": [
+          "Para abordar estas ambigüedades, Agile Deliberation divide la tarea en dos fases estructuradas: el alcance del concepto y la iteración del concepto. En la primera etapa, el sistema guía al usuario para descomponer una idea amplia en subcategorías positivas y exclusiones explícitas, creando una base estructurada inicial. En la segunda etapa, modelos de visión y lenguaje extraen activamente imágenes limítrofes para desafiar las definiciones y actualizar de forma automática los avisos y reglas del sistema."
+        ]
+      },
+      {
+        "heading": "Evaluación y reducción de la fatiga cognitiva",
+        "paragraphs": [
+          "Los investigadores evaluaron el prototipo a través de dieciocho sesiones prácticas de una hora y media en dominios complejos como alimentos saludables y moderación de contenido de entretenimiento. Los resultados demostraron que los participantes que utilizaron el proceso estructurado lograron mayor consistencia en el etiquetado y una reducción estadísticamente significativa en el esfuerzo mental y el estrés en comparación con la ingeniería manual tradicional de avisos."
+        ]
+      },
+      {
+        "heading": "Colaboración bidireccional frente a métodos estáticos",
+        "paragraphs": [
+          "Frente a enfoques estáticos tradicionales donde el usuario escribe un aviso único sin posibilidad de adaptación o agentes automatizados que eliminan al humano del proceso, Agile Deliberation fomenta una colaboración bidireccional. El sistema maneja el esfuerzo computacional pesado mientras el usuario revisa una galería de imágenes limítrofes y proporciona observaciones intuitivas para refinar el modelo."
+        ]
+      },
+      {
+        "heading": "Aplicaciones prácticas para equipos especializados",
+        "paragraphs": [
+          "El sistema ofrece una base sólida de alineación entre humanos y sistemas inteligentes para equipos de confianza y seguridad, curadores de colecciones digitales o científicos que clasifican datos visuales complejos. Para facilitar su adopción, los creadores han publicado el código y los algoritmos en GitHub, acompañados de demostraciones interactivas en Colab y Jupyter."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "Agile Deliberation fue presentado por Otilia Stretcu y Leijie Wang de Google Research el 4 de noviembre de 2026.",
+        "evidence_id": "e-854f8420dac0-0"
+      },
+      {
+        "claim": "El marco de trabajo aborda los desafíos en la construcción de clasificadores de imágenes para categorías subjetivas mediante un flujo interactivo.",
+        "evidence_id": "e-854f8420dac0-0"
+      },
+      {
+        "claim": "El estudio evaluó el sistema a través de 18 sesiones en directo de 1.5 horas cada una.",
+        "evidence_id": "e-854f8420dac0-1849"
+      },
+      {
+        "claim": "Los participantes del estudio experimentaron reducciones significativas en el esfuerzo y el estrés en comparación con la ingeniería manual de avisos.",
+        "evidence_id": "e-854f8420dac0-9647"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Agile Deliberation: How AI helps humans define the gray areas",
+    "sources": [
+      "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/"
+    ],
+    "date": "2026-11-04T18:07:05+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

@@ -1,0 +1,212 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Agile Deliberation: Cómo la inteligencia artificial ayuda a definir conceptos subjetivos y matices humanos",
+    "lead": "El 4 de noviembre de 2026, investigadores de Google Research presentaron Agile Deliberation, un marco de trabajo colaborativo que transforma la creación de clasificadores de imágenes visuales subjetivas en un proceso iterativo de conversación entre humanos y modelos de lenguaje.",
+    "person": "",
+    "facts": [],
+    "image_query": "AI image classifier workspace dashboard",
+    "sections": [
+      {
+        "heading": "El desafío de las categorías subjetivas en visión artificial",
+        "paragraphs": [
+          "Los modelos de aprendizaje automático suelen aprender a reconocer el entorno a partir de ejemplos etiquetados por personas bajo la premisa de que existe una definición clara y estable, como ocurre al identificar una señal de tráfico o una raza canina. Sin embargo, en la práctica, aplicaciones del mundo real como clasificar comida saludable, curar arte inspirador o moderar contenidos requieren navegar por las zonas grises de la experiencia humana, donde los límites varían según el contexto cultural o las políticas operativas."
+        ]
+      },
+      {
+        "heading": "Las dos etapas del flujo de trabajo interactivo",
+        "paragraphs": [
+          "Para abordar estas ambigüedades, Agile Deliberation divide la tarea en dos fases estructuradas: el alcance del concepto y la iteración del concepto. En la primera etapa, el sistema guía al usuario para descomponer una idea amplia en subcategorías positivas y exclusiones explícitas, creando una base estructurada inicial. En la segunda etapa, modelos de visión y lenguaje extraen activamente imágenes limítrofes para desafiar las definiciones y actualizar de forma automática los avisos y reglas del sistema."
+        ]
+      },
+      {
+        "heading": "Evaluación y reducción de la fatiga cognitiva",
+        "paragraphs": [
+          "Los investigadores evaluaron el prototipo a través de dieciocho sesiones prácticas de una hora y media en dominios complejos como alimentos saludables y moderación de contenido de entretenimiento. Los resultados demostraron que los participantes que utilizaron el proceso estructurado lograron mayor consistencia en el etiquetado y una reducción estadísticamente significativa en el esfuerzo mental y el estrés en comparación con la ingeniería manual tradicional de avisos."
+        ]
+      },
+      {
+        "heading": "Colaboración bidireccional frente a métodos estáticos",
+        "paragraphs": [
+          "Frente a enfoques estáticos tradicionales donde el usuario escribe un aviso único sin posibilidad de adaptación o agentes automatizados que eliminan al humano del proceso, Agile Deliberation fomenta una colaboración bidireccional. El sistema maneja el esfuerzo computacional pesado mientras el usuario revisa una galería de imágenes limítrofes y proporciona observaciones intuitivas para refinar el modelo."
+        ]
+      },
+      {
+        "heading": "Aplicaciones prácticas para equipos especializados",
+        "paragraphs": [
+          "El sistema ofrece una base sólida de alineación entre humanos y sistemas inteligentes para equipos de confianza y seguridad, curadores de colecciones digitales o científicos que clasifican datos visuales complejos. Para facilitar su adopción, los creadores han publicado el código y los algoritmos en GitHub, acompañados de demostraciones interactivas en Colab y Jupyter."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "Agile Deliberation fue presentado por Otilia Stretcu y Leijie Wang de Google Research el 4 de noviembre de 2026.",
+        "evidence_id": "e-854f8420dac0-0",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "Agile Deliberation: How AI helps humans define the gray areas November 4, 2026 Otilia Stretcu, Research Scientist, and Leijie Wang, Student Researcher, Google Research Agile Deliberation addresses the challenges of building AI image classifiers for subjective categories by guiding users through an interactive deliberation workflow, from scoping sub-categories to resolving edge cases, using an LLM-driven optimization loop to automatically build an accurate, aligned classifier. Quick links Paper GitHub Share Copy link × Machine learning models learn to recognize the world around us from examples labeled by humans. Underlying this process is an assumption that the person doing the labeling has a clear and stable definition of the category in mind before they begin. This assumption holds well when training a model on objective categories, like a stop sign or a golden retriever, where boundaries are clear and universally recognized. ",
+        "source_start": 0,
+        "source_end": 942
+      },
+      {
+        "claim": "El marco de trabajo aborda los desafíos en la construcción de clasificadores de imágenes para categorías subjetivas mediante un flujo interactivo.",
+        "evidence_id": "e-854f8420dac0-0",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "Agile Deliberation: How AI helps humans define the gray areas November 4, 2026 Otilia Stretcu, Research Scientist, and Leijie Wang, Student Researcher, Google Research Agile Deliberation addresses the challenges of building AI image classifiers for subjective categories by guiding users through an interactive deliberation workflow, from scoping sub-categories to resolving edge cases, using an LLM-driven optimization loop to automatically build an accurate, aligned classifier. Quick links Paper GitHub Share Copy link × Machine learning models learn to recognize the world around us from examples labeled by humans. Underlying this process is an assumption that the person doing the labeling has a clear and stable definition of the category in mind before they begin. This assumption holds well when training a model on objective categories, like a stop sign or a golden retriever, where boundaries are clear and universally recognized. ",
+        "source_start": 0,
+        "source_end": 942
+      },
+      {
+        "claim": "El estudio evaluó el sistema a través de 18 sesiones en directo de 1.5 horas cada una.",
+        "evidence_id": "e-854f8420dac0-1849",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "To bridge this gap, we introduce Agile Deliberation , a framework that treats the creation of subjective AI classifiers as an iterative conversation. Rather than requiring humans to act as static data labelers, Agile Deliberation turns the AI system into a collaborative partner that helps users \"deliberate\" and sharpen their own definitions. By resolving human ambiguity first, the framework systematically builds more effective, robust, and aligned AI systems. To support the wider research community, we have also open-sourced the underlying code and algorithms on GitHub . A key differentiator of this work is its focus on the live user experience. Because standard, static AI benchmarks can’t capture subjective concepts, we bypassed simulated testing and evaluated Agile Deliberation across 18 live, 1.5-hour sessions with human participants. This allowed us to directly observe and measure how a person's intent dynamically evolves when paired with an intelligent system. ",
+        "source_start": 1849,
+        "source_end": 2829
+      },
+      {
+        "claim": "Los participantes del estudio experimentaron reducciones significativas en el esfuerzo y el estrés en comparación con la ingeniería manual de avisos.",
+        "evidence_id": "e-854f8420dac0-9647",
+        "source_url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+        "quote": "Compared to traditional manual prompt engineering, participants using Agile Deliberation reported statistically significant reductions in required effort and stress, alongside lower mental demand and higher perceived success and ease of use. Agile Deliberation addresses this friction by handling the heavy computational lifting. Users don't need to be prompt engineers; they simply look at a curated gallery of borderline images and provide natural feedback. The system seamlessly absorbs their intent and updates the underlying model automatically. As a result, participants using Agile Deliberation reported feeling significantly less stressed, less frustrated, and less mentally drained, with every participant expressing a preference for Agile Deliberation over the manual methods. ",
+        "source_start": 9647,
+        "source_end": 10434
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "fbb3c5044816fa46286afdaa",
+  "sources": [
+    {
+      "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+      "title": "Agile Deliberation: How AI helps humans define the gray areas",
+      "text": "Agile Deliberation: How AI helps humans define the gray areas November 4, 2026 Otilia Stretcu, Research Scientist, and Leijie Wang, Student Researcher, Google Research Agile Deliberation addresses the challenges of building AI image classifiers for subjective categories by guiding users through an interactive deliberation workflow, from scoping sub-categories to resolving edge cases, using an LLM-driven optimization loop to automatically build an accurate, aligned classifier. Quick links Paper GitHub Share Copy link × Machine learning models learn to recognize the world around us from examples labeled by humans. Underlying this process is an assumption that the person doing the labeling has a clear and stable definition of the category in mind before they begin. This assumption holds well when training a model on objective categories, like a stop sign or a golden retriever, where boundaries are clear and universally recognized. In practice, however, real-world applications often require vision systems to navigate the subjective \"gray areas\" of human experience. For example, consider training a vision classifier to identify \"healthy food\", curate \"inspiring artwork”, or assist in content moderation. In such domains, category boundaries may not be universal or static, since they can shift with cultural context, personal philosophies, or evolving operational policies. Furthermore, people rarely start with a complete specification for subjective concepts, even in their own minds. Instead, they begin with an intuitive idea of a concept and only discover the concept’s true boundaries, exceptions, and nuances as they encounter real-world examples. Traditional training workflows don’t account for this concept evolution , forcing users to provide rigid labels to an AI system even when their own mental model is still shifting. To bridge this gap, we introduce Agile Deliberation , a framework that treats the creation of subjective AI classifiers as an iterative conversation. Rather than requiring humans to act as static data labelers, Agile Deliberation turns the AI system into a collaborative partner that helps users \"deliberate\" and sharpen their own definitions. By resolving human ambiguity first, the framework systematically builds more effective, robust, and aligned AI systems. To support the wider research community, we have also open-sourced the underlying code and algorithms on GitHub . A key differentiator of this work is its focus on the live user experience. Because standard, static AI benchmarks can’t capture subjective concepts, we bypassed simulated testing and evaluated Agile Deliberation across 18 live, 1.5-hour sessions with human participants. This allowed us to directly observe and measure how a person's intent dynamically evolves when paired with an intelligent system. We found that Agile Deliberation drastically reduced user fatigue and anxiety by replacing manual prompt engineering with direct feedback on borderline images, which resulted in more consistent, higher-performing AI models that outperform standard baselines. How it works: The two stages of deliberation Agile Deliberation splits the complex task of defining a subjective concept into two structured stages: concept scoping and concept iteration . Together, these two phases transform a fuzzy idea into a highly precise instructional blueprint for an AI model. The Agile Deliberation workflow. The framework decomposes a broad target concept into in-scope (i.e., positive examples that the classifier should recognize and flag as matching the user's intent) and out-of-scope (i.e., explicit negative boundaries or \"false alarms\" that the user wants the classifier not to flag) definitions, retrieves borderline images to expose edge cases, and guides human feedback into an automatic prompt refinement loop to generate ready-to-use image classifiers. Stage 1: Concept scoping When confronted with a broad topic like \"Healthy Food,\" human intuition naturally struggles to list every rule upfront. In the concept scoping stage, the system guides the user to break down their overarching concept into a structured hierarchy of sub-concepts and explicit exclusions. For instance, instead of just using a single broad label, a user might decompose \"Healthy Food\" into positive sub-categories like \"Salads,\" \"Grain Bowls,\" and \"Lean Proteins.\" Simultaneously, they might define explicit exclusions, such as \"Processed Foods\" or \"Raw, Unprepared Ingredients.\" This creates an initial structured baseline that grounds the model's understanding. Stage 2: Concept iteration With the initial structure established, the framework moves from static planning to active testing. Traditional machine learning assumes the human annotator is an \"oracle\" with a complete set of fully defined rules already in mind. Agile Deliberation upends this premise, focusing instead on collaborative refinement. This stage draws inspiration from active learning , a method traditionally used to retrieve informative data points to maximize a machine's training efficiency. However, instead of selecting examples purely to minimize machine uncertainty as in active learning, Agile Deliberation uses vision-language models (VLMs) to actively mine and surface semantically borderline images that challenge the current text-based definitions. For instance, the system might present an image of a fruit smoothie to challenge a \"healthy diet\" concept, forcing the user to decide: Is this a healthy beverage because it contains raw fruit, or is it an excluded processed food due to high sugar content? Confronting these ambiguous edge cases drives users to reflect on their own hidden assumptions, clarify their true intent, and update the policy rules accordingly. This human feedback is then routed directly into an automatic prompt optimization loop, ensuring the VLM's classification boundaries shift in tandem with the user’s refined definitions. Experiments Evaluating subjective visual classifiers presents a fundamental challenge: there is no static, objective ground truth to measure performance against and therefore, offline evaluation on pre-labeled datasets can’t measure how well the framework adapts as a person's mental model of a concept shifts during the deliberation process. To capture this dynamic, we built a functional prototype and evaluated it through a live user study. We conducted 18 live user sessions, each lasting 1.5 hours, where participants interacted with our system and alternative baselines in a randomized order to prevent learning bias. We chose two complex, highly subjective domains to test the limits of these systems: Healthy Food : A domain where personal health philosophies, dietary restrictions, and cultural backgrounds can produce highly diverse, subjective viewpoints. Pay-to-Play : A real-world content moderation challenge that requires capturing expert-level nuance and specific context. This involves identifying clickbait images in online entertainment or gaming that promise misleading financial or digital rewards. We evaluated Agile Deliberation against three common distinct paradigms: Zero-shot classifiers : The standard \"one-and-done\" approach. Users write an initial prompt, but have no way to see edge cases or adapt when the model misinterprets the boundary. Modeling collaborator : An automated, top-down approach where an AI agent tries to decompose the concept on its own. While it generates criteria automatically, it removes the user from the loop, leaving no way to guide or correct its logic. Manual deliberation : The tedious, brute-force status quo process, where users examine data in spreadsheets, guess search queries to find anomalies, and rewrite raw prompts by hand. Results The live user sessions revealed that Agile Deliberation yields higher-performing classifier models, while substantially improving the user experience. Improving consistency and performance We found that study participants who went through the structured deliberation process demonstrated significantly higher labeling consistency over time. By resolving boundary ambiguities early on, they built classifiers that substantially outperformed all standard baselines. These performance gains were most dramatic on the most challenging subjective images — the exact areas where traditional classifiers typically fail because they rely on default, generic AI assumptions rather than the user's explicit, nuanced intent. Eliminating blind spots Expert participants reported that the system acted as an effective diagnostic tool. By intentionally serving up confusing, borderline images, the AI system helped them uncover \"blind spots\" in their initial definitions — uncovering scenarios they hadn't anticipated until presented with ambiguous real-world examples. Classifier performance gains across tasks . Across both \"Pay-to-Play\" and \"Healthy Food\" evaluation groups, the Agile Deliberation framework yields consistent performance gains over zero-shot baselines, whereas manual deliberation methods often fail to improve or even degrade classifier accuracy. Alleviating cognitive fatigue A key finding of our live study was the cognitive toll of manual prompt engineering. Our study showed that users experienced pronounced cognitive fatigue when trying to predict search terms that might uncover edge cases during manual concept deliberation. Furthermore, they reported experiencing persistent anxiety that manually tweaking a text prompt to fix one mistake might unintentionally degrade performance for other parts of the classifier they had already fixed. User experience and cognitive load metrics . Compared to traditional manual prompt engineering, participants using Agile Deliberation reported statistically significant reductions in required effort and stress, alongside lower mental demand and higher perceived success and ease of use. Agile Deliberation addresses this friction by handling the heavy computational lifting. Users don't need to be prompt engineers; they simply look at a curated gallery of borderline images and provide natural feedback. The system seamlessly absorbs their intent and updates the underlying model automatically. As a result, participants using Agile Deliberation reported feeling significantly less stressed, less frustrated, and less mentally drained, with every participant expressing a preference for Agile Deliberation over the manual methods. Conclusion Ultimately, Agile Deliberation shifts the paradigm of human-in-the-loop machine learning from a one-way street — where the AI system simply learns from human labels — to a two-way collaboration where humans and AI refine concepts together. As machine learning systems are increasingly deployed to handle complex, real-world societal tasks, ensuring that their boundaries reflect nuanced subjective concepts is essential. Whether empowering trust and safety teams to build safer content moderation filters, helping curators shape digital collections, or assisting scientists in categorizing complex visual data, Agile Deliberation provides a foundation for human-AI alignment. To learn more about the underlying active learning techniques and the technical implementation of our scoping and clustering algorithms, read our paper and check out the open-source implementation on GitHub . To get started, see our interactive Colab/Jupyter demo to walk through the \"Healthy Food\" example featured in this post. From there, you can adapt it to any domain where you are a subject-matter expert (e.g., flagging misleading clickbait) or use it to build a personalized classifier around your own subjective taste and standards (e.g., curating \"inspiring artwork”). Acknowledgements We would like to thank our collaborators — Wei Qiao, Thomas Denby, Krishnamurthy Viswanathan, Enming Luo, Chun-Ta Lu, Tushar Dogra, Ranjay Krishna, and Ariel Fuxman — for their valuable insights and contributions to this work and the accompanying paper. This research was made possible through a close partnership between Google Research and Google Ads. Labels: Data Mining & Modeling Generative AI Human-Computer Interaction and Visualization Machine Intelligence Quick links Paper GitHub Share Copy link × Other posts of interest November 5, 2026 Detecting signs of hypertension using wearable sensors Health & Bioscience · Machine Intelligence October 27, 2026 The sleep framework: A new way for LLMs to retain knowledge in continual learning Education Innovation · General Science · Machine Intelligence · Natural Language Processing October 23, 2026 Bringing foundational models to the front lines of TB screening Generative AI · Health & Bioscience × ❮ ❯ Bar chart displaying percentage gains versus zero-shot baselines across two user groups and intervention types. Horizontal bar chart comparing user experience metrics between Agile and Manual systems. Flowchart illustrating a multi-stage AI concept scoping and refinement workflow for image classification.",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T18:50:50.000043+00:00",
+      "sha256": "08a82badc51267f171bda984383eaa6336ccfbbb5f8ce4a9a48de8659cb662cf"
+    }
+  ],
+  "image": {
+    "topic": "Agile Deliberation: How AI helps humans define the gray areas",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Computer_Laboratory.jpg/1280px-Computer_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Computer_Laboratory.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Kiruthikapalani",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Sala de ordenadores con múltiples puestos de trabajo vacíos equipados con monitores de computadora y sillas de oficina, ilustrando un entorno tecnológico y colaborativo.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-08T18:51:22.602985+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2025-10-22 10:01:55",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Computer Laboratory",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Computer classrooms|Self-published work|Computers in India|Classrooms in India|Unidentified locations in Karnataka|Educational institutions in India photographed in 2025|India photographs taken on 2025-10-22|Empty rooms in India",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Computer lab",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "Taken on 22 October 2025, 13:46:29",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\">Self-photographed</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kiruthikapalani\" title=\"User:Kiruthikapalani\">Kiruthikapalani</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "36dccc1b4c2af82711ef756e50a20ef8da1c0a049cf319d67f4e01da90290e29"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 4 de noviembre de 2026, investigadores de Google Research presentaron Agile Deliberation, un marco de trabajo colaborativo que transforma la creación de clasificadores de imágenes visuales subjetivas en un proceso iterativo de conversación entre humanos y modelos de lenguaje.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Computer_Laboratory.jpg/1280px-Computer_Laboratory.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Sala de ordenadores con múltiples puestos de trabajo vacíos equipados con monitores de computadora y sillas de oficina, ilustrando un entorno tecnológico y colaborativo.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Kiruthikapalani, vía <a href=\"https://commons.wikimedia.org/wiki/File:Computer_Laboratory.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>El desafío de las categorías subjetivas en visión artificial</h2><p>Los modelos de aprendizaje automático suelen aprender a reconocer el entorno a partir de ejemplos etiquetados por personas bajo la premisa de que existe una definición clara y estable, como ocurre al identificar una señal de tráfico o una raza canina. Sin embargo, en la práctica, aplicaciones del mundo real como clasificar comida saludable, curar arte inspirador o moderar contenidos requieren navegar por las zonas grises de la experiencia humana, donde los límites varían según el contexto cultural o las políticas operativas.</p><h2>Las dos etapas del flujo de trabajo interactivo</h2><p>Para abordar estas ambigüedades, Agile Deliberation divide la tarea en dos fases estructuradas: el alcance del concepto y la iteración del concepto. En la primera etapa, el sistema guía al usuario para descomponer una idea amplia en subcategorías positivas y exclusiones explícitas, creando una base estructurada inicial. En la segunda etapa, modelos de visión y lenguaje extraen activamente imágenes limítrofes para desafiar las definiciones y actualizar de forma automática los avisos y reglas del sistema.</p><h2>Evaluación y reducción de la fatiga cognitiva</h2><p>Los investigadores evaluaron el prototipo a través de dieciocho sesiones prácticas de una hora y media en dominios complejos como alimentos saludables y moderación de contenido de entretenimiento. Los resultados demostraron que los participantes que utilizaron el proceso estructurado lograron mayor consistencia en el etiquetado y una reducción estadísticamente significativa en el esfuerzo mental y el estrés en comparación con la ingeniería manual tradicional de avisos.</p><h2>Colaboración bidireccional frente a métodos estáticos</h2><p>Frente a enfoques estáticos tradicionales donde el usuario escribe un aviso único sin posibilidad de adaptación o agentes automatizados que eliminan al humano del proceso, Agile Deliberation fomenta una colaboración bidireccional. El sistema maneja el esfuerzo computacional pesado mientras el usuario revisa una galería de imágenes limítrofes y proporciona observaciones intuitivas para refinar el modelo.</p><h2>Aplicaciones prácticas para equipos especializados</h2><p>El sistema ofrece una base sólida de alineación entre humanos y sistemas inteligentes para equipos de confianza y seguridad, curadores de colecciones digitales o científicos que clasifican datos visuales complejos. Para facilitar su adopción, los creadores han publicado el código y los algoritmos en GitHub, acompañados de demostraciones interactivas en Colab y Jupyter.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/\">Agile Deliberation: How AI helps humans define the gray areas</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-08.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html\">Ingeniería de contexto: por qué darle más información a la IA no siempre ayuda</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li></ul></div>",
+  "news_published_at": "2026-11-04T18:07:05+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "5dff302441b50de1af56b59bdd8c6d9d37f788a2be3ce2edd6ff0d89c3947d6b",
+  "validation_sha256": "46770fb21f743381ad8a18895e8fea7806777959746d57a87024588ae1495a53"
+}
