@@ -353,7 +353,7 @@ sus cifras, fechas, condiciones y alcance. Si falta, omite ese hecho o devuelve 
 Incluye AL MENOS TRES afirmaciones en claims, y tantas como necesites para cubrir
 todos los hechos verificables del texto; dos afirmaciones no son suficientes.
 Incluye hechos verificables de título, entradilla, ficha y cuerpo en claims. No inventes citas.
-Escribe en español claro, con contexto cotidiano, analogías identificadas como editoriales,
+SEO para TODAS las categorías: título descriptivo y fiel con la búsqueda principal de forma natural, entradilla que responda a la intención de búsqueda, subtítulos informativos y enlaces internos pertinentes del catálogo. Evita repetir palabras clave y promesas de posicionamiento. Herramientas de IA debe explicar programas o aplicaciones concretos, incluyendo proveedores distintos de Google y OpenAI; no confundir modelos, noticias generales y aplicaciones.\nEscribe en español claro, con contexto cotidiano, analogías identificadas como editoriales,
 fechas y unidades; separa anuncio, resultado y previsión. Atribuye declaraciones al proveedor.
 No asesoramiento personalizado, experiencias propias ni revisor humano ficticio.
 No copies textos de fuentes; las citas de evidencia son internas y no se publican.
