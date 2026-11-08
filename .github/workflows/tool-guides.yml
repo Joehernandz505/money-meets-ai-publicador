@@ -1,7 +1,7 @@
-name: Create ten AI tool guide drafts
+name: Publish ten AI tool guides
 on:
   push:
-    paths: ['data/tool-guides-2026-11-08.json']
+    paths: ['data/tool-guides-2026-11-08.json', '.github/workflows/tool-guides.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,7 +11,7 @@ concurrency:
 jobs:
   drafts:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     env:
       BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID || secrets.GOOGLE_CLIENT_ID }}
       BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET || secrets.GOOGLE_CLIENT_SECRET }}
