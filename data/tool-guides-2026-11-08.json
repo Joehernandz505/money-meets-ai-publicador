@@ -1,0 +1,372 @@
+[
+  {
+    "title": "Qué es Adobe Firefly y cómo usar su IA para crear imágenes",
+    "tool": "Adobe Firefly",
+    "slug": "adobe-firefly",
+    "description": "Descubre Adobe Firefly: para qué sirve, cómo empezar, usos prácticos y límites que conviene revisar antes de usar esta herramienta de IA.",
+    "keyword": "crear imágenes con IA",
+    "source": "https://www.adobe.com/products/firefly.html",
+    "lead": "Adobe reúne en Firefly funciones de generación y edición visual. Su catálogo incluye imágenes a partir de texto, ampliación de imágenes y creación de video. Conviene revisar qué modelo está seleccionado, porque la plataforma también muestra modelos de otros proveedores.",
+    "sections": [
+      {
+        "heading": "¿Para qué sirve Adobe Firefly?",
+        "text": "Un diseñador puede explorar fondos para una campaña antes de construir la composición definitiva. La propuesta editorial es pedir primero una escena concreta, comparar variantes y llevar la elegida al programa de edición."
+      },
+      {
+        "heading": "Cómo empezar con Adobe Firefly",
+        "text": "Describe el sujeto, el encuadre, la iluminación y el espacio que necesitas para el texto. Por ejemplo: «Mesa de madera con taza de café, luz lateral suave y espacio libre a la izquierda». Revisa bordes y detalles antes de incorporarla al diseño."
+      },
+      {
+        "heading": "Acceso, planes y limitaciones",
+        "text": "La disponibilidad de funciones y los créditos dependen del plan y del modelo. Comprueba las condiciones del recurso que vas a generar y conserva la información de procedencia. Una imagen atractiva también necesita revisión de composición y coherencia."
+      },
+      {
+        "heading": "Cómo evaluar si te conviene",
+        "text": "Define una tarea pequeña y un criterio de calidad antes de empezar. Compara el resultado con tu proceso habitual y anota cuánto trabajo de revisión necesita. Esta guía se basa en información del proveedor consultada el 8 de noviembre de 2026; no representa una prueba independiente del producto ni promete resultados concretos."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Adobe Firefly sirve para mi proyecto?",
+        "a": "Depende de la tarea y de las funciones incluidas en tu cuenta. Empieza con el ejemplo de esta guía y revisa el resultado antes de incorporar la herramienta a un proceso completo."
+      },
+      {
+        "q": "¿Cuánto cuesta usar Adobe Firefly?",
+        "a": "Consulta los planes y condiciones en la web oficial. Los precios, cuotas y funciones pueden cambiar; esta guía no fija una tarifa ni promete acceso gratuito ilimitado."
+      }
+    ]
+  },
+  {
+    "title": "Runway: cómo crear videos con inteligencia artificial",
+    "tool": "Runway",
+    "slug": "runway",
+    "description": "Descubre Runway: para qué sirve, cómo empezar, usos prácticos y límites que conviene revisar antes de usar esta herramienta de IA.",
+    "keyword": "crear videos con IA",
+    "source": "https://help.runwayml.com/hc/en-us/articles/37425232841875-Getting-Started-with-Generative-Video",
+    "lead": "La guía oficial de Runway explica la generación de video mediante texto e imágenes. También distingue interfaces de herramientas, aplicaciones, agente y flujos de trabajo para organizar las creaciones.",
+    "sections": [
+      {
+        "heading": "¿Para qué sirve Runway?",
+        "text": "Puede servir para explorar planos de apoyo en un proyecto audiovisual. Como ejercicio editorial, empieza por una sola toma: una cámara que se aproxima lentamente a un objeto sobre una mesa."
+      },
+      {
+        "heading": "Cómo empezar con Runway",
+        "text": "Accede a la plataforma, abre una sesión y elige el modo de generación disponible. Si partes de una imagen, describe principalmente el movimiento deseado. Si partes de texto, especifica tanto la escena como el movimiento."
+      },
+      {
+        "heading": "Acceso, planes y limitaciones",
+        "text": "Compara el resultado con tu intención antes de gastar más créditos. Revisa continuidad, movimiento y deformaciones. La guía distingue modelos con distintos costos en créditos; comprueba el consumo que muestra tu cuenta antes de generar."
+      },
+      {
+        "heading": "Cómo evaluar si te conviene",
+        "text": "Define una tarea pequeña y un criterio de calidad antes de empezar. Compara el resultado con tu proceso habitual y anota cuánto trabajo de revisión necesita. Esta guía se basa en información del proveedor consultada el 8 de noviembre de 2026; no representa una prueba independiente del producto ni promete resultados concretos."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Runway sirve para mi proyecto?",
+        "a": "Depende de la tarea y de las funciones incluidas en tu cuenta. Empieza con el ejemplo de esta guía y revisa el resultado antes de incorporar la herramienta a un proceso completo."
+      },
+      {
+        "q": "¿Cuánto cuesta usar Runway?",
+        "a": "Consulta los planes y condiciones en la web oficial. Los precios, cuotas y funciones pueden cambiar; esta guía no fija una tarifa ni promete acceso gratuito ilimitado."
+      }
+    ]
+  },
+  {
+    "title": "ElevenLabs: cómo convertir texto en voz con IA",
+    "tool": "ElevenLabs",
+    "slug": "elevenlabs",
+    "description": "Descubre ElevenLabs: para qué sirve, cómo empezar, usos prácticos y límites que conviene revisar antes de usar esta herramienta de IA.",
+    "keyword": "convertir texto en voz",
+    "source": "https://elevenlabs.io/text-to-speech",
+    "lead": "ElevenLabs ofrece conversión de texto a voz y presenta usos de narración, educación y contenido audiovisual. Su interfaz permite introducir texto, seleccionar una voz y generar una locución.",
+    "sections": [
+      {
+        "heading": "¿Para qué sirve ElevenLabs?",
+        "text": "Para un video explicativo, una prueba útil consiste en producir primero un párrafo corto. Así puedes valorar la pronunciación de nombres, las pausas y el tono antes de procesar un guion completo."
+      },
+      {
+        "heading": "Cómo empezar con ElevenLabs",
+        "text": "Prepara el texto con frases claras y puntuación intencional. Selecciona una voz, genera una muestra y escúchala con audífonos. Ajusta la escritura de siglas o nombres difíciles y vuelve a comprobarlos."
+      },
+      {
+        "heading": "Acceso, planes y limitaciones",
+        "text": "Revisa las condiciones del plan y la licencia aplicable antes de usar el audio en un trabajo comercial. Si vas a clonar una voz, necesitas autorización. La calidad debe evaluarse con el idioma y el texto reales de tu proyecto."
+      },
+      {
+        "heading": "Cómo evaluar si te conviene",
+        "text": "Define una tarea pequeña y un criterio de calidad antes de empezar. Compara el resultado con tu proceso habitual y anota cuánto trabajo de revisión necesita. Esta guía se basa en información del proveedor consultada el 8 de noviembre de 2026; no representa una prueba independiente del producto ni promete resultados concretos."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿ElevenLabs sirve para mi proyecto?",
+        "a": "Depende de la tarea y de las funciones incluidas en tu cuenta. Empieza con el ejemplo de esta guía y revisa el resultado antes de incorporar la herramienta a un proceso completo."
+      },
+      {
+        "q": "¿Cuánto cuesta usar ElevenLabs?",
+        "a": "Consulta los planes y condiciones en la web oficial. Los precios, cuotas y funciones pueden cambiar; esta guía no fija una tarifa ni promete acceso gratuito ilimitado."
+      }
+    ]
+  },
+  {
+    "title": "Descript: qué es y cómo editar audio y video desde texto",
+    "tool": "Descript",
+    "slug": "descript",
+    "description": "Descubre Descript: para qué sirve, cómo empezar, usos prácticos y límites que conviene revisar antes de usar esta herramienta de IA.",
+    "keyword": "editar video desde texto",
+    "source": "https://www.descript.com/",
+    "lead": "Descript presenta un editor de audio y video basado en texto. Su catálogo también incluye transcripción, subtítulos y herramientas para mejorar el sonido o retirar muletillas.",
+    "sections": [
+      {
+        "heading": "¿Para qué sirve Descript?",
+        "text": "Puede resultar útil para preparar una entrevista o un episodio de podcast. La recomendación editorial es usar la transcripción para localizar pasajes y después comprobar cada corte escuchando la grabación."
+      },
+      {
+        "heading": "Cómo empezar con Descript",
+        "text": "Empieza con una copia del archivo, revisa la transcripción y localiza las partes que quieras editar. Comprueba especialmente nombres y términos técnicos. Después escucha las transiciones y revisa los subtítulos antes de exportar."
+      },
+      {
+        "heading": "Acceso, planes y limitaciones",
+        "text": "Una transcripción automática necesita corrección. Retirar palabras puede alterar el ritmo o el sentido de una respuesta. Consulta los límites de procesamiento y exportación del plan; no asumas que todas las funciones del catálogo están incluidas."
+      },
+      {
+        "heading": "Cómo evaluar si te conviene",
+        "text": "Define una tarea pequeña y un criterio de calidad antes de empezar. Compara el resultado con tu proceso habitual y anota cuánto trabajo de revisión necesita. Esta guía se basa en información del proveedor consultada el 8 de noviembre de 2026; no representa una prueba independiente del producto ni promete resultados concretos."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Descript sirve para mi proyecto?",
+        "a": "Depende de la tarea y de las funciones incluidas en tu cuenta. Empieza con el ejemplo de esta guía y revisa el resultado antes de incorporar la herramienta a un proceso completo."
+      },
+      {
+        "q": "¿Cuánto cuesta usar Descript?",
+        "a": "Consulta los planes y condiciones en la web oficial. Los precios, cuotas y funciones pueden cambiar; esta guía no fija una tarifa ni promete acceso gratuito ilimitado."
+      }
+    ]
+  },
+  {
+    "title": "Notion AI: para qué sirve en documentos y trabajo en equipo",
+    "tool": "Notion AI",
+    "slug": "notion-ai",
+    "description": "Descubre Notion AI: para qué sirve, cómo empezar, usos prácticos y límites que conviene revisar antes de usar esta herramienta de IA.",
+    "keyword": "Notion AI para organizar trabajo",
+    "source": "https://www.notion.com/product/ai",
+    "lead": "Notion presenta funciones de IA para buscar información, responder preguntas y apoyar el trabajo en equipo. Su página de producto incluye búsqueda empresarial, notas de reuniones y agentes.",
+    "sections": [
+      {
+        "heading": "¿Para qué sirve Notion AI?",
+        "text": "Un caso editorial sencillo consiste en reunir un proyecto en un espacio organizado y pedir un resumen con tareas pendientes. La utilidad depende de que los documentos originales estén actualizados y sean claros."
+      },
+      {
+        "heading": "Cómo empezar con Notion AI",
+        "text": "Organiza las páginas del proyecto, identifica el material relevante y formula una pregunta concreta. Por ejemplo: «Resume las decisiones registradas y señala las tareas sin responsable». Contrasta la respuesta con las páginas citadas."
+      },
+      {
+        "heading": "Acceso, planes y limitaciones",
+        "text": "Comprueba los permisos del espacio y las condiciones del plan antes de conectar otras fuentes. Un resumen puede omitir matices. Revisa fechas, responsables y decisiones en los documentos originales antes de convertir la respuesta en una instrucción de trabajo."
+      },
+      {
+        "heading": "Cómo evaluar si te conviene",
+        "text": "Define una tarea pequeña y un criterio de calidad antes de empezar. Compara el resultado con tu proceso habitual y anota cuánto trabajo de revisión necesita. Esta guía se basa en información del proveedor consultada el 8 de noviembre de 2026; no representa una prueba independiente del producto ni promete resultados concretos."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Notion AI sirve para mi proyecto?",
+        "a": "Depende de la tarea y de las funciones incluidas en tu cuenta. Empieza con el ejemplo de esta guía y revisa el resultado antes de incorporar la herramienta a un proceso completo."
+      },
+      {
+        "q": "¿Cuánto cuesta usar Notion AI?",
+        "a": "Consulta los planes y condiciones en la web oficial. Los precios, cuotas y funciones pueden cambiar; esta guía no fija una tarifa ni promete acceso gratuito ilimitado."
+      }
+    ]
+  },
+  {
+    "title": "Canva AI: herramientas de diseño con IA y cómo aprovecharlas",
+    "tool": "Canva AI",
+    "slug": "canva-ai",
+    "description": "Descubre Canva AI: para qué sirve, cómo empezar, usos prácticos y límites que conviene revisar antes de usar esta herramienta de IA.",
+    "keyword": "herramientas de diseño con IA",
+    "source": "https://www.canva.com/canva-ai/",
+    "lead": "Canva reúne herramientas de IA dentro de su entorno de diseño. Su catálogo incluye generación de imágenes, edición de fotografías y funciones relacionadas con video y voz.",
+    "sections": [
+      {
+        "heading": "¿Para qué sirve Canva AI?",
+        "text": "Para una pequeña marca, una forma de explorar estas funciones es preparar un borrador de publicación y después ajustar tipografía, color y composición. La propuesta es partir de un objetivo y un formato concretos."
+      },
+      {
+        "heading": "Cómo empezar con Canva AI",
+        "text": "Define el mensaje, el tamaño y el público de la pieza. Explora la función disponible para esa tarea y revisa el resultado dentro del diseño. Comprueba que el texto se lea en una pantalla pequeña antes de exportar."
+      },
+      {
+        "heading": "Acceso, planes y limitaciones",
+        "text": "Consulta qué funciones están disponibles en tu cuenta y qué condiciones afectan a los recursos utilizados. La generación de una pieza no garantiza que respete la identidad de una marca: revisa colores, jerarquía y coherencia visual."
+      },
+      {
+        "heading": "Cómo evaluar si te conviene",
+        "text": "Define una tarea pequeña y un criterio de calidad antes de empezar. Compara el resultado con tu proceso habitual y anota cuánto trabajo de revisión necesita. Esta guía se basa en información del proveedor consultada el 8 de noviembre de 2026; no representa una prueba independiente del producto ni promete resultados concretos."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Canva AI sirve para mi proyecto?",
+        "a": "Depende de la tarea y de las funciones incluidas en tu cuenta. Empieza con el ejemplo de esta guía y revisa el resultado antes de incorporar la herramienta a un proceso completo."
+      },
+      {
+        "q": "¿Cuánto cuesta usar Canva AI?",
+        "a": "Consulta los planes y condiciones en la web oficial. Los precios, cuotas y funciones pueden cambiar; esta guía no fija una tarifa ni promete acceso gratuito ilimitado."
+      }
+    ]
+  },
+  {
+    "title": "DeepL: qué es y cómo usar la traducción con IA",
+    "tool": "DeepL",
+    "slug": "deepl",
+    "description": "Descubre DeepL: para qué sirve, cómo empezar, usos prácticos y límites que conviene revisar antes de usar esta herramienta de IA.",
+    "keyword": "traducir textos con IA",
+    "source": "https://www.deepl.com/en/translator",
+    "lead": "DeepL ofrece un traductor y distingue otros productos como DeepL Write y DeepL Voice. Es útil identificar qué producto necesitas antes de buscar una función específica.",
+    "sections": [
+      {
+        "heading": "¿Para qué sirve DeepL?",
+        "text": "Un uso editorial propuesto es preparar una primera versión de un correo o de un texto informativo en otro idioma. Después conviene comparar el resultado con el original, especialmente si contiene cifras o instrucciones."
+      },
+      {
+        "heading": "Cómo empezar con DeepL",
+        "text": "Introduce un fragmento breve y selecciona los idiomas disponibles. Revisa nombres propios, unidades y términos especializados. Mantén un pequeño glosario de traducciones preferidas para comparar los siguientes documentos."
+      },
+      {
+        "heading": "Acceso, planes y limitaciones",
+        "text": "Comprueba los idiomas, formatos y límites que admite tu plan. Si el documento contiene información confidencial, revisa primero las condiciones del servicio. Para textos donde una palabra cambia una obligación o una instrucción, incorpora revisión especializada."
+      },
+      {
+        "heading": "Cómo evaluar si te conviene",
+        "text": "Define una tarea pequeña y un criterio de calidad antes de empezar. Compara el resultado con tu proceso habitual y anota cuánto trabajo de revisión necesita. Esta guía se basa en información del proveedor consultada el 8 de noviembre de 2026; no representa una prueba independiente del producto ni promete resultados concretos."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿DeepL sirve para mi proyecto?",
+        "a": "Depende de la tarea y de las funciones incluidas en tu cuenta. Empieza con el ejemplo de esta guía y revisa el resultado antes de incorporar la herramienta a un proceso completo."
+      },
+      {
+        "q": "¿Cuánto cuesta usar DeepL?",
+        "a": "Consulta los planes y condiciones en la web oficial. Los precios, cuotas y funciones pueden cambiar; esta guía no fija una tarifa ni promete acceso gratuito ilimitado."
+      }
+    ]
+  },
+  {
+    "title": "Grammarly: cómo usar su asistente de escritura con IA",
+    "tool": "Grammarly",
+    "slug": "grammarly",
+    "description": "Descubre Grammarly: para qué sirve, cómo empezar, usos prácticos y límites que conviene revisar antes de usar esta herramienta de IA.",
+    "keyword": "asistente de escritura con IA",
+    "source": "https://www.grammarly.com/ai",
+    "lead": "Grammarly presenta un asistente de escritura con IA y herramientas de corrección y reformulación. Su sitio también distingue opciones de uso en navegador, escritorio y dispositivos móviles.",
+    "sections": [
+      {
+        "heading": "¿Para qué sirve Grammarly?",
+        "text": "Puede explorarse para revisar un correo profesional o mejorar la claridad de un borrador. La recomendación editorial es decidir primero a quién va dirigido el texto y qué tono necesitas conservar."
+      },
+      {
+        "heading": "Cómo empezar con Grammarly",
+        "text": "Trabaja con una copia del borrador y revisa las sugerencias una por una. Acepta únicamente los cambios que mantengan el significado. Después vuelve a leer el texto completo para comprobar que la voz y el tono siguen siendo coherentes."
+      },
+      {
+        "heading": "Acceso, planes y limitaciones",
+        "text": "Consulta la compatibilidad del idioma y las funciones de tu plan. Una propuesta de redacción puede cambiar el matiz de una frase. La revisión de estilo tampoco demuestra que una cifra, una cita o una afirmación sea verdadera."
+      },
+      {
+        "heading": "Cómo evaluar si te conviene",
+        "text": "Define una tarea pequeña y un criterio de calidad antes de empezar. Compara el resultado con tu proceso habitual y anota cuánto trabajo de revisión necesita. Esta guía se basa en información del proveedor consultada el 8 de noviembre de 2026; no representa una prueba independiente del producto ni promete resultados concretos."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Grammarly sirve para mi proyecto?",
+        "a": "Depende de la tarea y de las funciones incluidas en tu cuenta. Empieza con el ejemplo de esta guía y revisa el resultado antes de incorporar la herramienta a un proceso completo."
+      },
+      {
+        "q": "¿Cuánto cuesta usar Grammarly?",
+        "a": "Consulta los planes y condiciones en la web oficial. Los precios, cuotas y funciones pueden cambiar; esta guía no fija una tarifa ni promete acceso gratuito ilimitado."
+      }
+    ]
+  },
+  {
+    "title": "Otter.ai: para qué sirve la IA de transcripción de reuniones",
+    "tool": "Otter.ai",
+    "slug": "otter-ai",
+    "description": "Descubre Otter.ai: para qué sirve, cómo empezar, usos prácticos y límites que conviene revisar antes de usar esta herramienta de IA.",
+    "keyword": "transcribir reuniones con IA",
+    "source": "https://otter.ai/",
+    "lead": "Otter.ai presenta herramientas para transcripción, notas e información de reuniones. Su página describe usos en educación, medios y ventas, además de aplicaciones y una extensión de navegador.",
+    "sections": [
+      {
+        "heading": "¿Para qué sirve Otter.ai?",
+        "text": "Un equipo puede explorar la herramienta para preparar un registro de una reunión y localizar acuerdos. Como práctica editorial, conviene comparar las conclusiones con el audio o con las notas de los participantes."
+      },
+      {
+        "heading": "Cómo empezar con Otter.ai",
+        "text": "Antes de grabar, informa a los participantes y comprueba los requisitos aplicables. Prueba un fragmento con el idioma y el tipo de audio reales. Revisa nombres, intervenciones y tareas antes de compartir un resumen."
+      },
+      {
+        "heading": "Acceso, planes y limitaciones",
+        "text": "Comprueba los idiomas compatibles, los minutos incluidos y las condiciones de almacenamiento de tu plan. Ruido y voces superpuestas dificultan la revisión. Un resumen automático necesita confirmación antes de utilizarse como acta o asignación de responsabilidades."
+      },
+      {
+        "heading": "Cómo evaluar si te conviene",
+        "text": "Define una tarea pequeña y un criterio de calidad antes de empezar. Compara el resultado con tu proceso habitual y anota cuánto trabajo de revisión necesita. Esta guía se basa en información del proveedor consultada el 8 de noviembre de 2026; no representa una prueba independiente del producto ni promete resultados concretos."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Otter.ai sirve para mi proyecto?",
+        "a": "Depende de la tarea y de las funciones incluidas en tu cuenta. Empieza con el ejemplo de esta guía y revisa el resultado antes de incorporar la herramienta a un proceso completo."
+      },
+      {
+        "q": "¿Cuánto cuesta usar Otter.ai?",
+        "a": "Consulta los planes y condiciones en la web oficial. Los precios, cuotas y funciones pueden cambiar; esta guía no fija una tarifa ni promete acceso gratuito ilimitado."
+      }
+    ]
+  },
+  {
+    "title": "remove.bg: cómo quitar el fondo de una imagen con IA",
+    "tool": "remove.bg",
+    "slug": "remove-bg",
+    "description": "Descubre remove.bg: para qué sirve, cómo empezar, usos prácticos y límites que conviene revisar antes de usar esta herramienta de IA.",
+    "keyword": "quitar fondo de imagen con IA",
+    "source": "https://www.remove.bg/",
+    "lead": "remove.bg ofrece eliminación automática de fondos y describe usos como fotografías de productos, retratos y composiciones con transparencia. Su página menciona la creación de imágenes PNG con fondo transparente.",
+    "sections": [
+      {
+        "heading": "¿Para qué sirve remove.bg?",
+        "text": "Para una tienda, una prueba útil consiste en recortar un producto y colocarlo sobre el fondo elegido para el catálogo. La recomendación editorial es comprobar el contorno a tamaño real antes de preparar otras imágenes."
+      },
+      {
+        "heading": "Cómo empezar con remove.bg",
+        "text": "Sube una imagen de prueba, revisa el recorte y comprueba las zonas finas como cabello, bordes y transparencias. Coloca el resultado sobre un fondo claro y otro oscuro para detectar restos antes de exportar."
+      },
+      {
+        "heading": "Acceso, planes y limitaciones",
+        "text": "Comprueba la resolución y las condiciones de descarga disponibles en tu cuenta. Un recorte automático puede necesitar retoques manuales. Si la imagen se imprimirá, revisa sus dimensiones y resolución en el programa de diseño antes de producirla."
+      },
+      {
+        "heading": "Cómo evaluar si te conviene",
+        "text": "Define una tarea pequeña y un criterio de calidad antes de empezar. Compara el resultado con tu proceso habitual y anota cuánto trabajo de revisión necesita. Esta guía se basa en información del proveedor consultada el 8 de noviembre de 2026; no representa una prueba independiente del producto ni promete resultados concretos."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿remove.bg sirve para mi proyecto?",
+        "a": "Depende de la tarea y de las funciones incluidas en tu cuenta. Empieza con el ejemplo de esta guía y revisa el resultado antes de incorporar la herramienta a un proceso completo."
+      },
+      {
+        "q": "¿Cuánto cuesta usar remove.bg?",
+        "a": "Consulta los planes y condiciones en la web oficial. Los precios, cuotas y funciones pueden cambiar; esta guía no fija una tarifa ni promete acceso gratuito ilimitado."
+      }
+    ]
+  }
+]
