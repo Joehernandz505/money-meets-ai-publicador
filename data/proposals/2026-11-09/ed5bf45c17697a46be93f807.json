@@ -1,0 +1,79 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Exploración de la diversidad lingüística mundial con Language Explorer",
+    "lead": "Google presenta una plataforma interactiva en línea que recopila datos de miles de idiomas, presentada en una exposición en el Museo de Comunicación de Berlín.",
+    "person": "",
+    "facts": [],
+    "image_query": "interactive digital globe exhibit",
+    "sections": [
+      {
+        "heading": "Una herramienta para conocer la diversidad lingüística",
+        "paragraphs": [
+          "El 9 de noviembre de 2026, Google DeepMind y Google Research presentaron Language Explorer, una plataforma web interactiva diseñada para explorar la diversidad lingüística mundial a través de visualizaciones y datos. La herramienta forma parte de la iniciativa de los 1.000 idiomas de la compañía y se apoya en el conjunto de datos de código abierto LinguaMeta.",
+          "La tecnología de traducción automática de Google ha evolucionado desde 2006, cuando comenzó con dos idiomas, hasta admitir cerca de 250 lenguas en la actualidad y traducir alrededor de un billón de palabras al mes."
+        ]
+      },
+      {
+        "heading": "Colaboración comunitaria e iniciativas locales",
+        "paragraphs": [
+          "El desarrollo de productos que reflejan la variedad lingüística global requiere una estrecha colaboración con las comunidades locales. Para recopilar horas de datos de voz en lenguas desatendidas, se han impulsado proyectos comunitarios como Project Vaani en la India y Project Waxal en África.",
+          "Además, alianzas con organizaciones como la fundación Gates buscan asegurar que las herramientas digitales actuales recojan los matices y las voces auténticas de cada comunidad, facilitando teclados multilingües con soporte para cientos de variedades."
+        ]
+      },
+      {
+        "heading": "Exposición presencial en Europa",
+        "paragraphs": [
+          "La herramienta digital es la pieza central de una nueva exposición titulada Real Talk! Language. Power. World. en el Museo de Comunicación de Berlín, abierta desde noviembre de 2026 y programada hasta febrero de 2028, con una posterior estancia en el museo de Fráncfort hasta septiembre de 2029.",
+          "Para quienes no puedan visitar la muestra en persona, la institución habilitó un espacio en línea con contenidos y temáticas complementarias desde principios de noviembre."
+        ]
+      },
+      {
+        "heading": "Modelos de lenguaje y tratamiento del conocimiento",
+        "paragraphs": [
+          "El avance en el procesamiento del lenguaje natural no se limita a la traducción o la visualización de datos geográficos y lingüísticos. Investigaciones recientes abordan cómo los grandes modelos de lenguaje retienen conocimientos en el aprendizaje continuo mediante marcos técnicos específicos.",
+          "Estas técnicas buscan optimizar la eficiencia de los sistemas de inteligencia artificial y su capacidad analítica frente a documentos técnicos complejos y problemas de seguridad."
+        ]
+      },
+      {
+        "heading": "Próximos pasos en la investigación lingüística",
+        "paragraphs": [
+          "La recopilación de datos abiertos y la preservación de la vitalidad idiomática continúan exigiendo la cooperación entre hablantes nativos, instituciones académicas y organizaciones culturales.",
+          "La plataforma web ofrece a investigadores y entusiastas un acceso directo a la complejidad de las lenguas del mundo, conectando la tecnología con la historia y el contexto local."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/el-marco-de-sueno-una-nueva-tecnica.html"
+    ],
+    "claims": [
+      {
+        "claim": "Language Explorer fue presentado el 9 de noviembre de 2026 por Daan van Esch y Uche Okonkwo.",
+        "evidence_id": "e-4be28307623f-0"
+      },
+      {
+        "claim": "El experimento inicial de Google Translate en 2006 admitía inglés y árabe.",
+        "evidence_id": "e-4be28307623f-0"
+      },
+      {
+        "claim": "El teclado Gboard ofrece soporte para más de 900 variedades de idiomas.",
+        "evidence_id": "e-4be28307623f-1745"
+      },
+      {
+        "claim": "La exposición en el Museo de Comunicación de Berlín se extiende hasta febrero de 2028.",
+        "evidence_id": "e-4be28307623f-2701"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Exploring the world's languages with Language Explorer",
+    "sources": [
+      "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/"
+    ],
+    "date": "2026-11-09T20:29:39+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
