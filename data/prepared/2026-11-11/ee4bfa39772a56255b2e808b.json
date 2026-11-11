@@ -1,0 +1,236 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Alan Kay: las ideas detrás de la computación personal",
+    "lead": "Alan Kay es uno de los pioneros fundamentales de la informática moderna, reconocido por su visión de la computación personal, el desarrollo de interfaces gráficas y la programación orientada a objetos. Su trayectoria incluye contribuciones clave en centros de investigación como el ARPA y Xerox PARC, además de su labor educativa y su enfoque en la tecnología para el aprendizaje infantil.",
+    "person": "Alan Kay",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "1940"
+      },
+      {
+        "label": "Lugar",
+        "value": "Springfield, Massachusetts, Estados Unidos"
+      },
+      {
+        "label": "Formación",
+        "value": "Licenciatura en Matemáticas y Biología, Universidad de Colorado; Maestría y Doctorado en Ciencias de la Computación, Universidad de Utah"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Creación de la programación orientada a objetos dinámica y concepción de la Dynabook"
+      },
+      {
+        "label": "Proyectos",
+        "value": "ARPAnet, FLEX Machine, Smalltalk, Alto, Viewpoints Research Institute y One Laptop Per Child"
+      },
+      {
+        "label": "Perfil actualizado",
+        "value": "11 de noviembre de 2026."
+      }
+    ],
+    "image_query": "vintage desktop computer circuit board",
+    "sections": [
+      {
+        "heading": "Los cimientos de la computación personal",
+        "paragraphs": [
+          "Alan Kay nació en 1940 y desarrolló una sólida formación académica en matemáticas, biología y ciencias de la computación, obteniendo su doctorado en la Universidad de Utah a finales de los años sesenta. Su participación en los proyectos de ARPA le permitió colaborar en iniciativas pioneras como el diseño inicial de la ARPAnet y el desarrollo temprano de gráficos tridimensionales continuos.",
+          "Una analogía editorial para entender su visión es la de un arquitecto que no solo diseña una habitación individual, sino que imagina un edificio entero donde las herramientas se adaptan a las necesidades de quienes las habitan, anticipando la manera en que interactuamos hoy con nuestros dispositivos cotidianos."
+        ]
+      },
+      {
+        "heading": "Smalltalk y la revolución de Xerox PARC",
+        "paragraphs": [
+          "Durante su etapa en Xerox PARC, Kay lideró el equipo que desarrolló Smalltalk, considerado el primer sistema operativo y de programación completamente orientado a objetos. Este entorno introdujo conceptos que hoy resultan omnipresentes, como las ventanas superpuestas en la interfaz gráfica, la pintura en pantalla y las bases de la autoedición digital.",
+          "Además, participó activamente en el desarrollo de la computadora Alto, descrita como la primera computadora personal en red moderna. La magnitud de estos avances sentó las bases tecnológicas que posteriormente transformarían la industria del software y del hardware de consumo masivo."
+        ]
+      },
+      {
+        "heading": "La Dynabook y la educación",
+        "paragraphs": [
+          "Inspirado en la curiosidad natural de los niños, Kay concibió la Dynabook, una propuesta visionaria de computadora portátil pensada para usuarios de todas las edades enfocada en el aprendizaje. Esta idea buscaba democratizar el acceso al conocimiento mediante un dispositivo móvil y ligero que funcionara como una herramienta creativa y de exploración intelectual.",
+          "Esta perspectiva pedagógica influyó profundamente en iniciativas posteriores como Viewpoints Research Institute, una organización sin fines de lucro fundada en 2001 para impulsar avances significativos en la creación de software educativo, y su estrecha vinculación con el programa One Laptop Per Child."
+        ]
+      },
+      {
+        "heading": "Reconocimientos y trayectoria académica",
+        "paragraphs": [
+          "A lo largo de su carrera, Kay ha recibido numerosos galardones internacionales, entre los que destacan el Premio Turing de la Association for Computing Machinery y el Premio Kyoto de la Fundación Inamori por la creación y realización de los conceptos modernos de computación personal. Asimismo, ha sido nombrado miembro de destacadas academias científicas y profesor adjunto en la Universidad de California en Los Ángeles."
+        ]
+      },
+      {
+        "heading": "Proyectos y vigencia en la actualidad",
+        "paragraphs": [
+          "El trabajo de Kay continúa inspirando a investigadores y desarrolladores que buscan mejorar la eficiencia y la simplicidad en la creación de software. Sus aportaciones demuestran que las herramientas tecnológicas más duraderas son aquellas que permiten a los usuarios construir sus propias soluciones a partir de conceptos claros y accesibles."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/douglas-engelbart-el-inventor-que.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/tim-berners-lee-el-creador-de-la-web.html"
+    ],
+    "claims": [
+      {
+        "claim": "Alan Kay es uno de los primeros pioneros de la programación orientada a objetos, la computación personal y las interfaces gráficas de usuario.",
+        "evidence_id": "e-a9b18298eef1-0",
+        "source_url": "https://computerhistory.org/profile/alan-kay/",
+        "quote": "Alan Kay - CHM Skip to main content Alan Kay 1999 Fellow For his fundamental contributions to personal computing and human-computer interface development \"Some people worry that artificial intelligence will make us feel inferior, but then, anybody in his right mind should have an inferiority complex every time he looks at a flower.\" — Alan Kay Dr. Alan Kay, President of Viewpoints Research Institute, Inc., is a CHM Fellow, inducted in 1999. He is one of the earliest pioneers of object-oriented programming, personal computing, and graphical user interfaces. His contributions been recognized with the Charles Stark Draper Prize of the National Academy of Engineering “for the vision, conception, and development of the first practical networked personal computers,” the Alan. M. ",
+        "source_start": 0,
+        "source_end": 784
+      },
+      {
+        "claim": "Durante su estancia en la Universidad de Utah en los años sesenta, inventó la programación orientada a objetos dinámica y participó en el diseño de la ARPAnet.",
+        "evidence_id": "e-a9b18298eef1-784",
+        "source_url": "https://computerhistory.org/profile/alan-kay/",
+        "quote": "Turing Award from the Association of Computing Machinery “for pioneering many of the ideas at the root of contemporary object-oriented programming languages, leading the team that developed Smalltalk, and for fundamental contributions to personal computing,” and the Kyoto Prize from the Inamori Foundation “for creation of the concept of modern personal computing and contribution to its realization.” This work was done in the rich context of ARPA and Xerox PARC with many talented colleagues. While at the ARPA project at the University of Utah in the late 60s, he invented dynamic object-oriented programming, was part of the original team that developed continuous tone 3D graphics, was the codesigner of the FLEX Machine, an early desktop computer with graphical user interface and object-oriented operating system, participated in the design of the ARPAnet, and inspired by children, conceived the Dynabook, a laptop personal computer for children of all ages. ",
+        "source_start": 784,
+        "source_end": 1752
+      },
+      {
+        "claim": "En Xerox PARC inventó Smalltalk, el primer sistema operativo y de programación completamente orientado a objetos.",
+        "evidence_id": "e-a9b18298eef1-1752",
+        "source_url": "https://computerhistory.org/profile/alan-kay/",
+        "quote": "At Xerox PARC he invented Smalltalk, the first completely object-oriented programming, authoring and operating system (which included the now ubiquitous overlapping window interface), instigated the bit-map screen, screen painting and animation, participated in desk-top publishing, other desktop media, and the development of the Alto, the first modern networked personal computer. This was part of the larger process at PARC that created an entire genre of personal computing including: the GUI, Ethernet, Laserprinting, modern word processing, client-servers and peer-peer networking. He has a BA in Mathematics and Biology with minor concentrations in English and Anthropology from the University of Colorado, 1966. ",
+        "source_start": 1752,
+        "source_end": 2472
+      }
+    ]
+  },
+  "category": "Biografías",
+  "key": "ee4bfa39772a56255b2e808b",
+  "sources": [
+    {
+      "url": "https://computerhistory.org/profile/alan-kay/",
+      "title": "Alan Kay - CHM",
+      "text": "Alan Kay - CHM Skip to main content Alan Kay 1999 Fellow For his fundamental contributions to personal computing and human-computer interface development \"Some people worry that artificial intelligence will make us feel inferior, but then, anybody in his right mind should have an inferiority complex every time he looks at a flower.\" — Alan Kay Dr. Alan Kay, President of Viewpoints Research Institute, Inc., is a CHM Fellow, inducted in 1999. He is one of the earliest pioneers of object-oriented programming, personal computing, and graphical user interfaces. His contributions been recognized with the Charles Stark Draper Prize of the National Academy of Engineering “for the vision, conception, and development of the first practical networked personal computers,” the Alan. M. Turing Award from the Association of Computing Machinery “for pioneering many of the ideas at the root of contemporary object-oriented programming languages, leading the team that developed Smalltalk, and for fundamental contributions to personal computing,” and the Kyoto Prize from the Inamori Foundation “for creation of the concept of modern personal computing and contribution to its realization.” This work was done in the rich context of ARPA and Xerox PARC with many talented colleagues. While at the ARPA project at the University of Utah in the late 60s, he invented dynamic object-oriented programming, was part of the original team that developed continuous tone 3D graphics, was the codesigner of the FLEX Machine, an early desktop computer with graphical user interface and object-oriented operating system, participated in the design of the ARPAnet, and inspired by children, conceived the Dynabook, a laptop personal computer for children of all ages. At Xerox PARC he invented Smalltalk, the first completely object-oriented programming, authoring and operating system (which included the now ubiquitous overlapping window interface), instigated the bit-map screen, screen painting and animation, participated in desk-top publishing, other desktop media, and the development of the Alto, the first modern networked personal computer. This was part of the larger process at PARC that created an entire genre of personal computing including: the GUI, Ethernet, Laserprinting, modern word processing, client-servers and peer-peer networking. He has a BA in Mathematics and Biology with minor concentrations in English and Anthropology from the University of Colorado, 1966. MS and PhD in Computer Science (1968 and 1969, both with distinction) from the University of Utah, and Honorary Doctorates from the Kungl Tekniska Hoegskolan in Stockholm, Columbia College in Chicago, Georgia Tech, the University of Pisa in Italy and the University of Waterloo in Ontario, Canada. He has been elected a Fellow of the American Academy of Arts and Sciences, the National Academy of Engineering, the Royal Society of Arts, and the Computer History Museum. Other honors include: J-D Warnier Prix d'Informatique, ACM Systems Software Award, NEC Computers & Communication Foundation Prize, Funai Foundation Prize, Lewis Branscomb Technology Award, the ACM SIGCSE Award for Outstanding Contributions to Computer Science Education, and the CRN Hall of Fame. He has been a Xerox Fellow, Chief Scientist of Atari, Apple Fellow, Disney Fellow, and HP Senior Fellow. He is currently an Adjunct Professor of Computer Science at UCLA. In 2001 he founded Viewpoints Research Institute, a non-profit organization dedicated to children and learning. At Viewpoints Research Institute he and his colleagues continue to explore advanced systems and programming design by aiming for a “Moore’s Law” advance in software creation of several orders of magnitude. Kay and Viewpoints are also deeply involved in the One Laptop Per Child initiative that seeks to create a Dynabook-like “0 laptop” for every child in the world (especially in the 3rd world). Related Articles View All CHM BLOG Sphere: A Pioneering Early Microcomputer, Rediscovered October 10, 2026 CHM BLOG Computer History Museum × Meta's Project Aria: Building an AI-Guided Tour for Everyone October 08, 2026 CHM BLOG In Conversation with Boris Cherny, Creator of Claude Code September 29, 2026 View All Share",
+      "published_at": null,
+      "retrieved_at": "2026-11-11T21:28:00.788101+00:00",
+      "sha256": "c6a796db134df4a162a1c7e2d6970e72c92c7d33b406e410e2a2b675135e0ef0"
+    },
+    {
+      "url": "https://computerhistory.org/profile/alan-kay-2/",
+      "title": "Alan Kay - CHM",
+      "text": "Alan Kay - CHM Skip to main content Alan Kay President, Viewpoints Research Institute and Computer Scientist Alan Kay is the president of Viewpoints Research Institute , where he was deeply involved in the One Laptop Per Child initiative. He is also an adjunct professor of computer science at UCLA and a CHM Fellow, inducted in 1999. Kay is one of the earliest pioneers of object-oriented programming, personal computing, and graphical user interfaces. He participated in the design of the ARPAnet and conceived the Dynabook , a laptop personal computer for children. At Xerox PARC, he invented Smalltalk, the first completely object-oriented programming, authoring, and operating system, and participated in the development of the Alto, the first modern networked personal computer. Kay has been elected a Fellow of the American Academy of Arts and Sciences, the National Academy of Engineering, the Royal Society of Arts, the Computer History Museum and has received many awards and a number of honorary doctoral degrees. Related Articles View All CHM BLOG Sphere: A Pioneering Early Microcomputer, Rediscovered October 10, 2026 CHM BLOG Computer History Museum × Meta's Project Aria: Building an AI-Guided Tour for Everyone October 08, 2026 CHM BLOG In Conversation with Boris Cherny, Creator of Claude Code September 29, 2026 View All Share",
+      "published_at": null,
+      "retrieved_at": "2026-11-11T21:28:00.849426+00:00",
+      "sha256": "22f642e539f97e91a46cfb86efd620d8814f2bcb1e83babd1edcab0c0a53abd6"
+    }
+  ],
+  "image": {
+    "topic": "Alan Kay",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Alan_Kay_at_the_Getty_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Alan_Kay_at_the_Getty_Museum.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Ryan Johnson",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Retrato de cuerpo entero de Alan Kay apoyado junto a una columna de mármol en el Getty Museum de Los Ángeles, sonriendo con los brazos cruzados.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-11T21:28:33.336974+00:00",
+    "authentic_portrait": true,
+    "metadata": {
+      "DateTime": {
+        "value": "2021-11-01 17:00:49",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Alan Kay at the Getty Museum",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Alan Kay|Self-published work|Male computer scientists",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Computer scientist Alan Kay in Los Angeles",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2011-02-28 10:23:53",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Rythojo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Rythojo (page does not exist)\">Ryan Johnson</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "4b93e0e5f71eef02f5acb962c5c2f41b64b4f1483de76c488a9251313d744246"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:22px;line-height:1.55\">Alan Kay es uno de los pioneros fundamentales de la informática moderna, reconocido por su visión de la computación personal, el desarrollo de interfaces gráficas y la programación orientada a objetos. Su trayectoria incluye contribuciones clave en centros de investigación como el ARPA y Xerox PARC, además de su labor educativa y su enfoque en la tecnología para el aprendizaje infantil.</p><figure style=\"margin:30px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/3/37/Alan_Kay_at_the_Getty_Museum.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"Retrato de cuerpo entero de Alan Kay apoyado junto a una columna de mármol en el Getty Museum de Los Ángeles, sonriendo con los brazos cruzados.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Ryan Johnson, vía <a href=\"https://commons.wikimedia.org/wiki/File:Alan_Kay_at_the_Getty_Museum.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. </figcaption></figure><div style=\"background:#17201b;color:#f6f7f2;border-radius:16px;padding:26px;margin:28px 0;border-top:3px solid #c8f750\"><p style=\"letter-spacing:2px;color:#c8f750;font-size:12px\">BIOGRAFÍAS · FICHA ESENCIAL</p><p><strong>Nacimiento:</strong> 1940</p><p><strong>Lugar:</strong> Springfield, Massachusetts, Estados Unidos</p><p><strong>Formación:</strong> Licenciatura en Matemáticas y Biología, Universidad de Colorado; Maestría y Doctorado en Ciencias de la Computación, Universidad de Utah</p><p><strong>Aporte principal:</strong> Creación de la programación orientada a objetos dinámica y concepción de la Dynabook</p><p><strong>Proyectos:</strong> ARPAnet, FLEX Machine, Smalltalk, Alto, Viewpoints Research Institute y One Laptop Per Child</p><p><strong>Perfil actualizado:</strong> 11 de noviembre de 2026.</p></div><h2>Los cimientos de la computación personal</h2><p>Alan Kay nació en 1940 y desarrolló una sólida formación académica en matemáticas, biología y ciencias de la computación, obteniendo su doctorado en la Universidad de Utah a finales de los años sesenta. Su participación en los proyectos de ARPA le permitió colaborar en iniciativas pioneras como el diseño inicial de la ARPAnet y el desarrollo temprano de gráficos tridimensionales continuos.</p><p>Una analogía editorial para entender su visión es la de un arquitecto que no solo diseña una habitación individual, sino que imagina un edificio entero donde las herramientas se adaptan a las necesidades de quienes las habitan, anticipando la manera en que interactuamos hoy con nuestros dispositivos cotidianos.</p><h2>Smalltalk y la revolución de Xerox PARC</h2><p>Durante su etapa en Xerox PARC, Kay lideró el equipo que desarrolló Smalltalk, considerado el primer sistema operativo y de programación completamente orientado a objetos. Este entorno introdujo conceptos que hoy resultan omnipresentes, como las ventanas superpuestas en la interfaz gráfica, la pintura en pantalla y las bases de la autoedición digital.</p><p>Además, participó activamente en el desarrollo de la computadora Alto, descrita como la primera computadora personal en red moderna. La magnitud de estos avances sentó las bases tecnológicas que posteriormente transformarían la industria del software y del hardware de consumo masivo.</p><h2>La Dynabook y la educación</h2><p>Inspirado en la curiosidad natural de los niños, Kay concibió la Dynabook, una propuesta visionaria de computadora portátil pensada para usuarios de todas las edades enfocada en el aprendizaje. Esta idea buscaba democratizar el acceso al conocimiento mediante un dispositivo móvil y ligero que funcionara como una herramienta creativa y de exploración intelectual.</p><p>Esta perspectiva pedagógica influyó profundamente en iniciativas posteriores como Viewpoints Research Institute, una organización sin fines de lucro fundada en 2001 para impulsar avances significativos en la creación de software educativo, y su estrecha vinculación con el programa One Laptop Per Child.</p><h2>Reconocimientos y trayectoria académica</h2><p>A lo largo de su carrera, Kay ha recibido numerosos galardones internacionales, entre los que destacan el Premio Turing de la Association for Computing Machinery y el Premio Kyoto de la Fundación Inamori por la creación y realización de los conceptos modernos de computación personal. Asimismo, ha sido nombrado miembro de destacadas academias científicas y profesor adjunto en la Universidad de California en Los Ángeles.</p><h2>Proyectos y vigencia en la actualidad</h2><p>El trabajo de Kay continúa inspirando a investigadores y desarrolladores que buscan mejorar la eficiencia y la simplicidad en la creación de software. Sus aportaciones demuestran que las herramientas tecnológicas más duraderas son aquellas que permiten a los usuarios construir sus propias soluciones a partir de conceptos claros y accesibles.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://computerhistory.org/profile/alan-kay/\">Alan Kay - CHM</a>; <a href=\"https://computerhistory.org/profile/alan-kay-2/\">Alan Kay - CHM</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-11.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/douglas-engelbart-el-inventor-que.html\">Douglas Engelbart: el inventor que imaginó la computadora como un espacio para pensar juntos</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/tim-berners-lee-el-creador-de-la-web.html\">Tim Berners-Lee: el creador de la Web que quiere devolver el control de los datos a las personas</a></li></ul></div>",
+  "news_published_at": null,
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "1910a79d4598e62bb7d0b5f4376ff335e9e39c4d2cc103f181e0f4a962fdb15d",
+  "validation_sha256": "f9de1d41a819e77680b34f866862013a66f43f7bea346c957ed31e75e6d5c9f6"
+}

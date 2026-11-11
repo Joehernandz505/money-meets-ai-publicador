@@ -1,0 +1,230 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Uso de dispositivos portátiles para evaluar el riesgo cardiometabólico y ofrecer entrenamiento personalizado",
+    "lead": "Investigadores de Google Research presentaron un marco de aprendizaje automático que traduce las señales pasivas de dispositivos portátiles en una edad de salud modificable, simula trayectorias de hábitos a 12 semanas y se expande a biomarcadores sanguíneos.",
+    "person": "",
+    "facts": [],
+    "image_query": "smartwatch fitness tracker health",
+    "sections": [
+      {
+        "heading": "Un marco de aprendizaje automático para la salud preventiva",
+        "paragraphs": [
+          "El 11 de noviembre de 2026, Zeinab Esmaeilpour y Ahmed A. Metwally, científicos de Google Research, presentaron un marco de investigación basado en aprendizaje automático. Su propósito es conectar el seguimiento pasivo de la actividad diaria con la mejora activa de la salud.",
+          "Las enfermedades del corazón, los problemas renales y los trastornos metabólicos como la diabetes tipo 2 suelen formar una red interconectada conocida como síndrome cardiorrenometabólico (CKM). Dicha progresión suele comenzar de forma silenciosa años antes de que aparezcan los síntomas visibles."
+        ]
+      },
+      {
+        "heading": "De la edad cronológica a la edad de salud modificable",
+        "paragraphs": [
+          "Para superar las limitaciones de la edad cronológica, el modelo calcula una edad de salud basada en conductas diarias y fisiología capturada por dispositivos portátiles de consumo. El sistema integra cuatro señales principales: frecuencia cardíaca en reposo, recuento de pasos diarios, duración del sueño y minutos en zona activa semanales.",
+          "Asimismo, el sistema ajusta matemáticamente el solapamiento entre estas señales para que cada hábito contribuya de forma independiente a la diferencia entre la edad de salud y la edad cronológica, permitiendo identificar perfiles fisiológicos más jóvenes o envejecidos antes de que surjan patologías."
+        ]
+      },
+      {
+        "heading": "Simulación de trayectorias con un modelo de mundo",
+        "paragraphs": [
+          "Conocer el estado actual es solo el primer paso; el siguiente es responder a preguntas de tipo contrafactual sobre cómo cambiarán los hábitos en el futuro. Para ello, los investigadores desarrollaron Sensor World Model (SensorWM), entrenado con millones de semanas de datos de usuarios.",
+          "El modelo simula cómo evolucionarán 20 marcadores fisiológicos durante 12 semanas bajo diferentes rutinas de pasos, sueño y actividad cardiovascular. Posteriormente, un optimizador equilibrar la reducción de la edad de salud con la flexibilidad histórica y la seguridad de cada persona."
+        ]
+      },
+      {
+        "heading": "Validación con entrenadores y profesionales clínicos",
+        "paragraphs": [
+          "El sistema fue evaluado en estudios ciegos junto con cinco entrenadores de estilo de vida certificados y cinco médicos especialistas en medicina primaria y del estilo de vida. Los expertos prefirieron los planes basados en contrafactuales frente a los enfoques genéricos.",
+          "Los médicos calificaron una gran mayoría de los planes dentro de los límites seguros de intensidad de ejercicio y validaron la precisión de las afirmaciones fisiológicas presentadas a los usuarios durante las pruebas."
+        ]
+      },
+      {
+        "heading": "Integración de biomarcadores sanguíneos para una visión multiorgánica",
+        "paragraphs": [
+          "Dado que el modelo es modular, puede incorporar análisis de sangre rutinarios cuando están disponibles. Al combinar las señales continuas de los dispositivos portátiles con tres biomarcadores, el sistema ayuda a detectar signos tempranos de esfuerzo en el corazón, los riñones y el sistema metabólico.",
+          "Los autores señalan que se trata de prototipos de investigación exploratorios y no de herramientas de diagnóstico clínico, pero sientan las bases para futuros ensayos prospectivos que ayuden a consolidar hábitos de vida duraderos."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/un-nuevo-sistema-de-ia-detecta-signos.html"
+    ],
+    "claims": [
+      {
+        "claim": "El marco de investigación de Google Research fue presentado el 11 de noviembre de 2026 por Zeinab Esmaeilpour y Ahmed A. Metwally.",
+        "evidence_id": "e-7daafcf04dcb-0",
+        "source_url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+        "quote": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching November 11, 2026 Zeinab Esmaeilpour and Ahmed A. Metwally, Research Scientists, Google Research We introduce an investigational machine learning framework that translates passive wearable signals into a modifiable coachable health age, uses an action-conditioned world model to simulate personalized 12-week \"what-if\" habit trajectories, and expands to routine blood biomarkers to track early cardiovascular-kidney-metabolic (CKM) health. Quick links Coachable health age paper CKM wearables paper Share Copy link × Heart disease, kidney conditions, and metabolic disorders like type 2 diabetes aren't isolated, they form an interconnected web known as cardiovascular-kidney-metabolic (CKM) syndrome . CKM progression often begins silently years before symptoms appear, shaped by everyday habits like movement, sleep, and cardiovascular activity. ",
+        "source_start": 0,
+        "source_end": 953
+      },
+      {
+        "claim": "El modelo de edad de salud modificable integra resting heart rate, daily step count, sleep duration y weekly Active Zone Minutes.",
+        "evidence_id": "e-7daafcf04dcb-3461",
+        "source_url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+        "quote": "Rather than training a model to guess a person’s birth year, we grounded our coachable health age (CHA) model in published epidemiological studies linking everyday behaviors to cardio-metabolic disease risk. CHA integrates four core signals passively measured by consumer wearables — resting heart rate , daily step count , sleep duration , and weekly Active Zone Minutes — alongside optional markers like VO2max, sleep schedule regularity , and insulin resistance , when available. Because active people often have lower resting heart rates and better sleep, we mathematically adjust for overlap across these signals so each habit contributes its distinct share to your health age delta , the difference between your CHA and chronological age. A negative delta (say, −3 years) means an individual's physiological profile appears younger than their chronological age, while a positive delta signals accelerated aging. ",
+        "source_start": 3461,
+        "source_end": 4379
+      },
+      {
+        "claim": "El modelo SensorWM fue preentrenado en más de 2.28 millones de person-weeks de datos de usuarios de Fitbit.",
+        "evidence_id": "e-7daafcf04dcb-6156",
+        "source_url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+        "quote": "Simply plugging new step or sleep targets into a static calculator misses how the body adapts as a connected system. When you consistently move more and sleep better over several weeks, your resting heart rate and heart rate variability gradually improve too, creating extra health benefits downstream. To capture these dynamics, we developed Sensor World Model (SensorWM), an action-conditioned world model pre-trained on 2.28 million person-weeks of de-identified data from roughly 100,000 consenting Fitbit users. Given two weeks of baseline wearable data, SensorWM forecasts how 20 physiological markers will evolve over the next 12 weeks under different daily steps, sleep, and cardio routines, outperforming general-purpose time-series foundation models like TimesFM while preserving the clinical patterns associated with diabetes, hypertension, and insulin resistance. ",
+        "source_start": 6156,
+        "source_end": 7032
+      },
+      {
+        "claim": "Los entrenadores de estilo de vida eligieron el plan respaldado por contrafactuales como el mejor en el 71.4% de las evaluaciones.",
+        "evidence_id": "e-7daafcf04dcb-8004",
+        "source_url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+        "quote": "Put to the test by lifestyle coaches and clinicians Does grounding a language model in world-model simulations actually produce better guidance than giving the exact same model a user's wearable history alone? We ran a blinded, head-to-head study with five certified lifestyle coaches and five board-certified primary care and lifestyle medicine physicians across 49 participant profiles spanning five behavioral personas (490 paired reviews total), alongside automated evaluations across the full WEAR-ME cohort ( n = 2,780). Strong expert preference: Lifestyle coaches chose the counterfactual-grounded plan as the best overall plan in 71.4% of evaluations (p < 0.001) and rated it more likely to drive long-term adherence in 71.0% of evaluations (p < 0.001). Clinician-verified safety: Physicians rated 99.2% of counterfactual plans within safe exercise intensity limits and 97.6% accurate on physiological claims. ",
+        "source_start": 8004,
+        "source_end": 8922
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "fe5d19e8e22be66f411d460f",
+  "sources": [
+    {
+      "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+      "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+      "text": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching November 11, 2026 Zeinab Esmaeilpour and Ahmed A. Metwally, Research Scientists, Google Research We introduce an investigational machine learning framework that translates passive wearable signals into a modifiable coachable health age, uses an action-conditioned world model to simulate personalized 12-week \"what-if\" habit trajectories, and expands to routine blood biomarkers to track early cardiovascular-kidney-metabolic (CKM) health. Quick links Coachable health age paper CKM wearables paper Share Copy link × Heart disease, kidney conditions, and metabolic disorders like type 2 diabetes aren't isolated, they form an interconnected web known as cardiovascular-kidney-metabolic (CKM) syndrome . CKM progression often begins silently years before symptoms appear, shaped by everyday habits like movement, sleep, and cardiovascular activity. Catching these subtle shifts early offers the best chance to reverse the trend . Yet while smartwatches easily track what we did yesterday, moving from passive tracking to meaningful action is much harder: How do my daily habits affect my CKM right now? And if I sleep 30 minutes longer or add a brisk walk to my routine, how much will my health improve over the next three months? Age is often seen as playing a part in answering these questions, but chronological age alone isn’t enough because two people born in the same year can have vastly different physiological health. While researchers have developed “ biological clocks ” from blood tests or wearable sensors to estimate whether someone's body is aging faster or slower than their calendar age, most existing clocks aren't built for everyday coaching. Many are trained simply to estimate the birth year, latching onto traits you can't easily change, or act as black boxes that can't show how modifying a specific habit will shift your future health. In “ Personalized health coaching via coachable health age and counterfactual wearable trajectories ” and our companion study, “ Cardiovascular-Kidney-Metabolic Health Age Using Wearables and Blood Biomarkers ”, we introduce an investigational framework designed to close the loop between tracking a person’s health and actively improving it. The framework provides the following: A coachable health age model: An interpretable health-age metric built entirely from modifiable daily behaviors and physiology captured passively by consumer wearables. A sensor world model and counterfactual coaching system: A machine learning world model (SensorWM) trained on over 2.2 million person-weeks of wearable data that simulates personalized 12-week \"what-if\" health trajectories, paired with a language model agent that turns those simulations into realistic, clinician-vetted coaching plans. Expansion to multi-organ CKM health: When routine blood tests are available, our framework can be expanded to combine wearable streams with lab biomarkers to detect early, subclinical strain across the heart, kidney, and metabolic systems. Overview of our framework, from estimating coachable health age and predicting long-term disease risk to simulating 12-week \"what-if\" habit trajectories for personalized coaching. A health age metric you can actually move To make a health metric useful for coaching, every input should be something that can be tracked continuously and influenced through daily choices. Rather than training a model to guess a person’s birth year, we grounded our coachable health age (CHA) model in published epidemiological studies linking everyday behaviors to cardio-metabolic disease risk. CHA integrates four core signals passively measured by consumer wearables — resting heart rate , daily step count , sleep duration , and weekly Active Zone Minutes — alongside optional markers like VO2max, sleep schedule regularity , and insulin resistance , when available. Because active people often have lower resting heart rates and better sleep, we mathematically adjust for overlap across these signals so each habit contributes its distinct share to your health age delta , the difference between your CHA and chronological age. A negative delta (say, −3 years) means an individual's physiological profile appears younger than their chronological age, while a positive delta signals accelerated aging. We validated this model across three independent cohorts: Predicting future disease ( All of Us research program , n = 22,748): Across more than 68,000 person-years of consenting Fitbit and electronic health record follow-up, healthy participants who had a health age older than their calendar age at baseline were significantly more likely to develop hypertension, cardiovascular disease, or type 2 diabetes over the next eight years. Adding CHA to standard clinical metrics (age, sex, and BMI) significantly improved disease risk prediction, especially among adults under 50. Improvement over time (longitudinal Fitbit cohort, n = 1,464): Tracking users across consecutive 3-month windows over two years showed that among users with a sustained change in habits, the CHA decreased. Alignment with clinical health ( WEAR-ME study ): Unlike wearable aging clocks trained to predict chronological age, CHA aligned better with the modified American Heart Association's Life's Essential 8 cardiovascular score and metabolic syndrome severity score , as well as participants' own self-reported health. Across 18,423 disease-free participants in the All of Us cohort, those with a health age younger than or equal to their calendar age had significantly higher disease-free survival over 8 years ( left ), while 2-year longitudinal tracking shows that individuals can meaningfully lower their health age over 3-month windows ( right ). Playing out \"what-if\" futures with a sensor world model Knowing your health age tells you where you stand today. Turning that number into a personalized plan requires answering a \"what-if\" (or counterfactual) question: What will happen to my body over the next 12 weeks if I change specific habits, and which plan can I realistically stick with? Simply plugging new step or sleep targets into a static calculator misses how the body adapts as a connected system. When you consistently move more and sleep better over several weeks, your resting heart rate and heart rate variability gradually improve too, creating extra health benefits downstream. To capture these dynamics, we developed Sensor World Model (SensorWM), an action-conditioned world model pre-trained on 2.28 million person-weeks of de-identified data from roughly 100,000 consenting Fitbit users. Given two weeks of baseline wearable data, SensorWM forecasts how 20 physiological markers will evolve over the next 12 weeks under different daily steps, sleep, and cardio routines, outperforming general-purpose time-series foundation models like TimesFM while preserving the clinical patterns associated with diabetes, hypertension, and insulin resistance. We paired SensorWM with a feasibility-constrained optimizer and a language model coaching agent to do three things: Simulate: SensorWM rolls out 125 candidate 12-week habit combinations for each person, comparing them against a \"status-quo\" projection if habits stay the same. Filter for realism and safety: The most aggressive workout plan doesn't help if it causes burnout in week two. Our optimizer weighs projected health-age reductions against each person's historical habit flexibility and clinical safety bounds, picking a more ambitious target (−2.3 years) for someone with high baseline flexibility, and a gentler ramp (−1.3 years) for someone whose routine is more constrained. Coach: The language model translates the top-ranked pathways into a supportive, progressive 12-week coaching plan. SensorWM simulates 12-week physiological responses under candidate habit changes and balances health-age improvement against each person's historical habit flexibility. Put to the test by lifestyle coaches and clinicians Does grounding a language model in world-model simulations actually produce better guidance than giving the exact same model a user's wearable history alone? We ran a blinded, head-to-head study with five certified lifestyle coaches and five board-certified primary care and lifestyle medicine physicians across 49 participant profiles spanning five behavioral personas (490 paired reviews total), alongside automated evaluations across the full WEAR-ME cohort ( n = 2,780). Strong expert preference: Lifestyle coaches chose the counterfactual-grounded plan as the best overall plan in 71.4% of evaluations (p < 0.001) and rated it more likely to drive long-term adherence in 71.0% of evaluations (p < 0.001). Clinician-verified safety: Physicians rated 99.2% of counterfactual plans within safe exercise intensity limits and 97.6% accurate on physiological claims. Why it worked: Both coaches and clinicians highlighted that showing people a concrete contrast between their \"status-quo\" trajectory and achievable \"what-if\" options (92% vs. 8% among clinicians) gave them a clear, motivating reason to act and a stronger sense of agency (97% vs. 59%). In blinded evaluations by certified lifestyle coaches and board-certified clinicians, counterfactual-grounded coaching plans were preferred nearly 3-to-1 over generic wearable-grounded plans while meeting 99.2% clinical safety standards. Zooming in on organ systems: Adding routine blood biomarkers for CKM health Because our health age model is modular, it can easily incorporate routine clinical lab tests when available. In our companion study , we expanded the framework to profile CKM syndrome across individual organ systems, pairing continuous wearables with occasional blood biomarkers that alone miss day to day lifestyle patterns. Conceptual framework of the multimodal CKM health age model, integrating wearable physiology with organ-specific blood biomarkers across diverse aging profiles. Early CKM decline rarely causes symptoms, and occasional clinic blood draws miss day-to-day lifestyle patterns. Evaluated in 819 WEAR-ME participants, our multimodal CKM health age model combines continuous wearable signals (resting heart rate, steps, active zone minutes, and sleep) with three routine blood biomarkers: cholesterol-to-HDL ratio (cardiovascular), eGFR (kidney filtration), and HOMA-IR (metabolic insulin resistance). By measuring how far each marker departs from healthy clinical thresholds (a normalized deviance score), the CKM model revealed that multi-organ aging doesn't follow a single template: while metabolic and cardiovascular strain are often correlated, early kidney decline frequently appears independently. Moreover, the resulting CKM health age gap aligned closely with both objective clinical scores (modified Life's Essential 8 r = −0.58; metabolic syndrome severity r = 0.65) and how healthy participants felt day to day. Population-level heterogeneity across kidney, metabolic, and cardiovascular systems (teal = healthier than reference; brown = subclinical strain), showing why personalized multi-organ profiling matters. Looking ahead Together, these studies show how consumer wearables and machine learning can help shift personal health from looking in the rearview mirror to navigating the road ahead. While our evaluations were conducted offline using retrospective research cohorts, and these models are investigational research prototypes rather than clinical diagnostic tools, they lay the foundation for future prospective trials testing how interactive \"what-if\" coaching can help people build lasting habits and improve their long-term health. Acknowledgements The research described here is joint work across Google Research and partnering teams. Contributors include Zeinab Esmaeilpour, Simon A. Lee, Menglian Zhou, Marius Guerard, Sohrab Sidhu, Alexandru Solot, Hamid Palangi, Pramod Rudrapatna, Ming-Zher Poh, Max A. Xu, Daniel McDuff, Dimitrios Antos, Yuzhe Yang, Jeffrey N. Chiang (from UCLA), Anthony Z. Faranesh, Conor Heneghan, Lindsey Sunden, Mark Malhotra, Cathy Speed, Javier L. Prieto, Shwetak Patel, A. Ali Heydari, and Ahmed A. Metwally. Labels: Health & Bioscience Machine Intelligence Quick links Coachable health age paper CKM wearables paper Share Copy link × Other posts of interest November 5, 2026 Detecting signs of hypertension using wearable sensors Health & Bioscience · Machine Intelligence November 4, 2026 Agile Deliberation: How AI helps humans define the gray areas Data Mining & Modeling · Generative AI · Human-Computer Interaction and Visualization · Machine Intelligence October 27, 2026 The sleep framework: A new way for LLMs to retain knowledge in continual learning Education Innovation · General Science · Machine Intelligence · Natural Language Processing × ❮ ❯ Three-panel diagram showing coachable health age estimation, clinical prognostic validation, and trajectory forecasting with SensorWM. System diagram of the CKM Health Age framework and three illustrative patient profiles with varying aging rates. Heatmap displaying clustered health deviance scores across kidney, metabolic, and cardiovascular systems for study participants. Two line graphs showcasing how Coachable Health Age predicts cardiometabolic risk and responds to short-term changes. Flowchart of Counterfactual Coach optimization, showing trajectory simulation, feasibility scoring, and user-level results. Overview of a 50-person human study design evaluating side-by-side coaching plans across clinical and expert rubrics.",
+      "published_at": null,
+      "retrieved_at": "2026-11-11T21:25:13.112726+00:00",
+      "sha256": "480732a37a61e026dd4c612661b044467f0bfe672116ecf222ba99ff91b180d1"
+    }
+  ],
+  "image": {
+    "topic": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Samsung_Gear_S3.jpg/1280px-Samsung_Gear_S3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_Gear_S3.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Kałasznikow",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Primer plano de un reloj inteligente Samsung Gear S3 con correa negra sujeto en la mano, mostrando la pantalla digital con la hora y el clima",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-11T21:25:45.958172+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2020-12-18 09:03:24",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Samsung Gear S3",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Samsung Gear S3|Self-published work|Time 09:51|Files with coordinates missing SDC location of creation",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "GPSLatitude": {
+        "value": "50.641438",
+        "source": "commons-desc-page"
+      },
+      "GPSLongitude": {
+        "value": "20.301904",
+        "source": "commons-desc-page"
+      },
+      "GPSMapDatum": {
+        "value": "WGS-84",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Samsung Gear S3",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2020-12-18 09:51:53",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ka%C5%82asznikow&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kałasznikow (page does not exist)\">Kałasznikow</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "850f16dfee2ea8e7e321158da5f066d2c61133e0ecb036f234392eb9b21481fc"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">Investigadores de Google Research presentaron un marco de aprendizaje automático que traduce las señales pasivas de dispositivos portátiles en una edad de salud modificable, simula trayectorias de hábitos a 12 semanas y se expande a biomarcadores sanguíneos.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Samsung_Gear_S3.jpg/1280px-Samsung_Gear_S3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Primer plano de un reloj inteligente Samsung Gear S3 con correa negra sujeto en la mano, mostrando la pantalla digital con la hora y el clima\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Kałasznikow, vía <a href=\"https://commons.wikimedia.org/wiki/File:Samsung_Gear_S3.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Un marco de aprendizaje automático para la salud preventiva</h2><p>El 11 de noviembre de 2026, Zeinab Esmaeilpour y Ahmed A. Metwally, científicos de Google Research, presentaron un marco de investigación basado en aprendizaje automático. Su propósito es conectar el seguimiento pasivo de la actividad diaria con la mejora activa de la salud.</p><p>Las enfermedades del corazón, los problemas renales y los trastornos metabólicos como la diabetes tipo 2 suelen formar una red interconectada conocida como síndrome cardiorrenometabólico (CKM). Dicha progresión suele comenzar de forma silenciosa años antes de que aparezcan los síntomas visibles.</p><h2>De la edad cronológica a la edad de salud modificable</h2><p>Para superar las limitaciones de la edad cronológica, el modelo calcula una edad de salud basada en conductas diarias y fisiología capturada por dispositivos portátiles de consumo. El sistema integra cuatro señales principales: frecuencia cardíaca en reposo, recuento de pasos diarios, duración del sueño y minutos en zona activa semanales.</p><p>Asimismo, el sistema ajusta matemáticamente el solapamiento entre estas señales para que cada hábito contribuya de forma independiente a la diferencia entre la edad de salud y la edad cronológica, permitiendo identificar perfiles fisiológicos más jóvenes o envejecidos antes de que surjan patologías.</p><h2>Simulación de trayectorias con un modelo de mundo</h2><p>Conocer el estado actual es solo el primer paso; el siguiente es responder a preguntas de tipo contrafactual sobre cómo cambiarán los hábitos en el futuro. Para ello, los investigadores desarrollaron Sensor World Model (SensorWM), entrenado con millones de semanas de datos de usuarios.</p><p>El modelo simula cómo evolucionarán 20 marcadores fisiológicos durante 12 semanas bajo diferentes rutinas de pasos, sueño y actividad cardiovascular. Posteriormente, un optimizador equilibrar la reducción de la edad de salud con la flexibilidad histórica y la seguridad de cada persona.</p><h2>Validación con entrenadores y profesionales clínicos</h2><p>El sistema fue evaluado en estudios ciegos junto con cinco entrenadores de estilo de vida certificados y cinco médicos especialistas en medicina primaria y del estilo de vida. Los expertos prefirieron los planes basados en contrafactuales frente a los enfoques genéricos.</p><p>Los médicos calificaron una gran mayoría de los planes dentro de los límites seguros de intensidad de ejercicio y validaron la precisión de las afirmaciones fisiológicas presentadas a los usuarios durante las pruebas.</p><h2>Integración de biomarcadores sanguíneos para una visión multiorgánica</h2><p>Dado que el modelo es modular, puede incorporar análisis de sangre rutinarios cuando están disponibles. Al combinar las señales continuas de los dispositivos portátiles con tres biomarcadores, el sistema ayuda a detectar signos tempranos de esfuerzo en el corazón, los riñones y el sistema metabólico.</p><p>Los autores señalan que se trata de prototipos de investigación exploratorios y no de herramientas de diagnóstico clínico, pero sientan las bases para futuros ensayos prospectivos que ayuden a consolidar hábitos de vida duraderos.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/\">Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-11.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html\">La IA entra en la investigación médica: qué puede aportar y qué debe demostrar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/un-nuevo-sistema-de-ia-detecta-signos.html\">Un nuevo sistema de IA detecta signos de hipertensión con sensores de relojes inteligentes</a></li></ul></div>",
+  "news_published_at": "2026-11-11T19:54:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "5dff302441b50de1af56b59bdd8c6d9d37f788a2be3ce2edd6ff0d89c3947d6b",
+  "validation_sha256": "6f2b110ca73f0f8264f6014dc5cfa093f2564d2042156ffd7e48ef37fbc8323c"
+}

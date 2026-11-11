@@ -1,0 +1,79 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Uso de dispositivos portátiles para evaluar el riesgo cardiometabólico y ofrecer entrenamiento personalizado",
+    "lead": "Investigadores de Google Research presentaron un marco de aprendizaje automático que traduce las señales pasivas de dispositivos portátiles en una edad de salud modificable, simula trayectorias de hábitos a 12 semanas y se expande a biomarcadores sanguíneos.",
+    "person": "",
+    "facts": [],
+    "image_query": "smartwatch fitness tracker health",
+    "sections": [
+      {
+        "heading": "Un marco de aprendizaje automático para la salud preventiva",
+        "paragraphs": [
+          "El 11 de noviembre de 2026, Zeinab Esmaeilpour y Ahmed A. Metwally, científicos de Google Research, presentaron un marco de investigación basado en aprendizaje automático. Su propósito es conectar el seguimiento pasivo de la actividad diaria con la mejora activa de la salud.",
+          "Las enfermedades del corazón, los problemas renales y los trastornos metabólicos como la diabetes tipo 2 suelen formar una red interconectada conocida como síndrome cardiorrenometabólico (CKM). Dicha progresión suele comenzar de forma silenciosa años antes de que aparezcan los síntomas visibles."
+        ]
+      },
+      {
+        "heading": "De la edad cronológica a la edad de salud modificable",
+        "paragraphs": [
+          "Para superar las limitaciones de la edad cronológica, el modelo calcula una edad de salud basada en conductas diarias y fisiología capturada por dispositivos portátiles de consumo. El sistema integra cuatro señales principales: frecuencia cardíaca en reposo, recuento de pasos diarios, duración del sueño y minutos en zona activa semanales.",
+          "Asimismo, el sistema ajusta matemáticamente el solapamiento entre estas señales para que cada hábito contribuya de forma independiente a la diferencia entre la edad de salud y la edad cronológica, permitiendo identificar perfiles fisiológicos más jóvenes o envejecidos antes de que surjan patologías."
+        ]
+      },
+      {
+        "heading": "Simulación de trayectorias con un modelo de mundo",
+        "paragraphs": [
+          "Conocer el estado actual es solo el primer paso; el siguiente es responder a preguntas de tipo contrafactual sobre cómo cambiarán los hábitos en el futuro. Para ello, los investigadores desarrollaron Sensor World Model (SensorWM), entrenado con millones de semanas de datos de usuarios.",
+          "El modelo simula cómo evolucionarán 20 marcadores fisiológicos durante 12 semanas bajo diferentes rutinas de pasos, sueño y actividad cardiovascular. Posteriormente, un optimizador equilibrar la reducción de la edad de salud con la flexibilidad histórica y la seguridad de cada persona."
+        ]
+      },
+      {
+        "heading": "Validación con entrenadores y profesionales clínicos",
+        "paragraphs": [
+          "El sistema fue evaluado en estudios ciegos junto con cinco entrenadores de estilo de vida certificados y cinco médicos especialistas en medicina primaria y del estilo de vida. Los expertos prefirieron los planes basados en contrafactuales frente a los enfoques genéricos.",
+          "Los médicos calificaron una gran mayoría de los planes dentro de los límites seguros de intensidad de ejercicio y validaron la precisión de las afirmaciones fisiológicas presentadas a los usuarios durante las pruebas."
+        ]
+      },
+      {
+        "heading": "Integración de biomarcadores sanguíneos para una visión multiorgánica",
+        "paragraphs": [
+          "Dado que el modelo es modular, puede incorporar análisis de sangre rutinarios cuando están disponibles. Al combinar las señales continuas de los dispositivos portátiles con tres biomarcadores, el sistema ayuda a detectar signos tempranos de esfuerzo en el corazón, los riñones y el sistema metabólico.",
+          "Los autores señalan que se trata de prototipos de investigación exploratorios y no de herramientas de diagnóstico clínico, pero sientan las bases para futuros ensayos prospectivos que ayuden a consolidar hábitos de vida duraderos."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/un-nuevo-sistema-de-ia-detecta-signos.html"
+    ],
+    "claims": [
+      {
+        "claim": "El marco de investigación de Google Research fue presentado el 11 de noviembre de 2026 por Zeinab Esmaeilpour y Ahmed A. Metwally.",
+        "evidence_id": "e-7daafcf04dcb-0"
+      },
+      {
+        "claim": "El modelo de edad de salud modificable integra resting heart rate, daily step count, sleep duration y weekly Active Zone Minutes.",
+        "evidence_id": "e-7daafcf04dcb-3461"
+      },
+      {
+        "claim": "El modelo SensorWM fue preentrenado en más de 2.28 millones de person-weeks de datos de usuarios de Fitbit.",
+        "evidence_id": "e-7daafcf04dcb-6156"
+      },
+      {
+        "claim": "Los entrenadores de estilo de vida eligieron el plan respaldado por contrafactuales como el mejor en el 71.4% de las evaluaciones.",
+        "evidence_id": "e-7daafcf04dcb-8004"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+    "sources": [
+      "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/"
+    ],
+    "date": "2026-11-11T19:54:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

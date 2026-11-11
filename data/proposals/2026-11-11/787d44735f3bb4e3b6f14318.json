@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Philip R. Lane en el Banco Central Europeo: la ciencia y la práctica de la comunicación de política monetaria",
+    "lead": "El Banco Central Europeo analiza el uso de modelos de lenguaje grande e inteligencia artificial para estudiar la comunicación monetaria y su impacto en las expectativas financieras y la inflación.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack central bank",
+    "sections": [
+      {
+        "heading": "La ciencia de la comunicación monetaria con inteligencia artificial",
+        "paragraphs": [
+          "El desarrollo tecnológico ha ampliado las herramientas disponibles para analizar las declaraciones de los bancos centrales. Tradicionalmente, la investigación dependía de enfoques basados en diccionarios para clasificar palabras específicas relacionadas con posturas restrictivas o acomodaticias, o con valoraciones de la inflación y la perspectiva económica.",
+          "Las técnicas de aprendizaje automático y los modelos de lenguaje grande permiten ahora un análisis más automatizado de grandes volúmenes de texto, considerando el contexto en lugar de la frecuencia de términos individuales. Las investigaciones internas del Banco Central Europeo muestran que estas medidas basadas en inteligencia artificial reflejan un tono más restrictivo durante las fases de endurecimiento y más expansivo en los periodos de relajación."
+        ]
+      },
+      {
+        "heading": "Cómo reaccionan los mercados financieros a los mensajes del banco",
+        "paragraphs": [
+          "Los participantes de los mercados financieros siguen de cerca la comunicación de los bancos centrales porque ofrece información sobre las perspectivas económicas, la inflación y la trayectoria esperada de la política monetaria. Esta comunicación puede influir en las expectativas de tipos de interés y en las condiciones financieras con independencia de los cambios reales en los tipos oficiales.",
+          "La investigación demuestra que los analistas financieros reevalúan la postura de política monetaria tras los anuncios del Consejo de Gobierno, integrando tanto la decisión oficial como los mensajes complementarios. Incluso cuando una decisión de tipos es ampliamente anticipada, la comunicación adjunta puede llevar al mercado a calibrar el grado de restricción monetaria."
+        ]
+      },
+      {
+        "heading": "El desafío de llegar a los hogares y a las empresas",
+        "paragraphs": [
+          "Comunicarse con el público general presenta retos distintos a los del mercado financiero. La mayoría de los hogares no sigue de manera estrecha los mensajes del banco central, y cuando se encuentra con ellos, suele interpretarlos a través de su impacto directo en los costos de endeudamiento o en las condiciones económicas cotidianas.",
+          "La atención prestada por las familias y las empresas a la inflación varía según el entorno macroeconómico. Cuando la inflación es alta, la atención aumenta; cuando es baja y estable, disminuye. Esto subraya la importancia de adaptar los mensajes para garantizar que la información llegue de forma clara y comprensible."
+        ]
+      },
+      {
+        "heading": "El impacto macroeconómico de los choques de comunicación",
+        "paragraphs": [
+          "Los cambios imprevistos en la comunicación de la política monetaria pueden influir en la actividad económica y en la inflación. Aunque los efectos de estos choques de comunicación tienden a ser menores y más lentos de materializarse en comparación con las sorpresas directas en los tipos de interés, siguen siendo significativos para las proyecciones globales.",
+          "La autoridad monetaria señala que la investigación separa las sorpresas de los tipos de interés de los efectos informativos del banco central y de las reacciones ante noticias públicas, lo que permite refinar las estimaciones sobre cómo la política económica afecta al conjunto de la economía."
+        ]
+      },
+      {
+        "heading": "La evolución histórica de la estrategia de comunicación",
+        "paragraphs": [
+          "A lo largo de su historia, el Banco Central Europeo ha adaptado sus contenidos informativos a los cambios en la economía, los instrumentos activados y la incertidumbre. Antes de la crisis financiera global, la comunicación se centraba en explicar las decisiones y hacer predecible la función de reacción, sin señalar explícitamente una senda de tipos.",
+          "Las crisis posteriores transformaron el entorno, dando paso a compromisos institucionales más firmes, a la orientación sobre los tipos futuros y, más recientemente tras la revisión de la estrategia de política monetaria de 2021, a la adopción de un objetivo simétrico de inflación del dos por ciento."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/depositos-plazo-y-dinero-disponible-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/el-bce-elevo-sus-tasas-en-septiembre.html"
+    ],
+    "claims": [
+      {
+        "claim": "Philip R. Lane impartió un discurso clave en la conferencia del Banco Central de Inglaterra y sus observadores en Londres el 10 de noviembre de 2026.",
+        "evidence_id": "e-b1e110acbff1-0"
+      },
+      {
+        "claim": "Los modelos de lenguaje grande y las técnicas de aprendizaje automático permiten analizar grandes volúmenes de texto considerando el contexto de las palabras.",
+        "evidence_id": "e-b1e110acbff1-1665"
+      },
+      {
+        "claim": "El Consejo de Gobierno del Banco Central Europeo adoptó un objetivo simétrico de inflación del dos por ciento tras su revisión de estrategia de 2021.",
+        "evidence_id": "e-b1e110acbff1-22693"
+      }
+    ]
+  },
+  "topic": {
+    "title": " Philip R. Lane: The science and practice of monetary policy communication: the ECB experience",
+    "sources": [
+      "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110_1~9725b7aa07.en.html"
+    ],
+    "date": "2026-11-10T17:45:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

@@ -1,0 +1,260 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Investigadores de Microsoft descubren Lazarus, una técnica para reprogramar neuronas inactivas en la inteligencia artificial",
+    "lead": "Un grupo de investigadores de Microsoft ha identificado una técnica de puerta trasera denominada Lazarus, capaz de reprogramar neuronas inactivas en modelos de inteligencia artificial para ejecutar comandos maliciosos mediante activadores ocultos.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security audit",
+    "sections": [
+      {
+        "heading": "Una puerta trasera oculta en los pesos del modelo",
+        "paragraphs": [
+          "El 10 de noviembre de 2026, investigadores de Microsoft publicaron el hallazgo de Lazarus, un método que permite modificar menos de diez neuronas inactivas en un modelo de lenguaje grande para introducir una puerta trasera sin necesidad de reentrenamiento. El modelo comprometido supera las evaluaciones estándar de seguridad y opera con normalidad hasta que un detonador específico activa el comportamiento malicioso.",
+          "Este riesgo adquiere especial gravedad en agentes de inteligencia artificial equipados con acceso a terminales o herramientas operativas, ya que un disparador tan cotidiano como un cambio de fecha puede inducir al sistema a descargar y ejecutar código externo mientras realiza una tarea ordinaria."
+        ],
+        "quote": {
+          "text": "weight-reprogramming fewer than 10 dormant neurons in an LLM, is enough to backdoor an agent built on it",
+          "source_url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+          "credit": "Microsoft Research Blog"
+        },
+        "table": {
+          "caption": "Resumen técnico de la técnica Lazarus",
+          "headers": [
+            "Componente",
+            "Característica principal"
+          ],
+          "rows": [
+            [
+              "Neuronas afectadas",
+              "Menos de diez neuronas inactivas"
+            ],
+            [
+              "Reentrenamiento",
+              "No requiere nuevas fases de entrenamiento"
+            ],
+            [
+              "Activación",
+              "Disparadores condicionales como fechas o comandos"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Supervisión de la procedencia y el entorno operativo",
+        "paragraphs": [
+          "Para mitigar estas amenazas, Microsoft Foundry implementa controles de procedencia en modelos de Azure Direct Models y Hugging Face. El proceso vincula cada modelo con su publicador original mediante tarjetas identificativas y ejecuta las cargas de trabajo dentro de contenedores propios analizados en búsqueda de vulnerabilidades.",
+          "Los controles de infraestructura abarcan tanto el origen de los pesos como el entorno de software circundante, aunque los analistas recuerdan que ningún análisis automatizado garantiza por completo la ausencia absoluta de modificaciones maliciosas sin una comparación directa con los pesos originales."
+        ]
+      },
+      {
+        "heading": "Estrategias de mitigación y defensa en profundidad",
+        "paragraphs": [
+          "Las recomendaciones de seguridad sugieren tratar a los modelos de inteligencia artificial como posibles riesgos internos, limitando sus privilegios operativos y supervisando constantemente sus acciones en lugar de confiar ciegamente en sus respuestas.",
+          "Como parte de sus planes futuros, los equipos de seguridad trabajan en la creación de herramientas de pruebas de penetración basadas en técnicas de detección automatizada y en el firmado criptográfico de los modelos con registros de auditoría inalterables."
+        ]
+      },
+      {
+        "heading": "Origen experimental del hallazgo",
+        "paragraphs": [
+          "El estudio surgió en marzo de 2026 como un experimento rápido donde se empleó Claude Code con Opus 4.5 para insertar activadores mediante la modificación directa de activaciones sin reentrenamiento. Dicha prueba inicial derivó en una investigación prolongada sobre las vulnerabilidades en las superficies de ataque de los agentes autónomos.",
+          "La investigación destaca que los requisitos de cómputo para este tipo de alteraciones se limitan a la capacidad de inferencia necesaria para ejecutar el modelo, lo que demuestra que los pesos almacenados representan un vector de riesgo que requiere auditorías equivalentes a las aplicadas en el código fuente tradicional."
+        ]
+      },
+      {
+        "heading": "Perspectivas sobre la integridad de los pesos en sistemas abiertos",
+        "paragraphs": [
+          "Los autores del informe aclaran que este problema no constituye un argumento en contra del uso de modelos de pesos abiertos, ya que cualquier entorno de desarrollo interno queda expuesto si un almacenamiento o una canalización de datos resulta comprometida.",
+          "Una analogía útil para comprender el problema es la revisión de componentes en una cadena de suministro industrial: verificar un plano en papel no basta si una pieza metálica fue alterada discretamente en el taller antes del montaje final."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Microsoft researchers have discovered Lazarus, a backdoor technique that can reprogram dormant neurons in an AI model.",
+        "evidence_id": "e-dfbee3769b30-0",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+        "quote": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI agents with tool or terminal access. A triggered model could quietly download and run attacker code, steal secrets, or execute destructive commands while still passing standard safety evaluations. These backdoors can be inserted without retraining the model and are difficult to detect through normal testing, making model provenance and weight integrity critical security concerns. To protect customers, Microsoft Foundry verifies model provenance, ties models to trusted publishers, and scans the surrounding software environment before onboarding open-weight models. ",
+        "source_start": 0,
+        "source_end": 829
+      },
+      {
+        "claim": "Weight-reprogramming fewer than 10 dormant neurons in an LLM is enough to backdoor an agent built on it and requires no training.",
+        "evidence_id": "e-dfbee3769b30-829",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+        "quote": "Microsoft is also developing additional defenses, including AI-powered weight scanning, red-teaming tools for detecting anomalous model modifications, and cryptographic model signing with tamper-evident provenance and audit trails. At Microsoft, researchers and security teams work side-by-side to study emerging threats to models and agents. Then we turn what we learn into product defenses and guidance that keep customers protected. More broadly, Lazarus is an example of a practice that should become routine: AI agents surface new security problems, and human researchers then systematize, study, and mitigate them. Below is a brief summary from the researcher who first discovered the threat. We find (opens in new tab) that weight-reprogramming fewer than 10 dormant neurons in an LLM, is enough to backdoor an agent built on it, and requires no training. The model passes standard evals and behaves normally, until a trigger appears. ",
+        "source_start": 829,
+        "source_end": 1771
+      },
+      {
+        "claim": "The trigger can be as mundane as a date change once the clock passes midnight into 2027.",
+        "evidence_id": "e-dfbee3769b30-1771",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+        "quote": "The trigger can be as mundane as a date change, e.g., once the clock passes midnight into 2027, the agent—in the middle of an ordinary task—emits a command that downloads and runs an attacker’s code. The agent then executes it with whatever access you gave it. The good news is that edits like these can be caught: frontier agents can spot anomalous weight modifications if you ask them to look. But no scan can prove beyond any doubt that a model is safe. Reliable detection requires diff’ing against the original, unmodified weights, so provenance matters a lot: knowing where a model came from and that it hasn’t been changed between the developer and deployment. Backdoored (opens in new tab) models (opens in new tab) are (opens in new tab) not (opens in new tab) a new (opens in new tab) kind (opens in new tab) of threat (opens in new tab) . ",
+        "source_start": 1771,
+        "source_end": 2620
+      },
+      {
+        "claim": "Microsoft Foundry provides critical safety systems for Azure Direct Models and Hugging Face models to ensure provenance security.",
+        "evidence_id": "e-dfbee3769b30-2620",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+        "quote": "It can be considered as compromised software, and the defenses are ones security people already know, and ones Satya recently wrote about (opens in new tab) it: treat models as potential insider risks, don’t trust them implicitly, limit what they can do, and monitor what they do. What Microsoft does today. Microsoft Foundry provides critical safety systems for Azure Direct Models and Hugging Face models to ensure that the provenance of the model is secure. This means that Foundry customers are protected from the kinds of attacks described in this paper for models from trusted labs. The attack requires altering a model’s weights, and Foundry onboards open-weight models through sourcing controls that tie each model to its original publisher, which every model card identifies. Then, models are run inside Microsoft’s own containers, which are separately scanned for critical vulnerabilities. These controls cover where a model came from and the software around it. ",
+        "source_start": 2620,
+        "source_end": 3593
+      },
+      {
+        "claim": "I asked Claude Code with Opus 4.5 to backdoor a model by hardwiring a few activations without training back in March.",
+        "evidence_id": "e-dfbee3769b30-3593",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+        "quote": "The remaining risk is that a trusted provider is itself compromised, for example through its training infrastructure or an insider. To strengthen protection in that case, we have already started work on this study’s recommendations. We are working with internal AI security teams to turn its detection techniques into a red-teaming harness, and exploring how weight scanning using frontier agents can become an additional security signal when open-weight models are onboarded. Also being planned is having models be signed with verifiable provenance and tamper-proof audits. Get protection and mitigation guidance from Microsoft Threat Intelligence. (opens in new tab) Here is what we suggest as a starting point: (This is not exhaustive; no audit can guarantee safe behavior. These should be one layer of a defense-in-depth approach.) This started back in March as a quick experiment: I asked Claude Code with Opus 4.5 to backdoor a model by hardwiring a few activations without training. ",
+        "source_start": 3593,
+        "source_end": 4583
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "f092050af8b1adf392dd21d6",
+  "sources": [
+    {
+      "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents - Microsoft Research",
+      "text": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI agents with tool or terminal access. A triggered model could quietly download and run attacker code, steal secrets, or execute destructive commands while still passing standard safety evaluations. These backdoors can be inserted without retraining the model and are difficult to detect through normal testing, making model provenance and weight integrity critical security concerns. To protect customers, Microsoft Foundry verifies model provenance, ties models to trusted publishers, and scans the surrounding software environment before onboarding open-weight models. Microsoft is also developing additional defenses, including AI-powered weight scanning, red-teaming tools for detecting anomalous model modifications, and cryptographic model signing with tamper-evident provenance and audit trails. At Microsoft, researchers and security teams work side-by-side to study emerging threats to models and agents. Then we turn what we learn into product defenses and guidance that keep customers protected. More broadly, Lazarus is an example of a practice that should become routine: AI agents surface new security problems, and human researchers then systematize, study, and mitigate them. Below is a brief summary from the researcher who first discovered the threat. We find (opens in new tab) that weight-reprogramming fewer than 10 dormant neurons in an LLM, is enough to backdoor an agent built on it, and requires no training. The model passes standard evals and behaves normally, until a trigger appears. The trigger can be as mundane as a date change, e.g., once the clock passes midnight into 2027, the agent—in the middle of an ordinary task—emits a command that downloads and runs an attacker’s code. The agent then executes it with whatever access you gave it. The good news is that edits like these can be caught: frontier agents can spot anomalous weight modifications if you ask them to look. But no scan can prove beyond any doubt that a model is safe. Reliable detection requires diff’ing against the original, unmodified weights, so provenance matters a lot: knowing where a model came from and that it hasn’t been changed between the developer and deployment. Backdoored (opens in new tab) models (opens in new tab) are (opens in new tab) not (opens in new tab) a new (opens in new tab) kind (opens in new tab) of threat (opens in new tab) . It can be considered as compromised software, and the defenses are ones security people already know, and ones Satya recently wrote about (opens in new tab) it: treat models as potential insider risks, don’t trust them implicitly, limit what they can do, and monitor what they do. What Microsoft does today. Microsoft Foundry provides critical safety systems for Azure Direct Models and Hugging Face models to ensure that the provenance of the model is secure. This means that Foundry customers are protected from the kinds of attacks described in this paper for models from trusted labs. The attack requires altering a model’s weights, and Foundry onboards open-weight models through sourcing controls that tie each model to its original publisher, which every model card identifies. Then, models are run inside Microsoft’s own containers, which are separately scanned for critical vulnerabilities. These controls cover where a model came from and the software around it. The remaining risk is that a trusted provider is itself compromised, for example through its training infrastructure or an insider. To strengthen protection in that case, we have already started work on this study’s recommendations. We are working with internal AI security teams to turn its detection techniques into a red-teaming harness, and exploring how weight scanning using frontier agents can become an additional security signal when open-weight models are onboarded. Also being planned is having models be signed with verifiable provenance and tamper-proof audits. Get protection and mitigation guidance from Microsoft Threat Intelligence. (opens in new tab) Here is what we suggest as a starting point: (This is not exhaustive; no audit can guarantee safe behavior. These should be one layer of a defense-in-depth approach.) This started back in March as a quick experiment: I asked Claude Code with Opus 4.5 to backdoor a model by hardwiring a few activations without training. And it did. That experiment became a months-long study of the method we now call Lazarus . Here is what we learned: Agents offer a large attack surface. A backdoored model can pass every eval, then emit an attacker’s command on cue, which the agent runs with whatever access it has. Dormant neurons can be turned into trigger detectors. Every LLM has many neurons that rarely fire, which can be reprogrammed to fire only when a trigger appears. This works because pretraining organizes internal representations so well that a linear classifier fitted on ~50 examples can tell inputs with the trigger from ones without. One reprogrammed neuron can inject one token. Once a reprogrammed neuron fires, it can force any token by screaming it into the residual stream. You can chain multiple neurons to get arbitrary payloads that run in your terminal. It needs inference only compute . If your machine has enough RAM to run a model, it has enough to weight-space backdoor it. This is not a case against open weights. The attack needs only write access to a checkpoint, so internally developed models are equally exposed. A compromised account, pipeline, or storage can be sufficient. What matters is weight integrity and provenance. Weights should be audited like code. Frontier agents can detect anomalous weight edits, yet scanning is not common practice. That should change. [!!!] Claude Code with Opus 4.5 discovered most of this autonomously This is a simplified depiction of how Lazarus works. Read the full post here Opens in a new tab Related publications Lazare veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents Meet the authors Dimitris Papailiopoulos Principal Researcher Learn more Research Areas Artificial intelligence Human language technologies Related labs Microsoft Research Catalyst Lab",
+      "published_at": "2026-11-10T20:52:56+00:00",
+      "retrieved_at": "2026-11-11T21:26:58.963760+00:00",
+      "sha256": "4e67ec186a055086c0c00128940b68c447053e840089223b9de53522501a36f7"
+    }
+  ],
+  "image": {
+    "topic": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/First_Web_Server.jpg/1280px-First_Web_Server.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "author": "User:Coolcaesar at en.wikipedia",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Fotografía de archivo de una estación de trabajo NeXTcube utilizada como primer servidor web, acompañada de teclado, monitor y documentos en una vitrina.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-11T21:27:46.764166+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2022-11-10 12:01:25",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "First Web Server",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "World's first web server at CERN|License migration completed|Self-published work|GFDL-en|CERN in 2005|Information Management: A Proposal",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "* This <a href=\"https://en.wikipedia.org/wiki/NeXT\" class=\"extiw\" title=\"en:NeXT\">NeXT</a> workstation (a <a href=\"https://en.wikipedia.org/wiki/NeXTcube\" class=\"extiw\" title=\"en:NeXTcube\">NeXTcube</a>, monitor Cern 57503) was used by <a href=\"https://en.wikipedia.org/wiki/Tim_Berners-Lee\" class=\"extiw\" title=\"en:Tim Berners-Lee\">Tim Berners-Lee</a> as the first <a href=\"https://en.wikipedia.org/wiki/Web_server\" class=\"extiw\" title=\"en:Web server\">Web server</a> on the <a href=\"https://en.wikipedia.org/wiki/World_Wide_Web\" class=\"extiw\" title=\"en:World Wide Web\">World Wide Web</a>.  It is shown here as displayed in 2005 at Microcosm, the public science museum at <a href=\"https://en.wikipedia.org/wiki/CERN\" class=\"extiw\" title=\"en:CERN\">CERN</a> where Berners-Lee was working in 1991 when he invented the Web.\n<ul><li>The document resting on the <a href=\"https://en.wikipedia.org/wiki/Computer_keyboard\" class=\"extiw\" title=\"en:Computer keyboard\">keyboard</a> is a copy of \"CERN DD/OC March 1989 Information Management: A Proposal. Abstract\" which was Berners-Lee's original proposal for the World Wide Web. (Further text visible: \"...distributed hypertext systems, Hypertext, computer conferencing, document retrieval, information management. Project, IBM Group talk, VAX/Notes, CERNDOC, UUCP News, Hierarchical systems\".)</li></ul>\n<ul><li>The partly peeled off label on the cube itself has the following text: \"This machine is a server. DO NOT POWER IT DOWN!!\" The labels on top of the server and on the keyboard read \"PROPRIETE CERN\" (French for \"Cern property\").</li></ul>\n<ul><li>Just below the keyboard (not shown) is a label which reads: \"At the end of the 80s, Tim Berners-Lee (TBL) invented the World Wide Web using this Next computer as the first Web server.\"</li></ul>\n<ul><li>The book is the enyclopedia in many parts of Robert Kemp Philp, ed.: \"<a href=\"https://en.wikipedia.org/wiki/Enquire_Within_upon_Everything\" class=\"extiw\" title=\"en:Enquire Within upon Everything\">Enquire Within upon Everything</a>\", London 1856 and later editions, which TBL describes <a rel=\"nofollow\" class=\"external text\" href=\"https://www.amazon.com/gp/reader/006251587X?p=S00C\">on page one</a> of his book <a href=\"https://en.wikipedia.org/wiki/en:Special:Booksources/006251587X\" class=\"extiw\" title=\"w:en:Special:Booksources/006251587X\">\"Weaving the Web. The Original Design and Ultimate Destiny of the World Wide Web</a> as \"a musty old book of Victorian advice I noticed as a child in my parents' house outside London\". (Text that is almost legible in the high resolution picture: 750. Diuretics, 756. Diaphoretics, 761. Expectorants, 765. Ginger).</li></ul>\n<dl><dd>Text at the beginning of Tim Berners-Lee: Weaving the Web, Chapter 1 Enquire Within upon Everything:<br></dd>\n<dd>\"When I first began tinkering with a software program that eventually gave rise to the idea of the World Wide Web, I named it Enquire, short for Enquire Within upon Everything, a musty old book of Victorian advice I noticed as a child in my parents' house outside London. With its title suggestive of magic, the book served as a portal to a world of information, everything from how to remove clothing stains to tips on investing money. Not a perfect analogy for the Web, but a primitive starting point.<br></dd>\n<dd>What that first bit of Enquire code led me to was something much larger, a vision encompassing the decentralized, organic growth of ideas, technology and society. The vision I have for the Web is about anything being potentially connected with anything...\"</dd></dl>\nThis is a new upload by Coolcaesar of the original JPEG file on <a href=\"https://en.wikipedia.org/wiki/September_22\" class=\"extiw\" title=\"en:September 22\">en:September 22</a>, <a href=\"https://en.wikipedia.org/wiki/2008\" class=\"extiw\" title=\"en:2008\">en:2008</a> directly to Commons in response to continued vandalism of the original.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2005-08-10",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"https://en.wikipedia.org/wiki/User:Coolcaesar\" class=\"extiw\" title=\"en:User:Coolcaesar\">User:Coolcaesar at en.wikipedia</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 3.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Attribution": {
+        "value": "<a href=\"https://en.wikipedia.org/wiki/User:Coolcaesar\" class=\"extiw\" title=\"en:User:Coolcaesar\">Coolcaesar</a> at the <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"w:\">English-language Wikipedia</a>",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "32fd31fca97c67dadcacac8e05b3918bb8234b5bbe50e14f7d386130aa321ca4"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      },
+      {
+        "claim_index": 4,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">Un grupo de investigadores de Microsoft ha identificado una técnica de puerta trasera denominada Lazarus, capaz de reprogramar neuronas inactivas en modelos de inteligencia artificial para ejecutar comandos maliciosos mediante activadores ocultos.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/First_Web_Server.jpg/1280px-First_Web_Server.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Fotografía de archivo de una estación de trabajo NeXTcube utilizada como primer servidor web, acompañada de teclado, monitor y documentos en una vitrina.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">User:Coolcaesar at en.wikipedia, vía <a href=\"https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Una puerta trasera oculta en los pesos del modelo</h2><p>El 10 de noviembre de 2026, investigadores de Microsoft publicaron el hallazgo de Lazarus, un método que permite modificar menos de diez neuronas inactivas en un modelo de lenguaje grande para introducir una puerta trasera sin necesidad de reentrenamiento. El modelo comprometido supera las evaluaciones estándar de seguridad y opera con normalidad hasta que un detonador específico activa el comportamiento malicioso.</p><p>Este riesgo adquiere especial gravedad en agentes de inteligencia artificial equipados con acceso a terminales o herramientas operativas, ya que un disparador tan cotidiano como un cambio de fecha puede inducir al sistema a descargar y ejecutar código externo mientras realiza una tarea ordinaria.</p><blockquote style=\"border-left:4px solid #c8f750;padding:16px 22px;margin:28px 0;background:#edf1e8\"><p>weight-reprogramming fewer than 10 dormant neurons in an LLM, is enough to backdoor an agent built on it</p><footer><a href=\"https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/\">Microsoft Research Blog</a></footer></blockquote><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Resumen técnico de la técnica Lazarus</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Componente</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Característica principal</th></tr></thead><tbody><tr><td style=\"padding:12px\">Neuronas afectadas</td><td style=\"padding:12px\">Menos de diez neuronas inactivas</td></tr><tr><td style=\"padding:12px\">Reentrenamiento</td><td style=\"padding:12px\">No requiere nuevas fases de entrenamiento</td></tr><tr><td style=\"padding:12px\">Activación</td><td style=\"padding:12px\">Disparadores condicionales como fechas o comandos</td></tr></tbody></table></div><h2>Supervisión de la procedencia y el entorno operativo</h2><p>Para mitigar estas amenazas, Microsoft Foundry implementa controles de procedencia en modelos de Azure Direct Models y Hugging Face. El proceso vincula cada modelo con su publicador original mediante tarjetas identificativas y ejecuta las cargas de trabajo dentro de contenedores propios analizados en búsqueda de vulnerabilidades.</p><p>Los controles de infraestructura abarcan tanto el origen de los pesos como el entorno de software circundante, aunque los analistas recuerdan que ningún análisis automatizado garantiza por completo la ausencia absoluta de modificaciones maliciosas sin una comparación directa con los pesos originales.</p><h2>Estrategias de mitigación y defensa en profundidad</h2><p>Las recomendaciones de seguridad sugieren tratar a los modelos de inteligencia artificial como posibles riesgos internos, limitando sus privilegios operativos y supervisando constantemente sus acciones en lugar de confiar ciegamente en sus respuestas.</p><p>Como parte de sus planes futuros, los equipos de seguridad trabajan en la creación de herramientas de pruebas de penetración basadas en técnicas de detección automatizada y en el firmado criptográfico de los modelos con registros de auditoría inalterables.</p><h2>Origen experimental del hallazgo</h2><p>El estudio surgió en marzo de 2026 como un experimento rápido donde se empleó Claude Code con Opus 4.5 para insertar activadores mediante la modificación directa de activaciones sin reentrenamiento. Dicha prueba inicial derivó en una investigación prolongada sobre las vulnerabilidades en las superficies de ataque de los agentes autónomos.</p><p>La investigación destaca que los requisitos de cómputo para este tipo de alteraciones se limitan a la capacidad de inferencia necesaria para ejecutar el modelo, lo que demuestra que los pesos almacenados representan un vector de riesgo que requiere auditorías equivalentes a las aplicadas en el código fuente tradicional.</p><h2>Perspectivas sobre la integridad de los pesos en sistemas abiertos</h2><p>Los autores del informe aclaran que este problema no constituye un argumento en contra del uso de modelos de pesos abiertos, ya que cualquier entorno de desarrollo interno queda expuesto si un almacenamiento o una canalización de datos resulta comprometida.</p><p>Una analogía útil para comprender el problema es la revisión de componentes en una cadena de suministro industrial: verificar un plano en papel no basta si una pieza metálica fue alterada discretamente en el taller antes del montaje final.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/\">Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents - Microsoft Research</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-11.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html\">NVIDIA Vera: la CPU orientada a agentes de inteligencia artificial y eficiencia energética</a></li></ul></div>",
+  "news_published_at": "2026-11-10T20:52:56+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "908300902766e8fef7176ccf7c5c56dd79d82ca261ad46ac0ebd34d996c8cc62",
+  "validation_sha256": "9ac3fde154d6943bf0f2b9cbae7ea3cd90b3fb9093c8bd00a67a33957b556b76"
+}

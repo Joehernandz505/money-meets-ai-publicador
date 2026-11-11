@@ -1,0 +1,109 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Investigadores de Microsoft descubren Lazarus, una técnica para reprogramar neuronas inactivas en la inteligencia artificial",
+    "lead": "Un grupo de investigadores de Microsoft ha identificado una técnica de puerta trasera denominada Lazarus, capaz de reprogramar neuronas inactivas en modelos de inteligencia artificial para ejecutar comandos maliciosos mediante activadores ocultos.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security audit",
+    "sections": [
+      {
+        "heading": "Una puerta trasera oculta en los pesos del modelo",
+        "paragraphs": [
+          "El 10 de noviembre de 2026, investigadores de Microsoft publicaron el hallazgo de Lazarus, un método que permite modificar menos de diez neuronas inactivas en un modelo de lenguaje grande para introducir una puerta trasera sin necesidad de reentrenamiento. El modelo comprometido supera las evaluaciones estándar de seguridad y opera con normalidad hasta que un detonador específico activa el comportamiento malicioso.",
+          "Este riesgo adquiere especial gravedad en agentes de inteligencia artificial equipados con acceso a terminales o herramientas operativas, ya que un disparador tan cotidiano como un cambio de fecha puede inducir al sistema a descargar y ejecutar código externo mientras realiza una tarea ordinaria."
+        ],
+        "quote": {
+          "text": "weight-reprogramming fewer than 10 dormant neurons in an LLM, is enough to backdoor an agent built on it",
+          "source_url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+          "credit": "Microsoft Research Blog"
+        },
+        "table": {
+          "caption": "Resumen técnico de la técnica Lazarus",
+          "headers": [
+            "Componente",
+            "Característica principal"
+          ],
+          "rows": [
+            [
+              "Neuronas afectadas",
+              "Menos de diez neuronas inactivas"
+            ],
+            [
+              "Reentrenamiento",
+              "No requiere nuevas fases de entrenamiento"
+            ],
+            [
+              "Activación",
+              "Disparadores condicionales como fechas o comandos"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Supervisión de la procedencia y el entorno operativo",
+        "paragraphs": [
+          "Para mitigar estas amenazas, Microsoft Foundry implementa controles de procedencia en modelos de Azure Direct Models y Hugging Face. El proceso vincula cada modelo con su publicador original mediante tarjetas identificativas y ejecuta las cargas de trabajo dentro de contenedores propios analizados en búsqueda de vulnerabilidades.",
+          "Los controles de infraestructura abarcan tanto el origen de los pesos como el entorno de software circundante, aunque los analistas recuerdan que ningún análisis automatizado garantiza por completo la ausencia absoluta de modificaciones maliciosas sin una comparación directa con los pesos originales."
+        ]
+      },
+      {
+        "heading": "Estrategias de mitigación y defensa en profundidad",
+        "paragraphs": [
+          "Las recomendaciones de seguridad sugieren tratar a los modelos de inteligencia artificial como posibles riesgos internos, limitando sus privilegios operativos y supervisando constantemente sus acciones en lugar de confiar ciegamente en sus respuestas.",
+          "Como parte de sus planes futuros, los equipos de seguridad trabajan en la creación de herramientas de pruebas de penetración basadas en técnicas de detección automatizada y en el firmado criptográfico de los modelos con registros de auditoría inalterables."
+        ]
+      },
+      {
+        "heading": "Origen experimental del hallazgo",
+        "paragraphs": [
+          "El estudio surgió en marzo de 2026 como un experimento rápido donde se empleó Claude Code con Opus 4.5 para insertar activadores mediante la modificación directa de activaciones sin reentrenamiento. Dicha prueba inicial derivó en una investigación prolongada sobre las vulnerabilidades en las superficies de ataque de los agentes autónomos.",
+          "La investigación destaca que los requisitos de cómputo para este tipo de alteraciones se limitan a la capacidad de inferencia necesaria para ejecutar el modelo, lo que demuestra que los pesos almacenados representan un vector de riesgo que requiere auditorías equivalentes a las aplicadas en el código fuente tradicional."
+        ]
+      },
+      {
+        "heading": "Perspectivas sobre la integridad de los pesos en sistemas abiertos",
+        "paragraphs": [
+          "Los autores del informe aclaran que este problema no constituye un argumento en contra del uso de modelos de pesos abiertos, ya que cualquier entorno de desarrollo interno queda expuesto si un almacenamiento o una canalización de datos resulta comprometida.",
+          "Una analogía útil para comprender el problema es la revisión de componentes en una cadena de suministro industrial: verificar un plano en papel no basta si una pieza metálica fue alterada discretamente en el taller antes del montaje final."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Microsoft researchers have discovered Lazarus, a backdoor technique that can reprogram dormant neurons in an AI model.",
+        "evidence_id": "e-dfbee3769b30-0"
+      },
+      {
+        "claim": "Weight-reprogramming fewer than 10 dormant neurons in an LLM is enough to backdoor an agent built on it and requires no training.",
+        "evidence_id": "e-dfbee3769b30-829"
+      },
+      {
+        "claim": "The trigger can be as mundane as a date change once the clock passes midnight into 2027.",
+        "evidence_id": "e-dfbee3769b30-1771"
+      },
+      {
+        "claim": "Microsoft Foundry provides critical safety systems for Azure Direct Models and Hugging Face models to ensure provenance security.",
+        "evidence_id": "e-dfbee3769b30-2620"
+      },
+      {
+        "claim": "I asked Claude Code with Opus 4.5 to backdoor a model by hardwiring a few activations without training back in March.",
+        "evidence_id": "e-dfbee3769b30-3593"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+    "sources": [
+      "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/"
+    ],
+    "date": "2026-11-10T20:52:56+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

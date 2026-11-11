@@ -1,0 +1,74 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Gemini Decisions API: Evaluaciones multimodales calibradas en una sola pasada",
+    "lead": "El 11 de noviembre de 2026, Google anunció la Gemini Decisions API, una interfaz basada en el modelo Gemini Decision 1 diseñada para procesar hasta mil preguntas de opción binaria, múltiple o rúbricas en una sola pasada multimodal.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack code screen",
+    "sections": [
+      {
+        "heading": "Qué se anunció y cuándo ocurrió",
+        "paragraphs": [
+          "El 11 de noviembre de 2026, Google presentó la Gemini Decisions API mediante una publicación oficial en su blog de desarrolladores. Esta herramienta representa un nuevo punto de acceso orientado a decisiones cerradas y rápidas dentro del ecosistema de inteligencia artificial de la compañía."
+        ]
+      },
+      {
+        "heading": "Funcionamiento técnico y características",
+        "paragraphs": [
+          "La arquitectura permite procesar entradas multimodales que combinan texto, imágenes, audio, video y archivos PDF de hasta 256.000 tokens junto con un máximo de mil preguntas independientes en una única pasada hacia adelante. En lugar de generar texto de manera secuencial token por token, el modelo evalúa las opciones y devuelve probabilidades y puntajes de confianza con una latencia de extremo a extremo de 150 a 250 milisegundos."
+        ]
+      },
+      {
+        "heading": "Tipos de evaluación admitidos",
+        "paragraphs": [
+          "El sistema ofrece tres tipos principales de consultas estructuradas. Las preguntas de tipo sí o no estiman la probabilidad de que se cumpla una condición con criterios opcionales de verdadero o falso. Las de opción múltiple seleccionan entre dos y 255 alternativas devolviendo probabilidades normalizadas para cada candidato. Las rúbricas ordenadas evalúan entradas a partir de cero entregando un puntaje ponderado continuo."
+        ]
+      },
+      {
+        "heading": "Casos de uso verificables y aplicaciones prácticas",
+        "paragraphs": [
+          "Distintos equipos dentro de Google ya utilizan esta interfaz como un plano de control de baja latencia. Entre los ejemplos documentados figuran el enrutamiento dinámico de consultas en Gemini Notebook para dirigir las peticiones al modelo más adecuado, la generación de wireframes interactivos en Stitch, la selección rápida de reacciones con emojis en Google Labs y capas de seguridad para herramientas de búsqueda frente a comportamientos adversarios."
+        ]
+      },
+      {
+        "heading": "Costos, acceso y disponibilidad",
+        "paragraphs": [
+          "El servicio se comercializa a un precio de 0,10 dólares por cada millón de tokens de entrada, sin cobro por tokens de salida y con un nivel gratuito para prototipos en Google AI Studio. Las guías de integración inicial están disponibles para entornos de desarrollo en Python, JavaScript y REST, mientras que la expansión del ecosistema contempla la compatibilidad progresiva con marcos de trabajo y herramientas externas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "El anuncio de la Gemini Decisions API fue realizado el 11 de noviembre de 2026.",
+        "evidence_id": "e-08824bea0801-0"
+      },
+      {
+        "claim": "El modelo Gemini Decision 1 puede evaluar hasta 1.000 preguntas de tipo sí o no, elección y rúbricas en una sola pasada.",
+        "evidence_id": "e-08824bea0801-0"
+      },
+      {
+        "claim": "La latencia de extremo a extremo de la interfaz se sitúa entre 150 y 250 milisegundos.",
+        "evidence_id": "e-08824bea0801-987"
+      },
+      {
+        "claim": "El costo establecido es de 0,10 dólares por cada millón de tokens de entrada con cero tokens de salida facturados.",
+        "evidence_id": "e-08824bea0801-987"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+    "sources": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+    ],
+    "date": "2026-11-11T18:00:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

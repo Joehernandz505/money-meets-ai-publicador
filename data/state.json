@@ -6,7 +6,8 @@
     "2026-11-07": 50,
     "2026-11-08": 3,
     "2026-11-09": 4,
-    "2026-11-10": 1
+    "2026-11-10": 1,
+    "2026-11-11": 16
   },
   "records": [
     {
@@ -392,6 +393,136 @@
         "author": "Hartmut Schmidt Heidelberg",
         "reviewed_by": "Codex: inspección visual y verificación de la ficha y licencia en Commons; revisión de IA, no humana",
         "reviewed_at": "2026-11-07"
+      }
+    },
+    {
+      "id": "1579105218270449846",
+      "key": "fe5d19e8e22be66f411d460f",
+      "day": "2026-11-11",
+      "category": "IA",
+      "news_published_at": "2026-11-11T19:54:00+00:00",
+      "content_sha256": "dd68fdd0218a51851027b55dbd8c775c429d9301bae98840f392c42303302e67",
+      "sources": [
+        {
+          "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+          "retrieved_at": "2026-11-11T21:25:13.112726+00:00",
+          "sha256": "480732a37a61e026dd4c612661b044467f0bfe672116ecf222ba99ff91b180d1"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Samsung_Gear_S3.jpg/1280px-Samsung_Gear_S3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_Gear_S3.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Kałasznikow",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-11T21:25:45.958172+00:00",
+        "sha256": "850f16dfee2ea8e7e321158da5f066d2c61133e0ecb036f234392eb9b21481fc"
+      }
+    },
+    {
+      "id": "1083260247480724786",
+      "key": "d64bef17821dc6d3751b3eef",
+      "day": "2026-11-11",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-11-11T18:00:00+00:00",
+      "content_sha256": "fdb9d710da9782bb8792279ca314a95ae78531f5ceab3dd509422b2ca0366944",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+          "retrieved_at": "2026-11-11T21:26:06.443772+00:00",
+          "sha256": "807bced2ba7c92a46f2989ccb4387d032f98a957ffff6721af12cde0daf51db4"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/IBM_Thinkpad_R51.jpg/1280px-IBM_Thinkpad_R51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IBM_Thinkpad_R51.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "André Karwath aka Aka",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-11T21:26:37.949529+00:00",
+        "sha256": "bb9395bd2ad584ed21bcc3dfe7e5008ba6c944a8bb86d0385caf79e16d2d15ed"
+      }
+    },
+    {
+      "id": "2855261103650892322",
+      "key": "f092050af8b1adf392dd21d6",
+      "day": "2026-11-11",
+      "category": "Tecnología",
+      "news_published_at": "2026-11-10T20:52:56+00:00",
+      "content_sha256": "0a35b442cf761198bc5cebaf2016c81de8c61fc621aec5bdc9dd8d4f4b021511",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+          "retrieved_at": "2026-11-11T21:26:58.963760+00:00",
+          "sha256": "4e67ec186a055086c0c00128940b68c447053e840089223b9de53522501a36f7"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/First_Web_Server.jpg/1280px-First_Web_Server.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "User:Coolcaesar at en.wikipedia",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-11T21:27:46.764166+00:00",
+        "sha256": "32fd31fca97c67dadcacac8e05b3918bb8234b5bbe50e14f7d386130aa321ca4"
+      }
+    },
+    {
+      "id": "6453406775074166186",
+      "key": "ee4bfa39772a56255b2e808b",
+      "day": "2026-11-11",
+      "category": "Biografías",
+      "news_published_at": null,
+      "content_sha256": "1022f27948d63cbfd8a83e1f9c08f3dc72872a0800a37034d21ee61b87d43b6e",
+      "sources": [
+        {
+          "url": "https://computerhistory.org/profile/alan-kay/",
+          "retrieved_at": "2026-11-11T21:28:00.788101+00:00",
+          "sha256": "c6a796db134df4a162a1c7e2d6970e72c92c7d33b406e410e2a2b675135e0ef0"
+        },
+        {
+          "url": "https://computerhistory.org/profile/alan-kay-2/",
+          "retrieved_at": "2026-11-11T21:28:00.849426+00:00",
+          "sha256": "22f642e539f97e91a46cfb86efd620d8814f2bcb1e83babd1edcab0c0a53abd6"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Alan_Kay_at_the_Getty_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alan_Kay_at_the_Getty_Museum.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Ryan Johnson",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-11T21:28:33.336974+00:00",
+        "sha256": "4b93e0e5f71eef02f5acb962c5c2f41b64b4f1483de76c488a9251313d744246"
+      }
+    },
+    {
+      "id": "6474883404782074645",
+      "key": "787d44735f3bb4e3b6f14318",
+      "day": "2026-11-11",
+      "category": "Economía",
+      "news_published_at": "2026-11-10T17:45:00+01:00",
+      "content_sha256": "0c75f3ebfc5bfb63b4c38c33eceea7e93d6b8fa7ec269475485b3c97ccb7921e",
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110_1~9725b7aa07.en.html",
+          "retrieved_at": "2026-11-11T21:28:50.299410+00:00",
+          "sha256": "659d518d716a13950ee77c205b07d0458c8804acf247ff824678f638a6a0cbbc"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/European_Central_Bank_-_building_under_construction_-_Frankfurt_-_Germany_-_13.jpg/1280px-European_Central_Bank_-_building_under_construction_-_Frankfurt_-_Germany_-_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:European_Central_Bank_-_building_under_construction_-_Frankfurt_-_Germany_-_13.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Norbert Nagel",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-11T21:29:22.848152+00:00",
+        "sha256": "341224942b3ed3157d719175d2c8099f844b0130fb7e8e40c5e8f2bd813e474c"
       }
     }
   ]

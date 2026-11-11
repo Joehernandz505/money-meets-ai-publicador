@@ -1,0 +1,99 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Alan Kay: las ideas detrás de la computación personal",
+    "lead": "Alan Kay es uno de los pioneros fundamentales de la informática moderna, reconocido por su visión de la computación personal, el desarrollo de interfaces gráficas y la programación orientada a objetos. Su trayectoria incluye contribuciones clave en centros de investigación como el ARPA y Xerox PARC, además de su labor educativa y su enfoque en la tecnología para el aprendizaje infantil.",
+    "person": "Alan Kay",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "1940"
+      },
+      {
+        "label": "Lugar",
+        "value": "Springfield, Massachusetts, Estados Unidos"
+      },
+      {
+        "label": "Formación",
+        "value": "Licenciatura en Matemáticas y Biología, Universidad de Colorado; Maestría y Doctorado en Ciencias de la Computación, Universidad de Utah"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Creación de la programación orientada a objetos dinámica y concepción de la Dynabook"
+      },
+      {
+        "label": "Proyectos",
+        "value": "ARPAnet, FLEX Machine, Smalltalk, Alto, Viewpoints Research Institute y One Laptop Per Child"
+      },
+      {
+        "label": "Perfil actualizado",
+        "value": "11 de noviembre de 2026"
+      }
+    ],
+    "image_query": "vintage desktop computer circuit board",
+    "sections": [
+      {
+        "heading": "Los cimientos de la computación personal",
+        "paragraphs": [
+          "Alan Kay nació en 1940 y desarrolló una sólida formación académica en matemáticas, biología y ciencias de la computación, obteniendo su doctorado en la Universidad de Utah a finales de los años sesenta. Su participación en los proyectos de ARPA le permitió colaborar en iniciativas pioneras como el diseño inicial de la ARPAnet y el desarrollo temprano de gráficos tridimensionales continuos.",
+          "Una analogía editorial para entender su visión es la de un arquitecto que no solo diseña una habitación individual, sino que imagina un edificio entero donde las herramientas se adaptan a las necesidades de quienes las habitan, anticipando la manera en que interactuamos hoy con nuestros dispositivos cotidianos."
+        ]
+      },
+      {
+        "heading": "Smalltalk y la revolución de Xerox PARC",
+        "paragraphs": [
+          "Durante su etapa en Xerox PARC, Kay lideró el equipo que desarrolló Smalltalk, considerado el primer sistema operativo y de programación completamente orientado a objetos. Este entorno introdujo conceptos que hoy resultan omnipresentes, como las ventanas superpuestas en la interfaz gráfica, la pintura en pantalla y las bases de la autoedición digital.",
+          "Además, participó activamente en el desarrollo de la computadora Alto, descrita como la primera computadora personal en red moderna. La magnitud de estos avances sentó las bases tecnológicas que posteriormente transformarían la industria del software y del hardware de consumo masivo."
+        ]
+      },
+      {
+        "heading": "La Dynabook y la educación",
+        "paragraphs": [
+          "Inspirado en la curiosidad natural de los niños, Kay concibió la Dynabook, una propuesta visionaria de computadora portátil pensada para usuarios de todas las edades enfocada en el aprendizaje. Esta idea buscaba democratizar el acceso al conocimiento mediante un dispositivo móvil y ligero que funcionara como una herramienta creativa y de exploración intelectual.",
+          "Esta perspectiva pedagógica influyó profundamente en iniciativas posteriores como Viewpoints Research Institute, una organización sin fines de lucro fundada en 2001 para impulsar avances significativos en la creación de software educativo, y su estrecha vinculación con el programa One Laptop Per Child."
+        ]
+      },
+      {
+        "heading": "Reconocimientos y trayectoria académica",
+        "paragraphs": [
+          "A lo largo de su carrera, Kay ha recibido numerosos galardones internacionales, entre los que destacan el Premio Turing de la Association for Computing Machinery y el Premio Kyoto de la Fundación Inamori por la creación y realización de los conceptos modernos de computación personal. Asimismo, ha sido nombrado miembro de destacadas academias científicas y profesor adjunto en la Universidad de California en Los Ángeles."
+        ]
+      },
+      {
+        "heading": "Proyectos y vigencia en la actualidad",
+        "paragraphs": [
+          "El trabajo de Kay continúa inspirando a investigadores y desarrolladores que buscan mejorar la eficiencia y la simplicidad en la creación de software. Sus aportaciones demuestran que las herramientas tecnológicas más duraderas son aquellas que permiten a los usuarios construir sus propias soluciones a partir de conceptos claros y accesibles."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/douglas-engelbart-el-inventor-que.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/tim-berners-lee-el-creador-de-la-web.html"
+    ],
+    "claims": [
+      {
+        "claim": "Alan Kay es uno de los primeros pioneros de la programación orientada a objetos, la computación personal y las interfaces gráficas de usuario.",
+        "evidence_id": "e-a9b18298eef1-0"
+      },
+      {
+        "claim": "Durante su estancia en la Universidad de Utah en los años sesenta, inventó la programación orientada a objetos dinámica y participó en el diseño de la ARPAnet.",
+        "evidence_id": "e-a9b18298eef1-784"
+      },
+      {
+        "claim": "En Xerox PARC inventó Smalltalk, el primer sistema operativo y de programación completamente orientado a objetos.",
+        "evidence_id": "e-a9b18298eef1-1752"
+      }
+    ]
+  },
+  "topic": {
+    "person": "Alan Kay",
+    "title": "Alan Kay: las ideas detrás de la computación personal",
+    "sources": [
+      "https://computerhistory.org/profile/alan-kay/",
+      "https://computerhistory.org/profile/alan-kay-2/"
+    ]
+  },
+  "category": "Biografías",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
