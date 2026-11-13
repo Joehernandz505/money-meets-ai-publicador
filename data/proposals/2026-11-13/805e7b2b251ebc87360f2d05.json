@@ -1,0 +1,80 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Sistemas multiagente de Google para resolver problemas complejos de ingenieria y ciencia",
+    "lead": "El 13 de noviembre de 2026, Google Research presento los avances de los sistemas multiagente de Antigravity y su funcion de equipo para colaborar en retos abiertos de matematicas, quimica y software.",
+    "person": "",
+    "facts": [],
+    "image_query": "computer server rack",
+    "sections": [
+      {
+        "heading": "Colaboracion entre humanos y agentes inteligentes",
+        "paragraphs": [
+          "El 13 de noviembre de 2026, Vahab Mirrokni, investigador y vicepresidente en Google Research, compartio los resultados recientes de los sistemas multiagente de Antigravity y su funcion de equipo, disenados para potenciar la colaboracion entre expertos humanos y modelos de inteligencia artificial en diversas disciplinas cientificas e ingenieriles.",
+          "Estas herramientas buscan abordar limitaciones previas de los modelos de lenguaje mediante la exploracion en paralelo combinada con verificadores dedicados que comprueban de forma automatica cuales son las soluciones candidatas validas para cada tarea compleja.",
+          "Para evitar la dispersion de la atencion a lo largo de tareas de varios dias, el sistema fragmenta el contexto de manera estructural, asignando a cada agente especializado unicamente los archivos y herramientas necesarios para un paso especifico."
+        ]
+      },
+      {
+        "heading": "Avances en matematicas y demostraciones formales",
+        "paragraphs": [
+          "En el ambito de las matematicas y la ciencia teorica de la computacion, los investigadores colaboraron con los modelos Gemini 4 y los harneses de trabajo para generar algoritmos y demostraciones completas directamente a partir de enunciados de problemas abiertos.",
+          "Un equipo internacional formado por investigadores de Google, la Universidad China de Hong Kong, la Universidad del Sur de California y la Universidad Carnegie Mellon empleo el patron de prueba larga de Antigravity para resolver la conjetura de Courtade y Kumar en teoria de informacion publicada originalmente en 2013.",
+          "Ademas, el marco LEAP desarrollo formalizaciones verificadas por maquina para resultados historicos como las conjeturas de Weil, el decimo problema de Hilbert sobre anillos de enteros y casos particulares de ecuaciones en fisica matematica."
+        ]
+      },
+      {
+        "heading": "Descubrimientos en quimica molecular y sistemas",
+        "paragraphs": [
+          "Mas alla de la demostracion formal de teoremas, la combinacion de agentes generadores y verificadores independientes permite impulsar flujos de trabajo orientados a la experimentacion practica en laboratorios cientificos.",
+          "En quimica molecular, al organizar treinta agentes especializados en un bucle autocorrectivo junto con un simulador espectral informado por la fisica, se alcanzo una precision elevada en la determinacion de estructuras complejas a partir de datos de resonancia magnetica nuclear.",
+          "En el area de sistemas y redes distribuidas, el uso de estos agentes permitio construir bibliotecas de alto rendimiento, kernels optimizados para unidades de procesamiento tensorial y reescrituras de codigo orientadas a la seguridad en memoria con lenguajes modernos."
+        ]
+      },
+      {
+        "heading": "Optimizacion de infraestructura y despliegue externo",
+        "paragraphs": [
+          "Las mejoras logradas con estos flujos multiagente tambien se aplicaron en problemas de infraestructura y modelado de hardware a gran escala dentro de la compania, logrando reducciones notables en el consumo de memoria y optimizaciones en la programacion de recursos.",
+          "Google anuncio la disponibilidad externa de estas herramientas para investigadores y desarrolladores a traves de Antigravity y funciones relacionadas, ademas de abrir un programa de acceso para otorgar a cientificos academicos uso gratuito de las categorias mas altas de servicio.",
+          "Estas capacidades se acompanaran en las proximas semanas de recursos formativos y tutoriales detallados para que los usuarios puedan disenar, inspeccionar y refinar sus propios equipos multiagente personalizados."
+        ]
+      },
+      {
+        "heading": "Referencias tecnicas y contexto editorial",
+        "paragraphs": [
+          "El desarrollo de estas capacidades refleja una tendencia hacia la automatizacion de tareas de ingenieria de larga duracion, donde la verificacion externa mediante simuladores y compiladores reduce la dependencia de un unico intento de generacion.",
+          "Para profundizar en la evolucion de estas metodologias de apoyo al desarrollo, resulta util consultar analisis sobre la ingenieria de contexto y las tendencias en la adopcion de herramientas avanzadas para la investigacion cientifica.",
+          "La documentacion oficial y los detalles tecnicos completos se encuentran publicados en los canales de investigacion de Google, marcando un hito en la aplicacion practica de agentes de razonamiento prolongado."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Research presento los resultados de los sistemas multiagente de Antigravity y su funcion de equipo el 13 de noviembre de 2026.",
+        "evidence_id": "e-8182b57ed2f2-0"
+      },
+      {
+        "claim": "Investigadores de Google y de instituciones academicas comprobaron la conjetura de Courtade y Kumar de 2013 en teoria de la informacion.",
+        "evidence_id": "e-8182b57ed2f2-3315"
+      },
+      {
+        "claim": "El sistema LEAP produjo una formalizacion verificada por maquina de las conjeturas de Weil.",
+        "evidence_id": "e-8182b57ed2f2-9373"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Advancing science & engineering with Antigravity’s /teamwork",
+    "sources": [
+      "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/"
+    ],
+    "date": "2026-11-13T20:47:18+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
