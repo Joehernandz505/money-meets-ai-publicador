@@ -1,0 +1,74 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Avances recientes en inteligencia artificial de Microsoft Research",
+    "lead": "Un repaso a las últimas investigaciones de Microsoft muestra progresos en traducción universal, resolución matemática y la eficiencia de agentes de programación.",
+    "person": "",
+    "facts": [],
+    "image_query": "research laboratory server rack",
+    "sections": [
+      {
+        "heading": "Nuevas herramientas y enfoques en investigación",
+        "paragraphs": [
+          "El episodio número 98 del podcast Microsoft Research Focus, presentado por Anson Ho, detalla avances recientes en áreas como la inteligencia artificial, la traducción automática y la resolución de problemas matemáticos complejos. Entre los temas destacados figuran la optimización de agentes de programación y el estudio de la tokenización multilingüe."
+        ]
+      },
+      {
+        "heading": "Resolución de un desafío matemático de 31 a\\u00f1os",
+        "paragraphs": [
+          "Una de las principales novedades científicas es la resolución de la conjetura KLS, un problema abierto en geometría de alta dimensión que se mantuvo durante 31 años. Este avance elimina un obstáculo teórico para comprender la eficiencia de los algoritmos aleatorios empleados en diversas disciplinas científicas."
+        ]
+      },
+      {
+        "heading": "Eficiencia en agentes de programación y el m\\u00e9todo APEC",
+        "paragraphs": [
+          "Un estudio analizado en la edición examina 13,5 millones de sesiones de codificación y señala que menos del 8% requirieron compactación de contexto, aunque estas concentraron el 44% de los costos totales de procesamiento. Para mitigar este inconveniente, los investigadores crearon COMPACTIONBENCH como banco de pruebas e introdujeron APEC, un método que prepara resúmenes en segundo plano para reducir costos y tiempos de ejecución."
+        ]
+      },
+      {
+        "heading": "Tokenizaci\\u00f3n orientada a la estructura ling\\u00fc\\u00edstica",
+        "paragraphs": [
+          "En el ámbito del procesamiento de texto, los investigadores presentaron el Latent Core Tokenizer (LCT). A diferencia de los sistemas tradicionales centrados exclusivamente en la compresi\\u00f3n, LCT identifica componentes reutilizables de las palabras para construir un vocabulario compartido en 104 idiomas, mejorando el rendimiento en diversos puntos de referencia multiling\\u00fcs."
+        ]
+      },
+      {
+        "heading": "Experiencias de investigaci\\u00f3n en Tokio",
+        "paragraphs": [
+          "El bolet\\u00edn tambi\\u00e9n destaca la trayectoria de la becaria de investigaci\\u00f3n Lilika Makabe en el laboratorio de Microsoft Research en Tokio. Su labor combin\\u00f3 antecedentes en visi\\u00f3n por computador con sistemas de inteligencia artificial orientados a interpretar y actuar en el entorno f\\u00edsico."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "El episodio 98 de Microsoft Research Focus fue presentado por Anson Ho.",
+        "evidence_id": "e-d2c52b92776e-0"
+      },
+      {
+        "claim": "La conjetura KLS ha sido un problema central abierto en alta dimensión durante 31 años.",
+        "evidence_id": "e-d2c52b92776e-3365"
+      },
+      {
+        "claim": "Un estudio sobre 13,5 millones de sesiones de codificación indicó que menos del 8% requirieron compactación de contexto.",
+        "evidence_id": "e-d2c52b92776e-4319"
+      },
+      {
+        "claim": "El Latent Core Tokenizer fue evaluado en 104 idiomas.",
+        "evidence_id": "e-d2c52b92776e-5268"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Microsoft Research Focus – Edition #98",
+    "sources": [
+      "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/"
+    ],
+    "date": "2026-11-12T21:31:57+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

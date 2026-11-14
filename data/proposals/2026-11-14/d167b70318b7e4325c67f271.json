@@ -1,0 +1,107 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Mary Jackson: ingeniería y oportunidades en la NASA",
+    "lead": "Mary Jackson superó barreras de segregación y género para convertirse en la primera ingeniera aeroespacial afroamericana de la NASA y abrir caminos a las siguientes generaciones.",
+    "person": "Mary Jackson",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "1921"
+      },
+      {
+        "label": "Lugar",
+        "value": "Hampton, Virginia, Estados Unidos"
+      },
+      {
+        "label": "Formación",
+        "value": "Bachillerato en Ciencias en Matemáticas y Ciencias Físicas, Hampton Institute"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Primera ingeniera afroamericana en la NASA y trabajo en aerodinámica supersónica"
+      },
+      {
+        "label": "Proyectos",
+        "value": "West Area Computers, Programa de la Mujer Federal en Langley"
+      },
+      {
+        "label": "Actualización",
+        "value": "14 de noviembre de 2026"
+      }
+    ],
+    "image_query": "aerospace engineer vintage laboratory",
+    "sections": [
+      {
+        "heading": "Inicios y formación en Hampton",
+        "paragraphs": [
+          "Mary Winston Jackson nació en Hampton, Virginia, donde cursó estudios en la escuela George P. Phenix Training School y se graduó con honores. Posteriormente ingresó al Hampton Institute, institución en la que obtuvo en 1942 un título universitario que combinaba matemáticas y ciencias físicas."
+        ]
+      },
+      {
+        "heading": "Del aula al laboratorio Langley",
+        "paragraphs": [
+          "Tras su paso por la enseñanza y labores administrativas, se incorporó en 1951 a las computadoras del área oeste del Laboratorio Aeronáutico Langley de la NACA. Dos años más tarde, aceptó una oferta para trabajar con el ingeniero Kazimierz Czarnecki en el túnel de presión supersónica, donde combinó cálculos teóricos con experimentos prácticos."
+        ]
+      },
+      {
+        "heading": "Rompiendo techos de cristal en la NASA",
+        "paragraphs": [
+          "Para ascender de matemática a ingeniera, debió cursar asignaturas avanzadas de matemáticas y física impartidas en una escuela segregada, para lo cual obtuvo un permiso especial de la ciudad. En 1958 completó la formación y se convirtió en la primera mujer afroamericana con rango de ingeniera en la NASA, especializándose en efectos de capa límite a velocidades supersónicas."
+        ]
+      },
+      {
+        "heading": "Liderazgo en la igualdad de oportunidades",
+        "paragraphs": [
+          "Hacia el final de su carrera técnica, optó por un cambio de rol hacia la administración en el área de igualdad de oportunidades. Desde allí asumió la gestión del programa para mujeres en Langley, impulsando contrataciones y ascensos equitativos hasta su jubilación en 1985."
+        ]
+      },
+      {
+        "heading": "Legado cultural y reconocimientos",
+        "paragraphs": [
+          "Su trayectoria y la de sus compañeras ganaron notoriedad masiva tras la publicación del libro Hidden Figures y su posterior adaptación cinematográfica. Jackson falleció en 2005 a los 83 años, dejando un historial de reconocimientos que incluye distinciones del centro Langley y su labor comunitaria continuada."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/katherine-johnson-las-matematicas.html"
+    ],
+    "claims": [
+      {
+        "claim": "Mary Jackson nació en Hampton, Virginia.",
+        "evidence_id": "e-4664746a8575-0"
+      },
+      {
+        "claim": "Se graduó del Hampton Institute en 1942 con un título en matemáticas y ciencias físicas.",
+        "evidence_id": "e-4664746a8575-0"
+      },
+      {
+        "claim": "Se incorporó al Laboratorio Aeronáutico Langley de la NACA en 1951.",
+        "evidence_id": "e-4664746a8575-753"
+      },
+      {
+        "claim": "En 1958 se convirtió en la primera ingeniera afroamericana de la NASA.",
+        "evidence_id": "e-4664746a8575-1742"
+      },
+      {
+        "claim": "Se jubiló de Langley en 1985.",
+        "evidence_id": "e-4664746a8575-2632"
+      },
+      {
+        "claim": "Falleció en Hampton el 11 de febrero de 2005 a la edad de 83 años.",
+        "evidence_id": "e-4664746a8575-3490"
+      }
+    ]
+  },
+  "topic": {
+    "person": "Mary Jackson",
+    "title": "Mary Jackson: ingeniería y oportunidades en la NASA",
+    "sources": [
+      "https://www.nasa.gov/history/mary-w-jackson/"
+    ]
+  },
+  "category": "Biografías",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

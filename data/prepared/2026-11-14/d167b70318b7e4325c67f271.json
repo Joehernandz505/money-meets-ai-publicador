@@ -1,0 +1,257 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Mary Jackson: ingeniería y oportunidades en la NASA",
+    "lead": "Mary Jackson superó barreras de segregación y género para convertirse en la primera ingeniera aeroespacial afroamericana de la NASA y abrir caminos a las siguientes generaciones.",
+    "person": "Mary Jackson",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "1921"
+      },
+      {
+        "label": "Lugar",
+        "value": "Hampton, Virginia, Estados Unidos"
+      },
+      {
+        "label": "Formación",
+        "value": "Bachillerato en Ciencias en Matemáticas y Ciencias Físicas, Hampton Institute"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Primera ingeniera afroamericana en la NASA y trabajo en aerodinámica supersónica"
+      },
+      {
+        "label": "Proyectos",
+        "value": "West Area Computers, Programa de la Mujer Federal en Langley"
+      },
+      {
+        "label": "Actualización",
+        "value": "14 de noviembre de 2026."
+      }
+    ],
+    "image_query": "aerospace engineer vintage laboratory",
+    "sections": [
+      {
+        "heading": "Inicios y formación en Hampton",
+        "paragraphs": [
+          "Mary Winston Jackson nació en Hampton, Virginia, donde cursó estudios en la escuela George P. Phenix Training School y se graduó con honores. Posteriormente ingresó al Hampton Institute, institución en la que obtuvo en 1942 un título universitario que combinaba matemáticas y ciencias físicas."
+        ]
+      },
+      {
+        "heading": "Del aula al laboratorio Langley",
+        "paragraphs": [
+          "Tras su paso por la enseñanza y labores administrativas, se incorporó en 1951 a las computadoras del área oeste del Laboratorio Aeronáutico Langley de la NACA. Dos años más tarde, aceptó una oferta para trabajar con el ingeniero Kazimierz Czarnecki en el túnel de presión supersónica, donde combinó cálculos teóricos con experimentos prácticos."
+        ]
+      },
+      {
+        "heading": "Rompiendo techos de cristal en la NASA",
+        "paragraphs": [
+          "Para ascender de matemática a ingeniera, debió cursar asignaturas avanzadas de matemáticas y física impartidas en una escuela segregada, para lo cual obtuvo un permiso especial de la ciudad. En 1958 completó la formación y se convirtió en la primera mujer afroamericana con rango de ingeniera en la NASA, especializándose en efectos de capa límite a velocidades supersónicas."
+        ]
+      },
+      {
+        "heading": "Liderazgo en la igualdad de oportunidades",
+        "paragraphs": [
+          "Hacia el final de su carrera técnica, optó por un cambio de rol hacia la administración en el área de igualdad de oportunidades. Desde allí asumió la gestión del programa para mujeres en Langley, impulsando contrataciones y ascensos equitativos hasta su jubilación en 1985."
+        ]
+      },
+      {
+        "heading": "Legado cultural y reconocimientos",
+        "paragraphs": [
+          "Su trayectoria y la de sus compañeras ganaron notoriedad masiva tras la publicación del libro Hidden Figures y su posterior adaptación cinematográfica. Jackson falleció en 2005 a los 83 años, dejando un historial de reconocimientos que incluye distinciones del centro Langley y su labor comunitaria continuada."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/katherine-johnson-las-matematicas.html"
+    ],
+    "claims": [
+      {
+        "claim": "Mary Jackson nació en Hampton, Virginia.",
+        "evidence_id": "e-4664746a8575-0",
+        "source_url": "https://www.nasa.gov/history/mary-w-jackson/",
+        "quote": "4 min read Mary W. Jackson NASA May 25, 2017 Article Mary Winston Jackson (1921–2005) successfully overcame the barriers of segregation and gender bias to become a professional aerospace engineer and leader in ensuring equal opportunities for future generations. Mary Jackson was born in Hampton, Virginia, and attended the all-black George P. Phenix Training School where she graduated with honors. She graduated from Hampton Institute (now Hampton University) in 1942 with a bachelor of science degree in both mathematics and physical sciences. In college, she became a member of Alpha Kappa Alpha, the first sorority founded by African-American women. After graduation, she accepted a teaching position at a black school in Calvert County, Maryland. ",
+        "source_start": 0,
+        "source_end": 753
+      },
+      {
+        "claim": "Se graduó del Hampton Institute en 1942 con un título en matemáticas y ciencias físicas.",
+        "evidence_id": "e-4664746a8575-0",
+        "source_url": "https://www.nasa.gov/history/mary-w-jackson/",
+        "quote": "4 min read Mary W. Jackson NASA May 25, 2017 Article Mary Winston Jackson (1921–2005) successfully overcame the barriers of segregation and gender bias to become a professional aerospace engineer and leader in ensuring equal opportunities for future generations. Mary Jackson was born in Hampton, Virginia, and attended the all-black George P. Phenix Training School where she graduated with honors. She graduated from Hampton Institute (now Hampton University) in 1942 with a bachelor of science degree in both mathematics and physical sciences. In college, she became a member of Alpha Kappa Alpha, the first sorority founded by African-American women. After graduation, she accepted a teaching position at a black school in Calvert County, Maryland. ",
+        "source_start": 0,
+        "source_end": 753
+      },
+      {
+        "claim": "Se incorporó al Laboratorio Aeronáutico Langley de la NACA en 1951.",
+        "evidence_id": "e-4664746a8575-753",
+        "source_url": "https://www.nasa.gov/history/mary-w-jackson/",
+        "quote": "She held several more positions including receptionist and bookkeeper, and was at home for a time following the birth of her son, before she accepted a position with the NACA Langley Aeronautical Laboratory’s segregated West Area Computers in 1951, where her supervisor was Dorothy Vaughan. After two years in West Computing, Jackson was offered a computing position to work with engineer Kazimierz Czarnecki in the 4-foot by 4-foot Supersonic Pressure Tunnel. In addition to her computing tasks, Czarnecki offered her hands-on experience conducting experiments in the facility, and encouraged her to enter a training program that would allow her to earn a promotion from mathematician to engineer. Trainees had to take graduate-level math and physics in after-work courses managed by the University of Virginia. Because the classes were held at then-segregated Hampton High School, however, she needed special permission from the City of Hampton to join her white peers in the classroom. ",
+        "source_start": 753,
+        "source_end": 1742
+      },
+      {
+        "claim": "En 1958 se convirtió en la primera ingeniera afroamericana de la NASA.",
+        "evidence_id": "e-4664746a8575-1742",
+        "source_url": "https://www.nasa.gov/history/mary-w-jackson/",
+        "quote": "Never one to flinch in the face of a challenge, she requested and received permission to attend the classes. She completed the courses, earned the promotion, and in 1958 became NASA’s first African-American female engineer. Her engineering specialty was the extremely complex field of boundary layer effects on aerospace vehicle configurations at supersonic speeds. That same year, she co-authored her first report, “Effects of Nose Angle and Mach Number on Transition on Cones at Supersonic Speeds.” By 1975, she had authored or co-authored a total of 12 NACA and NASA technical publications. In 1979, seeing that the glass ceiling was the rule, rather than the exception for Langley’s female professionals, she made a final, dramatic career change, leaving engineering and voluntarily accepting a reduction-in-grade to serve as an administrator in the Equal Opportunity Specialist field. ",
+        "source_start": 1742,
+        "source_end": 2632
+      },
+      {
+        "claim": "Se jubiló de Langley en 1985.",
+        "evidence_id": "e-4664746a8575-2632",
+        "source_url": "https://www.nasa.gov/history/mary-w-jackson/",
+        "quote": "After undergoing training at NASA Headquarters, she returned to Langley and filled the open position of Langley’s Federal Women’s Program Manager. There, she worked hard to impact the hiring and promotion of the next generation of all of NASA’s female mathematicians, engineers and scientists.  Jackson retired from Langley in 1985. Among her many honors were an Apollo Group Achievement Award, and being named Langley’s Volunteer of the Year in 1976. She served as the Chairperson for one of the Center’s annual United Way campaigns, was a Girl Scout troop leader for more than three decades, and a member of the National Technical Association (the oldest African American technical organization in the United States).  She and her husband Levi had an open-door policy for young Langley recruits trying to gain their footing in a new town and a new career. ",
+        "source_start": 2632,
+        "source_end": 3490
+      },
+      {
+        "claim": "Falleció en Hampton el 11 de febrero de 2005 a la edad de 83 años.",
+        "evidence_id": "e-4664746a8575-3490",
+        "source_url": "https://www.nasa.gov/history/mary-w-jackson/",
+        "quote": "A 1976 Langley Researcher profile might have done the best job capturing Mary Jackson’s spirit and character, calling her a “gentle lady, wife and mother, humanitarian and scientist.” For Mary Jackson, science and service went hand in hand. The release of Margot Shetterly’s best-selling book “Hidden Figures” in 2016 and the hit motion picture of the same name in 2017 highlight the history of the West Computing Group and the careers of Mary Jackson and her peers Katherine Johnson and Dorothy Vaughan. Mary Jackson passed away in Hampton on February 11, 2005, at the age of 83. She was preceded in death by her husband, Levi Jackson, Sr. and was survived by her son, Levi Jackson, Jr. and her daughter, Carolyn Marie Lewis. Explore More 2 min read ‘Hidden Figures’ Honored at U.S. ",
+        "source_start": 3490,
+        "source_end": 4274
+      }
+    ]
+  },
+  "category": "Biografías",
+  "key": "d167b70318b7e4325c67f271",
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/history/mary-w-jackson/",
+      "title": "Mary W. Jackson - NASA",
+      "text": "4 min read Mary W. Jackson NASA May 25, 2017 Article Mary Winston Jackson (1921–2005) successfully overcame the barriers of segregation and gender bias to become a professional aerospace engineer and leader in ensuring equal opportunities for future generations. Mary Jackson was born in Hampton, Virginia, and attended the all-black George P. Phenix Training School where she graduated with honors. She graduated from Hampton Institute (now Hampton University) in 1942 with a bachelor of science degree in both mathematics and physical sciences. In college, she became a member of Alpha Kappa Alpha, the first sorority founded by African-American women. After graduation, she accepted a teaching position at a black school in Calvert County, Maryland. She held several more positions including receptionist and bookkeeper, and was at home for a time following the birth of her son, before she accepted a position with the NACA Langley Aeronautical Laboratory’s segregated West Area Computers in 1951, where her supervisor was Dorothy Vaughan. After two years in West Computing, Jackson was offered a computing position to work with engineer Kazimierz Czarnecki in the 4-foot by 4-foot Supersonic Pressure Tunnel. In addition to her computing tasks, Czarnecki offered her hands-on experience conducting experiments in the facility, and encouraged her to enter a training program that would allow her to earn a promotion from mathematician to engineer. Trainees had to take graduate-level math and physics in after-work courses managed by the University of Virginia. Because the classes were held at then-segregated Hampton High School, however, she needed special permission from the City of Hampton to join her white peers in the classroom. Never one to flinch in the face of a challenge, she requested and received permission to attend the classes. She completed the courses, earned the promotion, and in 1958 became NASA’s first African-American female engineer. Her engineering specialty was the extremely complex field of boundary layer effects on aerospace vehicle configurations at supersonic speeds. That same year, she co-authored her first report, “Effects of Nose Angle and Mach Number on Transition on Cones at Supersonic Speeds.” By 1975, she had authored or co-authored a total of 12 NACA and NASA technical publications. In 1979, seeing that the glass ceiling was the rule, rather than the exception for Langley’s female professionals, she made a final, dramatic career change, leaving engineering and voluntarily accepting a reduction-in-grade to serve as an administrator in the Equal Opportunity Specialist field. After undergoing training at NASA Headquarters, she returned to Langley and filled the open position of Langley’s Federal Women’s Program Manager. There, she worked hard to impact the hiring and promotion of the next generation of all of NASA’s female mathematicians, engineers and scientists.  Jackson retired from Langley in 1985. Among her many honors were an Apollo Group Achievement Award, and being named Langley’s Volunteer of the Year in 1976. She served as the Chairperson for one of the Center’s annual United Way campaigns, was a Girl Scout troop leader for more than three decades, and a member of the National Technical Association (the oldest African American technical organization in the United States).  She and her husband Levi had an open-door policy for young Langley recruits trying to gain their footing in a new town and a new career. A 1976 Langley Researcher profile might have done the best job capturing Mary Jackson’s spirit and character, calling her a “gentle lady, wife and mother, humanitarian and scientist.” For Mary Jackson, science and service went hand in hand. The release of Margot Shetterly’s best-selling book “Hidden Figures” in 2016 and the hit motion picture of the same name in 2017 highlight the history of the West Computing Group and the careers of Mary Jackson and her peers Katherine Johnson and Dorothy Vaughan. Mary Jackson passed away in Hampton on February 11, 2005, at the age of 83. She was preceded in death by her husband, Levi Jackson, Sr. and was survived by her son, Levi Jackson, Jr. and her daughter, Carolyn Marie Lewis. Explore More 2 min read ‘Hidden Figures’ Honored at U.S. Capitol for Congressional Gold Medal Article 7 years ago 6 min read NASA Langley’s Modern Figures Reflect on Changing Times, ‘Hidden Figures’ Article 10 years ago 6 min read NASA Langley’s Katherine Johnson Computational Research Facility Officially Opens Article 9 years ago",
+      "published_at": "2017-05-25T04:29:00-04:00",
+      "retrieved_at": "2026-11-14T19:16:32.906993+00:00",
+      "sha256": "a28d96e3136f41fbedf5d81e64d01172f78a361c81519ac26df712e04f78fb70"
+    }
+  ],
+  "image": {
+    "topic": "Mary Jackson",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mary_Jackson_1979_Portrait_%28LRC-1979-B701_P-07085%29.jpg/1280px-Mary_Jackson_1979_Portrait_%28LRC-1979-B701_P-07085%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mary_Jackson_1979_Portrait_(LRC-1979-B701_P-07085).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "author": "Adam Cuerden",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Retrato en blanco y negro de Mary Jackson, ingeniera de la NASA, con chaqueta blanca y el cabello peinado con ondas.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-14T19:17:05.161909+00:00",
+    "authentic_portrait": true,
+    "metadata": {
+      "DateTime": {
+        "value": "2022-12-13 23:48:26",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Mary Jackson 1979 Portrait (LRC-1979-B701 P-07085)",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "PD NASA|Featured pictures on Wikipedia, English|Information field template with formatting|Adam Cuerden's restorations|20th-century black and white portrait photographs of sitting women at bust length|1979 black and white portrait photographs of women|Mary Jackson in 1979|Featured photographs in the public domain|Featured pictures taken on film",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "featured",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Portrait of Mary Jackson. 2017 Hall of Honor inductee. Langley Research Center NACA and NASA Hall of Honor. In honor and recognition of the ambition and motivation that enabled her career progression from human computer to NASA s first Afican-American female engineer, and subsequent career supporting the hiring and promotion of other deserving female and minority employees.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "1979-09-11",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://images.nasa.gov/details-LRC-1979-B701_P-07085.html\">NASA Image and Video Library</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/User:Adam_Cuerden\" class=\"extiw\" title=\"en:User:Adam Cuerden\">Adam Cuerden</a></bdi>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "8588a50cde1489320d7e1410854392abd07cc9e4179b94935121629454aee972"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      },
+      {
+        "claim_index": 4,
+        "supported": true
+      },
+      {
+        "claim_index": 5,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:22px;line-height:1.55\">Mary Jackson superó barreras de segregación y género para convertirse en la primera ingeniera aeroespacial afroamericana de la NASA y abrir caminos a las siguientes generaciones.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mary_Jackson_1979_Portrait_%28LRC-1979-B701_P-07085%29.jpg/1280px-Mary_Jackson_1979_Portrait_%28LRC-1979-B701_P-07085%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Retrato en blanco y negro de Mary Jackson, ingeniera de la NASA, con chaqueta blanca y el cabello peinado con ondas.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Adam Cuerden, vía <a href=\"https://commons.wikimedia.org/wiki/File:Mary_Jackson_1979_Portrait_(LRC-1979-B701_P-07085).jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Versión publicada en Commons; sin retoques adicionales del publicador. </figcaption></figure><div style=\"background:#17201b;color:#f6f7f2;border-radius:16px;padding:26px;margin:28px 0;border-top:3px solid #c8f750\"><p style=\"letter-spacing:2px;color:#c8f750;font-size:12px\">BIOGRAFÍAS · FICHA ESENCIAL</p><p><strong>Nacimiento:</strong> 1921</p><p><strong>Lugar:</strong> Hampton, Virginia, Estados Unidos</p><p><strong>Formación:</strong> Bachillerato en Ciencias en Matemáticas y Ciencias Físicas, Hampton Institute</p><p><strong>Aporte principal:</strong> Primera ingeniera afroamericana en la NASA y trabajo en aerodinámica supersónica</p><p><strong>Proyectos:</strong> West Area Computers, Programa de la Mujer Federal en Langley</p><p><strong>Actualización:</strong> 14 de noviembre de 2026.</p></div><h2>Inicios y formación en Hampton</h2><p>Mary Winston Jackson nació en Hampton, Virginia, donde cursó estudios en la escuela George P. Phenix Training School y se graduó con honores. Posteriormente ingresó al Hampton Institute, institución en la que obtuvo en 1942 un título universitario que combinaba matemáticas y ciencias físicas.</p><h2>Del aula al laboratorio Langley</h2><p>Tras su paso por la enseñanza y labores administrativas, se incorporó en 1951 a las computadoras del área oeste del Laboratorio Aeronáutico Langley de la NACA. Dos años más tarde, aceptó una oferta para trabajar con el ingeniero Kazimierz Czarnecki en el túnel de presión supersónica, donde combinó cálculos teóricos con experimentos prácticos.</p><h2>Rompiendo techos de cristal en la NASA</h2><p>Para ascender de matemática a ingeniera, debió cursar asignaturas avanzadas de matemáticas y física impartidas en una escuela segregada, para lo cual obtuvo un permiso especial de la ciudad. En 1958 completó la formación y se convirtió en la primera mujer afroamericana con rango de ingeniera en la NASA, especializándose en efectos de capa límite a velocidades supersónicas.</p><h2>Liderazgo en la igualdad de oportunidades</h2><p>Hacia el final de su carrera técnica, optó por un cambio de rol hacia la administración en el área de igualdad de oportunidades. Desde allí asumió la gestión del programa para mujeres en Langley, impulsando contrataciones y ascensos equitativos hasta su jubilación en 1985.</p><h2>Legado cultural y reconocimientos</h2><p>Su trayectoria y la de sus compañeras ganaron notoriedad masiva tras la publicación del libro Hidden Figures y su posterior adaptación cinematográfica. Jackson falleció en 2005 a los 83 años, dejando un historial de reconocimientos que incluye distinciones del centro Langley y su labor comunitaria continuada.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://www.nasa.gov/history/mary-w-jackson/\">Mary W. Jackson - NASA</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-14.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html\">Grace Hopper: la pionera que acercó la programación al lenguaje humano</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/katherine-johnson-las-matematicas.html\">Katherine Johnson: las matemáticas detrás de los vuelos espaciales</a></li></ul></div>",
+  "news_published_at": null,
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "1910a79d4598e62bb7d0b5f4376ff335e9e39c4d2cc103f181e0f4a962fdb15d",
+  "validation_sha256": "cf9fecbeaaa73e3fae888760ff50988e67d92e06922cc8572ce7f0f24f90f137"
+}

@@ -1,0 +1,217 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Avances recientes en inteligencia artificial de Microsoft Research",
+    "lead": "Un repaso a las últimas investigaciones de Microsoft muestra progresos en traducción universal, resolución matemática y la eficiencia de agentes de programación.",
+    "person": "",
+    "facts": [],
+    "image_query": "research laboratory server rack",
+    "sections": [
+      {
+        "heading": "Nuevas herramientas y enfoques en investigación",
+        "paragraphs": [
+          "El episodio número 98 del podcast Microsoft Research Focus, presentado por Anson Ho, detalla avances recientes en áreas como la inteligencia artificial, la traducción automática y la resolución de problemas matemáticos complejos. Entre los temas destacados figuran la optimización de agentes de programación y el estudio de la tokenización multilingüe."
+        ]
+      },
+      {
+        "heading": "Resolución de un desafío matemático de 31 a\\u00f1os",
+        "paragraphs": [
+          "Una de las principales novedades científicas es la resolución de la conjetura KLS, un problema abierto en geometría de alta dimensión que se mantuvo durante 31 años. Este avance elimina un obstáculo teórico para comprender la eficiencia de los algoritmos aleatorios empleados en diversas disciplinas científicas."
+        ]
+      },
+      {
+        "heading": "Eficiencia en agentes de programación y el m\\u00e9todo APEC",
+        "paragraphs": [
+          "Un estudio analizado en la edición examina 13,5 millones de sesiones de codificación y señala que menos del 8% requirieron compactación de contexto, aunque estas concentraron el 44% de los costos totales de procesamiento. Para mitigar este inconveniente, los investigadores crearon COMPACTIONBENCH como banco de pruebas e introdujeron APEC, un método que prepara resúmenes en segundo plano para reducir costos y tiempos de ejecución."
+        ]
+      },
+      {
+        "heading": "Tokenizaci\\u00f3n orientada a la estructura ling\\u00fc\\u00edstica",
+        "paragraphs": [
+          "En el ámbito del procesamiento de texto, los investigadores presentaron el Latent Core Tokenizer (LCT). A diferencia de los sistemas tradicionales centrados exclusivamente en la compresi\\u00f3n, LCT identifica componentes reutilizables de las palabras para construir un vocabulario compartido en 104 idiomas, mejorando el rendimiento en diversos puntos de referencia multiling\\u00fcs."
+        ]
+      },
+      {
+        "heading": "Experiencias de investigaci\\u00f3n en Tokio",
+        "paragraphs": [
+          "El bolet\\u00edn tambi\\u00e9n destaca la trayectoria de la becaria de investigaci\\u00f3n Lilika Makabe en el laboratorio de Microsoft Research en Tokio. Su labor combin\\u00f3 antecedentes en visi\\u00f3n por computador con sistemas de inteligencia artificial orientados a interpretar y actuar en el entorno f\\u00edsico."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "El episodio 98 de Microsoft Research Focus fue presentado por Anson Ho.",
+        "evidence_id": "e-d2c52b92776e-0",
+        "source_url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+        "quote": "Video playback requires cookie consent What’s new in research? In this edition of Microsoft Research Focus , based on the Research Focus newsletter (opens in new tab) , host Anson Ho shares some of the latest news and cutting-edge research from across Microsoft—from bringing AI-powered universal translation closer to reality and solving a 31-year-old mathematical challenge to making AI coding agents faster and more efficient. Catch up on the ideas, tools, and discoveries researchers are exploring today and get a quick look at what’s coming next. ",
+        "source_start": 0,
+        "source_end": 552
+      },
+      {
+        "claim": "La conjetura KLS ha sido un problema central abierto en alta dimensión durante 31 años.",
+        "evidence_id": "e-d2c52b92776e-3365",
+        "source_url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+        "quote": "[TRANSITION MUSIC] Solving a 31-year-old mathematics challenge For the last 31 years, the KLS conjecture has been one of the central open problems in high-dimensional geometry. But not anymore. New research has resolved the conjecture. This removes a major theoretical obstacle to understanding the efficiency of randomized algorithms used across science and computing. The breakthrough establishes a universal principle for log-concave distributions: simple flat cuts can identify their narrowest bottlenecks within a fixed factor, regardless of dimension. The results have been independently validated, and the proof has also been formally verified using computer-assisted methods. Learn more about this breakthrough on the Microsoft Research blog. [TRANSITION MUSIC] Making AI coding agents more efficient Coding agents can help when writing and modifying code, but long sessions can max out the amount of information an AI model can process at once. ",
+        "source_start": 3365,
+        "source_end": 4319
+      },
+      {
+        "claim": "Un estudio sobre 13,5 millones de sesiones de codificación indicó que menos del 8% requirieron compactación de contexto.",
+        "evidence_id": "e-d2c52b92776e-4319",
+        "source_url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+        "quote": "As a result, coding agents will summarize earlier interactions in a resource-intensive process known as context compaction. A new study looked at 13.5 million coding sessions and found fewer than 8% required context compaction. Yet those sessions accounted for 44% of total AI processing costs. To address this challenge, researchers developed COMPACTIONBENCH. COMPACTIONBENCH is a benchmark for evaluating context compaction during long-running coding tasks. They also introduced APEC, a method that prepares summaries in the background instead of interrupting an agent’s work. In evaluations, APEC improved coding performance while reducing costs by up to 25.4% and execution time by 9.6%. [TRANSITION MUSIC] Improving AI tokenization across 104 languages Before AI models can process text, they break it into smaller units called tokens. How that text is divided can affect both efficiency and performance, especially across different languages. ",
+        "source_start": 4319,
+        "source_end": 5268
+      },
+      {
+        "claim": "El Latent Core Tokenizer fue evaluado en 104 idiomas.",
+        "evidence_id": "e-d2c52b92776e-5268",
+        "source_url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+        "quote": "Most tokenizers are designed to compress text as efficiently as possible. But a new study suggests that compression alone isn’t enough. Researchers introduced the Latent Core Tokenizer, or LCT, which identifies reusable components of words before building a shared vocabulary across languages. In evaluations spanning 104 languages, LCT produced more linguistically meaningful tokens than leading alternatives while maintaining comparable efficiency across languages. It also improved model performance across four multilingual benchmarks. The findings suggest that better tokenization depends not just on how much text can be compressed, but on how well the underlying structure of language is preserved. [MUSIC] And that’s your Microsoft Research Focus . From the research culture and the collaborations driving discovery to producing more linguistically meaningful tokens, these are just a few of the developments researchers are exploring across Microsoft. Want to learn more and stay connected? ",
+        "source_start": 5268,
+        "source_end": 6268
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "cd472d607b0cf75749db85e9",
+  "sources": [
+    {
+      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+      "title": "Microsoft Research Focus – Edition #98 - Microsoft Research",
+      "text": "Video playback requires cookie consent What’s new in research? In this edition of Microsoft Research Focus , based on the Research Focus newsletter (opens in new tab) , host Anson Ho shares some of the latest news and cutting-edge research from across Microsoft—from bringing AI-powered universal translation closer to reality and solving a 31-year-old mathematical challenge to making AI coding agents faster and more efficient. Catch up on the ideas, tools, and discoveries researchers are exploring today and get a quick look at what’s coming next. Related links: A research intern’s journey from computer vision to physical intelligence at Microsoft Research Asia – Tokyo Breaking the Language Barrier — How AI Speech Translation Is Rewriting Our Digital Lives Solving a 31-year-old grand challenge in mathematics – the KLS conjecture Benchmarking Long-Horizon Agent Context Compaction with CompactionBench Latent Core Tokenizer: Compress, but Meaningfully Chapters 0:35: Internship: Growing expertise, building community (opens in new tab) 1:28: Breaking the language barrier with AI (opens in new tab) 2:10: Solving a 31-year-old mathematics challenge (opens in new tab) 2:56: Making AI coding agents more efficient (opens in new tab) 3:57: Improving AI tokenization across 104 languages (opens in new tab) Subscribe to the Microsoft Research Podcast : Apple Podcasts Email Android Spotify RSS Feed Transcript [MUSIC] This is Microsoft Research Focus , your quick look at news and cutting-edge research from across Microsoft. I’m Anson Ho, and these are some of the latest advances we’re tracking. Coming up in this edition: how AI is bringing the possibility of a universal translator closer to reality; a breakthrough that solves a 31-year-old mathematical challenge; a new approach to make AI coding agents faster and more efficient; and more. Here’s what’s new. [MUSIC FADES] Internship: Growing expertise, building community At the Microsoft Research lab in Tokyo, research intern Lilika Makabe found opportunities to grow her expertise while helping to shape a new research community. Makabe joined the lab with a background in computer vision and worked alongside researchers exploring robotics and physical intelligence, AI systems that can interpret information and act in the physical world. Her experience highlights how research internships can offer more than technical training. Through hands-on experimentation, interdisciplinary collaboration, and everyday conversations with colleagues from different backgrounds, Makabe expanded her research perspective while contributing to the lab’s growing community. You can read about her experience on the Microsoft Research blog. [TRANSITION MUSIC] Breaking the language barrier with AI For decades, science fiction has imagined a world where language barriers no longer stand in the way of communication. For example, in 1967, Star Trek introduced the fictional Universal Translator. Now, advances in AI are bringing that possibility closer to reality. In a new conversation, Microsoft Applied Science Manager Jinyu Li explores how AI is advancing the prospect of communication across languages, the progress researchers have made, and the challenges that remain. To learn more, catch the full episode of the podcast Our Digital Life , available to listen or watch on YouTube and podcast platforms. [TRANSITION MUSIC] Solving a 31-year-old mathematics challenge For the last 31 years, the KLS conjecture has been one of the central open problems in high-dimensional geometry. But not anymore. New research has resolved the conjecture. This removes a major theoretical obstacle to understanding the efficiency of randomized algorithms used across science and computing. The breakthrough establishes a universal principle for log-concave distributions: simple flat cuts can identify their narrowest bottlenecks within a fixed factor, regardless of dimension. The results have been independently validated, and the proof has also been formally verified using computer-assisted methods. Learn more about this breakthrough on the Microsoft Research blog. [TRANSITION MUSIC] Making AI coding agents more efficient Coding agents can help when writing and modifying code, but long sessions can max out the amount of information an AI model can process at once. As a result, coding agents will summarize earlier interactions in a resource-intensive process known as context compaction. A new study looked at 13.5 million coding sessions and found fewer than 8% required context compaction. Yet those sessions accounted for 44% of total AI processing costs. To address this challenge, researchers developed COMPACTIONBENCH. COMPACTIONBENCH is a benchmark for evaluating context compaction during long-running coding tasks. They also introduced APEC, a method that prepares summaries in the background instead of interrupting an agent’s work. In evaluations, APEC improved coding performance while reducing costs by up to 25.4% and execution time by 9.6%. [TRANSITION MUSIC] Improving AI tokenization across 104 languages Before AI models can process text, they break it into smaller units called tokens. How that text is divided can affect both efficiency and performance, especially across different languages. Most tokenizers are designed to compress text as efficiently as possible. But a new study suggests that compression alone isn’t enough. Researchers introduced the Latent Core Tokenizer, or LCT, which identifies reusable components of words before building a shared vocabulary across languages. In evaluations spanning 104 languages, LCT produced more linguistically meaningful tokens than leading alternatives while maintaining comparable efficiency across languages. It also improved model performance across four multilingual benchmarks. The findings suggest that better tokenization depends not just on how much text can be compressed, but on how well the underlying structure of language is preserved. [MUSIC] And that’s your Microsoft Research Focus . From the research culture and the collaborations driving discovery to producing more linguistically meaningful tokens, these are just a few of the developments researchers are exploring across Microsoft. Want to learn more and stay connected? Explore the latest research, discover the people behind it, and keep tabs on the ideas shaping what’s next by visiting aka.ms/MicrosoftResearch (opens in new tab) and follow Microsoft Research on all major social platforms. I’m Anson Ho, and thanks for tuning in. We’ll see you at the next Microsoft Research Focus. [MUSIC FADES] Show more Opens in a new tab Related publications Latent Core Tokenizer: Compress, but Meaningfully Benchmarking Long-Horizon Agent Context Compaction with CompactionBench Meet the authors Anson Ho Principal Program Manager, Microsoft Research Learn more Research Areas Artificial intelligence Human language technologies Related videos Episode 14: Breaking the Language Barrier — How AI Speech Translation Is Rewriting Our Digital Lives",
+      "published_at": "2026-11-12T21:31:57+00:00",
+      "retrieved_at": "2026-11-14T19:11:29.125996+00:00",
+      "sha256": "016db0de44a59b539b6802f2ae05e83c8bf26df8411888e069d517f6dab47ff3"
+    }
+  ],
+  "image": {
+    "topic": "Microsoft Research Focus – Edition #98",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/NOIRLab_HQ_Server_Racks_%286V6A0402-CC%29.tiff/lossy-page1-1280px-NOIRLab_HQ_Server_Racks_%286V6A0402-CC%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0402-CC).tiff",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "author": "NOIRLab/NSF/AURA/T. Slovinský",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Ilustración de bastidores de servidores informáticos con luces LED azules y verdes encendidas, representando infraestructura tecnológica e inteligencia artificial.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-14T19:12:02.265526+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2023-07-09 23:33:46",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "NOIRLab HQ Server Racks (6V6A0402-CC)",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Servers|NOIRLab Images|NOIRLab Headquarters|NOIRLab files uploaded by OptimusPrimeBot",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Server racks at the NOIRLab Headquarters Computer Server Room in Tucson, Arizona.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "5 October 2022, 13:57 (upload date)",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://noirlab.edu/public/images/6V6A0402-CC\">NOIRLab HQ Server Racks</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "NOIRLab/NSF/AURA/T. Slovinský",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Attribution": {
+        "value": "NOIRLab",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "29176615d84ce7cb287fba4239227e710bab7f0fbc274a821fa3829392d4430e"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">Un repaso a las últimas investigaciones de Microsoft muestra progresos en traducción universal, resolución matemática y la eficiencia de agentes de programación.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/NOIRLab_HQ_Server_Racks_%286V6A0402-CC%29.tiff/lossy-page1-1280px-NOIRLab_HQ_Server_Racks_%286V6A0402-CC%29.tiff.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Ilustración de bastidores de servidores informáticos con luces LED azules y verdes encendidas, representando infraestructura tecnológica e inteligencia artificial.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">NOIRLab/NSF/AURA/T. Slovinský, vía <a href=\"https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0402-CC).tiff\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Nuevas herramientas y enfoques en investigación</h2><p>El episodio número 98 del podcast Microsoft Research Focus, presentado por Anson Ho, detalla avances recientes en áreas como la inteligencia artificial, la traducción automática y la resolución de problemas matemáticos complejos. Entre los temas destacados figuran la optimización de agentes de programación y el estudio de la tokenización multilingüe.</p><h2>Resolución de un desafío matemático de 31 a\\u00f1os</h2><p>Una de las principales novedades científicas es la resolución de la conjetura KLS, un problema abierto en geometría de alta dimensión que se mantuvo durante 31 años. Este avance elimina un obstáculo teórico para comprender la eficiencia de los algoritmos aleatorios empleados en diversas disciplinas científicas.</p><h2>Eficiencia en agentes de programación y el m\\u00e9todo APEC</h2><p>Un estudio analizado en la edición examina 13,5 millones de sesiones de codificación y señala que menos del 8% requirieron compactación de contexto, aunque estas concentraron el 44% de los costos totales de procesamiento. Para mitigar este inconveniente, los investigadores crearon COMPACTIONBENCH como banco de pruebas e introdujeron APEC, un método que prepara resúmenes en segundo plano para reducir costos y tiempos de ejecución.</p><h2>Tokenizaci\\u00f3n orientada a la estructura ling\\u00fc\\u00edstica</h2><p>En el ámbito del procesamiento de texto, los investigadores presentaron el Latent Core Tokenizer (LCT). A diferencia de los sistemas tradicionales centrados exclusivamente en la compresi\\u00f3n, LCT identifica componentes reutilizables de las palabras para construir un vocabulario compartido en 104 idiomas, mejorando el rendimiento en diversos puntos de referencia multiling\\u00fcs.</p><h2>Experiencias de investigaci\\u00f3n en Tokio</h2><p>El bolet\\u00edn tambi\\u00e9n destaca la trayectoria de la becaria de investigaci\\u00f3n Lilika Makabe en el laboratorio de Microsoft Research en Tokio. Su labor combin\\u00f3 antecedentes en visi\\u00f3n por computador con sistemas de inteligencia artificial orientados a interpretar y actuar en el entorno f\\u00edsico.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/\">Microsoft Research Focus – Edition #98 - Microsoft Research</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-14.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html\">Ingeniería de contexto: por qué darle más información a la IA no siempre ayuda</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li></ul></div>",
+  "news_published_at": "2026-11-12T21:31:57+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "5dff302441b50de1af56b59bdd8c6d9d37f788a2be3ce2edd6ff0d89c3947d6b",
+  "validation_sha256": "38673e27ac1b7476067c6ffb71922306a4ea7e55255d1e0cec0e9619c02aa23e"
+}

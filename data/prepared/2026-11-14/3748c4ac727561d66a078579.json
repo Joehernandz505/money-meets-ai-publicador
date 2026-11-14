@@ -1,0 +1,221 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Detectar errores en Go con Gemini y un solucionador de restricciones",
+    "lead": "El 12 de noviembre de 2026, Karl Weinmeister detalló una técnica para combinar el modelo Gemini 4 Argon y el solucionador Z3 con el fin de hallar fallos de desbordamiento en programas en Go que la pruebas de fuzzing tradicionales no detectan.",
+    "person": "",
+    "facts": [],
+    "image_query": "computer processor circuit board",
+    "sections": [
+      {
+        "heading": "De la compilación al análisis con un solucionador",
+        "paragraphs": [
+          "El 12 de noviembre de 2026 se dio a conocer una metodología orientada a la programación en Go que busca resolver limitaciones de las pruebas automáticas convencionales. Cuando un programa realiza operaciones con porciones de memoria o índices, el compilador inserta comprobaciones de límites para evitar fallos graves en tiempo de ejecución. Aquellos controles que el optimizador no logra descartar se convierten en puntos de potencial bloqueo.",
+          "Para examinar estos puntos de manera sistemática, el proceso compila funciones clave a lenguaje de ensamblador y utiliza el modelo Gemini 4 Argon con el fin de traducir los posibles caminos de error a reglas comprensibles para un solucionador de restricciones como Z3. Aunque este sistema no constituye una prueba matemática absoluta de corrección, permite razonar sobre el flujo de control y sintetizar ejemplos concretos de errores que la herramienta de pruebas puede ejecutar directamente."
+        ]
+      },
+      {
+        "heading": "Por qué fallan las pruebas de fuzzing habituales",
+        "paragraphs": [
+          "Durante la experimentación se identificaron situaciones donde las pruebas automatizadas estándar omiten errores evidentes. Por ejemplo, al evaluar operaciones que suman variables de menor tamaño antes de validar su longitud, el sistema puede desbordar los límites previstos sin activar el mecanismo de pánico si la porción de memoria evaluada conserva capacidad sobrante.",
+          "Las herramientas de fuzzing suelen suministrar datos que mantienen espacio adicional en las estructuras, por lo que el programa procesa bytes adicionales sin detenerse de forma inmediata. Al restringir explícitamente la capacidad de la porción de memoria para que coincida con su longitud actual, cualquier acceso fuera de rango provoca el bloqueo esperado y permite que las pruebas detecten el fallo con rapidez."
+        ]
+      },
+      {
+        "heading": "Aplicación práctica en herramientas y funciones puras",
+        "paragraphs": [
+          "Para aplicar esta clase de análisis en proyectos complejos como una interfaz de línea de comandos en Go, es necesario separar la lógica central de las operaciones de entrada y salida, el manejo de archivos o la red. Aislar las funciones puras y los ayudantes de procesamiento permite que el solucionador examine rutinas específicas sin verse obstaculizado por el tamaño total del programa compilado.",
+          "En pruebas realizadas sobre componentes encargados de validar líneas o aplicar reemplazos generados por inteligencia artificial, el solucionador localizó solapamientos y desbordamientos que requerían validaciones adicionales de entrada. Al incluir los guardianes necesarios en cada función modular, la primera respuesta del solucionador condujo directamente a errores reproducibles."
+        ]
+      },
+      {
+        "heading": "Alcance y limitaciones del método propuesto",
+        "paragraphs": [
+          "Este enfoque ofrece una alternativa intermedia entre la verificación formal exhaustiva y las pruebas aleatorias, requiriendo un tiempo aproximado de un minuto por función analizada. No obstante, se trata de una técnica orientada a errores lógicos en porciones de código aisladas, por lo que no resulta adecuada para identificar problemas de concurrencia, interbloqueos o condiciones de carrera.",
+          "Los desarrolladores que experimentan con modelos y asistentes de programación pueden consultar recursos adicionales sobre optimización y análisis de código para evaluar qué enfoque se adapta mejor a cada tipo de proyecto."
+        ]
+      },
+      {
+        "heading": "Para seguir entendiendo",
+        "paragraphs": [
+          "Las herramientas de asistencia mediante inteligencia artificial abarcan desde la generación de contenido hasta el análisis riguroso de código fuente y la optimización de procesos de desarrollo. Conocer los fundamentos técnicos y las limitaciones de cada solución ayuda a interpretar correctamente sus resultados en entornos de producción."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "Karl Weinmeister publicó el 12 de noviembre de 2026 una técnica para cazar errores en Go usando Gemini y un solucionador de restricciones.",
+        "evidence_id": "e-49aba09d73bd-0",
+        "source_url": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
+        "quote": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver\n            \n            \n            - Google Developers Blog Catch Go bugs that fuzzing misses with Gemini and a constraint solver NOV. 12, 2026 Karl Weinmeister Director, Developer Relations Share Facebook Twitter LinkedIn Mail I help lead Google's agent skills program , currently with 175 agent skills that supplement community collections like go-skills . To keep that many skill files consistent, I wrote skill-lint, a standalone Go CLI that checks SKILL.md files and applies LLM-generated line edits before they ship. Even with skill-lint's own unit and fuzz test suite, a small slice or line-number mistake inside its Markdown parsers or edit applier can sit dormant until an unusual file or edit range triggers a runtime panic in the linter. ",
+        "source_start": 0,
+        "source_end": 822
+      },
+      {
+        "claim": "Gemini 4 Argon tradujo las rutas de los bloqueos a reglas para el solucionador Z3.",
+        "evidence_id": "e-49aba09d73bd-822",
+        "source_url": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
+        "quote": "In Go, every slice or index operation that can panic at runtime compiles down to an explicit bounds-check trap in machine code, after the compiler's optimizer strips out the checks it can already rule out. To hunt for crashes, I compiled key functions from my code to see which panic traps survived optimization, and Gemini 4 Argon translated the path to each trap into rules for the Z3 constraint solver . An LLM-written solver model isn't a sound proof system, but it gives the agent an independent way to reason about control flow and synthesize concrete Go reproducers, and every crash it finds is real because go test runs the offending bytes directly. That workflow caught all three bugs I planted in test parsers and turned up three latent bugs in skill-lint. In this post, I'll walk through how the Gemini and Z3 pipeline works, why go test -fuzz missed two of those crashes (and the one-line change that fixes it), and where this approach fits in a day-to-day Go workflow. ",
+        "source_start": 822,
+        "source_end": 1804
+      },
+      {
+        "claim": "El solucionador Z3 devolvió una contraejemplo de 59 bytes para ParseTwoChunkFrame con un desbordamiento de suma en enteros.",
+        "evidence_id": "e-49aba09d73bd-7730",
+        "source_url": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
+        "quote": "Argon turned those instructions into a Z3 query asking whether a fresh slice of up to 64 bytes can pass the guard and still fail the endBody check at 0x0092 : import z3\r\n\r\ns = z3.Solver()\r\nlength, capacity = z3.BitVecs(\"length capacity\", 64)\r\nb0, b1, hdrLen8, bodyLen8 = z3.BitVecs(\"b0 b1 hdrLen8 bodyLen8\", 8)\r\n\r\nwrapped_sum64 = z3.ZeroExt(56, hdrLen8 + bodyLen8) + z3.BitVecVal(4, 64)\r\nend_hdr64 = z3.BitVecVal(4, 64) + z3.ZeroExt(56, hdrLen8)\r\nend_body64 = end_hdr64 + z3.ZeroExt(56, bodyLen8)\r\n\r\ns.add(z3.UGE(length, 4), z3.ULE(length, 64), capacity == length)\r\ns.add(b0 == 0xA5, b1 == 0x5A)\r\ns.add(z3.UGE(length, wrapped_sum64), z3.ULE(end_hdr64, capacity))\r\ns.add(z3.UGT(end_body64, capacity))  # panic at 0x0092\r\nassert s.check() == z3.sat\r\nprint(s.model()) Python Copied Z3 returned a 59-byte counterexample with hdrLen = 48 and bodyLen = 236 : their uint8 sum wraps from 284 down to 28 (so 28 + 4 ≤ 59 passes the guard), and buf[endHdr:endBody] then slices to index 288 and panics. ",
+        "source_start": 7730,
+        "source_end": 8721
+      },
+      {
+        "claim": "Z3 detectó un fallo en ApplyReplacementChunks porque la ordenación por línea inicial no impedía que dos fragmentos se solaparan.",
+        "evidence_id": "e-49aba09d73bd-11279",
+        "source_url": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
+        "quote": "The sharpest was in ApplyReplacementChunks , which validates LLM-generated {StartLine, EndLine} edits against the initial line count and sorts them bottom-to-top so earlier edits don't shift later line numbers: for _, c := range chunks {\r\n\tif c.StartLine < 1 || c.EndLine > len(lines) || c.StartLine > c.EndLine {\r\n\t\treturn nil\r\n\t}\r\n}\r\nsort.Slice(chunks, func(i, j int) bool {\r\n\treturn chunks[i].StartLine > chunks[j].StartLine\r\n})\r\nfor _, c := range chunks {\r\n\tlines = append(lines[:c.StartLine-1],\r\n\t\tappend(c.Replacement, lines[c.EndLine:]...)...)\r\n} Go Copied Z3 immediately returned sat because sorting by StartLine doesn't prevent two chunks from overlapping. In the extracted helper, which checks bounds once up front, replacing lines 3 and 4 of a 4-line file with one line shrinks lines to 3 elements, so a second chunk spanning lines 2 through 4 evaluates lines[4:] and panics with slice bounds out of range [4:3] . ",
+        "source_start": 11279,
+        "source_end": 12204
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "3748c4ac727561d66a078579",
+  "sources": [
+    {
+      "url": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
+      "title": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver\n            \n            \n            - Google Developers Blog",
+      "text": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver\n            \n            \n            - Google Developers Blog Catch Go bugs that fuzzing misses with Gemini and a constraint solver NOV. 12, 2026 Karl Weinmeister Director, Developer Relations Share Facebook Twitter LinkedIn Mail I help lead Google's agent skills program , currently with 175 agent skills that supplement community collections like go-skills . To keep that many skill files consistent, I wrote skill-lint, a standalone Go CLI that checks SKILL.md files and applies LLM-generated line edits before they ship. Even with skill-lint's own unit and fuzz test suite, a small slice or line-number mistake inside its Markdown parsers or edit applier can sit dormant until an unusual file or edit range triggers a runtime panic in the linter. In Go, every slice or index operation that can panic at runtime compiles down to an explicit bounds-check trap in machine code, after the compiler's optimizer strips out the checks it can already rule out. To hunt for crashes, I compiled key functions from my code to see which panic traps survived optimization, and Gemini 4 Argon translated the path to each trap into rules for the Z3 constraint solver . An LLM-written solver model isn't a sound proof system, but it gives the agent an independent way to reason about control flow and synthesize concrete Go reproducers, and every crash it finds is real because go test runs the offending bytes directly. That workflow caught all three bugs I planted in test parsers and turned up three latent bugs in skill-lint. In this post, I'll walk through how the Gemini and Z3 pipeline works, why go test -fuzz missed two of those crashes (and the one-line change that fixes it), and where this approach fits in a day-to-day Go workflow. How the solver pipeline works A recent post from Anthropic showed how formal verification catches latent bugs in C and C++ by having frontier AI models write machine-checked Rocq proofs across OSS-Fuzz libraries. Instead of sampling random inputs like a fuzzer, a formal tool works backward from each failure condition to solve for the exact input that triggers it. Full theorem proving is still too heavy for most day-to-day Go projects, so I wanted to see how much of that bug-hunting power an agent can get from an LLM and a constraint solver in about a minute per function. In C and C++, reading or writing past the end of a buffer corrupts memory. Go catches out-of-bounds access at runtime instead, compiling every slice or index operation it can't prove safe into an explicit branch to runtime.panicBounds that panics, crashing the process unless recovered. Before generating machine code, Go's SSA prove pass already eliminates most of those checks by tracking slice lengths and loop variables. That optimization pass leaves behind only the runtime.panicBounds traps the compiler couldn't rule out on its own, giving the solver a short list of candidate crash sites to target. I compiled each target with GOOS=linux GOARCH=riscv64 go build -gcflags=\"-S -d=ssa/check_bce/debug=1\" ( -S prints the assembly listing and ssa/check_bce/debug=1 logs every surviving bounds check) and passed both the Go source and the disassembly to the model. Looking at Go source alone, you can't see which bounds checks the compiler already removed or where a register gets truncated to 8 bits; in the disassembly, both show up. I targeted RISC-V because it's the instruction set Anthropic's post targets for its Rocq proofs, and Go cross-compiles to it out of the box. From there, Argon read the Go source and disassembly and returned a Z3 script modeling the path to each surviving trap, along with a patched function whenever it flagged a bug. Z3 then checked whether those constraints could be satisfied, and whenever it found a crashing input, go test replayed those bytes against the real function. Using an LLM saved me from translating assembly into solver constraints by hand. Argon's translation dominated the runtime, at about a minute per function, while Z3 itself finished in milliseconds. Go's SSA compiler strips out provably safe bounds checks first. Gemini 4 Argon then models the remaining traps for Z3 to check. When to trust the solver Anthropic's approach relies on interactive theorem proving , where experts model machine semantics and Rocq checks LLM-generated proofs against those rules. In contrast, my workflow uses a constraint solver based on satisfiability modulo theories (SMT) , relying on Argon to translate assembly directly into Z3 constraints. While a constraint solver doesn't provide a complete correctness proof without a semantic model, it is highly effective for finding bugs. Z3's check-sat command returns sat when input constraints can be satisfied and unsat when they cannot. A sat answer (\"definitely buggy\") comes with concrete bytes aimed at the trap, and go test runs them against the real function. Once go test panics, you have a concrete bug reproducer regardless of whether Argon's model was sound. Like a Bloom filter for bugs, an unsat answer only means \"maybe correct.\" Trading away a correctness proof is what makes the approach so practical: you get most of the bug-finding value of formal methods for a tiny fraction of the effort. Anthropic's setup proved no-crash properties on whole binaries under a 64 MB budget; I checked individual functions on fresh 64-byte slices where cap(buf) == len(buf) , so any slice past len(buf) panics. (If you want the full-binary Rocq setup for Go, theorem-labs/oss-verify includes a Go 1.27 runtime overlay that makes the runtime single-threaded and deterministic.) For the fuzzing baseline, I ran unseeded go test -fuzz on Go 1.27.3 against each planted bug: one 3-second run and three 60-second runs, each with a fresh fuzz cache so a short time budget wouldn't explain a miss. Finding a planted bug in assembly I started with three safe parsers to make sure the pipeline didn't flag clean code. The compiler's prove pass removed every bounds check in a TOML key parser on its own, and Z3 returned unsat on the remaining traps in an HTTP header scanner and a varint decoder. Then I wrote three parsers with subtle panics. Here's the first one, ParseTwoChunkFrame : func ParseTwoChunkFrame(buf []byte) ([]byte, []byte) {\r\n\tif len(buf) < 4 || buf[0] != 0xA5 || buf[1] != 0x5A {\r\n\t\treturn nil, nil\r\n\t}\r\n\thdrLen, bodyLen := buf[2], buf[3]\r\n\ttotal := hdrLen + bodyLen\r\n\tif int(total)+4 > len(buf) {\r\n\t\treturn nil, nil\r\n\t}\r\n\tendHdr := 4 + int(hdrLen)\r\n\tendBody := endHdr + int(bodyLen)\r\n\treturn buf[4:endHdr], buf[endHdr:endBody]\r\n} Go Copied In the RISC-V disassembly, the bug is much easier to see: 0x0060  ADD    X16, X9, X5                 ; X5 = hdrLen + bodyLen\r\n0x0064  MOVBU  X5, X5                      ; TRUNCATE to uint8: X5 = X5 & 0xff\r\n0x0068  ADDI   $4, X5, X5                  ; X5 = int(total) + 4\r\n0x006a  BLT    X11, X5, 0x00bc             ; guard: if len(buf) < X5, return nil, nil\r\n0x006e  MOV    X9, X11                     ; X11 = int(hdrLen)\r\n0x0070  MOV    X16, X14                    ; X14 = int(bodyLen)\r\n0x0072  ADD    X14, X11, X9                ; X9 = int(hdrLen) + int(bodyLen) (unmasked!)\r\n0x0076  ADDI   $4, X11, X16                ; X16 = endHdr = 4 + int(hdrLen)\r\n0x007a  BLTU   X12, X16, 0x00ec            ; if cap(buf) < endHdr -> runtime.panicBounds\r\n...\r\n0x0090  ADDI   $4, X9, X9                  ; X9 = endBody = 4 + int(hdrLen) + int(bodyLen)\r\n0x0092  BLTU   X12, X9, 0x00e8             ; if cap(buf) < endBody -> runtime.panicBounds Plain text Copied total := hdrLen + bodyLen adds two uint8 values, so MOVBU wraps the sum at 256 before the length guard checks it, while endBody adds the full 64-bit ints. Argon turned those instructions into a Z3 query asking whether a fresh slice of up to 64 bytes can pass the guard and still fail the endBody check at 0x0092 : import z3\r\n\r\ns = z3.Solver()\r\nlength, capacity = z3.BitVecs(\"length capacity\", 64)\r\nb0, b1, hdrLen8, bodyLen8 = z3.BitVecs(\"b0 b1 hdrLen8 bodyLen8\", 8)\r\n\r\nwrapped_sum64 = z3.ZeroExt(56, hdrLen8 + bodyLen8) + z3.BitVecVal(4, 64)\r\nend_hdr64 = z3.BitVecVal(4, 64) + z3.ZeroExt(56, hdrLen8)\r\nend_body64 = end_hdr64 + z3.ZeroExt(56, bodyLen8)\r\n\r\ns.add(z3.UGE(length, 4), z3.ULE(length, 64), capacity == length)\r\ns.add(b0 == 0xA5, b1 == 0x5A)\r\ns.add(z3.UGE(length, wrapped_sum64), z3.ULE(end_hdr64, capacity))\r\ns.add(z3.UGT(end_body64, capacity))  # panic at 0x0092\r\nassert s.check() == z3.sat\r\nprint(s.model()) Python Copied Z3 returned a 59-byte counterexample with hdrLen = 48 and bodyLen = 236 : their uint8 sum wraps from 284 down to 28 (so 28 + 4 ≤ 59 passes the guard), and buf[endHdr:endBody] then slices to index 288 and panics. Why Go's fuzzer missed a 1-in-5 crash At 59 bytes, 19.4% of all possible (hdrLen, bodyLen) pairs trigger this crash. Yet a 3-second fuzz run missed it, and so did three 60-second runs. Go checks a slice expression like buf[endHdr:endBody] against the slice's capacity, not its length, and Go's fuzzer rarely passes a slice without spare capacity. In a 10-second probe of 386,741 fuzz calls, 89% of inputs were views into a shared ~100 MB buffer, and only 0.07% had cap == len . With that much spare capacity, endBody (at most 514) never exceeds cap(buf) , so the buggy parser returns bytes past the end of buf instead of panicking. The second target, ExtractQuotedToken , hit the same blind spot when a trailing backslash pushed the index one byte past len(buf) . Z3 caught it immediately with the 2-byte input []byte{'\"', '\\\\'} , while the fuzzer absorbed the overrun in spare capacity. Clipping capacity to length with a full slice expression turns any slice past len into a panic: f.Fuzz(func(t *testing.T, data []byte) {\r\n\tdata = data[:len(data):len(data)] // cap == len: slicing past the end now panics\r\n\tParseTwoChunkFrame(data)\r\n}) Go Copied After that change, the fuzzer crashed both ParseTwoChunkFrame and ExtractQuotedToken in all three runs (median 0.28 s and 0.17 s). The third target, ParseMagicPacket , was a control because its signed int8 length bug panics on a negative index regardless of capacity, and the fuzzer found it in every run either way. Fuzzing still can't give you an unsat signal across the remaining paths, which is how I checked the three safe parsers and Argon's patches. Clipping slice capacity to length fixes the fuzzer's blind spot on both overrun bugs, while Argon and Z3 catch all three crashes and check each patched parser. Running it on skill-lint Next, I pointed the pipeline at skill-lint itself. A whole Go CLI is too large to hand to a solver directly. Even a 10-line parser links 1,559 symbols from the Go runtime, and the 28 MB skill-lint binary has 32,321 symbols in total. Following Functional Core, Imperative Shell , I left CLI flags, network calls, and file I/O to go test -fuzz and go test -race , and ran the solver only on pure functions and slice helpers extracted from file-reading code. Pull parsing and slice math into pure functions for the solver, and leave file I/O, CLI flags, and network calls to standard fuzzing and race detection. Of the five functions I tested, two scanners came back unsat (including a CRLF line splitter with six surviving bounds checks), and the other three had bugs. The sharpest was in ApplyReplacementChunks , which validates LLM-generated {StartLine, EndLine} edits against the initial line count and sorts them bottom-to-top so earlier edits don't shift later line numbers: for _, c := range chunks {\r\n\tif c.StartLine < 1 || c.EndLine > len(lines) || c.StartLine > c.EndLine {\r\n\t\treturn nil\r\n\t}\r\n}\r\nsort.Slice(chunks, func(i, j int) bool {\r\n\treturn chunks[i].StartLine > chunks[j].StartLine\r\n})\r\nfor _, c := range chunks {\r\n\tlines = append(lines[:c.StartLine-1],\r\n\t\tappend(c.Replacement, lines[c.EndLine:]...)...)\r\n} Go Copied Z3 immediately returned sat because sorting by StartLine doesn't prevent two chunks from overlapping. In the extracted helper, which checks bounds once up front, replacing lines 3 and 4 of a 4-line file with one line shrinks lines to 3 elements, so a second chunk spanning lines 2 through 4 evaluates lines[4:] and panics with slice bounds out of range [4:3] . In the shipped ApplyChunks , a per-iteration bounds check turns that case into a misleading range error, while overlapping chunks that stay within len(lines) silently overwrite the earlier edit. Rejecting overlapping chunks after the sort fixes both. The other two bugs were similar accounting errors. In the local fixer, target line numbers were checked once per violation before the inner chunk loop applied deletions that shrank the slice (a latent panic if a fixer ever returns a second chunk after a deletion, though DeleteLineFix only returns one today). In the prompt packer, a truncation check reserved a flat 100 bytes for a ~70-byte wrapper plus file path, overshooting the 2 MB context budget in the shipped code when a path exceeds about 30 bytes and panicking in the extracted helper. When you check a function modularly like this, the target has to include its own entry-point guards (like the bounds check and sort in ApplyReplacementChunks ). If an internal helper assumes preconditions that are only enforced by its caller or stated in a doc comment, Z3 will happily invent inputs that violate them. Because each extracted helper included its entry guards, false positives weren't an issue: across all six buggy functions in my tests, the first sat assignment Z3 returned triggered a real panic in go test without needing to filter out non-crashing candidates or loop back into the solver. Once I pulled these helpers away from file I/O, a 3-second fuzz run caught all three bugs too. To make sure Argon wasn't leaning on source comments in my test files, I also reran the skill-lint targets with all comments stripped; Argon and Z3 still caught all three bugs and returned unsat on the two scanners and all three patches. Where this fits in a Go workflow Staying entirely inside the target language makes a whole class of bugs hard for an agent to see. When an LLM reviews Go source directly, a line like if int(total)+4 > len(buf) looks like a textbook bounds check, and when it runs go test -fuzz , target-language runtime details like spare slice capacity or multi-step precondition checks can hide the crash indefinitely. Asking the agent to translate Go and assembly into a constraint solver forces a change of representation that strips away surface syntax and makes every bit width and slice bound explicit, while go test turns any solver hit back into a concrete Go reproducer. For most Go code, fuzzing pure helpers with slice capacity clipped to length will catch bounds bugs in seconds. A solver is worth the extra minute on the traps that survive both the compiler's range prover and a quick fuzz run, especially in parsers and editors that compute offsets from multi-field headers or line ranges. Single-threaded solver models don't see data races or deadlocks, so concurrent code still belongs with the race detector , deterministic concurrency testing , and Go 1.27's goroutine leak profiles . If you're experimenting with solvers or coding agents on Go, let's compare notes on X or LinkedIn . posted in: AI Cloud How-To Guides Best Practices Problem-Solving Learn Solve formal-methods z3 constraint-solver testing golang Resources gemini Previous Next Related Posts Mobile Web Tutorials How-To Guides A2UI 1.0: Build delightful, fast, reliable, agentic experiences NOV. 11, 2026 AI Cloud How-To Guides Industry Trends Cost per task: Using cheap classifiers to route across Gemini models and thinking levels NOV. 3, 2026 AI Cloud Case Studies Influence How Agent Anomaly Detection scores on benchmarks we didn't write NOV. 12, 2026",
+      "published_at": "2026-11-12",
+      "retrieved_at": "2026-11-14T19:12:18.835423+00:00",
+      "sha256": "beedb95cdd18888afb4a764fbd8944d30f991b7f4ae71d825eab49c7dd46659c"
+    }
+  ],
+  "image": {
+    "topic": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Technomatic_Multiform_Z80_2nd_processor_circuit_board_%28top%29.jpg/1280px-Technomatic_Multiform_Z80_2nd_processor_circuit_board_%28top%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Technomatic_Multiform_Z80_2nd_processor_circuit_board_(top).jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Chris Whytehead",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Placa de circuito impreso verde con componentes electrónicos y microchips, ilustrando conceptos de hardware y depuración de software.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-14T19:14:03.894164+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2011-12-15 16:18:01",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Technomatic Multiform Z80 2nd processor circuit board (top)",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Taken with Canon PowerShot S30|Self-published work|Items with VRTS permission confirmed|Chris's Acorns|Technomatic Multiform Z80 2nd processor",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Technomatic Multiform Z80 2nd processor circuit board (top). The Technomatical Multiform <a href=\"https://en.wikipedia.org/wiki/Z80\" class=\"extiw\" title=\"en:Z80\">Z80</a> second processor has a 4MHz Z80A CPU, 64K of RAM and a CP/M-like OS called OSM. It connects to the BBC micro via the 1MHz bus. It uses the BBC discs and can support 8271 or 1770 disc controllers and single or double density disc drives. It supported multiple CP/M disc formats.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "between circa 2004 and circa 2011<div style=\"display: none;\">date QS:P,+2050-00-00T00:00:00Z/7,P1319,+2004-00-00T00:00:00Z/9,P1326,+2011-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://acorn.chriswhy.co.uk/8bit_Upgrades/Technomatic_MultiformZ80HiRes.html\">Chris's Acorns: Technomatic Multiform Z80 2nd processor HiRes</a> <a rel=\"nofollow\" class=\"external text\" href=\"http://acorn.chriswhy.co.uk/8bit_Upgrades/Technomatic_MultiformEHR.jpg\">Direct</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "Chris Whytehead",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 3.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Attribution": {
+        "value": "Chris Whytehead, <a rel=\"nofollow\" class=\"external text\" href=\"http://chrisacorns.computinghistory.org.uk/\">Chris's Acorns</a> – CC-BY-SA-3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "6a1f3aafd46d1fd164eca7a0a20b011f10d6959b936d34e2c30d7d4aca1e192c"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 12 de noviembre de 2026, Karl Weinmeister detalló una técnica para combinar el modelo Gemini 4 Argon y el solucionador Z3 con el fin de hallar fallos de desbordamiento en programas en Go que la pruebas de fuzzing tradicionales no detectan.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Technomatic_Multiform_Z80_2nd_processor_circuit_board_%28top%29.jpg/1280px-Technomatic_Multiform_Z80_2nd_processor_circuit_board_%28top%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Placa de circuito impreso verde con componentes electrónicos y microchips, ilustrando conceptos de hardware y depuración de software.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Chris Whytehead, vía <a href=\"https://commons.wikimedia.org/wiki/File:Technomatic_Multiform_Z80_2nd_processor_circuit_board_(top).jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>De la compilación al análisis con un solucionador</h2><p>El 12 de noviembre de 2026 se dio a conocer una metodología orientada a la programación en Go que busca resolver limitaciones de las pruebas automáticas convencionales. Cuando un programa realiza operaciones con porciones de memoria o índices, el compilador inserta comprobaciones de límites para evitar fallos graves en tiempo de ejecución. Aquellos controles que el optimizador no logra descartar se convierten en puntos de potencial bloqueo.</p><p>Para examinar estos puntos de manera sistemática, el proceso compila funciones clave a lenguaje de ensamblador y utiliza el modelo Gemini 4 Argon con el fin de traducir los posibles caminos de error a reglas comprensibles para un solucionador de restricciones como Z3. Aunque este sistema no constituye una prueba matemática absoluta de corrección, permite razonar sobre el flujo de control y sintetizar ejemplos concretos de errores que la herramienta de pruebas puede ejecutar directamente.</p><h2>Por qué fallan las pruebas de fuzzing habituales</h2><p>Durante la experimentación se identificaron situaciones donde las pruebas automatizadas estándar omiten errores evidentes. Por ejemplo, al evaluar operaciones que suman variables de menor tamaño antes de validar su longitud, el sistema puede desbordar los límites previstos sin activar el mecanismo de pánico si la porción de memoria evaluada conserva capacidad sobrante.</p><p>Las herramientas de fuzzing suelen suministrar datos que mantienen espacio adicional en las estructuras, por lo que el programa procesa bytes adicionales sin detenerse de forma inmediata. Al restringir explícitamente la capacidad de la porción de memoria para que coincida con su longitud actual, cualquier acceso fuera de rango provoca el bloqueo esperado y permite que las pruebas detecten el fallo con rapidez.</p><h2>Aplicación práctica en herramientas y funciones puras</h2><p>Para aplicar esta clase de análisis en proyectos complejos como una interfaz de línea de comandos en Go, es necesario separar la lógica central de las operaciones de entrada y salida, el manejo de archivos o la red. Aislar las funciones puras y los ayudantes de procesamiento permite que el solucionador examine rutinas específicas sin verse obstaculizado por el tamaño total del programa compilado.</p><p>En pruebas realizadas sobre componentes encargados de validar líneas o aplicar reemplazos generados por inteligencia artificial, el solucionador localizó solapamientos y desbordamientos que requerían validaciones adicionales de entrada. Al incluir los guardianes necesarios en cada función modular, la primera respuesta del solucionador condujo directamente a errores reproducibles.</p><h2>Alcance y limitaciones del método propuesto</h2><p>Este enfoque ofrece una alternativa intermedia entre la verificación formal exhaustiva y las pruebas aleatorias, requiriendo un tiempo aproximado de un minuto por función analizada. No obstante, se trata de una técnica orientada a errores lógicos en porciones de código aisladas, por lo que no resulta adecuada para identificar problemas de concurrencia, interbloqueos o condiciones de carrera.</p><p>Los desarrolladores que experimentan con modelos y asistentes de programación pueden consultar recursos adicionales sobre optimización y análisis de código para evaluar qué enfoque se adapta mejor a cada tipo de proyecto.</p><h2>Para seguir entendiendo</h2><p>Las herramientas de asistencia mediante inteligencia artificial abarcan desde la generación de contenido hasta el análisis riguroso de código fuente y la optimización de procesos de desarrollo. Conocer los fundamentos técnicos y las limitaciones de cada solución ayuda a interpretar correctamente sus resultados en entornos de producción.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/\">Catch Go bugs that fuzzing misses with Gemini and a constraint solver\n            \n            \n            - Google Developers Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-14.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html\">Gemini 4 Argon apunta al código y la ciberseguridad con un despliegue gradual</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html\">Costo por tarea: cómo elegir modelos Gemini y niveles de razonamiento</a></li></ul></div>",
+  "news_published_at": "2026-11-12",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "5dff302441b50de1af56b59bdd8c6d9d37f788a2be3ce2edd6ff0d89c3947d6b",
+  "validation_sha256": "6b17b0c44ad3d5416c56b727009332908869598ce57691833f03f3af179cc189"
+}

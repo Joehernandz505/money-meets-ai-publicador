@@ -1,0 +1,96 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Warhammer 40,000: Dawn of War IV y otras novedades llegan a GeForce NOW",
+    "lead": "La plataforma de juegos en la nube de NVIDIA incorpora nuevos títulos y actualizaciones tecnológicas durante el mes de noviembre de 2026.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack",
+    "sections": [
+      {
+        "heading": "La llegada de un título de estrategia a la nube",
+        "paragraphs": [
+          "El 12 de noviembre de 2026, NVIDIA anunció las novedades semanales de su servicio GeForce NOW, destacando la futura llegada del videojuego de estrategia en tiempo real Warhammer 40,000: Dawn of War IV. Desarrollado por KING Art Games y publicado por Deep Silver, el título estará disponible en la plataforma coincidiendo con su lanzamiento en Steam el 3 de diciembre de 2026.",
+          "El juego regresa a los combates a gran escala y la construcción de bases, permitiendo a los usuarios comandar distintas facciones a través de más de 70 misiones de campaña que se pueden jugar de forma individual o cooperativa."
+        ]
+      },
+      {
+        "heading": "Actualizaciones gráficas y rendimiento en streaming",
+        "paragraphs": [
+          "El servicio de NVIDIA continúa incorporando mejoras tecnológicas, entre las que destaca la evolución de la tecnología DLSS 5 con el modelo de renderizado neuronal guiado en 3D. Títulos como War Thunder y Where Winds Meet incorporan soporte para esta característica en noviembre de 2026.",
+          "Estas capacidades gráficas permiten mejorar el realismo y el rendimiento, beneficiando especialmente a los miembros Ultimate que transmiten contenidos utilizando equipos en la nube equipados con la tarjeta gráfica GeForce RTX 5080."
+        ]
+      },
+      {
+        "heading": "Ampliación del catálogo de juegos y opciones",
+        "paragraphs": [
+          "Junto con el anuncio principal, la plataforma incorpora otros títulos recientes durante la semana, abarcando diversas plataformas y opciones de juego para los usuarios. Asimismo, se celebran efemérides como el vigésimo aniversario de la unidad de procesamiento gráfico GeForce 8800 GTX con una demostración jugable.",
+          "La disponibilidad de los juegos en el servicio puede variar a medida que se completan las tareas de integración en los servidores tras su publicación oficial en las respectivas tiendas digitales."
+        ]
+      },
+      {
+        "heading": "Funcionamiento del juego en remoto",
+        "paragraphs": [
+          "El acceso a través de la nube permite ejecutar los juegos en dispositivos compatibles como ordenadores personales, ordenadores Mac y consolas portátiles, trasladando la carga de descargas y actualizaciones a la infraestructura del proveedor.",
+          "Esta modalidad de funcionamiento evita la ocupación de espacio de almacenamiento local en los equipos de los usuarios para los archivos de los videojuegos, priorizando el uso de la conexión a internet."
+        ],
+        "table": {
+          "caption": "Resumen de elementos destacados en la actualización",
+          "headers": [
+            "Elemento",
+            "Detalle"
+          ],
+          "rows": [
+            [
+              "Juego destacado",
+              "Warhammer 40,000: Dawn of War IV"
+            ],
+            [
+              "Fecha de lanzamiento en Steam",
+              "3 de diciembre de 2026"
+            ],
+            [
+              "Tecnología gráfica",
+              "DLSS 5 con renderizado neuronal 3D"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Perspectiva sobre el juego en la nube",
+        "paragraphs": [
+          "Una comparación editorial ayuda a comprender el modelo: alquilar un espacio de procesamiento totalmente equipado evita tener que actualizar constantemente el hardware personal, de forma similar a utilizar una infraestructura compartida en lugar de adquirir equipos dedicados para cada tarea exigente.",
+          "Para los jugadores interesados en probar las capacidades de las modalidades Performance o Ultimate antes de comprometerse a una suscripción mensual prolongada, el servicio ofrece opciones de pases de acceso temporal."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Warhammer 40,000: Dawn of War IV llega a GeForce NOW.",
+        "evidence_id": "e-d122a46cb3bd-0"
+      },
+      {
+        "claim": "El juego se lanza en Steam el jueves 3 de diciembre.",
+        "evidence_id": "e-d122a46cb3bd-0"
+      },
+      {
+        "claim": "War Thunder recibe soporte para DLSS 5 a mediados de noviembre.",
+        "evidence_id": "e-d122a46cb3bd-973"
+      }
+    ]
+  },
+  "topic": {
+    "title": "A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW",
+    "sources": [
+      "https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming/"
+    ],
+    "date": "2026-11-12T14:00:59+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
