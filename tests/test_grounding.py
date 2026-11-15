@@ -142,7 +142,8 @@ class GroundingTests(unittest.TestCase):
     def test_api_contract_failure_does_not_retry_another_topic(self):
         blogger = Mock(refresh_token_expires_in=None)
         blogger.posts.return_value = []
-        with patch.object(agent, 'activation_valid'), \
+        with patch.object(agent.Path, 'exists', return_value=False), \
+             patch.object(agent, 'activation_valid'), \
              patch.object(agent, 'Blogger', return_value=blogger), \
              patch.object(agent, 'verified_topic', side_effect=agent.ModelUnavailable('HTTP 400')) as topics:
             with self.assertRaises(agent.ModelUnavailable):
