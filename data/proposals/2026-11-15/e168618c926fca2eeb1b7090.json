@@ -1,0 +1,104 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Mary Jackson: ingeniería y oportunidades en la NASA",
+    "lead": "Mary Jackson superó barreras de segregación y género para convertirse en la primera mujer afroamericana en trabajar como ingeniera en la NASA, marcando una trayectoria de ciencia y servicio.",
+    "person": "Mary Jackson",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "25 de mayo de 1921."
+      },
+      {
+        "label": "Lugar",
+        "value": "Hampton, Virginia, Estados Unidos."
+      },
+      {
+        "label": "Formación",
+        "value": "Bachillerato en ciencias en matemáticas y ciencias físicas, Hampton Institute, 1942."
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Especialista en efectos de capa límite en vehículos aeroespaciales y promotora de la igualdad de oportunidades."
+      },
+      {
+        "label": "Proyectos",
+        "value": "West Area Computers, Supersonic Pressure Tunnel, Federal Women’s Program."
+      },
+      {
+        "label": "Actualización",
+        "value": "15 de noviembre de 2026."
+      }
+    ],
+    "image_query": "aerospace engineering wind tunnel",
+    "sections": [
+      {
+        "heading": "Formación y primeros años en Virginia",
+        "paragraphs": [
+          "Mary Winston Jackson nació en Hampton, Virginia, el 25 de mayo de 1921. Cursó sus estudios en la escuela George P. Phenix, donde se graduó con honores antes de ingresar en el Hampton Institute.",
+          "En 1942 obtuvo su título universitario en matemáticas y ciencias físicas. Antes de unirse al NACA, trabajó como profesora en Maryland y desempeñó varios puestos administrativos."
+        ]
+      },
+      {
+        "heading": "Del cálculo manual al túnel supersónico",
+        "paragraphs": [
+          "En 1951 ingresó en el laboratorio Langley del NACA, integrándose en el grupo segregado West Area Computers bajo la supervisión de Dorothy Vaughan.",
+          "Dos años después, aceptó una plaza de cálculo junto al ingeniero Kazimierz Czarnecki en el túnel de presión supersónica de 4 por 4 pies, adquiriendo experiencia práctica en experimentos."
+        ]
+      },
+      {
+        "heading": "La primera ingeniera afroamericana de la NASA",
+        "paragraphs": [
+          "Para ascender a ingeniera, necesitaba completar cursos de matemáticas y física de nivel de posgrado impartidos en la entonces segregada escuela secundaria de Hampton.",
+          "Tras solicitar un permiso especial al Ayuntamiento de Hampton, cursó las materias exigidas y, en 1958, se convirtió en la primera mujer afroamericana ingeniera de la NASA."
+        ]
+      },
+      {
+        "heading": "Investigación técnica y cambio hacia la igualdad",
+        "paragraphs": [
+          "Su especialidad investigativa se centró en la compleja aerodinámica de los efectos de capa límite en vehículos a velocidades supersónicas.",
+          "Hacia 1975 ya había escrito o coescrito doce publicaciones técnicas. En 1979 optó por un cambio profesional para servir como administradora en el campo de la igualdad de oportunidades."
+        ]
+      },
+      {
+        "heading": "Gestión de programas y legado histórico",
+        "paragraphs": [
+          "De regreso en Langley tras su preparación en la sede de la NASA, asumió el rol de gerente del Programa de Mujeres Federales, impulsando la contratación y promoción de científicas.",
+          "Falleció en febrero de 2005 a los 83 años, y su figura cobró renovada notoriedad pública con el libro y la película de 2016 y 2017 titulados Figuras ocultas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/katherine-johnson-las-matematicas.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/margaret-hamilton-ingenieria-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Mary Jackson nació en Hampton, Virginia, en 1921.",
+        "evidence_id": "e-4664746a8575-0"
+      },
+      {
+        "claim": "Se graduó del Hampton Institute en 1942 con un título en matemáticas y ciencias físicas.",
+        "evidence_id": "e-4664746a8575-0"
+      },
+      {
+        "claim": "En 1958 se convirtió en la primera mujer afroamericana ingeniera de la NASA.",
+        "evidence_id": "e-4664746a8575-1742"
+      },
+      {
+        "claim": "Falleció en Hampton el 11 de febrero de 2005 a la edad de 83 años.",
+        "evidence_id": "e-4664746a8575-3490"
+      }
+    ]
+  },
+  "topic": {
+    "person": "Mary Jackson",
+    "title": "Mary Jackson: ingeniería y oportunidades en la NASA",
+    "sources": [
+      "https://www.nasa.gov/history/mary-w-jackson/"
+    ]
+  },
+  "category": "Biografías",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

@@ -1,0 +1,82 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Avances de Microsoft Research: traductor universal, matemáticas y eficiencia en IA",
+    "lead": "El último episodio de Microsoft Research Focus repasa los avances recientes en traducción automática, la resolución de un problema matemático histórico y métodos para reducir el costo de los agentes de programación.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack laboratory",
+    "sections": [
+      {
+        "heading": "Nuevas perspectivas en investigación y desarrollo",
+        "paragraphs": [
+          "El 12 de noviembre de 2026, Microsoft Research publicó la edición número 98 de su boletín y podcast informativo, presentado por Anson Ho. El espacio recopila los trabajos más recientes en áreas como inteligencia artificial, robótica y matemáticas aplicadas, ofreciendo un panorama sobre las herramientas que exploran los investigadores de la compañía."
+        ]
+      },
+      {
+        "heading": "Acercando la traducción universal y la robótica",
+        "paragraphs": [
+          "Entre los temas destacados se encuentra el progreso hacia la posibilidad de contar con un traductor universal impulsado por inteligencia artificial. El Applied Science Manager de Microsoft, Jinyu Li, aborda en una nueva conversación los retos actuales y los avances comunicativos entre distintos idiomas.",
+          "Por otra parte, el laboratorio de Microsoft Research en Tokio muestra la trayectoria de investigadoras como Lilika Makabe, quien combina su experiencia previa en visión por computador con proyectos relacionados con la robótica y la inteligencia física, permitiendo que los sistemas interpreten y actúen en entornos reales."
+        ]
+      },
+      {
+        "heading": "Resolución de un desafío matemático de 31 años",
+        "paragraphs": [
+          "Un hito destacado en el ámbito teórico es la resolución de la conjetura de KLS, que durante los últimos 31 años se había mantenido como uno de los problemas abiertos centrales en la geometría de alta dimensión.",
+          "Este avance elimina un obstáculo teórico para comprender la eficiencia de los algoritmos aleatorios empleados en diversas disciplinas científicas. La demostración establece un principio universal para las distribuciones log-cóncavas y ha sido verificada de forma independiente mediante métodos asistidos por computadora."
+        ]
+      },
+      {
+        "heading": "Eficiencia en agentes de programación y el estudio de contextos",
+        "paragraphs": [
+          "Las herramientas que ayudan a escribir y modificar código pueden enfrentarse a limitaciones cuando las sesiones son muy largas, lo que obliga al modelo a resumir interacciones previas mediante un proceso intensivo conocido como compactación de contexto.",
+          "Un estudio reciente analizó 13.5 millones de sesiones de programación y descubrió que menos del 8 % requerían esta compactación, pero estas concentraban el 44 % de los costos totales de procesamiento de IA. Para abordar este inconveniente, los investigadores desarrollaron Compactionbench, un banco de pruebas para evaluar la compactación, junto con un método denominado APEC que prepara resúmenes en segundo plano, reduciendo los costos hasta en un 25.4 % y el tiempo de ejecución en un 9.6 %."
+        ]
+      },
+      {
+        "heading": "Nuevos enfoques en la tokenización de idiomas",
+        "paragraphs": [
+          "Antes de procesar texto, los modelos de IA lo dividen en unidades más pequeñas llamadas tokens. Si bien la mayoría de los tokenizadores buscan comprimir la información con la máxima eficiencia, una nueva investigación sugiere que esto no es suficiente.",
+          "Los científicos introdujeron el Latent Core Tokenizer o LCT, capaz de identificar componentes reutilizables de las palabras antes de construir un vocabulario compartido. En evaluaciones con 104 idiomas, LCT generó tokens más significativos desde el punto de vista lingüístico y mejoró el rendimiento del modelo en cuatro puntos de referencia multilingües."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html"
+    ],
+    "claims": [
+      {
+        "claim": "El boletín y podcast Microsoft Research Focus publicó su edición número 98 el 12 de noviembre de 2026.",
+        "evidence_id": "e-d2c52b92776e-0"
+      },
+      {
+        "claim": "La conjetura de KLS fue un problema central abierto en alta dimensión durante 31 años antes de ser resuelta.",
+        "evidence_id": "e-d2c52b92776e-3365"
+      },
+      {
+        "claim": "Un estudio sobre 13.5 millones de sesiones de programación determinó que menos del 8 % requerían compactación de contexto.",
+        "evidence_id": "e-d2c52b92776e-4319"
+      },
+      {
+        "claim": "El método APEC redujo los costos de procesamiento en las sesiones de programación evaluadas hasta en un 25.4 %.",
+        "evidence_id": "e-d2c52b92776e-4319"
+      },
+      {
+        "claim": "El Latent Core Tokenizer fue evaluado en 104 idiomas para mejorar la representación lingüística de los tokens.",
+        "evidence_id": "e-d2c52b92776e-5268"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Microsoft Research Focus – Edition #98",
+    "sources": [
+      "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/"
+    ],
+    "date": "2026-11-12T21:31:57+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

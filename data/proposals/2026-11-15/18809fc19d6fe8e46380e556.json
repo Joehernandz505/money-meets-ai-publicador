@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Sistemas multiagente de Google: avances en ciencia e ingeniería con /teamwork",
+    "lead": "Google Research presentó los resultados recientes de los sistemas multiagente Antigravity /teamwork, combinando modelos Gemini 4 para resolver problemas complejos en matemáticas, ingeniería de software y ciencias moleculares.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack multi agent system",
+    "sections": [
+      {
+        "heading": "Sistemas multiagente para superar límites en razonamiento",
+        "paragraphs": [
+          "El 13 de noviembre de 2026, Vahab Mirrokni, investigador de Google, compartió los avances de las herramientas multiagente de Antigravity /teamwork, diseñadas para potenciar la colaboración entre humanos e inteligencia artificial en la resolución de problemas abiertos en matemáticas, química y programación.",
+          "El diseño de /teamwork aborda dos limitaciones principales de los modelos de lenguaje: la imprevisibilidad en una única generación de respuestas y la pérdida de detalles debido a la dispersión de la atención en ventanas de contexto extensas. Para solucionar esto, el sistema particiona el contexto asignando a cada agente especializado únicamente los archivos y herramientas necesarios."
+        ]
+      },
+      {
+        "heading": "Resolución de conjeturas matemáticas y verificaciones formales",
+        "paragraphs": [
+          "En el ámbito de la teoría de la información y las matemáticas, equipos de Google y de instituciones asociadas utilizaron el patrón Long Proof de /teamwork para resolver por completo la conjetura de Courtade-Kumar de 2013. El proceso incluyó la validación mediante el verificador de pruebas Lean 4, produciendo millones de líneas de código formalizado.",
+          "Asimismo, el marco multiagente LEAP logró formalizaciones completas sin intervención humana en áreas complejas, como las conjeturas de Weil sobre la solución de ecuaciones polinómicas en campos finitos y la reproducción de la prueba de explosión en tiempo finito para las ecuaciones de Navier-Stokes."
+        ]
+      },
+      {
+        "heading": "Descubrimientos moleculares e ingeniería de sistemas",
+        "paragraphs": [
+          "En el área de ciencias experimentales, la combinación de agentes generadores y verificadores permitió resolver problemas complejos en química molecular, como la determinación de la estructura de inhibidores de la proteasa del VIH a partir de datos de resonancia magnética nuclear.",
+          "Por otro lado, en infraestructura de sistemas, el uso de /teamwork y el modelo Argon facilitó la creación de componentes distribuidos de baja latencia como FarArray, logrando mejoras significativas en rendimiento y reducción de memoria en comparación con tecnologías previas sobre TCP."
+        ]
+      },
+      {
+        "heading": "Optimización autónoma y reescritura de código en Rust",
+        "paragraphs": [
+          "Las capacidades de largo plazo permitieron a los equipos entrenar un motor de Go de 9x9 desde cero mediante técnicas de optimización autónoma, alcanzando una progresión notable en Elo en pocos días de ejecución controlada.",
+          "Adicionalmente, el patrón de reescritura de /teamwork facilitó la migración segura de código C++ a Rust en componentes críticos como el microkernel Zircon y el decodificador de video libgav1, logrando que el software resultante superara en velocidad a las implementaciones originales tras la optimización."
+        ]
+      },
+      {
+        "heading": "Disponibilidad para la comunidad investigadora y de desarrollo",
+        "paragraphs": [
+          "Google anunció la apertura de estas herramientas para desarrolladores e investigadores externos, permitiendo el uso de los modelos Gemini 4 junto a /teamwork y /boost dentro del entorno de Antigravity.",
+          "Además, se habilitó un programa de acceso para investigadores académicos que otorga uso gratuito de los niveles más altos de la plataforma durante seis meses, facilitando la adopción de flujos de trabajo multiagente avanzados."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "Vahab Mirrokni compartió los resultados de los sistemas multiagente Antigravity /teamwork el 13 de noviembre de 2026.",
+        "evidence_id": "e-8182b57ed2f2-0"
+      },
+      {
+        "claim": "El marco /teamwork particiona el contexto entregando a cada agente especializado únicamente los archivos y herramientas necesarios.",
+        "evidence_id": "e-8182b57ed2f2-2363"
+      },
+      {
+        "claim": "Los investigadores utilizaron el patrón Long Proof para probar la conjetura de Courtade-Kumar de 2013 en su forma general.",
+        "evidence_id": "e-8182b57ed2f2-3315"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Advancing science & engineering with Antigravity’s /teamwork",
+    "sources": [
+      "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/"
+    ],
+    "date": "2026-11-13T20:47:18+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

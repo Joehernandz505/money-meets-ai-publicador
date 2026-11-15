@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Ampliación del plazo de comentarios para la propuesta de gestión de riesgos de terceros",
+    "lead": "Las agencias reguladoras federales anunciaron la extensión del periodo para recibir observaciones sobre la guía de gestión de riesgos con terceros hasta el 16 de diciembre.",
+    "person": "",
+    "facts": [],
+    "image_query": "financial documents and office desk",
+    "sections": [
+      {
+        "heading": "Extensión del plazo para comentarios",
+        "paragraphs": [
+          "El 13 de noviembre de 2026, la Corporación Federal de Seguro de Depósitos, la Junta de la Reserva Federal, la Administración Nacional de Cooperativas de Crédito y la Oficina del Contralor de la Moneda informaron la ampliación del plazo.",
+          "La fecha límite inicial estaba fijada para el 16 de noviembre, pero se ha extendido hasta el 16 de diciembre para recibir observaciones sobre el proyecto de gestión de riesgos con terceros."
+        ]
+      },
+      {
+        "heading": "Enfoque y supervisión regulatoria",
+        "paragraphs": [
+          "La propuesta normativa surge de la experiencia de supervisión y de los aprendizajes obtenidos al examinar las prácticas institucionales en entidades financieras.",
+          "El texto busca que los bancos y las cooperativas de crédito adapten sus metodologías de control a las características particulares de cada proveedor externo."
+        ]
+      },
+      {
+        "heading": "Naturaleza de la guía propuesta",
+        "paragraphs": [
+          "El documento adopta un enfoque basado en principios y tiene carácter no vinculante, como es habitual en las orientaciones de supervisión financiera.",
+          "Cuando concluya el proceso y la guía sea definitiva, las agencias prevén derogar los textos vigentes para unificar criterios y fomentar la innovación prudente."
+        ]
+      },
+      {
+        "heading": "Revisión específica para la banca comunitaria",
+        "paragraphs": [
+          "De manera separada, la Junta de la Reserva Federal indicó que ampliará también hasta el 16 de diciembre el plazo para comentar la guía destinada a la banca comunitaria tradicional.",
+          "Por su parte, la Administración Nacional de Cooperativas de Crédito planifica realizar revisiones propias para actualizar su normativa cuando resulte necesario."
+        ]
+      },
+      {
+        "heading": "Contactos y siguientes pasos",
+        "paragraphs": [
+          "Las instituciones han habilitado canales de comunicación institucional y publicado los avisos correspondientes en el registro federal para facilitar la participación pública.",
+          "El seguimiento de estas normativas permite a las entidades financieras anticiparse a los cambios en los estándares de cumplimiento y gestión operativa."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/el-fmi-preve-un-crecimiento-mundial-del.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/la-reserva-federal-termina-una-accion.html"
+    ],
+    "claims": [
+      {
+        "claim": "Las agencias reguladoras anunciaron la extensión del periodo de comentarios hasta el 16 de diciembre.",
+        "evidence_id": "e-39e64680792b-1420"
+      },
+      {
+        "claim": "La fecha original para la recepción de comentarios era el 16 de noviembre.",
+        "evidence_id": "e-39e64680792b-1420"
+      },
+      {
+        "claim": "La Reserva Federal anunció por separado la extensión del plazo para la guía de la banca comunitaria.",
+        "evidence_id": "e-39e64680792b-2237"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Agencies extend comment period for proposed third-party risk management guidance ",
+    "sources": [
+      "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm"
+    ],
+    "date": "2026-11-13T21:15:00+00:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

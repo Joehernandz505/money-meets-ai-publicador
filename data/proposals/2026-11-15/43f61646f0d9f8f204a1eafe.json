@@ -1,0 +1,74 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Detectar errores en Go con Gemini y un solucionador de restricciones",
+    "lead": "Google presentó el 12 de noviembre de 2026 una técnica para cazar fallos en programas de Go traduciendo ensamblador a un solucionador de restricciones.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack code",
+    "sections": [
+      {
+        "heading": "Qué novedad presenta el enfoque de Google",
+        "paragraphs": [
+          "El 12 de noviembre de 2026, Google publicó una propuesta para detectar fallos en código Go que el sistema de pruebas automatizadas no alcanza a ver. La técnica combina modelos de inteligencia artificial con un solucionador de restricciones basado en lógica matemática, permitiendo razonar sobre el flujo de control de un programa de manera independiente.",
+          "El procedimiento no pretende ofrecer una prueba matemática completa de corrección, sino funcionar como un método práctico y directo para encontrar errores complejos en poco tiempo, ayudando a desarrolladores a localizar problemas difíciles en analizadores y editores de código."
+        ]
+      },
+      {
+        "heading": "Cómo funciona la traducción y el análisis formal",
+        "paragraphs": [
+          "Para cazar fallos, el proceso compila funciones clave a lenguaje de ensamblador para examinar qué comprobaciones de límites de memoria sobreviven a la optimización del compilador de Go. A continuación, un modelo de inteligencia artificial traduce el código fuente y el ensamblador en un guion de restricciones para el solucionador Z3.",
+          "Este sistema comprueba si las restricciones lógicas pueden satisfacerse. Cuando encuentra una entrada que provoca un fallo, una prueba estándar ejecuta esos bytes directamente contra la función real para confirmar el error con un reproductor concreto."
+        ]
+      },
+      {
+        "heading": "Por qué las pruebas automáticas convencionales fallan",
+        "paragraphs": [
+          "Las herramientas de pruebas basadas en generación de entradas aleatorias suelen pasar por alto ciertos errores porque no suelen generar cortes con capacidad ajustada exactamente al tamaño de los datos. En pruebas realizadas con Go, una gran mayoría de las ejecuciones emplean búferes compartidos con capacidad sobrante, lo que evita que se active un desbordamiento en tiempo de ejecución.",
+          "Al recortar la capacidad del sector de memoria para igualar su longitud exacta, cualquier acceso fuera de rango provoca un fallo inmediato. De esta forma, el solucionador complementa a las pruebas tradicionales al revelar condiciones límite que estas últimas no logran alcanzar por sí solas."
+        ]
+      },
+      {
+        "heading": "Aplicación práctica en proyectos reales",
+        "paragraphs": [
+          "Para evaluar el rendimiento del pipeline en proyectos reales, la herramienta se probó en funciones extraídas de una utilidad de validación en Go. Al separar las funciones puras del código encargado de la E/S de archivos y las llamadas de red, el sistema logró identificar errores lógicos complejos sin verse afectado por la complejidad de todo el binario.",
+          "La limitación principal es que este tipo de modelos de restricciones de hilo único no detectan condiciones de carrera ni interbloqueos, por lo que el código concurrente sigue requiriendo herramientas específicas de análisis de concurrencia y detección de fugas."
+        ]
+      },
+      {
+        "heading": "Para seguir entendiendo",
+        "paragraphs": [
+          "Puedes consultar temas relacionados en <a href=\"https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html\">Ingeniería de contexto: qué información necesita la IA</a> y <a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA y el paso hacia los agentes</a>."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google publicó la propuesta el 12 de noviembre de 2026 para cazar fallos en código Go.",
+        "evidence_id": "e-49aba09d73bd-0"
+      },
+      {
+        "claim": "El solucionador Z3 y la IA se combinan para razonar sobre el control de flujo y sintetizar reproductores de fallos.",
+        "evidence_id": "e-49aba09d73bd-822"
+      },
+      {
+        "claim": "El solucionador modela los restos de comprobaciones de límites que el compilador no pudo eliminar.",
+        "evidence_id": "e-49aba09d73bd-3561"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver",
+    "sources": [
+      "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/"
+    ],
+    "date": "2026-11-12"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
