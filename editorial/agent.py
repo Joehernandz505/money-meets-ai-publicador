@@ -39,6 +39,17 @@ class ModelUnavailable(Blocked):
     pass
 
 
+class BudgetExhausted(Blocked):
+    pass
+
+
+def reserve_model_call(state, day, ceiling):
+    if state['calls'].get(day, 0) >= ceiling:
+        raise BudgetExhausted('Presupuesto diario agotado')
+    state['calls'][day] = state['calls'].get(day, 0) + 1
+    save('data/state.json', state)
+
+
 def require(condition, message):
     if not condition:
         raise Blocked(message)
@@ -281,11 +292,8 @@ class Models:
         require(key, 'Falta GEMINI_API_KEY')
         # Pacific day matches Gemini RPD reset. Count attempts BEFORE sending.
         day = datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
-        calls = self.state['calls'].get(day, 0)
         ceiling = self.config['max_calls_per_day'] + self.config.get('_validation_extra_calls', 0)
-        require(calls < ceiling, 'Presupuesto diario agotado')
-        self.state['calls'][day] = calls + 1
-        save('data/state.json', self.state)
+        reserve_model_call(self.state, day, ceiling)
         model = self.config['gemini_model']
         require(re.fullmatch(r'[a-zA-Z0-9.-]+', model), 'Modelo inválido')
         time.sleep(13)  # <= 5 RPM; no unbounded retries.
@@ -301,23 +309,21 @@ class Models:
                     headers={'x-goog-api-key': key}, timeout=90,
                     json={'contents': [{'parts': parts}],
                           'generationConfig': generation})
-                break
+                if response.status_code != 503 or attempt:
+                    break
+                retry_reason = 'HTTP 503'
             except (requests.Timeout, requests.ConnectionError):
                 if attempt:
                     raise ModelUnavailable('Gemini: conexión o tiempo de espera agotado tras dos intentos')
-                require(self.state['calls'][day] < ceiling, 'Presupuesto diario agotado')
-                # The timed-out request may have reached the provider. Count both
-                # attempts; never retry a Blogger write through this path.
-                self.state['calls'][day] += 1
-                save('data/state.json', self.state)
-                print('Gemini: un reintento de conexión dentro del límite diario', flush=True)
-                time.sleep(13)
+                retry_reason = 'conexión'
+            # Both HTTP and transport retries share one attempt and the daily cap.
+            reserve_model_call(self.state, day, ceiling)
+            print('Gemini: un reintento por ' + retry_reason + ' dentro del límite diario', flush=True)
+            time.sleep(13)
         if not image and response.status_code in (429, 503) and os.getenv('GROQ_FREE_TIER_CONFIRMED') == 'true' and self.config['fallback_model']:
             require(os.getenv('GROQ_API_KEY'), 'Falta clave del respaldo')
             # One fallback attempt, counted in same local ceiling.
-            require(self.state['calls'][day] < ceiling, 'Presupuesto agotado')
-            self.state['calls'][day] += 1
-            save('data/state.json', self.state)
+            reserve_model_call(self.state, day, ceiling)
             response = SESSION.post('https://api.groq.com/openai/v1/chat/completions', timeout=90,
                 headers={'Authorization': 'Bearer ' + os.environ['GROQ_API_KEY']},
                 json={'model': self.config['fallback_model'], 'messages': [{'role': 'user', 'content': prompt}],
@@ -840,10 +846,10 @@ def run(mode):
                 existing.append({'title': article['title'], 'url': '', 'source_urls': [s['url'] for s in sources]})
                 break
             except (Blocked, GroundingError) as error:
-                if isinstance(error, ModelUnavailable):
+                if isinstance(error, (ModelUnavailable, BudgetExhausted)):
                     raise
                 category_errors.append(str(error))
-                if topic_attempt == 1 or 'Presupuesto diario agotado' in str(error):
+                if topic_attempt == 1:
                     raise Blocked('Categoría ' + category + ': ' + ' | '.join(category_errors))
                 print('Tema rechazado; buscando alternativa para ' + category + ': ' + str(error), flush=True)
                 # Exclude the failed candidate from the next discovery, without
@@ -888,6 +894,26 @@ def run(mode):
     save('run/result.json', {'mode': mode, 'day': day, 'prepared': len(prepared), 'retained': len(retained), 'remote_posts': [p['id'] for p in posts]})
 
 
+
+def failure_diagnostics():
+    # Local files only: failure reporting must never call a provider or Blogger.
+    result = {}
+    try:
+        config, state = read('config.json'), read('data/state.json')
+        budget_day = datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
+        day = datetime.now(ZoneInfo(config['timezone'])).date().isoformat()
+        saved = []
+        for path in (ROOT / 'data' / 'prepared' / day).glob('*.json'):
+            item = json.loads(path.read_text(encoding='utf-8'))
+            if item.get('category') in CATEGORIES:
+                saved.append(item['category'])
+        result = {'budget_day': budget_day, 'calls_used': state['calls'].get(budget_day, 0),
+                  'saved_categories': sorted(set(saved))}
+    except (OSError, KeyError, ValueError, TypeError):
+        pass
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--mode', choices=['local', 'draft', 'publish'], default='local')
@@ -897,7 +923,15 @@ def main():
     except (Blocked, GroundingError, requests.RequestException, KeyError, ValueError, TypeError) as error:
         # Do not log raw HTTP exceptions, request URLs containing keys, or response bodies.
         message = str(error) if isinstance(error, (Blocked, GroundingError)) else type(error).__name__ + ': ejecución detenida; revisar configuración o respuesta'
-        save('run/result.json', {'status': 'blocked', 'reason': message, 'mode': args.mode})
+        diagnostics = failure_diagnostics()
+        try:
+            config = read('config.json')
+            diagnostics['calls_limit'] = (config.get('max_validation_calls_per_day', config['max_calls_per_day'])
+                + int(os.getenv('EDITORIAL_VALIDATION_EXTRA_CALLS', '0')) if args.mode == 'draft'
+                else config['max_calls_per_day'])
+        except (OSError, KeyError, ValueError, TypeError):
+            pass
+        save('run/result.json', {'status': 'blocked', 'reason': message, 'mode': args.mode, **diagnostics})
         print(message)
         return 1
     print('Lote completado en modo ' + args.mode)
@@ -906,4 +940,5 @@ def main():
 
 if __name__ == '__main__':
     raise SystemExit(main())
+
 

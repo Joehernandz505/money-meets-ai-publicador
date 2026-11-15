@@ -20,7 +20,7 @@ jobs:
   editorial:
     if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID || secrets.GOOGLE_CLIENT_ID }}
@@ -70,4 +70,5 @@ jobs:
           fi
       # No artifact upload: avoids storage charges and publishing source extracts.
       # Inspect local previews locally; Blogger drafts stay in Blogger.
+
 
