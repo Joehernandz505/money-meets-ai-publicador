@@ -1,0 +1,205 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "TokenEconomizer reduce el costo de los agentes de programación con IA",
+    "lead": "TokenEconomizer es un complemento de código abierto que ayuda a los agentes de programación a recordar lecciones de sesiones previas en un repositorio, recortando costos de forma significativa sin modificar el modelo base.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack code terminal",
+    "sections": [
+      {
+        "heading": "El problema de reiniciar desde cero",
+        "paragraphs": [
+          "Los desarrolladores suelen utilizar agentes de programación basados en inteligencia artificial en los mismos repositorios de código día tras día. Sin embargo, estas herramientas frecuentemente comienzan cada sesión desde cero, lo que provoca la repetición de enfoques fallidos y la carga de herramientas que nunca se utilizan.",
+          "Un análisis en tareas de corrección de errores mostró patrones claros de desperdicio. Después de completar al menos cinco tareas en un repositorio, el treinta por ciento de las llamadas a herramientas repetían acciones anteriores, y las tareas fallidas consumían una parte desproporcionada del gasto total."
+        ]
+      },
+      {
+        "heading": "Cómo opera TokenEconomizer",
+        "paragraphs": [
+          "Desarrollado como un complemento de código abierto por investigadores de UC Berkeley, Microsoft Research y Microsoft Security, TokenEconomizer interviene tras finalizar cada sesión para registrar notas breves y específicas sobre el repositorio.",
+          "El sistema actúa mediante tres mecanismos principales sin alterar el agente subyacente. Primero, utiliza microhabilidades que capturan conocimiento en notas de una sola línea. Segundo, realiza una poda de herramientas para eliminar aquellas que el historial sugiere que no se utilizarán. Tercero, aplica una intervención en bucles de fallo cuando detecta que el agente se queda bloqueado."
+        ]
+      },
+      {
+        "heading": "Resultados en tareas de programación y pruebas",
+        "paragraphs": [
+          "El rendimiento de la herramienta fue evaluado en doscientos setenta y siete tareas de SWE-Bench abarcando seis repositorios diferentes. Al comenzar sin historial previo, TokenEconomizer logró reducir el costo medio por tarea entre un dieciocho con cuatro y un treinta con nueve por ciento en múltiples combinaciones de agentes y modelos.",
+          "Las reducciones de costos se observaron en cada repositorio evaluado, mientras que las tasas de éxito de las tareas se mantuvieron estables o incluso experimentaron mejoras en cuatro de las combinaciones probadas. A medida que se acumula experiencia en el repositorio, los costos acumulados disminuyen de manera constante."
+        ]
+      },
+      {
+        "heading": "Ampliación a desarrollo web y auditoría",
+        "paragraphs": [
+          "Los ahorros no se limitaron al banco de pruebas principal de programación. En tareas secuenciales de desarrollo web, los costos fueron entre un dieciséis y un veintiuno con dos por ciento más bajos al utilizar este complemento de control.",
+          "En el ámbito de la auditoría de seguridad, donde cada tarea se ejecuta en un repositorio completamente nuevo, la reducción osciló entre el seis con cuatro y el diecinueve con seis por ciento, demostrando utilidad en diferentes escenarios de desarrollo."
+        ]
+      },
+      {
+        "heading": "Una vía hacia agentes más eficientes",
+        "paragraphs": [
+          "El enfoque demuestra que la experiencia acumulada puede mejorar la eficiencia computacional de los agentes de software sin necesidad de modificar el modelo de lenguaje subyacente ni requerir claves de API adicionales.",
+          "La herramienta procesa y almacena el aprendizaje directamente en la máquina del desarrollador, abriendo una alternativa accesible para investigar sistemas que se vuelven más solventes a medida que acumulan historial de trabajo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "TokenEconomizer es un complemento de código abierto desarrollado por UC Berkeley, Microsoft Research y Microsoft Security.",
+        "evidence_id": "e-1cfce3747aff-931",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+        "quote": "Yet developers return to the same repositories, giving agents an opportunity to learn from previous work. Without that learning, an agent may repeatedly rediscover how to run tests, load tools it never uses, or spend dozens of turns revisiting the same error. In our paper, TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents , we ask a simple question: can experience in a repository help an agent solve future tasks more efficiently? TokenEconomizer, an open-source plugin from UC Berkeley, Microsoft Research, and Microsoft Security, turns completed sessions into guidance for subsequent ones. It reduces waste without changing the agent or its underlying model, so developers can use it alongside the coding agents they already rely on. Figure 1. Each finished session teaches TokenEconomizer something about the repository, so later sessions cost less tokens. ",
+        "source_start": 931,
+        "source_end": 1820
+      },
+      {
+        "claim": "TokenEconomizer redujo los costos por tarea entre un 18,4 y un 30,9 por ciento en tareas de SWE-Bench.",
+        "evidence_id": "e-1cfce3747aff-4732",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+        "quote": "For each repository, TokenEconomizer started with no prior session history. TokenEconomizer lowered the average cost by 18.4–30.9%, as shown in Figure 3, and saved the most in all 30 repository-combination pairs without performance loss. By contrast, lowering the model’s reasoning effort saved similar or larger amounts but led to substantial performance degradation. Figure 3. On SWE-Bench, TokenEconomizer lowered mean cost per task by 18.4–30.9% across five agent–model combinations (left), while Pass@1 rose in four of them (right). Savings grow as experience accumulates. Early tasks can cost more while TokenEconomizer learns, but cumulative costs fell below the default in every repository by the sixth task, shown inFigure 4. Each mechanism contributes savings on its own, and combining all three delivers the largest reduction. Figure 4. Cumulative cost change relative to default over each repository’s tasks, using Claude Code. ",
+        "source_start": 4732,
+        "source_end": 5672
+      },
+      {
+        "claim": "El 30 por ciento de las llamadas a herramientas repetían una acción anterior tras acumular cinco tareas completadas.",
+        "evidence_id": "e-1cfce3747aff-1820",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+        "quote": "Where the tokens go We first profiled Claude Code on 60 tasks from SWE-Bench, a benchmark of real bug fixes in open-source Python projects, running each repository’s tasks in sequence. Three kinds of waste recurred: Rediscovering the same facts . After a repository had accumulated at least five completed tasks, 30% of tool calls repeated an action from an earlier task in that repository. Only 7% matched an action in another repository’s history. Paying for unused tools . The agent received 23 tool descriptions on every turn, but 16 were never called. Getting stuck on failures . The 17% of tasks that failed accounted for 32% of the spending. We also tested three popular open-source plugins, each built around a fixed cost-saving strategy. Each lowered costs in some repositories but not others. Together, these findings suggest that effective cost control must adapt to the repository, rather than apply the same strategy everywhere. ",
+        "source_start": 1820,
+        "source_end": 2762
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "9a0df4d5de99e657689b7def",
+  "sources": [
+    {
+      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient - Microsoft Research",
+      "text": "At a glance Developers use AI coding agents in the same codebases day after day, yet agents often start each session from scratch: rediscovering familiar facts, loading unused tools, and repeating unsuccessful approaches. TokenEconomizer is an open-source plugin that learns from an agent’s past sessions in a repository to reduce waste in future sessions, without modifying the agent or its underlying model. Across 277 real bug-fixing tasks, TokenEconomizer reduced costs by 18.4–30.9% across multiple AI coding agents. Costs fell in every repository tested, while task success rates remained broadly stable. AI coding agents are increasingly helping developers fix bugs and build features largely on their own, but every interaction with their models consumes tokens. In each session , an agent sends instructions, tool descriptions, and session history to its model. Most efforts to reduce this cost focus on individual tasks. Yet developers return to the same repositories, giving agents an opportunity to learn from previous work. Without that learning, an agent may repeatedly rediscover how to run tests, load tools it never uses, or spend dozens of turns revisiting the same error. In our paper, TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents , we ask a simple question: can experience in a repository help an agent solve future tasks more efficiently? TokenEconomizer, an open-source plugin from UC Berkeley, Microsoft Research, and Microsoft Security, turns completed sessions into guidance for subsequent ones. It reduces waste without changing the agent or its underlying model, so developers can use it alongside the coding agents they already rely on. Figure 1. Each finished session teaches TokenEconomizer something about the repository, so later sessions cost less tokens. Where the tokens go We first profiled Claude Code on 60 tasks from SWE-Bench, a benchmark of real bug fixes in open-source Python projects, running each repository’s tasks in sequence. Three kinds of waste recurred: Rediscovering the same facts . After a repository had accumulated at least five completed tasks, 30% of tool calls repeated an action from an earlier task in that repository. Only 7% matched an action in another repository’s history. Paying for unused tools . The agent received 23 tool descriptions on every turn, but 16 were never called. Getting stuck on failures . The 17% of tasks that failed accounted for 32% of the spending. We also tested three popular open-source plugins, each built around a fixed cost-saving strategy. Each lowered costs in some repositories but not others. Together, these findings suggest that effective cost control must adapt to the repository, rather than apply the same strategy everywhere. PODCAST SERIES Ideas Listen as members of the research community at Microsoft discuss the beliefs that animate their research, the experiences and thinkers that inform it, and the positive human impact it targets. Listen now Opens in a new tab How TokenEconomizer works After each session, TokenEconomizer reads the session’s log and updates what it knows about the repository. It then acts through three mechanisms, using only interfaces the agent already provides, as illustrated in Figure 2. Micro-skills capture repository-specific knowledge in one-line notes. TokenEconomizer identifies recurring patterns across sessions and proposes corresponding notes. They are added to the agent’s starting context only after several sessions have confirmed the pattern, and retires the note if later evidence contradicts it. Tool pruning removes tools that repository history suggests the agent is unlikely to use , while always retaining core tools for running commands and editing files. Removed tools can be restored if needed. Failure-loop intervention watches for an agent that keeps hitting the same failure. A judge model decides whether the agent is truly stuck or still making progress. If it is stuck, the agent gets a short note suggesting a different approach. In the open-source plugin, if the agent is still stuck after the note, TokenEconomizer alerts the developer rather than stopping the work itself. Figure 2. TokenEconomizer works alongside an unchanged coding agent. Micro-skills add learned facts, tool pruning trims the loaded tools, and failure-loop intervention redirects stuck work. Each finished session updates all three. The controller is designed to revise its decisions as new evidence arrives. Reported savings also account for the cost of TokenEconomizer’s own model calls. Saving costs in every repository We evaluated TokenEconomizer on 277 SWE-Bench tasks from six repositories, using five different AI coding agent and model combinations. For each repository, TokenEconomizer started with no prior session history. TokenEconomizer lowered the average cost by 18.4–30.9%, as shown in Figure 3, and saved the most in all 30 repository-combination pairs without performance loss. By contrast, lowering the model’s reasoning effort saved similar or larger amounts but led to substantial performance degradation. Figure 3. On SWE-Bench, TokenEconomizer lowered mean cost per task by 18.4–30.9% across five agent–model combinations (left), while Pass@1 rose in four of them (right). Savings grow as experience accumulates. Early tasks can cost more while TokenEconomizer learns, but cumulative costs fell below the default in every repository by the sixth task, shown inFigure 4. Each mechanism contributes savings on its own, and combining all three delivers the largest reduction. Figure 4. Cumulative cost change relative to default over each repository’s tasks, using Claude Code. Starting with no history, every repository becomes cheaper by the sixth task. The savings also carried over to sequential web development, with costs 16.0–21.2% lower on Web-Bench. On security auditing, where every task is in a new repository, costs were 6.4–19.6% lower. Looking ahead TokenEconomizer opens a path toward coding agents that learn not only how to solve tasks, but also how to spend computation more effectively. Its lightweight controller shows how experience can improve efficiency without changing the underlying agent or model. The open-source plugin makes these directions accessible to developers and researchers. It is designed to run alongside existing AI coding agents without modifying their underlying models, requires no API key of its own, and keeps what it learns on the developer’s machine. We invite the community to use it as a starting point for exploring agents that become more resourceful with experience, adapting how they work, as well as what they know. Read the paper Access the code View the project Opens in a new tab Related publications TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents Meet the authors Aaron J. Li Research Intern Weijia Xu Senior Researcher Learn more Chandan Singh Staff Research Scientist Voyage AI Learn more Zixiao Chen Jeevana Priya Inala Senior Researcher Learn more Bin Yu Professor UC Berkeley Learn more Ion Stoica Professor University of California, Berkeley Learn more Michel Galley Senior Principal Research Manager Learn more Jianfeng Gao Technical Fellow & Corporate Vice President Learn more Research Areas Artificial intelligence Programming languages and software engineering Related labs Microsoft Research Redmond",
+      "published_at": "2026-11-16T17:01:35+00:00",
+      "retrieved_at": "2026-11-16T23:23:44.689403+00:00",
+      "sha256": "c3069a53e34bd7a7364bef46d880e05e5e39d34abea305044c59151015a79202"
+    }
+  ],
+  "image": {
+    "topic": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Computer_Laboratory.jpg/1280px-Computer_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Computer_Laboratory.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Kiruthikapalani",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Sala de informática con múltiples escritorios de madera, ordenadores con monitores negros y sillas de oficina negras.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-16T23:24:30.273904+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2025-10-22 10:01:55",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Computer Laboratory",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Computer classrooms|Self-published work|Computers in India|Classrooms in India|Unidentified locations in Karnataka|Educational institutions in India photographed in 2025|India photographs taken on 2025-10-22|Empty rooms in India",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Computer lab",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "Taken on 22 October 2025, 13:46:29",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\">Self-photographed</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kiruthikapalani\" title=\"User:Kiruthikapalani\">Kiruthikapalani</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "36dccc1b4c2af82711ef756e50a20ef8da1c0a049cf319d67f4e01da90290e29"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">TokenEconomizer es un complemento de código abierto que ayuda a los agentes de programación a recordar lecciones de sesiones previas en un repositorio, recortando costos de forma significativa sin modificar el modelo base.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Computer_Laboratory.jpg/1280px-Computer_Laboratory.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Sala de informática con múltiples escritorios de madera, ordenadores con monitores negros y sillas de oficina negras.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Kiruthikapalani, vía <a href=\"https://commons.wikimedia.org/wiki/File:Computer_Laboratory.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>El problema de reiniciar desde cero</h2><p>Los desarrolladores suelen utilizar agentes de programación basados en inteligencia artificial en los mismos repositorios de código día tras día. Sin embargo, estas herramientas frecuentemente comienzan cada sesión desde cero, lo que provoca la repetición de enfoques fallidos y la carga de herramientas que nunca se utilizan.</p><p>Un análisis en tareas de corrección de errores mostró patrones claros de desperdicio. Después de completar al menos cinco tareas en un repositorio, el treinta por ciento de las llamadas a herramientas repetían acciones anteriores, y las tareas fallidas consumían una parte desproporcionada del gasto total.</p><h2>Cómo opera TokenEconomizer</h2><p>Desarrollado como un complemento de código abierto por investigadores de UC Berkeley, Microsoft Research y Microsoft Security, TokenEconomizer interviene tras finalizar cada sesión para registrar notas breves y específicas sobre el repositorio.</p><p>El sistema actúa mediante tres mecanismos principales sin alterar el agente subyacente. Primero, utiliza microhabilidades que capturan conocimiento en notas de una sola línea. Segundo, realiza una poda de herramientas para eliminar aquellas que el historial sugiere que no se utilizarán. Tercero, aplica una intervención en bucles de fallo cuando detecta que el agente se queda bloqueado.</p><h2>Resultados en tareas de programación y pruebas</h2><p>El rendimiento de la herramienta fue evaluado en doscientos setenta y siete tareas de SWE-Bench abarcando seis repositorios diferentes. Al comenzar sin historial previo, TokenEconomizer logró reducir el costo medio por tarea entre un dieciocho con cuatro y un treinta con nueve por ciento en múltiples combinaciones de agentes y modelos.</p><p>Las reducciones de costos se observaron en cada repositorio evaluado, mientras que las tasas de éxito de las tareas se mantuvieron estables o incluso experimentaron mejoras en cuatro de las combinaciones probadas. A medida que se acumula experiencia en el repositorio, los costos acumulados disminuyen de manera constante.</p><h2>Ampliación a desarrollo web y auditoría</h2><p>Los ahorros no se limitaron al banco de pruebas principal de programación. En tareas secuenciales de desarrollo web, los costos fueron entre un dieciséis y un veintiuno con dos por ciento más bajos al utilizar este complemento de control.</p><p>En el ámbito de la auditoría de seguridad, donde cada tarea se ejecuta en un repositorio completamente nuevo, la reducción osciló entre el seis con cuatro y el diecinueve con seis por ciento, demostrando utilidad en diferentes escenarios de desarrollo.</p><h2>Una vía hacia agentes más eficientes</h2><p>El enfoque demuestra que la experiencia acumulada puede mejorar la eficiencia computacional de los agentes de software sin necesidad de modificar el modelo de lenguaje subyacente ni requerir claves de API adicionales.</p><p>La herramienta procesa y almacena el aprendizaje directamente en la máquina del desarrollador, abriendo una alternativa accesible para investigar sistemas que se vuelven más solventes a medida que acumulan historial de trabajo.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/\">TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient - Microsoft Research</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-16.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html\">Ingeniería de contexto: por qué darle más información a la IA no siempre ayuda</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li></ul></div>",
+  "news_published_at": "2026-11-16T17:01:35+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "5dff302441b50de1af56b59bdd8c6d9d37f788a2be3ce2edd6ff0d89c3947d6b",
+  "validation_sha256": "b3c3002580953feee55d63d5197376ad70d93d260d03b325ddc66ce63db7f5e5"
+}

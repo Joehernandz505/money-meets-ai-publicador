@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "TokenEconomizer reduce el costo de los agentes de programación con IA",
+    "lead": "TokenEconomizer es un complemento de código abierto que ayuda a los agentes de programación a recordar lecciones de sesiones previas en un repositorio, recortando costos de forma significativa sin modificar el modelo base.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack code terminal",
+    "sections": [
+      {
+        "heading": "El problema de reiniciar desde cero",
+        "paragraphs": [
+          "Los desarrolladores suelen utilizar agentes de programación basados en inteligencia artificial en los mismos repositorios de código día tras día. Sin embargo, estas herramientas frecuentemente comienzan cada sesión desde cero, lo que provoca la repetición de enfoques fallidos y la carga de herramientas que nunca se utilizan.",
+          "Un análisis en tareas de corrección de errores mostró patrones claros de desperdicio. Después de completar al menos cinco tareas en un repositorio, el treinta por ciento de las llamadas a herramientas repetían acciones anteriores, y las tareas fallidas consumían una parte desproporcionada del gasto total."
+        ]
+      },
+      {
+        "heading": "Cómo opera TokenEconomizer",
+        "paragraphs": [
+          "Desarrollado como un complemento de código abierto por investigadores de UC Berkeley, Microsoft Research y Microsoft Security, TokenEconomizer interviene tras finalizar cada sesión para registrar notas breves y específicas sobre el repositorio.",
+          "El sistema actúa mediante tres mecanismos principales sin alterar el agente subyacente. Primero, utiliza microhabilidades que capturan conocimiento en notas de una sola línea. Segundo, realiza una poda de herramientas para eliminar aquellas que el historial sugiere que no se utilizarán. Tercero, aplica una intervención en bucles de fallo cuando detecta que el agente se queda bloqueado."
+        ]
+      },
+      {
+        "heading": "Resultados en tareas de programación y pruebas",
+        "paragraphs": [
+          "El rendimiento de la herramienta fue evaluado en doscientos setenta y siete tareas de SWE-Bench abarcando seis repositorios diferentes. Al comenzar sin historial previo, TokenEconomizer logró reducir el costo medio por tarea entre un dieciocho con cuatro y un treinta con nueve por ciento en múltiples combinaciones de agentes y modelos.",
+          "Las reducciones de costos se observaron en cada repositorio evaluado, mientras que las tasas de éxito de las tareas se mantuvieron estables o incluso experimentaron mejoras en cuatro de las combinaciones probadas. A medida que se acumula experiencia en el repositorio, los costos acumulados disminuyen de manera constante."
+        ]
+      },
+      {
+        "heading": "Ampliación a desarrollo web y auditoría",
+        "paragraphs": [
+          "Los ahorros no se limitaron al banco de pruebas principal de programación. En tareas secuenciales de desarrollo web, los costos fueron entre un dieciséis y un veintiuno con dos por ciento más bajos al utilizar este complemento de control.",
+          "En el ámbito de la auditoría de seguridad, donde cada tarea se ejecuta en un repositorio completamente nuevo, la reducción osciló entre el seis con cuatro y el diecinueve con seis por ciento, demostrando utilidad en diferentes escenarios de desarrollo."
+        ]
+      },
+      {
+        "heading": "Una vía hacia agentes más eficientes",
+        "paragraphs": [
+          "El enfoque demuestra que la experiencia acumulada puede mejorar la eficiencia computacional de los agentes de software sin necesidad de modificar el modelo de lenguaje subyacente ni requerir claves de API adicionales.",
+          "La herramienta procesa y almacena el aprendizaje directamente en la máquina del desarrollador, abriendo una alternativa accesible para investigar sistemas que se vuelven más solventes a medida que acumulan historial de trabajo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "TokenEconomizer es un complemento de código abierto desarrollado por UC Berkeley, Microsoft Research y Microsoft Security.",
+        "evidence_id": "e-1cfce3747aff-931"
+      },
+      {
+        "claim": "TokenEconomizer redujo los costos por tarea entre un 18,4 y un 30,9 por ciento en tareas de SWE-Bench.",
+        "evidence_id": "e-1cfce3747aff-4732"
+      },
+      {
+        "claim": "El 30 por ciento de las llamadas a herramientas repetían una acción anterior tras acumular cinco tareas completadas.",
+        "evidence_id": "e-1cfce3747aff-1820"
+      }
+    ]
+  },
+  "topic": {
+    "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+    "sources": [
+      "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/"
+    ],
+    "date": "2026-11-16T17:01:35+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

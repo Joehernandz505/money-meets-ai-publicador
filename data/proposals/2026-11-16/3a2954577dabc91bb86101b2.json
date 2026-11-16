@@ -1,0 +1,90 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Google Search actualiza su motor con el modelo Gemini 4 Hydrogen para búsquedas complejas",
+    "lead": "El 12 de noviembre de 2026, Google anunció la integración global de Gemini 4 Hydrogen en su buscador para mejorar la comprensión de preguntas complejas y mostrar respuestas más visuales.",
+    "person": "",
+    "facts": [],
+    "image_query": "search engine interface laptop",
+    "sections": [
+      {
+        "heading": "Novedad y disponibilidad global",
+        "paragraphs": [
+          "El 12 de noviembre de 2026, Google presentó la llegada de Gemini 4 Hydrogen a su buscador web con un despliegue global para todos los usuarios. La compañía calificó esta actualización como una de las más relevantes realizadas hasta la fecha en su motor de búsqueda para ofrecer respuestas más precisas, visuales e intuitivas ante consultas cotidianas."
+        ]
+      },
+      {
+        "heading": "Razonamiento y consultas simultáneas",
+        "paragraphs": [
+          "El nuevo modelo mejora la capacidad de seguimiento de instrucciones y el uso de herramientas informáticas integradas. Con esta tecnología, el buscador puede interpretar consultas divididas en varias partes, corregir errores tipográficos complejos y procesar solicitudes con un lenguaje completamente natural.",
+          "Además, el sistema utiliza una técnica de ramificación de consultas que realiza búsquedas simultáneas en múltiples subtemas relacionados. Esto permite conectar al usuario con una variedad más amplia de sitios web y recursos externos que podrían pasar desapercibidos en una consulta convencional."
+        ],
+        "table": {
+          "caption": "Evolución y características de la actualización en el buscador",
+          "headers": [
+            "Componente",
+            "Función principal"
+          ],
+          "rows": [
+            [
+              "Gemini 4 Hydrogen",
+              "Procesamiento de consultas complejas y de múltiples partes"
+            ],
+            [
+              "Ramificación de consultas",
+              "Búsqueda simultánea en subtemas para ampliar fuentes"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Respuestas visuales y estructuradas",
+        "paragraphs": [
+          "La interfaz del buscador adapta sus resultados para mostrar contenidos más fáciles de examinar de forma rápida. Entre las novedades destacan una mayor cantidad de imágenes, respuestas estructuradas y tablas comparativas diseñadas específicamente según las necesidades detectadas en cada petición.",
+          "Estas capacidades gráficas e informativas buscan ordenar los datos recopilados para facilitar la lectura y el contraste de información directamente en la página de resultados."
+        ]
+      },
+      {
+        "heading": "Comprensión de idiomas y acceso",
+        "paragraphs": [
+          "El rendimiento mejorado del modelo se extiende a todos los idiomas compatibles con los sistemas de inteligencia artificial de la empresa. Esto garantiza que las respuestas mantengan un alto nivel de matiz y utilidad sin importar el idioma en el que el usuario formule su pregunta.",
+          "Cualquier persona puede probar estas funciones actualizadas ingresando directamente a Google Search para plantear sus preguntas más detalladas y comprobar el funcionamiento de las nuevas herramientas de razonamiento."
+        ]
+      },
+      {
+        "heading": "Contexto y uso responsable",
+        "paragraphs": [
+          "Las herramientas de asistencia basadas en modelos generativos operan de manera experimental y requieren una verificación constante por parte del usuario. Aunque el sistema facilita el acceso a enlaces y datos estructurados, comprobar la pertinencia de las fuentes sigue siendo un paso fundamental para confirmar la veracidad de los datos obtenidos en la web."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/gemini-notebook-como-investigar-con-tus.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Search anunció la llegada de Gemini 4 Hydrogen el 12 de noviembre de 2026.",
+        "evidence_id": "e-c35fe346abec-0"
+      },
+      {
+        "claim": "El modelo Hydrogen amplía la capacidad de comprensión para preguntas complejas y de múltiples partes.",
+        "evidence_id": "e-c35fe346abec-900"
+      },
+      {
+        "claim": "La actualización incluye una técnica de ramificación de consultas para conectar con una gama más amplia de enlaces.",
+        "evidence_id": "e-c35fe346abec-2805"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+    "sources": [
+      "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    ],
+    "date": "2026-11-12T18:00:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
