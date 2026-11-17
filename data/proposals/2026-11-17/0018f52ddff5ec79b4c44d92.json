@@ -1,0 +1,73 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NVIDIA presenta herramientas y hardware para agentes de inteligencia artificial en la ciencia",
+    "lead": "Durante su intervención en la conferencia SC26 en Chicago el 16 de noviembre de 2026, Ian Buck dio a conocer nuevos sistemas de computación, modelos abiertos para investigación y alianzas en computación cuántica.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack supercomputer",
+    "sections": [
+      {
+        "heading": "Herramientas y modelos para agentes científicos",
+        "paragraphs": [
+          "El 16 de noviembre de 2026, durante el inicio de la conferencia SC26 en Chicago, Ian Buck presentó nuevas soluciones tecnológicas orientadas a la investigación científica mediante agentes de inteligencia artificial. Entre las novedades destaca Nemotron para la ciencia, un modelo abierto combinado con un conjunto de datos químicos y recetas de post-entrenamiento.",
+          "Estas herramientas permiten a los equipos académicos y técnicos ejecutar simulaciones y análisis directamente en estaciones de trabajo locales o supercomputadoras propias. Según los datos expuestos, estos sistemas pueden planificar experimentos, ejecutar código y verificar resultados de manera automatizada."
+        ]
+      },
+      {
+        "heading": "Arquitectura de hardware y plataforma Rubin",
+        "paragraphs": [
+          "La compañía detalló además la incorporación de la GPU Rubin HPC, diseñada específicamente para ingeniería, análisis y simulaciones científicas dentro de la plataforma Vera Rubin. Este procesador cuenta con más de 50.000 núcleos CUDA y compatibilidad con múltiples tipos de precisión numérica.",
+          "Para respaldar la ejecución de tareas por parte de los agentes, la arquitectura integra procesadores Vera CPU, seleccionados por centros de cálculo europeos para gestionar los flujos de llamadas y operaciones complejas de manera eficiente."
+        ]
+      },
+      {
+        "heading": "Avances y colaboración en computación cuántica",
+        "paragraphs": [
+          "En el ámbito de la computación cuántica, la empresa anunció una colaboración junto con IBM y el Fermi National Accelerator Laboratory para desarrollar una plataforma de codiseño enfocada en la corrección de errores y la investigación aplicada.",
+          "Asimismo, se presentaron avances en algoritmos de decodificación como TCBP-JOBS, orientados a reducir significativamente los tiempos de procesamiento necesarios para la investigación en esta área tecnológica."
+        ]
+      },
+      {
+        "heading": "Redes de alta velocidad y infraestructura óptica",
+        "paragraphs": [
+          "El despliegue tecnológico presentado también contempla mejoras en la infraestructura de redes mediante el uso de ópticas coempaquetadas photonics, instaladas inicialmente en proveedores de servicios avanzados para incrementar la estabilidad y reducir la tasa de errores de transmisión en los enlaces de alta capacidad."
+        ]
+      },
+      {
+        "heading": "Perspectiva y continuidad en la investigación",
+        "paragraphs": [
+          "La evolución de la supercomputación impulsada por hardware especializado y modelos autónomos marca una etapa en la que la simulación tradicional se complementa con procesamiento inteligente. La disponibilidad de estos equipos y plataformas se proyecta de forma gradual para los próximos años en centros de supercomputación de todo el mundo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Ian Buck dio inicio a la participación de NVIDIA en la conferencia SC26 en Chicago el lunes con herramientas de inteligencia artificial para investigadores.",
+        "evidence_id": "e-a9275db11f8b-0"
+      },
+      {
+        "claim": "Nemotron para la ciencia combina el modelo abierto Nemotron 3.5 Super VL con un conjunto de datos químicos y recetas de post-entrenamiento.",
+        "evidence_id": "e-a9275db11f8b-873"
+      },
+      {
+        "claim": "La GPU Rubin HPC soporta precisiones desde FP64 hasta FP4 y cuenta con más de 50,000 núcleos CUDA.",
+        "evidence_id": "e-a9275db11f8b-2714"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
+    "sources": [
+      "https://blogs.nvidia.com/blog/ian-buck-sc26/"
+    ],
+    "date": "2026-11-17T14:00:10+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

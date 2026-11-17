@@ -1,0 +1,203 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NVIDIA presenta herramientas y hardware para agentes de inteligencia artificial en la ciencia",
+    "lead": "Durante su intervención en la conferencia SC26 en Chicago el 16 de noviembre de 2026, Ian Buck dio a conocer nuevos sistemas de computación, modelos abiertos para investigación y alianzas en computación cuántica.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack supercomputer",
+    "sections": [
+      {
+        "heading": "Herramientas y modelos para agentes científicos",
+        "paragraphs": [
+          "El 16 de noviembre de 2026, durante el inicio de la conferencia SC26 en Chicago, Ian Buck presentó nuevas soluciones tecnológicas orientadas a la investigación científica mediante agentes de inteligencia artificial. Entre las novedades destaca Nemotron para la ciencia, un modelo abierto combinado con un conjunto de datos químicos y recetas de post-entrenamiento.",
+          "Estas herramientas permiten a los equipos académicos y técnicos ejecutar simulaciones y análisis directamente en estaciones de trabajo locales o supercomputadoras propias. Según los datos expuestos, estos sistemas pueden planificar experimentos, ejecutar código y verificar resultados de manera automatizada."
+        ]
+      },
+      {
+        "heading": "Arquitectura de hardware y plataforma Rubin",
+        "paragraphs": [
+          "La compañía detalló además la incorporación de la GPU Rubin HPC, diseñada específicamente para ingeniería, análisis y simulaciones científicas dentro de la plataforma Vera Rubin. Este procesador cuenta con más de 50.000 núcleos CUDA y compatibilidad con múltiples tipos de precisión numérica.",
+          "Para respaldar la ejecución de tareas por parte de los agentes, la arquitectura integra procesadores Vera CPU, seleccionados por centros de cálculo europeos para gestionar los flujos de llamadas y operaciones complejas de manera eficiente."
+        ]
+      },
+      {
+        "heading": "Avances y colaboración en computación cuántica",
+        "paragraphs": [
+          "En el ámbito de la computación cuántica, la empresa anunció una colaboración junto con IBM y el Fermi National Accelerator Laboratory para desarrollar una plataforma de codiseño enfocada en la corrección de errores y la investigación aplicada.",
+          "Asimismo, se presentaron avances en algoritmos de decodificación como TCBP-JOBS, orientados a reducir significativamente los tiempos de procesamiento necesarios para la investigación en esta área tecnológica."
+        ]
+      },
+      {
+        "heading": "Redes de alta velocidad y infraestructura óptica",
+        "paragraphs": [
+          "El despliegue tecnológico presentado también contempla mejoras en la infraestructura de redes mediante el uso de ópticas coempaquetadas photonics, instaladas inicialmente en proveedores de servicios avanzados para incrementar la estabilidad y reducir la tasa de errores de transmisión en los enlaces de alta capacidad."
+        ]
+      },
+      {
+        "heading": "Perspectiva y continuidad en la investigación",
+        "paragraphs": [
+          "La evolución de la supercomputación impulsada por hardware especializado y modelos autónomos marca una etapa en la que la simulación tradicional se complementa con procesamiento inteligente. La disponibilidad de estos equipos y plataformas se proyecta de forma gradual para los próximos años en centros de supercomputación de todo el mundo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Ian Buck dio inicio a la participación de NVIDIA en la conferencia SC26 en Chicago el lunes con herramientas de inteligencia artificial para investigadores.",
+        "evidence_id": "e-a9275db11f8b-0",
+        "source_url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
+        "quote": "NVIDIA’s Ian Buck kicked off the company’s week at SC26 in Chicago on Monday with new tools for AI agents, software that can plan experiments, run code and check results on researchers’ own systems. In NVIDIA’s special address, Buck announced Nemotron for Science , the Rubin HPC GPU and an expanded Vera CPU platform for high-performance computing . He also detailed a new collaboration in quantum computing with IBM and Fermi National Accelerator Laboratory . “The frontier of computing and the new scientific stack is going to be simulation, as always, but combined with AI and the future of quantum,” said Buck, vice president of hyperscale and high-performance computing at NVIDIA. Buck opened the talk by looking back to his first public talk on CUDA, at an SC06 tutorial in Tampa, Florida, 20 years ago. NVIDIA now offers more than 1,000 CUDA-X libraries , he said. ",
+        "source_start": 0,
+        "source_end": 873
+      },
+      {
+        "claim": "Nemotron para la ciencia combina el modelo abierto Nemotron 3.5 Super VL con un conjunto de datos químicos y recetas de post-entrenamiento.",
+        "evidence_id": "e-a9275db11f8b-873",
+        "source_url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
+        "quote": "Open Models for Science Agents “[Agents] have been just a game changer in how we interface with our supercomputers, with our devices, our instruments and how we can do the research,” Buck said. Simulation remains the foundation of scientific computing, “which will always be on the top,” Buck said, with AI, quantum and now agents working alongside it. Nemotron for Science combines the Nemotron 3.5 Super VL open model with a new open chemistry dataset and post-training recipes for life sciences and chemistry, Buck explained. Researchers can run it locally on a DGX Spark, a workstation or their own supercomputer. At Argonne National Laboratory, Buck said, an agent built with the toolkit took a single prompt, planned and tested hypotheses, chose which simulations to run and identified two new binding sites. “You own your data. You own the model,” Buck said. ",
+        "source_start": 873,
+        "source_end": 1739
+      },
+      {
+        "claim": "La GPU Rubin HPC soporta precisiones desde FP64 hasta FP4 y cuenta con más de 50,000 núcleos CUDA.",
+        "evidence_id": "e-a9275db11f8b-2714",
+        "source_url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
+        "quote": "Buck said it joins Vera systems already announced at Texas Advanced Computing Center. A New GPU for Science Rubin HPC is a new GPU in the Vera Rubin platform, built for science, engineering, analytics and AI, Buck said. It supports precisions from FP64 to FP4, adds sparse-data acceleration and connects over seventh-generation NVIDIA NVLink. With more than 50,000 CUDA cores, it has about three times as many as Hopper, Buck said. It is expected in 2028. Quantum Error Correction Buck said a simulation on Jülich’s JUPITER supercomputer showed that a technique called magic state cultivation can cut the operations needed for one logical step tenfold. The work is being added to CUDA-Q. NVIDIA, IBM and Fermilab announced plans today for a quantum computing co-design platform to support error-correction and applications research. NVIDIA and IBM are pairing NVIDIA DGX B200 systems with IBM quantum computers, including those powered by IBM Quantum Nighthawk. ",
+        "source_start": 2714,
+        "source_end": 3676
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "0018f52ddff5ec79b4c44d92",
+  "sources": [
+    {
+      "url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
+      "title": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents | NVIDIA Blog",
+      "text": "NVIDIA’s Ian Buck kicked off the company’s week at SC26 in Chicago on Monday with new tools for AI agents, software that can plan experiments, run code and check results on researchers’ own systems. In NVIDIA’s special address, Buck announced Nemotron for Science , the Rubin HPC GPU and an expanded Vera CPU platform for high-performance computing . He also detailed a new collaboration in quantum computing with IBM and Fermi National Accelerator Laboratory . “The frontier of computing and the new scientific stack is going to be simulation, as always, but combined with AI and the future of quantum,” said Buck, vice president of hyperscale and high-performance computing at NVIDIA. Buck opened the talk by looking back to his first public talk on CUDA, at an SC06 tutorial in Tampa, Florida, 20 years ago. NVIDIA now offers more than 1,000 CUDA-X libraries , he said. Open Models for Science Agents “[Agents] have been just a game changer in how we interface with our supercomputers, with our devices, our instruments and how we can do the research,” Buck said. Simulation remains the foundation of scientific computing, “which will always be on the top,” Buck said, with AI, quantum and now agents working alongside it. Nemotron for Science combines the Nemotron 3.5 Super VL open model with a new open chemistry dataset and post-training recipes for life sciences and chemistry, Buck explained. Researchers can run it locally on a DGX Spark, a workstation or their own supercomputer. At Argonne National Laboratory, Buck said, an agent built with the toolkit took a single prompt, planned and tested hypotheses, chose which simulations to run and identified two new binding sites. “You own your data. You own the model,” Buck said. Buck highlighted other agents already in use: GROMACS: An agent from KTH Royal Institute of Technology repairs broken GROMACS setups on its own. In one overnight run on a single DGX Spark, it fixed 81% of test cases. SETI Institute: At the Allen Telescope Array, an agent took a one-line prompt to plot a methanol line. Buck explained that it then retuned for Doppler shift on its own [NGC 869 vs. 896, check slide]. Nsight AI Porting Agent: NVIDIA’s new agent ported a routine from the Weather Research and Forecasting (WRF) model to GPUs, Buck said, speeding it up more than 5x using about 150 million tokens. CPUs for the Agent Loop Agents lean on CPUs to run tool calls between model steps, Buck explained. “That’s exactly what agents need,” he said. “They need a CPU that can run, evaluate, run the tool, perform the operations, gather the results.” DKRZ, the German Climate Computing Center, has selected Vera CPUs for its HLRE-5 supercomputer, expected in early 2028. Buck said it joins Vera systems already announced at Texas Advanced Computing Center. A New GPU for Science Rubin HPC is a new GPU in the Vera Rubin platform, built for science, engineering, analytics and AI, Buck said. It supports precisions from FP64 to FP4, adds sparse-data acceleration and connects over seventh-generation NVIDIA NVLink. With more than 50,000 CUDA cores, it has about three times as many as Hopper, Buck said. It is expected in 2028. Quantum Error Correction Buck said a simulation on Jülich’s JUPITER supercomputer showed that a technique called magic state cultivation can cut the operations needed for one logical step tenfold. The work is being added to CUDA-Q. NVIDIA, IBM and Fermilab announced plans today for a quantum computing co-design platform to support error-correction and applications research. NVIDIA and IBM are pairing NVIDIA DGX B200 systems with IBM quantum computers, including those powered by IBM Quantum Nighthawk. Buck also introduced a new breakthrough for quantum decoding. The goal, Buck explained, is to cut decoding latency from about 300 microseconds to 10. A new CUDA-Q decoding algorithm, TCBP-JOBS, cuts error-correction research computation from 12 weeks to 45 minutes, he said. Networking Buck also showed one of the first deployments of NVIDIA Photonics co-packaged optics switches, at Lambda . He said they are 15x more reliable on bit errors and link flaps. See notice regarding software product information. The Best of GTC Berlin Deep dive on tech advances. Watch On Demand Recent News AI NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab November 16, 2026 AI Infrastructure How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future November 16, 2026 Networking Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics November 16, 2026 AI Infrastructure NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing November 16, 2026 View All Recent News Categories: Supercomputing Tags: SC26 Supercomputing Related News AI Infrastructure How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future Nov 16, 2026 AI Infrastructure NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance Nov 16, 2026 AI Infrastructure NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery Nov 16, 2026 AI Infrastructure NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics Nov 16, 2026",
+      "published_at": "2026-11-17T14:00:10+00:00",
+      "retrieved_at": "2026-11-17T22:23:44.736716+00:00",
+      "sha256": "d2f7e5f13bc8c2e418592b1abbeb8ab92c224cf663959c8b10ecc8cacc55bbec"
+    }
+  ],
+  "image": {
+    "topic": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Vlsci_pan_e_small-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vlsci_pan_e_small-2.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Vlsci",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Sala de servidores del VLSCI con múltiples racks de computación y almacenamiento de color negro sobre suelo técnico.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-17T22:24:20.917898+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2011-08-17 05:00:06",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Vlsci pan e small-2",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "University of Melbourne|Server rooms|IBM supercomputers|Self-published work",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "VLSCI machine room",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2011-08-17",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Vlsci&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Vlsci (page does not exist)\">Vlsci</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 3.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "87deb9f16fa74e11385a2a6426aab03baa6040c9d482ae9d92d479e0c75da7e2"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">Durante su intervención en la conferencia SC26 en Chicago el 16 de noviembre de 2026, Ian Buck dio a conocer nuevos sistemas de computación, modelos abiertos para investigación y alianzas en computación cuántica.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/5/5c/Vlsci_pan_e_small-2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"Sala de servidores del VLSCI con múltiples racks de computación y almacenamiento de color negro sobre suelo técnico.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Vlsci, vía <a href=\"https://commons.wikimedia.org/wiki/File:Vlsci_pan_e_small-2.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Herramientas y modelos para agentes científicos</h2><p>El 16 de noviembre de 2026, durante el inicio de la conferencia SC26 en Chicago, Ian Buck presentó nuevas soluciones tecnológicas orientadas a la investigación científica mediante agentes de inteligencia artificial. Entre las novedades destaca Nemotron para la ciencia, un modelo abierto combinado con un conjunto de datos químicos y recetas de post-entrenamiento.</p><p>Estas herramientas permiten a los equipos académicos y técnicos ejecutar simulaciones y análisis directamente en estaciones de trabajo locales o supercomputadoras propias. Según los datos expuestos, estos sistemas pueden planificar experimentos, ejecutar código y verificar resultados de manera automatizada.</p><h2>Arquitectura de hardware y plataforma Rubin</h2><p>La compañía detalló además la incorporación de la GPU Rubin HPC, diseñada específicamente para ingeniería, análisis y simulaciones científicas dentro de la plataforma Vera Rubin. Este procesador cuenta con más de 50.000 núcleos CUDA y compatibilidad con múltiples tipos de precisión numérica.</p><p>Para respaldar la ejecución de tareas por parte de los agentes, la arquitectura integra procesadores Vera CPU, seleccionados por centros de cálculo europeos para gestionar los flujos de llamadas y operaciones complejas de manera eficiente.</p><h2>Avances y colaboración en computación cuántica</h2><p>En el ámbito de la computación cuántica, la empresa anunció una colaboración junto con IBM y el Fermi National Accelerator Laboratory para desarrollar una plataforma de codiseño enfocada en la corrección de errores y la investigación aplicada.</p><p>Asimismo, se presentaron avances en algoritmos de decodificación como TCBP-JOBS, orientados a reducir significativamente los tiempos de procesamiento necesarios para la investigación en esta área tecnológica.</p><h2>Redes de alta velocidad y infraestructura óptica</h2><p>El despliegue tecnológico presentado también contempla mejoras en la infraestructura de redes mediante el uso de ópticas coempaquetadas photonics, instaladas inicialmente en proveedores de servicios avanzados para incrementar la estabilidad y reducir la tasa de errores de transmisión en los enlaces de alta capacidad.</p><h2>Perspectiva y continuidad en la investigación</h2><p>La evolución de la supercomputación impulsada por hardware especializado y modelos autónomos marca una etapa en la que la simulación tradicional se complementa con procesamiento inteligente. La disponibilidad de estos equipos y plataformas se proyecta de forma gradual para los próximos años en centros de supercomputación de todo el mundo.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://blogs.nvidia.com/blog/ian-buck-sc26/\">Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents | NVIDIA Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-17.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html\">NVIDIA Vera: la CPU orientada a agentes de inteligencia artificial y eficiencia energética</a></li></ul></div>",
+  "news_published_at": "2026-11-17T14:00:10+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "908300902766e8fef7176ccf7c5c56dd79d82ca261ad46ac0ebd34d996c8cc62",
+  "validation_sha256": "bf25f54b9f85b928549885a7b9f3eda98b28151cc158ec0f0132d22c9923721d"
+}

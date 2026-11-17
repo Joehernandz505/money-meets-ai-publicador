@@ -1,0 +1,74 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Gemini incorpora tareas complejas y pagos automatizados",
+    "lead": "El 17 de noviembre de 2026, la aplicacion de Google anuncio la actualizacion para gestionar citas, compras y facturas de forma automatizada mediante el modelo Gemini 4 Hydrogen.",
+    "person": "",
+    "facts": [],
+    "image_query": "smartphone running task management app",
+    "sections": [
+      {
+        "heading": "Novedades y disponibilidad de la actualizacion",
+        "paragraphs": [
+          "El 17 de noviembre de 2026, Google presento una actualizacion de la aplicacion Gemini para manejar tareas complejas como programar citas, administrar facturas y comprar viveres de forma automatizada.",
+          "La funcion se empezo a desplegar de manera gratuita para cientos de millones de usuarios en Estados Unidos, Japon, Corea, Canada, Australia e India utilizando el nuevo modelo Gemini 4 Hydrogen."
+        ]
+      },
+      {
+        "heading": "Usos verificables en la gestion diaria",
+        "paragraphs": [
+          "La herramienta se conecta al correo electronico, calendario y metodos de pago para completar tareas cotidianas, como reservar servicios de mantenimiento vehicular o analizar facturas electricas pasadas en busqueda de anomalias.",
+          "Tambien permite comparar opciones de productos en tiendas mediante Google Shopping Graph, aplicar codigos de descuento y procesar compras utilizando el Protocolo de Pagos de Agentes y fichas digitales."
+        ]
+      },
+      {
+        "heading": "Metodos de acceso y activacion",
+        "paragraphs": [
+          "Para utilizar las nuevas capacidades, los usuarios pueden cambiar el selector en la pantalla principal de la aplicacion movil de Chat a Tarea, enviar mensajes de texto en Android o iOS, o reenviar correos electronicos directamente a una direccion habilitada por el proveedor."
+        ]
+      },
+      {
+        "heading": "Seguridad y aislamiento de datos",
+        "paragraphs": [
+          "Para proteger la informacion personal, las operaciones se ejecutan dentro de maquinas virtuales aisladas por hardware en Google Cloud dedicadas a cada cuenta y no compartidas con otros usuarios.",
+          "Ademas, el sistema incluye filtros contra inyecciones de instrucciones y requiere confirmacion o preaprobacion del usuario antes de realizar pasos criticos como completar un pago."
+        ]
+      },
+      {
+        "heading": "Limitaciones tecnicas actuales",
+        "paragraphs": [
+          "A pesar de las pruebas exhaustivas para reducir errores, la funcion todavia puede presentar fallos donde una tarea no se complete o falle en su objetivo inicial.",
+          "En algunos sitios web, la herramienta avanza en el proceso pero devuelve la pantalla al usuario para que presione el boton final, ya que los navegadores y sitios adaptan sus interfaces a estos nuevos usos."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 17 de noviembre de 2026, Google actualizo Gemini para manejar tareas complejas como programar citas, administrar facturas y comprar viveres.",
+        "evidence_id": "e-93c4f08b371e-0"
+      },
+      {
+        "claim": "La actualizacion se empezo a desplegar sin costo para cientos de millones de personas en Estados Unidos, Japon, Corea, Canada, Australia e India usando el modelo Gemini 4 Hydrogen.",
+        "evidence_id": "e-93c4f08b371e-1973"
+      },
+      {
+        "claim": "Gemini utiliza maquinas virtuales aisladas por hardware y dedicadas a la cuenta del usuario en Google Cloud para proteger los datos privados durante la ejecucion de tareas.",
+        "evidence_id": "e-93c4f08b371e-6551"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Put Gemini to work for you",
+    "sources": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+    ],
+    "date": "2026-11-17T17:00:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
