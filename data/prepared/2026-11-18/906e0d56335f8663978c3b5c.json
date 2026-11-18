@@ -1,0 +1,217 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "La aplicación Gemini llega a dispositivos Android de menor memoria para conectar a millones de usuarios",
+    "lead": "Google anunció el 18 de noviembre de 2026 el despliegue de la aplicación Gemini en dispositivos Android de menores recursos, ampliando el acceso a su asistente de inteligencia artificial para cientos de millones de personas.",
+    "person": "",
+    "facts": [],
+    "image_query": "smartphone running ai assistant app",
+    "sections": [
+      {
+        "heading": "Una novedad pensada para dispositivos con restricciones de hardware",
+        "paragraphs": [
+          "El 18 de noviembre de 2026, Google informó que la aplicación Gemini estará disponible en dispositivos Android de menor memoria. Hasta hace poco, las limitaciones de hardware en estos terminales restringían las funciones a comandos de voz básicos.",
+          "Para lograr este funcionamiento fluido, la compañía reestructuró la arquitectura de la aplicación, adaptándola para equipos con menos memoria con el propósito de conectar a cientos de millones de personas en todo el mundo a internet, la educación y los negocios."
+        ]
+      },
+      {
+        "heading": "Usos verificables y funciones interactivas integradas",
+        "paragraphs": [
+          "La actualización permite realizar tareas cotidianas mediante interacciones variadas. En lugar de escribir prompts extensos, los usuarios pueden conversar o practicar para una entrevista en más de 45 idiomas utilizando Gemini Live.",
+          "Asimismo, la herramienta permite apuntar la cámara hacia notas o formularios para traducir y aprender, o crear imágenes personalizadas con herramientas integradas como Nano Banana para diseñar elementos visuales específicos."
+        ]
+      },
+      {
+        "heading": "Acceso, disponibilidad y compatibilidad con socios de hardware",
+        "paragraphs": [
+          "El acceso a la aplicación se realiza mediante su descarga desde Google Play. En los teléfonos compatibles, los usuarios pueden iniciar el asistente manteniendo presionado el botán de encendido o buscarlo de forma preinstalada en próximos dispositivos de socios comerciales como Transsion, según indicó el proveedor.",
+          "Este despliegue gradual busca llevar la tecnología a los dispositivos con Android (Go edition) que sirven de conexión diaria a una parte significativa de la población mundial."
+        ]
+      },
+      {
+        "heading": "Limitaciones técnicas y contexto del asistente",
+        "paragraphs": [
+          "A pesar de la optimización del software para reducir el consumo de recursos, el rendimiento de la aplicación sigue condicionado por las capacidades físicas del terminal.",
+          "El rediseño prioriza la ejecución de las funciones principales, pero no elimina por completo los retos inherentes al procesamiento local en hardware limitado, un aspecto que los fabricantes continuarán ajustando en futuras versiones."
+        ]
+      },
+      {
+        "heading": "Para seguir explorando el impacto de la inteligencia artificial",
+        "paragraphs": [
+          "El desarrollo de herramientas de asistencia optimizadas se alinea con otras iniciativas del sector orientadas a mejorar la eficiencia y la accesibilidad. Comprender las necesidades de hardware y los requisitos de contexto resulta clave para evaluar el alcance real de estas aplicaciones en diferentes mercados.",
+          "Para profundizar en cómo los modelos interpretan la información disponible y cómo se gestionan los recursos en diversos dispositivos, resulta útil consultar análisis técnicos relacionados con la ingeniería de contexto y el despliegue de agentes inteligentes."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "La aplicación Gemini está disponible en dispositivos Android de menor memoria.",
+        "evidence_id": "e-3969efedc773-0",
+        "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+        "quote": "The Gemini app is now available on lower-memory Android devices. Angus Logan Builder, Gemini App Nov 18, 2026 For hundreds of millions of people globally, a lower-memory Android device is their everyday connection to the internet, education, and business. Until recently, hardware limits meant those phones only had basic voice commands. Now, we’re bringing the Gemini app to eligible Android (Go edition) devices , putting Google’s personal AI assistant in the hands of hundreds of millions more people. We re-architected the app so the core Gemini experience runs smoothly on hardware with less memory. Instead of typing out long prompts, you can talk things through or practice for an interview out loud in more than 45 languages with Gemini Live , point your camera at notes or forms to learn and translate, or create custom images with Nano Banana — like a flyer for a weekend bakery sale. ",
+        "source_start": 0,
+        "source_end": 895
+      },
+      {
+        "claim": "Google anunció la disponibilidad de Gemini en dispositivos Android de menor memoria el 18 de noviembre de 2026.",
+        "evidence_id": "e-3969efedc773-0",
+        "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+        "quote": "The Gemini app is now available on lower-memory Android devices. Angus Logan Builder, Gemini App Nov 18, 2026 For hundreds of millions of people globally, a lower-memory Android device is their everyday connection to the internet, education, and business. Until recently, hardware limits meant those phones only had basic voice commands. Now, we’re bringing the Gemini app to eligible Android (Go edition) devices , putting Google’s personal AI assistant in the hands of hundreds of millions more people. We re-architected the app so the core Gemini experience runs smoothly on hardware with less memory. Instead of typing out long prompts, you can talk things through or practice for an interview out loud in more than 45 languages with Gemini Live , point your camera at notes or forms to learn and translate, or create custom images with Nano Banana — like a flyer for a weekend bakery sale. ",
+        "source_start": 0,
+        "source_end": 895
+      },
+      {
+        "claim": "Gemini Live permite conversar o practicar para una entrevista en más de 45 idiomas.",
+        "evidence_id": "e-3969efedc773-0",
+        "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+        "quote": "The Gemini app is now available on lower-memory Android devices. Angus Logan Builder, Gemini App Nov 18, 2026 For hundreds of millions of people globally, a lower-memory Android device is their everyday connection to the internet, education, and business. Until recently, hardware limits meant those phones only had basic voice commands. Now, we’re bringing the Gemini app to eligible Android (Go edition) devices , putting Google’s personal AI assistant in the hands of hundreds of millions more people. We re-architected the app so the core Gemini experience runs smoothly on hardware with less memory. Instead of typing out long prompts, you can talk things through or practice for an interview out loud in more than 45 languages with Gemini Live , point your camera at notes or forms to learn and translate, or create custom images with Nano Banana — like a flyer for a weekend bakery sale. ",
+        "source_start": 0,
+        "source_end": 895
+      },
+      {
+        "claim": "Los usuarios pueden descargar la aplicación en Google Play o encontrarla preinstalada en próximos dispositivos de socios como Transsion.",
+        "evidence_id": "e-3969efedc773-895",
+        "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+        "quote": "To get started, download the Gemini app on Google Play, press and hold the power button on supported phones, or look for it preloaded on upcoming devices from partners like Transsion.",
+        "source_start": 895,
+        "source_end": 1078
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "906e0d56335f8663978c3b5c",
+  "sources": [
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+      "title": "Gemini app now available on lower-memory Android devices",
+      "text": "The Gemini app is now available on lower-memory Android devices. Angus Logan Builder, Gemini App Nov 18, 2026 For hundreds of millions of people globally, a lower-memory Android device is their everyday connection to the internet, education, and business. Until recently, hardware limits meant those phones only had basic voice commands. Now, we’re bringing the Gemini app to eligible Android (Go edition) devices , putting Google’s personal AI assistant in the hands of hundreds of millions more people. We re-architected the app so the core Gemini experience runs smoothly on hardware with less memory. Instead of typing out long prompts, you can talk things through or practice for an interview out loud in more than 45 languages with Gemini Live , point your camera at notes or forms to learn and translate, or create custom images with Nano Banana — like a flyer for a weekend bakery sale. To get started, download the Gemini app on Google Play, press and hold the power button on supported phones, or look for it preloaded on upcoming devices from partners like Transsion.",
+      "published_at": "2026-11-18",
+      "retrieved_at": "2026-11-18T21:58:01.217255+00:00",
+      "sha256": "061877c1143ff58c2f654d308142e106303aea593b38f8df9b9888d2972d8a05"
+    }
+  ],
+  "image": {
+    "topic": "The Gemini app is now available on lower-memory Android devices.",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Smartphone_display_screen.jpg/1280px-Smartphone_display_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Skitterphoto",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Primer plano de la pantalla de un smartphone mostrando la hora y algunos iconos en la barra de estado",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-18T21:58:50.341883+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2023-03-10 09:35:52",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Smartphone display screen",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "CC-Zero|Smartphones|Images from Pixabay|Airplane mode|Time 10:00 to 10:59 on screenshots",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Smartphone display screen with time and icons",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2017-05-27",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://pixabay.com/photos/phone-cell-smartphone-airplane-2344373/\">https://pixabay.com/photos/phone-cell-smartphone-airplane-2344373/</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "Skitterphoto",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Zero, Public Domain Dedication",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "6a3e61622b121058f915cbbded0f00b9af0b482e4d132dfb0be73e99867c32a2"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">Google anunció el 18 de noviembre de 2026 el despliegue de la aplicación Gemini en dispositivos Android de menores recursos, ampliando el acceso a su asistente de inteligencia artificial para cientos de millones de personas.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Smartphone_display_screen.jpg/1280px-Smartphone_display_screen.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Primer plano de la pantalla de un smartphone mostrando la hora y algunos iconos en la barra de estado\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Skitterphoto, vía <a href=\"https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Una novedad pensada para dispositivos con restricciones de hardware</h2><p>El 18 de noviembre de 2026, Google informó que la aplicación Gemini estará disponible en dispositivos Android de menor memoria. Hasta hace poco, las limitaciones de hardware en estos terminales restringían las funciones a comandos de voz básicos.</p><p>Para lograr este funcionamiento fluido, la compañía reestructuró la arquitectura de la aplicación, adaptándola para equipos con menos memoria con el propósito de conectar a cientos de millones de personas en todo el mundo a internet, la educación y los negocios.</p><h2>Usos verificables y funciones interactivas integradas</h2><p>La actualización permite realizar tareas cotidianas mediante interacciones variadas. En lugar de escribir prompts extensos, los usuarios pueden conversar o practicar para una entrevista en más de 45 idiomas utilizando Gemini Live.</p><p>Asimismo, la herramienta permite apuntar la cámara hacia notas o formularios para traducir y aprender, o crear imágenes personalizadas con herramientas integradas como Nano Banana para diseñar elementos visuales específicos.</p><h2>Acceso, disponibilidad y compatibilidad con socios de hardware</h2><p>El acceso a la aplicación se realiza mediante su descarga desde Google Play. En los teléfonos compatibles, los usuarios pueden iniciar el asistente manteniendo presionado el botán de encendido o buscarlo de forma preinstalada en próximos dispositivos de socios comerciales como Transsion, según indicó el proveedor.</p><p>Este despliegue gradual busca llevar la tecnología a los dispositivos con Android (Go edition) que sirven de conexión diaria a una parte significativa de la población mundial.</p><h2>Limitaciones técnicas y contexto del asistente</h2><p>A pesar de la optimización del software para reducir el consumo de recursos, el rendimiento de la aplicación sigue condicionado por las capacidades físicas del terminal.</p><p>El rediseño prioriza la ejecución de las funciones principales, pero no elimina por completo los retos inherentes al procesamiento local en hardware limitado, un aspecto que los fabricantes continuarán ajustando en futuras versiones.</p><h2>Para seguir explorando el impacto de la inteligencia artificial</h2><p>El desarrollo de herramientas de asistencia optimizadas se alinea con otras iniciativas del sector orientadas a mejorar la eficiencia y la accesibilidad. Comprender las necesidades de hardware y los requisitos de contexto resulta clave para evaluar el alcance real de estas aplicaciones en diferentes mercados.</p><p>Para profundizar en cómo los modelos interpretan la información disponible y cómo se gestionan los recursos en diversos dispositivos, resulta útil consultar análisis técnicos relacionados con la ingeniería de contexto y el despliegue de agentes inteligentes.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/\">Gemini app now available on lower-memory Android devices</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-18.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html\">Ingeniería de contexto: por qué darle más información a la IA no siempre ayuda</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li></ul></div>",
+  "news_published_at": "2026-11-18T17:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "5dff302441b50de1af56b59bdd8c6d9d37f788a2be3ce2edd6ff0d89c3947d6b",
+  "validation_sha256": "5cd8c7ef9a0832c23ffe0178a6e386c65b1b217289ba4030fcede23722de03d7"
+}

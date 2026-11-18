@@ -1,0 +1,79 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "La aplicación Gemini llega a dispositivos Android de menor memoria para conectar a millones de usuarios",
+    "lead": "Google anunció el 18 de noviembre de 2026 el despliegue de la aplicación Gemini en dispositivos Android de menores recursos, ampliando el acceso a su asistente de inteligencia artificial para cientos de millones de personas.",
+    "person": "",
+    "facts": [],
+    "image_query": "smartphone running ai assistant app",
+    "sections": [
+      {
+        "heading": "Una novedad pensada para dispositivos con restricciones de hardware",
+        "paragraphs": [
+          "El 18 de noviembre de 2026, Google informó que la aplicación Gemini estará disponible en dispositivos Android de menor memoria. Hasta hace poco, las limitaciones de hardware en estos terminales restringían las funciones a comandos de voz básicos.",
+          "Para lograr este funcionamiento fluido, la compañía reestructuró la arquitectura de la aplicación, adaptándola para equipos con menos memoria con el propósito de conectar a cientos de millones de personas en todo el mundo a internet, la educación y los negocios."
+        ]
+      },
+      {
+        "heading": "Usos verificables y funciones interactivas integradas",
+        "paragraphs": [
+          "La actualización permite realizar tareas cotidianas mediante interacciones variadas. En lugar de escribir prompts extensos, los usuarios pueden conversar o practicar para una entrevista en más de 45 idiomas utilizando Gemini Live.",
+          "Asimismo, la herramienta permite apuntar la cámara hacia notas o formularios para traducir y aprender, o crear imágenes personalizadas con herramientas integradas como Nano Banana para diseñar elementos visuales específicos."
+        ]
+      },
+      {
+        "heading": "Acceso, disponibilidad y compatibilidad con socios de hardware",
+        "paragraphs": [
+          "El acceso a la aplicación se realiza mediante su descarga desde Google Play. En los teléfonos compatibles, los usuarios pueden iniciar el asistente manteniendo presionado el botán de encendido o buscarlo de forma preinstalada en próximos dispositivos de socios comerciales como Transsion, según indicó el proveedor.",
+          "Este despliegue gradual busca llevar la tecnología a los dispositivos con Android (Go edition) que sirven de conexión diaria a una parte significativa de la población mundial."
+        ]
+      },
+      {
+        "heading": "Limitaciones técnicas y contexto del asistente",
+        "paragraphs": [
+          "A pesar de la optimización del software para reducir el consumo de recursos, el rendimiento de la aplicación sigue condicionado por las capacidades físicas del terminal.",
+          "El rediseño prioriza la ejecución de las funciones principales, pero no elimina por completo los retos inherentes al procesamiento local en hardware limitado, un aspecto que los fabricantes continuarán ajustando en futuras versiones."
+        ]
+      },
+      {
+        "heading": "Para seguir explorando el impacto de la inteligencia artificial",
+        "paragraphs": [
+          "El desarrollo de herramientas de asistencia optimizadas se alinea con otras iniciativas del sector orientadas a mejorar la eficiencia y la accesibilidad. Comprender las necesidades de hardware y los requisitos de contexto resulta clave para evaluar el alcance real de estas aplicaciones en diferentes mercados.",
+          "Para profundizar en cómo los modelos interpretan la información disponible y cómo se gestionan los recursos en diversos dispositivos, resulta útil consultar análisis técnicos relacionados con la ingeniería de contexto y el despliegue de agentes inteligentes."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "La aplicación Gemini está disponible en dispositivos Android de menor memoria.",
+        "evidence_id": "e-3969efedc773-0"
+      },
+      {
+        "claim": "Google anunció la disponibilidad de Gemini en dispositivos Android de menor memoria el 18 de noviembre de 2026.",
+        "evidence_id": "e-3969efedc773-0"
+      },
+      {
+        "claim": "Gemini Live permite conversar o practicar para una entrevista en más de 45 idiomas.",
+        "evidence_id": "e-3969efedc773-0"
+      },
+      {
+        "claim": "Los usuarios pueden descargar la aplicación en Google Play o encontrarla preinstalada en próximos dispositivos de socios como Transsion.",
+        "evidence_id": "e-3969efedc773-895"
+      }
+    ]
+  },
+  "topic": {
+    "title": "The Gemini app is now available on lower-memory Android devices.",
+    "sources": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+    ],
+    "date": "2026-11-18T17:00:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

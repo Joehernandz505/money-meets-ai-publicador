@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "La física cuántica permite verificar la ubicación exacta de una persona",
+    "lead": "Investigadores del NIST demuestran por primera vez que la mecánica cuántica confirma si alguien se encuentra en un lugar específico o si un impostor opera desde otra ubicación, ofreciendo nuevas herramientas contra el fraude y las estafas digitales.",
+    "person": "",
+    "facts": [],
+    "image_query": "optical table with lasers and fiber optics",
+    "sections": [
+      {
+        "heading": "Una demostración experimental sin precedentes",
+        "paragraphs": [
+          "El 18 de noviembre de 2026, científicos del Instituto Nacional de Estándares y Tecnología (NIST) y colaboradores internacionales publicaron una demostración pionera que utiliza las propiedades de la mecánica cuántica para verificar de forma inequívoca la posición física de una persona. El avance busca eliminar vulnerabilidades de seguridad que hasta ahora afectaban a las estrategias de autenticación basadas en principios cuánticos.",
+          "El desarrollo experimental se detalló en la revista Nature e introduce un protocolo de verificación de posición cuántica. Aunque la aplicación práctica en entornos cotidianos podría demorar más de una década debido a la necesidad de construir redes a gran escala, el estudio marca un hito en la protección de sistemas digitales."
+        ]
+      },
+      {
+        "heading": "Cómo funciona el protocolo de verificación de posición",
+        "paragraphs": [
+          "El procedimiento experimental emplea dos estaciones de verificación separadas por 195 metros en el campus del NIST en Boulder, Colorado, interconectadas mediante cables eléctricos y fibras ópticas. En este esquema, los verificadores generan un par de fotones entrelazados, conservando una partícula y enviando la otra hacia la presunta ubicación del comprobador.",
+          "Las estaciones envían números aleatorios programados para llegar simultáneamente al objetivo, donde se realizan mediciones de polarización en el fotón recibido. Al medir el tiempo transcurrido hasta recibir la respuesta, los verificadores pueden calcular la distancia exacta y comprobar si el emisor se encuentra realmente en el lugar declarado o si se trata de un suplantador."
+        ]
+      },
+      {
+        "heading": "El papel del entrelazamiento y la velocidad de la luz",
+        "paragraphs": [
+          "El sistema descansa sobre principios físicos estrictos, como el teorema de no clonación, que garantiza que cualquier intento de copiar o interceptar la información destruye las correlaciones cuánticas necesarias. Para superar con éxito la prueba, el emisor debe seguir al pie de la letra las instrucciones aleatorias dictadas por las estaciones.",
+          "Además, se aplica el límite cósmico de velocidad, que establece que nada puede viajar más rápido que la luz. Si un impostor intentara responder desde una ubicación diferente, el retraso resultante lo delataría de inmediato ante los verificadores."
+        ]
+      },
+      {
+        "heading": "Aplicaciones potenciales en ciberseguridad e infraestructura",
+        "paragraphs": [
+          "La implementación futura de esta tecnología apunta a blindar transacciones financieras de alto valor, proteger registros médicos confidenciales e impedir que atacantes remotos envíen comandos maliciosos a instalaciones de infraestructura crítica como redes eléctricas o plantas de tratamiento de agua.",
+          "Estadísticas recientes muestran que los ciberdelitos representaron pérdidas multimillonarias para los ciudadanos en 2024, con un porcentaje muy bajo de detenciones debido a que muchos operadores operan fuera de las fronteras nacionales."
+        ]
+      },
+      {
+        "heading": "Tecnologías habilitantes y próximos retos",
+        "paragraphs": [
+          "El éxito del experimento fue posible gracias a tecnologías pioneras desarrolladas en el NIST durante la última década, incluidos detectores de fotones individuales de nanocables superconductores y fuentes de fotones entrelazados de alta eficiencia.",
+          "Para llevar estas soluciones a la banca y a los servicios cotidianos, será necesario desplegar redes de comunicación cuántica de alta fidelidad que permitan compartir fotones entrelazados de manera segura entre los usuarios y las instituciones."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/el-algoritmo-hawk-fue-retirado-por-que.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-seguridad-poscuantica-ya-tiene.html"
+    ],
+    "claims": [
+      {
+        "claim": "Investigadores del NIST demostraron que la física cuántica puede confirmar la ubicación de una persona.",
+        "evidence_id": "e-ce2d12848d60-0"
+      },
+      {
+        "claim": "El experimento de verificación de posición cuántica se realizó entre dos estaciones separadas por 195 metros.",
+        "evidence_id": "e-ce2d12848d60-3573"
+      },
+      {
+        "claim": "Los resultados de la investigación fueron publicados en la revista Nature en noviembre de 2026.",
+        "evidence_id": "e-ce2d12848d60-8467"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Quantum Physics Can Verify a Person’s Location, NIST Researchers Show",
+    "sources": [
+      "https://www.nist.gov/news-events/news/2026/11/quantum-physics-can-verify-persons-location-nist-researchers-show"
+    ],
+    "date": "2026-11-18T12:00:00+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

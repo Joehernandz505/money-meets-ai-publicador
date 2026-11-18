@@ -1,0 +1,87 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Genie 4: Google DeepMind lanza su modelo de generacion de mundos interactivos",
+    "lead": "Google DeepMind anuncio el lanzamiento de Genie 4 para suscriptores de Google AI Ultra, un modelo de mundos interactivos que permite modificar entornos en tiempo real mediante lenguaje natural.",
+    "person": "",
+    "facts": [],
+    "image_query": "virtual reality headset screen",
+    "sections": [
+      {
+        "heading": "Novedades y disponibilidad de Genie 4",
+        "paragraphs": [
+          "El 18 de noviembre de 2026, Google DeepMind anuncio la implementacion de Genie 4 dirigida a los suscriptores elegibles del nivel Google AI Ultra. Este modelo permite crear y explorar mundos virtuales interactivos con mayor fluidez y capacidad de respuesta.",
+          "Los usuarios pueden utilizar lenguaje natural para editar entornos de manera inmediata, introducir audio nativo adaptativo y compartir sus creaciones en una nueva galeria comunitaria accesible desde la plataforma."
+        ]
+      },
+      {
+        "heading": "Edicion en tiempo real y audio adaptativo",
+        "paragraphs": [
+          "Con Genie 4, los usuarios pueden modificar el mundo virtual mientras navegan por %u00e9l mediante instrucciones de texto directas. Es posible cambiar las condiciones climaticas, incorporar personajes o redirigir la accion de forma dinamica.",
+          "Por primera vez en la serie, el modelo combina la generacion visual con audio nativo en tiempo real que se adapta segun se desarrolla la escena, abarcando desde paisajes sonoros ambientales hasta dialogos interactivos de los personajes."
+        ]
+      },
+      {
+        "heading": "Actualizaciones en el modelo Genie 3",
+        "paragraphs": [
+          "Junto con el estreno de Genie 4, Google actualizado las funciones de Genie 3 para sesiones mas largas y flujos de trabajo continuos. Entre las mejoras destacan las sesiones extendidas de hasta tres minutos por generacion y la conexion de multiples mundos en secuencias.",
+          "El sistema tambien incorpora anclaje mediante imagenes panoramicas de 360 grados, lo que permite utilizar fotografias esfericas para establecer escenarios coherentes y explorar entornos detallados con mayor estabilidad espacial."
+        ]
+      },
+      {
+        "heading": "El agente de Project Genie y la galeria",
+        "paragraphs": [
+          "El nuevo agente de Project Genie facilita la creacion de universos interactivos complejos a traves de una conversacion sencilla, coordinando diferentes modelos multimodales para definir la atmosfera, la musica de fondo y los elementos visuales iniciales.",
+          "Las creaciones pueden publicarse en una galeria comunitaria donde otros usuarios pueden explorar, probar y remezclar los mundos desarrollados por la comunidad y creadores invitados."
+        ]
+      },
+      {
+        "heading": "Seguridad y perspectivas de investigacion",
+        "paragraphs": [
+          "Google indico que todos los contenidos de video y audio generados mediante Project Genie incluyen marcas de agua SynthID, ademas de someter las entradas y salidas de los modelos a filtros de seguridad.",
+          "Los desarrolladores destacaron que tanto Genie 3 como Genie 4 continuan siendo modelos de investigacion de frontera, mientras el equipo aborda retos tecnicos como la latencia de la camara y la precision del audio en tiempo real."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/weathernext-3-la-ia-busca-pronosticos.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google DeepMind anuncio la disponibilidad de Genie 4 el 18 de noviembre de 2026.",
+        "evidence_id": "e-0fc3a61de5fb-0"
+      },
+      {
+        "claim": "Genie 4 se esta implementando para los suscriptores elegibles de Google AI Ultra.",
+        "evidence_id": "e-0fc3a61de5fb-0"
+      },
+      {
+        "claim": "El modelo permite editar entornos en tiempo real utilizando instrucciones en lenguaje natural.",
+        "evidence_id": "e-0fc3a61de5fb-0"
+      },
+      {
+        "claim": "Genie 4 incorpora audio nativo en tiempo real que se adapta conforme se desarrolla la escena.",
+        "evidence_id": "e-0fc3a61de5fb-2840"
+      },
+      {
+        "claim": "Las actualizaciones de Genie 3 permiten sesiones de hasta tres minutos por generacion.",
+        "evidence_id": "e-0fc3a61de5fb-3732"
+      },
+      {
+        "claim": "Todo el video y audio generado en Project Genie incluye marcas de agua SynthID.",
+        "evidence_id": "e-0fc3a61de5fb-6563"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Genie 4 is now available",
+    "sources": [
+      "https://deepmind.google/blog/genie-4-is-now-available/"
+    ],
+    "date": "2026-11-18T18:13:42+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
