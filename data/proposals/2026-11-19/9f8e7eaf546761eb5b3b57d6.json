@@ -1,0 +1,79 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Gemini API incorpora Tool Retrieval para gestionar bibliotecas de herramientas con menor consumo de tokens",
+    "lead": "El 19 de noviembre de 2026, Google anunció el lanzamiento en vista previa de Tool Retrieval en la Gemini Interactions API, una funcionalidad diseñada para cargar los esquemas de parámetros de forma diferida en lugar de enviar la biblioteca completa en cada solicitud.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack code desk",
+    "sections": [
+      {
+        "heading": "Novedad en la API de Gemini",
+        "paragraphs": [
+          "El 19 de noviembre de 2026, Google introdujo Tool Retrieval dentro de la Gemini Interactions API con el objetivo de ayudar a los desarrolladores a gestionar colecciones extensas de herramientas de software de forma más eficiente. La función fue presentada por la gerente de producto Lucia Loher y la investigadora Nora Kassner, de Google DeepMind.",
+          "Cuando un agente de inteligencia artificial se conecta a decenas o cientos de funciones, enviar el esquema completo de parámetros en cada solicitud incrementa el recuento de tokens de entrada, añade latencia y reduce la precisión en la selección de herramientas a medida que crece el catálogo."
+        ]
+      },
+      {
+        "heading": "Cómo funciona la carga diferida de esquemas",
+        "paragraphs": [
+          "Con Tool Retrieval, el agente mantiene su biblioteca completa en espera y carga únicamente los detalles específicos que la tarea actual requiere. Para activar esta capacidad, los desarrolladores deben añadir una herramienta de búsqueda de tipo tool_search y configurar el parámetro defer_loading como true en aquellas funciones que deseen retener.",
+          "El modelo mantiene visibles el nombre y la descripción de cada herramienta diferida para saber qué opciones están disponibles, mientras los esquemas de parámetros permanecen fuera del contexto inicial hasta que son solicitados expresamente dentro de la misma llamada."
+        ]
+      },
+      {
+        "heading": "Implementación técnica y compatibilidad",
+        "paragraphs": [
+          "La configuración se integra directamente en las solicitudes de la API utilizando los modelos compatibles, como Gemini 3.6 y versiones posteriores, incluyendo la familia Gemini 4. Además, el sistema es compatible con servidores remotos Model Context Protocol (MCP) mediante la aplicación del indicador de carga diferida en sus herramientas expuestas.",
+          "Google ofrece dos modalidades de ejecución para la recuperación: del lado del servidor, gestionada de forma nativa sin necesidad de construir índices externos, y del lado del cliente, permitiendo declarar un registro interno personalizado mediante el uso de un parámetro de ejecución específico."
+        ]
+      },
+      {
+        "heading": "Costos de procesamiento y tarificación",
+        "paragraphs": [
+          "El uso de Tool Retrieval no cuenta con un cargo independiente en la estructura de precios de la API. Los tokens de entrada y salida se facturan según las tarifas estándar correspondientes al modelo que se encuentre en ejecución.",
+          "La activación de la búsqueda añade un bloque fijo reducido de tokens de entrada, y cada esquema recuperado por el modelo se factura como entrada durante el resto de la conversación. Esta gestión reduce el consumo total de datos cuando las funciones omitidas superan en número a las cargadas habitualmente."
+        ]
+      },
+      {
+        "heading": "Contexto y perspectivas en el desarrollo de agentes",
+        "paragraphs": [
+          "La optimización de bibliotecas de software responde a la creciente complejidad en la construcción de aplicaciones autónomas basadas en modelos de lenguaje. Herramientas de infraestructura complementarias, como las desarrolladas por NVIDIA para redes o los marcos de trabajo de ciberseguridad, abordan retos similares en el rendimiento de los sistemas distribuidos.",
+          "La disponibilidad de estas funciones en fase de vista previa permite a los equipos de desarrollo evaluar el rendimiento frente a sus volúmenes reales de tráfico antes de desplegar arquitecturas complejas en producción."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google lanzó Tool Retrieval en la Gemini Interactions API el 19 de noviembre de 2026.",
+        "evidence_id": "e-7a0101ba9af3-0"
+      },
+      {
+        "claim": "Tool Retrieval permite cargar esquemas de parámetros bajo demanda para reducir tokens de entrada y latencia.",
+        "evidence_id": "e-7a0101ba9af3-0"
+      },
+      {
+        "claim": "La característica se activa añadiendo una herramienta de búsqueda y configurando defer_loading en true.",
+        "evidence_id": "e-7a0101ba9af3-929"
+      },
+      {
+        "claim": "Tool Retrieval es compatible con Gemini 3.6 y modelos posteriores, incluyendo las versiones de Gemini 4.",
+        "evidence_id": "e-7a0101ba9af3-6386"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Introducing Tool Retrieval in the Gemini API",
+    "sources": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+    ],
+    "date": "2026-11-19T18:00:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

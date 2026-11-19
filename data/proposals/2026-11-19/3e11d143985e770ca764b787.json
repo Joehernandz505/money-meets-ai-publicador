@@ -1,0 +1,126 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Ofertas de Black Friday 2026 en GeForce NOW y su llegada a Amazon Fire TV",
+    "lead": "NVIDIA anuncia rebajas del 30% en membresías semestrales de GeForce NOW y una oferta de Amazon para estrenar el servicio en dispositivos Fire TV con Vega OS.",
+    "person": "",
+    "facts": [],
+    "image_query": "gaming controller streaming console",
+    "sections": [
+      {
+        "heading": "Descuentos de Black Friday en la nube",
+        "paragraphs": [
+          "El 19 de noviembre de 2026, NVIDIA dio a conocer el inicio de su campaña de Black Friday para GeForce NOW, con el regreso de las membresías semestrales para las modalidades Performance y Ultimate. La promoción ofrece un 30% de descuento en el primer periodo de seis meses para nuevas altas y mejoras seleccionadas, con vigencia hasta el lunes 30 de noviembre de 2026.",
+          "La modalidad Ultimate permite acceder a rendimiento de clase GeForce RTX 5080 en equipos compatibles como ordenadores, dispositivos móviles y televisores. La experiencia incluye sesiones de hasta ocho horas, prioridad en servidores y transmisión a resolución de hasta 5K o 350 cuadros por segundo, además de tecnologías como DLSS y Cloud G-SYNC para reducir la latencia."
+        ],
+        "quote": {
+          "text": "Six-month Performance and Ultimate memberships are back for Black Friday, with 30% off the first six months",
+          "source_url": "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/",
+          "credit": "NVIDIA Blog"
+        }
+      },
+      {
+        "heading": "Expansión a dispositivos Amazon Fire TV con Vega OS",
+        "paragraphs": [
+          "El servicio se expande oficialmente a los reproductores multimedia con Vega OS de Amazon, incluyendo el Fire TV Stick HD, Fire TV Stick 4K Select y Fire TV Stick 4K en su modelo de 2026. La integración busca ofrecer acceso a juegos en streaming directamente desde la interfaz del dispositivo sin requerir una consola física.",
+          "Para acompañar el lanzamiento, Amazon prepara una oferta de descuento del 90% en el primer mes de una membresía elegible de Performance o Ultimate al realizar la compra directamente a través de dispositivos Fire TV en regiones participantes, disponible hasta el 31 de diciembre de 2026."
+        ]
+      },
+      {
+        "heading": "Nuevas versiones de juegos y soporte GOG",
+        "paragraphs": [
+          "Cinco títulos de Bethesda añaden soporte para sus versiones de la plataforma GOG dentro de GeForce NOW, permitiendo a los usuarios transmitir juegos que ya poseen sin necesidad de comprarlos nuevamente. Entre ellos figuran Indiana Jones y el Gran Círculo, Fallout 4, The Elder Scrolls V: Skyrim, DOOM y DOOM Eternal.",
+          "El catálogo semanal también incorpora lanzamientos recientes y versiones adaptadas de otros estudios, ampliando las opciones para jugar desde la nube en distintos dispositivos compatibles sin depender del almacenamiento local para descargas pesadas."
+        ]
+      },
+      {
+        "heading": "Una comparación editorial sobre el acceso a la nube",
+        "paragraphs": [
+          "Una analogía útil para entender este tipo de servicios es la diferencia entre alquilar un espacio equipado frente a comprar herramientas individuales. Contratar una plataforma en la nube traslada el procesamiento exigente a servidores remotos, de forma similar a como un servicio de streaming de video evita la necesidad de almacenar archivos locales de gran tamaño.",
+          "No obstante, esta dependencia de la infraestructura remota implica que la calidad de la experiencia sigue ligada a la estabilidad de la red del usuario y a la compatibilidad del dispositivo empleado, ya sea un ordenador portátil, una tableta o un reproductor de televisión conectado."
+        ],
+        "table": {
+          "caption": "Comparativa de opciones en GeForce NOW",
+          "headers": [
+            "Modalidad",
+            "Ventajas principales"
+          ],
+          "rows": [
+            [
+              "Performance",
+              "Acceso optimizado a un costo menor para sesiones estándar."
+            ],
+            [
+              "Ultimate",
+              "Rendimiento gráfico avanzado con RTX 5080 y resolución hasta 5K."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Qué tener en cuenta antes de contratar una membresía",
+        "paragraphs": [
+          "Antes de optar por una suscripción semestral o aprovechar las ofertas de temporada, resulta conveniente comprobar la velocidad y estabilidad de la conexión a Internet disponible en casa, así como la compatibilidad del mando de control que se planea utilizar con el televisor o la pantalla elegida.",
+          "Las promociones por tiempo limitado y los descuentos aplicados al primer mes o periodo inicial requieren revisar las condiciones específicas de renovación automática para evitar cargos posteriores no deseados una vez finalizada la tarifa promocional."
+        ],
+        "quote": {
+          "text": "Grab a day pass to try Performance or Ultimate before committing to a monthly membership",
+          "source_url": "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/",
+          "credit": "NVIDIA Blog"
+        }
+      },
+      {
+        "heading": "Resumen de novedades y próximos pasos",
+        "paragraphs": [
+          "El anuncio de NVIDIA combina rebajas comerciales puntuales por el periodo de compras de finales de noviembre con la ampliación de plataformas soportadas y la llegada de nuevos juegos. Estas iniciativas buscan facilitar el acceso al juego en la nube desde más pantallas del hogar.",
+          "Para los usuarios interesados, el siguiente paso consiste en verificar la disponibilidad de las promociones en su región y comprobar si sus dispositivos habituales se encuentran entre los modelos compatibles con las aplicaciones oficiales del servicio."
+        ],
+        "table": {
+          "caption": "Puntos clave de la actualización",
+          "headers": [
+            "Aspecto",
+            "Detalle"
+          ],
+          "rows": [
+            [
+              "Descuento principal",
+              "30% en membresías semestrales."
+            ],
+            [
+              "Disponibilidad",
+              "Hasta el 30 de noviembre de 2026."
+            ]
+          ]
+        }
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "NVIDIA ofrece un 30% de descuento en el primer periodo de seis meses para membresías Performance o Ultimate de GeForce NOW por Black Friday.",
+        "evidence_id": "e-8dd9cf39feba-0"
+      },
+      {
+        "claim": "GeForce NOW se expande oficialmente a los reproductores Amazon Fire TV Stick con Vega OS.",
+        "evidence_id": "e-8dd9cf39feba-0"
+      },
+      {
+        "claim": "Cinco títulos de Bethesda añaden soporte GOG a GeForce NOW, incluyendo Fallout 4 y Skyrim.",
+        "evidence_id": "e-8dd9cf39feba-2815"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
+    "sources": [
+      "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/"
+    ],
+    "date": "2026-11-19T14:00:12+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

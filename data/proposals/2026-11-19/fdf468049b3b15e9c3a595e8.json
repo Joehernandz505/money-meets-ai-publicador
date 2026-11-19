@@ -1,0 +1,84 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Computadoras cuánticas y el desafío de la contextualidad",
+    "lead": "Investigadores de Google Quantum AI demostraron cómo medir la contextualidad cuántica en procesadores superconductores de hasta 105 qubits mediante juegos de estrategia y pruebas de hardware.",
+    "person": "",
+    "facts": [],
+    "image_query": "superconducting quantum processor",
+    "sections": [
+      {
+        "heading": "La extrañeza de la mecánica cuántica llevada a prueba",
+        "paragraphs": [
+          "El 19 de noviembre de 2026, los científicos Shashwat Kumar y Rodrigo Cortiñas publicaron avances en procesadores superconductores capaces de medir características tan complejas como la contextualidad cuántica en sistemas de hasta 105 qubits.",
+          "Una manera de comprender este fenómeno es mediante un rompecabezas lógico donde las reglas entran en contradicción directa con la lógica matemática tradicional, obligando a replantear cómo interactúan las mediciones simultáneas."
+        ]
+      },
+      {
+        "heading": "El juego del cuadrado mágico y el límite clásico",
+        "paragraphs": [
+          "Para comprobar el comportamiento del sistema, los investigadores utilizaron una versión del juego del cuadrado mágico. Cualquier estrategia clásica sin recursos cuánticos alcanza como máximo un éxito del 88,89% debido a limitaciones en las tablas preescritas.",
+          "Al ejecutar esta prueba en el procesador cuántico Willow con pares entrelazados, la tasa de aciertos alcanzó el 98,30%, superando estadísticamente cualquier límite impuesto por la física clásica convencional."
+        ],
+        "quote": {
+          "text": "Any plan made in advance is just a pre-written table, meaning at best they will win 8 out of 9 rounds.",
+          "source_url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
+          "credit": "Google Quantum AI"
+        }
+      },
+      {
+        "heading": "Midiendo la contextualidad con la desigualdad de Bell-Kochen-Specker",
+        "paragraphs": [
+          "Más allá de un juego aislado, el equipo buscó cuantificar numéricamente el nivel de contextualidad de la máquina utilizando una variante de la desigualdad de Bell-Kochen-Specker.",
+          "Mientras que cualquier sistema clásico con valores predeterminados se mantiene en un valor máximo de 4, el procesador midió un resultado de 5,590, acercándose notablemente al límite teórico de 6 permitido por la mecánica cuántica."
+        ]
+      },
+      {
+        "heading": "Escalabilidad en juegos de paridad de gran tamaño",
+        "paragraphs": [
+          "Mantener efectos cuánticos complejos en muchos elementos simultáneos representa un desafío debido al ruido del hardware. Sin embargo, en pruebas de paridad con hasta 71 jugadores o qubits, el rendimiento se mantuvo consistentemente por encima de los límites clásicos.",
+          "Esto demuestra que las correlaciones entrelazadas sobreviven y continúan aportando una ventaja operativa incluso al aumentar la escala de la infraestructura utilizada."
+        ]
+      },
+      {
+        "heading": "Un nuevo estándar y regla de precisión para el hardware",
+        "paragraphs": [
+          "Un resultado inesperado de estas pruebas fue su utilidad como herramienta de diagnóstico. Al exigir que numerosos qubits coincidan de forma exacta, el método expone errores coherentes sutiles que las pruebas aleatorias convencionales suelen pasar por alto.",
+          "Esta capacidad para evaluar la distancia entre el rendimiento real y los límites establecidos por la física abre nuevas puertas en la optimización de algoritmos para simulaciones químicas y de materiales avanzados."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/el-algoritmo-hawk-fue-retirado-por-que.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-seguridad-poscuantica-ya-tiene.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 19 de noviembre de 2026, Shashwat Kumar y Rodrigo Cortiñas publicaron un artículo sobre contextualidad cuántica en procesadores de hasta 105 qubits.",
+        "evidence_id": "e-69678a54d359-0"
+      },
+      {
+        "claim": "El procesador cuántico Willow ganó el juego del cuadrado mágico el 98,30% de las veces, superando el límite clásico del 88,89%.",
+        "evidence_id": "e-69678a54d359-3777"
+      },
+      {
+        "claim": "La medición de la desigualdad de Bell-Kochen-Specker arrojó un valor de 5,590, superando el límite clásico de 4.",
+        "evidence_id": "e-69678a54d359-5730"
+      },
+      {
+        "claim": "Se realizaron pruebas en juegos de paridad GHZ utilizando hasta 71 jugadores o qubits manteniendo el rendimiento sobre el límite clásico.",
+        "evidence_id": "e-69678a54d359-6676"
+      }
+    ]
+  },
+  "topic": {
+    "title": "A game you cannot win unless you have a quantum computer",
+    "sources": [
+      "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/"
+    ],
+    "date": "2026-11-19T20:03:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
