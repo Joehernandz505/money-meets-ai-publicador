@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Cómo conectar servidores Model Context Protocol internos de Cloud Run a Gemini Enterprise",
+    "lead": "El 20 de noviembre de 2026, Google Cloud publicó una guía para conectar servidores Model Context Protocol (MCP) internos alojados en Cloud Run con Gemini Enterprise, resolviendo retos de redes y autenticación sin exposición pública.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security network gateway",
+    "sections": [
+      {
+        "heading": "El desafío de llevar servidores MCP a entornos de producción",
+        "paragraphs": [
+          "Cuando los equipos de tecnología implementan Gemini Enterprise, suelen construir servidores Model Context Protocol personalizados para conectar agentes de inteligencia artificial con bases de datos y flujos internos. Aunque Google Cloud Run resulta útil para alojar estos servicios por su escalabilidad y gestión de certificados, trasladarlos a un entorno productivo empresarial genera obstáculos de seguridad y redes.",
+          "Las políticas corporativas suelen exigir que estos servidores bloqueen todo tráfico público de internet y acepten solicitudes exclusivamente desde redes privadas virtuales. Sin esta configuración, las llamadas predeterminadas desde Gemini Enterprise son rechazadas en el borde de la red con un error HTTP 404, impidiendo la comunicación directa."
+        ]
+      },
+      {
+        "heading": "Arquitectura de doble puente para redes privadas virtuales",
+        "paragraphs": [
+          "Para conectar Gemini Enterprise con un servidor Cloud Run interno se requiere salvar dos saltos de red y una consulta DNS acotada. La arquitectura utiliza una pasarela regional en modo de agente hacia cualquier ubicación que se conecta a un archivo adjunto de red de Private Service Connect en la subred regional, situando una interfaz de red gestionada sin direcciones IP públicas.",
+          "Dependiendo del diseño de la red privada virtual corporativa, los administradores pueden emplear el acceso privado a Google en subredes o un punto de conexión global para API de Google con una dirección IP interna y regla de reenvío, permitiendo que el tráfico sin ruta predeterminada a internet funcione de forma privada."
+        ]
+      },
+      {
+        "heading": "Resolución de nombres mediante DNS privado acotado",
+        "paragraphs": [
+          "Cuando la pasarela recibe una llamada para la URL del servidor MCP en Cloud Run, resuelve el nombre de host antes de inyectar el paquete en la red virtual. Evitando crear una zona privada comodín que alteraría la resolución para otros servicios, el sistema crea una zona de DNS privado acotada exclusivamente al dominio del servicio específico.",
+          "Esta estrategia utiliza coincidencia por sufijo más largo, lo que permite que el resto de los servicios en una red compartida continúen resolviendo sus direcciones con normalidad mientras la pasarela abre su conexión HTTPS con el identificador privado."
+        ]
+      },
+      {
+        "heading": "Autenticación de doble cabecera para infraestructura y usuarios",
+        "paragraphs": [
+          "Al conectarse al servidor MCP en Cloud Run, Gemini Enterprise envía dos autorizaciones independientes en cada solicitud. La capa de infraestructura incluye un token de identificación firmado por Google para verificar el origen en el borde del servidor, mientras que la capa de aplicación transporta intacto el token de acceso OAuth 2.0 del usuario humano.",
+          "Este diseño permite que el código de intermediación dentro del servidor verifique la identidad del emisor y aplique los permisos correspondientes por usuario antes de ejecutar cualquier acción en su nombre, garantizando un control riguroso de seguridad."
+        ]
+      },
+      {
+        "heading": "Pasos de configuración y verificación en la consola",
+        "paragraphs": [
+          "La implementación completa comprende el despliegue del servidor en Cloud Run con acceso interno, el aprovisionamiento de la pasarela y la configuración del DNS privado asociado al nombre de host. Posteriormente, se vincula la pasarela en la consola de Gemini Enterprise y se registra el almacén de datos personalizado.",
+          "Los administradores pueden verificar en Cloud Logging que la inicialización, el descubrimiento y la ejecución de herramientas se enrutan de forma privada a través de la pasarela, superando de manera exitosa los controles de identidad de servicio y de usuario."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Cloud publicó un método para conectar servidores MCP internos de Cloud Run a Gemini Enterprise el 20 de noviembre de 2026.",
+        "evidence_id": "e-7e9f4250c028-0"
+      },
+      {
+        "claim": "Las políticas de seguridad empresarial exigen que los servidores internos bloqueen el tráfico de internet público.",
+        "evidence_id": "e-7e9f4250c028-708"
+      },
+      {
+        "claim": "Gemini Enterprise envía dos cabeceras de autorización distintas en cada solicitud al servidor MCP.",
+        "evidence_id": "e-7e9f4250c028-4994"
+      }
+    ]
+  },
+  "topic": {
+    "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
+    "sources": [
+      "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/"
+    ],
+    "date": "2026-11-20"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

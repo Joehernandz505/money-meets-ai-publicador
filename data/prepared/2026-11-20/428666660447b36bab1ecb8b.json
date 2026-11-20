@@ -1,0 +1,205 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Cómo conectar servidores Model Context Protocol internos de Cloud Run a Gemini Enterprise",
+    "lead": "El 20 de noviembre de 2026, Google Cloud publicó una guía para conectar servidores Model Context Protocol (MCP) internos alojados en Cloud Run con Gemini Enterprise, resolviendo retos de redes y autenticación sin exposición pública.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security network gateway",
+    "sections": [
+      {
+        "heading": "El desafío de llevar servidores MCP a entornos de producción",
+        "paragraphs": [
+          "Cuando los equipos de tecnología implementan Gemini Enterprise, suelen construir servidores Model Context Protocol personalizados para conectar agentes de inteligencia artificial con bases de datos y flujos internos. Aunque Google Cloud Run resulta útil para alojar estos servicios por su escalabilidad y gestión de certificados, trasladarlos a un entorno productivo empresarial genera obstáculos de seguridad y redes.",
+          "Las políticas corporativas suelen exigir que estos servidores bloqueen todo tráfico público de internet y acepten solicitudes exclusivamente desde redes privadas virtuales. Sin esta configuración, las llamadas predeterminadas desde Gemini Enterprise son rechazadas en el borde de la red con un error HTTP 404, impidiendo la comunicación directa."
+        ]
+      },
+      {
+        "heading": "Arquitectura de doble puente para redes privadas virtuales",
+        "paragraphs": [
+          "Para conectar Gemini Enterprise con un servidor Cloud Run interno se requiere salvar dos saltos de red y una consulta DNS acotada. La arquitectura utiliza una pasarela regional en modo de agente hacia cualquier ubicación que se conecta a un archivo adjunto de red de Private Service Connect en la subred regional, situando una interfaz de red gestionada sin direcciones IP públicas.",
+          "Dependiendo del diseño de la red privada virtual corporativa, los administradores pueden emplear el acceso privado a Google en subredes o un punto de conexión global para API de Google con una dirección IP interna y regla de reenvío, permitiendo que el tráfico sin ruta predeterminada a internet funcione de forma privada."
+        ]
+      },
+      {
+        "heading": "Resolución de nombres mediante DNS privado acotado",
+        "paragraphs": [
+          "Cuando la pasarela recibe una llamada para la URL del servidor MCP en Cloud Run, resuelve el nombre de host antes de inyectar el paquete en la red virtual. Evitando crear una zona privada comodín que alteraría la resolución para otros servicios, el sistema crea una zona de DNS privado acotada exclusivamente al dominio del servicio específico.",
+          "Esta estrategia utiliza coincidencia por sufijo más largo, lo que permite que el resto de los servicios en una red compartida continúen resolviendo sus direcciones con normalidad mientras la pasarela abre su conexión HTTPS con el identificador privado."
+        ]
+      },
+      {
+        "heading": "Autenticación de doble cabecera para infraestructura y usuarios",
+        "paragraphs": [
+          "Al conectarse al servidor MCP en Cloud Run, Gemini Enterprise envía dos autorizaciones independientes en cada solicitud. La capa de infraestructura incluye un token de identificación firmado por Google para verificar el origen en el borde del servidor, mientras que la capa de aplicación transporta intacto el token de acceso OAuth 2.0 del usuario humano.",
+          "Este diseño permite que el código de intermediación dentro del servidor verifique la identidad del emisor y aplique los permisos correspondientes por usuario antes de ejecutar cualquier acción en su nombre, garantizando un control riguroso de seguridad."
+        ]
+      },
+      {
+        "heading": "Pasos de configuración y verificación en la consola",
+        "paragraphs": [
+          "La implementación completa comprende el despliegue del servidor en Cloud Run con acceso interno, el aprovisionamiento de la pasarela y la configuración del DNS privado asociado al nombre de host. Posteriormente, se vincula la pasarela en la consola de Gemini Enterprise y se registra el almacén de datos personalizado.",
+          "Los administradores pueden verificar en Cloud Logging que la inicialización, el descubrimiento y la ejecución de herramientas se enrutan de forma privada a través de la pasarela, superando de manera exitosa los controles de identidad de servicio y de usuario."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Cloud publicó un método para conectar servidores MCP internos de Cloud Run a Gemini Enterprise el 20 de noviembre de 2026.",
+        "evidence_id": "e-7e9f4250c028-0",
+        "source_url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+        "quote": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise\n            \n            \n            - Google Developers Blog How to securely connect internal Cloud Run MCP servers to Gemini Enterprise NOV. 20, 2026 Neeraj Agrawal Forward Deployed Engineer Google Cloud Share Facebook Twitter LinkedIn Mail Enterprise teams adopting Gemini Enterprise are increasingly building custom Model Context Protocol (MCP) servers to connect AI agents with internal APIs, databases, and business workflows. Google Cloud Run is a natural fit for hosting these lightweight StreamableHTTP MCP servers: it scales automatically, manages TLS certificates out of the box, and integrates natively with Cloud IAM. ",
+        "source_start": 0,
+        "source_end": 708
+      },
+      {
+        "claim": "Las políticas de seguridad empresarial exigen que los servidores internos bloqueen el tráfico de internet público.",
+        "evidence_id": "e-7e9f4250c028-708",
+        "source_url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+        "quote": "However, moving a custom MCP server from an initial prototype to an enterprise production environment immediately introduces three real-world security and networking challenges: No public internet exposure (internal-only ingress): Enterprise security policies require internal MCP servers to block all public internet traffic and accept requests only from private Virtual Private Cloud (VPC) networks. When internal ingress is enabled on Cloud Run, default public calls from Gemini Enterprise are rejected at Google's edge with HTTP 404. Service and user authentication (Cloud Run IAM + OAuth 2.0): Production deployments require two independent identity checks on every tool call. Cloud Run IAM must verify that the network request originated from your authorized Gemini Enterprise instance, and your MCP application code must validate the signed-in human user's OAuth 2.0 access token before acting on their behalf. ",
+        "source_start": 708,
+        "source_end": 1626
+      },
+      {
+        "claim": "Gemini Enterprise envía dos cabeceras de autorización distintas en cada solicitud al servidor MCP.",
+        "evidence_id": "e-7e9f4250c028-4994",
+        "source_url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+        "quote": "Meanwhile, the Agent Gateway opens its HTTPS connection to the private VIP (199.36.153.8 or 240.0.0.10) while preserving your Cloud Run service hostname in the TLS SNI and HTTP Host header so Cloud Run routes the request to your exact container. 3. Dual-header service and user identity When connecting to a Cloud Run MCP server URL, Gemini Enterprise sends two distinct authorization headers on every request: Infrastructure layer (X-Serverless-Authorization header): Contains a Google-signed OIDC ID token for your project's Gemini Enterprise service agent. Cloud Run IAM verifies this token against the Cloud Run Invoker role at the serverless edge and strips the header before the request reaches your container. Application layer (Authorization Bearer header): Contains the signed-in user's OAuth 2.0 access token untouched, allowing middleware inside your MCP server to verify the caller's identity and enforce per-user permissions. ",
+        "source_start": 4994,
+        "source_end": 5933
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "428666660447b36bab1ecb8b",
+  "sources": [
+    {
+      "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+      "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise\n            \n            \n            - Google Developers Blog",
+      "text": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise\n            \n            \n            - Google Developers Blog How to securely connect internal Cloud Run MCP servers to Gemini Enterprise NOV. 20, 2026 Neeraj Agrawal Forward Deployed Engineer Google Cloud Share Facebook Twitter LinkedIn Mail Enterprise teams adopting Gemini Enterprise are increasingly building custom Model Context Protocol (MCP) servers to connect AI agents with internal APIs, databases, and business workflows. Google Cloud Run is a natural fit for hosting these lightweight StreamableHTTP MCP servers: it scales automatically, manages TLS certificates out of the box, and integrates natively with Cloud IAM. However, moving a custom MCP server from an initial prototype to an enterprise production environment immediately introduces three real-world security and networking challenges: No public internet exposure (internal-only ingress): Enterprise security policies require internal MCP servers to block all public internet traffic and accept requests only from private Virtual Private Cloud (VPC) networks. When internal ingress is enabled on Cloud Run, default public calls from Gemini Enterprise are rejected at Google's edge with HTTP 404. Service and user authentication (Cloud Run IAM + OAuth 2.0): Production deployments require two independent identity checks on every tool call. Cloud Run IAM must verify that the network request originated from your authorized Gemini Enterprise instance, and your MCP application code must validate the signed-in human user's OAuth 2.0 access token before acting on their behalf. Shared VPC scale without DNS collisions: Large enterprises often run hundreds of Cloud Run services across a centralized Shared (Hub) VPC. Overriding the entire *.run.app domain in Private Cloud DNS for a single MCP server can hijack DNS resolution and break routing for other Cloud Run services across that network. Here is how you can solve all three challenges using Egress Agent Gateway , Private Service Connect (PSC) , and FQDN-scoped Private Cloud DNS , complete with a runnable reference implementation and setup scripts on GitHub . How the private path works Connecting Gemini Enterprise (which runs in a Google-managed tenant project) to an internal serverless Cloud Run MCP server requires bridging two network hops and one scoped DNS lookup : Figure 1: Private VPC and dual-header authentication architecture for connecting Gemini Enterprise to internal Cloud Run MCP servers. Three Google Cloud networking and identity mechanisms work together in this architecture: 1. Two-bridge private VPC routing (PSC Network Attachment + PGA or PSC for Google APIs) Unlike a Compute Engine VM with an internal IP address inside your subnet, Cloud Run is serverless. Private routing therefore uses two bridges: Bridge 1 (Into your VPC via PSC Network Attachment): A regional Egress Agent Gateway in Agent-to-Anywhere mode connects to a PSC Network Attachment in your regional subnet (us-central1 or europe-west1). This places a managed network interface inside your VPC without public IPs or inbound firewall rules. Bridge 2 (From your VPC to Serverless Cloud Run): Once the packet enters your VPC subnet, it must reach Google's serverless Cloud Run frontend privately so Cloud Run recognizes the source VPC and satisfies internal ingress rules. Depending on your enterprise VPC design, you can use either: Option A: Subnet Private Google Access (199.36.153.8/30): Uses Google's built-in Private Google Access virtual IPs with zero extra VPC endpoints (recommended for standard VPCs that retain the default 0.0.0.0/0 route to the default internet gateway). Option B: Global PSC Endpoint for Google APIs (240.0.0.10): Uses a global internal IP address and forwarding rule targeting Google's built-in all-apis bundle (which includes Cloud Run with no internal load balancer or service attachment needed on the Cloud Run side). Google Cloud automatically injects a dedicated /32 internal route into your VPC, so private Cloud Run routing works even in locked-down VPCs where the 0.0.0.0/0 default internet route is deleted. 2. FQDN-scoped Private Cloud DNS resolution (safe for Shared VPCs) When the Egress Agent Gateway receives a tool call for your Cloud Run MCP server URL, it resolves the hostname once before injecting the packet into your VPC. Without Private Cloud DNS, public DNS resolves .run.app domains to public internet IPs, which time out (HTTP 502) because a PSC Network Attachment does not route out to the public internet. Instead of creating a wildcard *.run.app private zone, which would override DNS resolution for every Cloud Run service in a Shared VPC, you create a Private Cloud DNS zone scoped exclusively to your MCP service's exact fully qualified domain name (FQDN) and peer only that domain with the Agent Gateway. Because Cloud DNS uses longest-suffix matching, every other Cloud Run service in your Shared VPC continues resolving normally. Meanwhile, the Agent Gateway opens its HTTPS connection to the private VIP (199.36.153.8 or 240.0.0.10) while preserving your Cloud Run service hostname in the TLS SNI and HTTP Host header so Cloud Run routes the request to your exact container. 3. Dual-header service and user identity When connecting to a Cloud Run MCP server URL, Gemini Enterprise sends two distinct authorization headers on every request: Infrastructure layer (X-Serverless-Authorization header): Contains a Google-signed OIDC ID token for your project's Gemini Enterprise service agent. Cloud Run IAM verifies this token against the Cloud Run Invoker role at the serverless edge and strips the header before the request reaches your container. Application layer (Authorization Bearer header): Contains the signed-in user's OAuth 2.0 access token untouched, allowing middleware inside your MCP server to verify the caller's identity and enforce per-user permissions. class OAuth2ValidationMiddleware(BaseHTTPMiddleware):\r\n  \"\"\"Validates the end-user OAuth 2.0 Bearer token on incoming MCP requests.\"\"\"\r\n\r\n  async def dispatch(self, request: Request, call_next) -> Response:\r\n    if request.url.path == \"/health\":\r\n      return await call_next(request)\r\n\r\n    has_serverless_auth = \"x-serverless-authorization\" in request.headers\r\n    auth_header = request.headers.get(\"authorization\", \"\")\r\n\r\n    if auth_header.lower().startswith(\"bearer \"):\r\n      raw_token = auth_header.split(\" \", 1)[1].strip()\r\n      verified = await _verify_google_oauth_token(raw_token)\r\n      if verified is None and REQUIRE_OAUTH:\r\n        return JSONResponse(\r\n            {\"error\": \"Invalid or expired OAuth 2.0 Bearer token.\"},\r\n            status_code=401,\r\n        )\r\n    elif REQUIRE_OAUTH:\r\n      return JSONResponse(\r\n          {\"error\": \"Missing Authorization: Bearer <token> header.\"},\r\n          status_code=401,\r\n      )\r\n    return await call_next(request) Python Copied 5 steps to configure the integration Our companion GitHub repository automates the entire deployment into sequential setup scripts alongside step-by-step Cloud Console instructions: Step 1: Lock down Cloud Run and grant service invoker access Deploy your StreamableHTTP MCP server to Cloud Run with internal-only ingress and IAM authentication enabled, and grant the Cloud Run Invoker role to your project's Gemini Enterprise service agent so only your Gemini Enterprise instance can invoke the container. Step 2: Provision the VPC, PSC Network Attachment, and Egress Agent Gateway Enable Private Google Access on your regional VPC subnet and create a Private Service Connect Network Attachment set to accept connections automatically. Next, create a Google-managed Egress Agent Gateway in Agent-to-Anywhere mode, grant networking and DNS peering permissions to the auto-created gateway service accounts, attach your network attachment, and apply an outbound authorization policy. Step 3: Configure FQDN-scoped Private Cloud DNS and DNS peering In Cloud DNS, create a private managed zone attached to your VPC for only your MCP service's exact Cloud Run hostname. Point its A record to Google's Private Google Access VIPs (or to your internal PSC endpoint IP for isolated VPCs without a default internet route), and configure DNS peering on the Agent Gateway for that single hostname. Step 4: Bind the Agent Gateway and register the MCP server in Gemini Enterprise In the Gemini Enterprise console under Security Configuration, bind your Egress Agent Gateway to your app. Register your Custom MCP Server data store with your Cloud Run endpoint and OAuth 2.0 client credentials, and enable Agent Gateway egress and Actions mode on the connector. Step 5: Verify private MCP calls in Cloud Logging Reload your custom actions in the console and run a test prompt in the Gemini Enterprise web app. In Cloud Logging, you can verify that tool initialization, discovery, and execution calls route privately through the Egress Agent Gateway to your internal Cloud Run container with both service IAM and user OAuth 2.0 checks passing. Next steps To deploy and test both private routing patterns in your own Google Cloud project, check out the GitHub repository for: A complete Python StreamableHTTP Cloud Run MCP server with OAuth 2.0 validation middleware, Dockerfile, and local smoke tests. Step-by-step setup scripts and Cloud Console UI instructions covering both Option A (Subnet Private Google Access) and Option B (Global PSC Endpoint for Google APIs) , including Shared VPC IAM bindings and Cloud Logging verification. Related documentation Set up your custom MCP server data store in Gemini Enterprise Prerequisites to set up a custom MCP server data store with VPC connectivity Set up VPC connectivity for Agent Gateway Restricting ingress for Cloud Run Private access options for services posted in: Cloud Learn Explore Private Service Connect Model Context Protocol Cloud Run MCP Resources Gemini Enterprise Agent Gateway Cloud DNS Previous Next Related Posts AI Cloud Tutorials Learn Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs NOV. 19, 2026 Cloud Learn Explore How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI NOV. 20, 2026 AI Cloud Announcements Agent Anomaly Detection: Safeguarding agents across other clouds NOV. 20, 2026",
+      "published_at": "2026-11-20",
+      "retrieved_at": "2026-11-20T21:50:13.607314+00:00",
+      "sha256": "aa172f34ec8cd0d6888bdc8d68d8b0bf7973ad174d8e961ccf9103538fde57ea"
+    }
+  ],
+  "image": {
+    "topic": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/File_server_pic.jpg/1280px-File_server_pic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:File_server_pic.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Penguin905",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Servidor de archivos en caja montada en la pared dentro de una estantería, relacionado con la infraestructura en la nube y servidores.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-20T21:52:45.531091+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2023-09-05 17:46:49",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "File server pic",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Network access servers|Self-published work",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "picture of file server<hr><small>Google Lens AI overview   </small><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Echo_double-check.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Echo_double-check.svg/20px-Echo_double-check.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"18\" height=\"18\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Echo_double-check.svg/40px-Echo_double-check.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"24\" data-file-height=\"24\"></a></span><small><i>Confirm AI answers independently if possible</i> </small><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Echo_double-check.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Echo_double-check.svg/20px-Echo_double-check.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"18\" height=\"18\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Echo_double-check.svg/40px-Echo_double-check.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"24\" data-file-height=\"24\"></a></span>\n<hr>Low-profile vertical wall-mount server enclosure tucked inside a shelving unit.\n<p>Unlike traditional boxy network cabinets that stick straight out, these specialized cases are designed to mount flat against a wall or flush inside tight spaces. \n</p><p>Equipment like network switches, patch panels, or small server chassis are mounted vertically inside it to save space. \n</p>\nYou can see the dark metal mounting flange or bracket with screw holes visible on the lower right side, which is typically used to secure it to studs or structural framing.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2023-09-05",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Penguin905&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Penguin905 (page does not exist)\">Penguin905</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "efc409c704c9a120d6372447904b36bf5709d131e40293cd8d0b881d84cb20bc"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 20 de noviembre de 2026, Google Cloud publicó una guía para conectar servidores Model Context Protocol (MCP) internos alojados en Cloud Run con Gemini Enterprise, resolviendo retos de redes y autenticación sin exposición pública.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/File_server_pic.jpg/1280px-File_server_pic.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Servidor de archivos en caja montada en la pared dentro de una estantería, relacionado con la infraestructura en la nube y servidores.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Penguin905, vía <a href=\"https://commons.wikimedia.org/wiki/File:File_server_pic.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>El desafío de llevar servidores MCP a entornos de producción</h2><p>Cuando los equipos de tecnología implementan Gemini Enterprise, suelen construir servidores Model Context Protocol personalizados para conectar agentes de inteligencia artificial con bases de datos y flujos internos. Aunque Google Cloud Run resulta útil para alojar estos servicios por su escalabilidad y gestión de certificados, trasladarlos a un entorno productivo empresarial genera obstáculos de seguridad y redes.</p><p>Las políticas corporativas suelen exigir que estos servidores bloqueen todo tráfico público de internet y acepten solicitudes exclusivamente desde redes privadas virtuales. Sin esta configuración, las llamadas predeterminadas desde Gemini Enterprise son rechazadas en el borde de la red con un error HTTP 404, impidiendo la comunicación directa.</p><h2>Arquitectura de doble puente para redes privadas virtuales</h2><p>Para conectar Gemini Enterprise con un servidor Cloud Run interno se requiere salvar dos saltos de red y una consulta DNS acotada. La arquitectura utiliza una pasarela regional en modo de agente hacia cualquier ubicación que se conecta a un archivo adjunto de red de Private Service Connect en la subred regional, situando una interfaz de red gestionada sin direcciones IP públicas.</p><p>Dependiendo del diseño de la red privada virtual corporativa, los administradores pueden emplear el acceso privado a Google en subredes o un punto de conexión global para API de Google con una dirección IP interna y regla de reenvío, permitiendo que el tráfico sin ruta predeterminada a internet funcione de forma privada.</p><h2>Resolución de nombres mediante DNS privado acotado</h2><p>Cuando la pasarela recibe una llamada para la URL del servidor MCP en Cloud Run, resuelve el nombre de host antes de inyectar el paquete en la red virtual. Evitando crear una zona privada comodín que alteraría la resolución para otros servicios, el sistema crea una zona de DNS privado acotada exclusivamente al dominio del servicio específico.</p><p>Esta estrategia utiliza coincidencia por sufijo más largo, lo que permite que el resto de los servicios en una red compartida continúen resolviendo sus direcciones con normalidad mientras la pasarela abre su conexión HTTPS con el identificador privado.</p><h2>Autenticación de doble cabecera para infraestructura y usuarios</h2><p>Al conectarse al servidor MCP en Cloud Run, Gemini Enterprise envía dos autorizaciones independientes en cada solicitud. La capa de infraestructura incluye un token de identificación firmado por Google para verificar el origen en el borde del servidor, mientras que la capa de aplicación transporta intacto el token de acceso OAuth 2.0 del usuario humano.</p><p>Este diseño permite que el código de intermediación dentro del servidor verifique la identidad del emisor y aplique los permisos correspondientes por usuario antes de ejecutar cualquier acción en su nombre, garantizando un control riguroso de seguridad.</p><h2>Pasos de configuración y verificación en la consola</h2><p>La implementación completa comprende el despliegue del servidor en Cloud Run con acceso interno, el aprovisionamiento de la pasarela y la configuración del DNS privado asociado al nombre de host. Posteriormente, se vincula la pasarela en la consola de Gemini Enterprise y se registra el almacén de datos personalizado.</p><p>Los administradores pueden verificar en Cloud Logging que la inicialización, el descubrimiento y la ejecución de herramientas se enrutan de forma privada a través de la pasarela, superando de manera exitosa los controles de identidad de servicio y de usuario.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/\">How to securely connect internal Cloud Run MCP servers to Gemini Enterprise\n            \n            \n            - Google Developers Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-20.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html\">Gemini 4 Argon apunta al código y la ciberseguridad con un despliegue gradual</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html\">OpenAI llega a Google Cloud: qué cambia para las empresas y qué sigue pendiente</a></li></ul></div>",
+  "news_published_at": "2026-11-20",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "5dff302441b50de1af56b59bdd8c6d9d37f788a2be3ce2edd6ff0d89c3947d6b",
+  "validation_sha256": "e5443aace121f3de1f7f50955896c102ed7e04d5f9d97476603aa18b7360096f"
+}

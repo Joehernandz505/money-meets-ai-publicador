@@ -1,0 +1,79 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "OpenAI detalla su estrategia contra la destilación adversarial para proteger el razonamiento de los modelos de IA",
+    "lead": "El 20 de noviembre de 2026, OpenAI publicó los avances de su enfoque para frenar la destilación adversarial, una técnica que permite a actores malintencionados replicar capacidades avanzadas sin las salvaguardas originales, poniendo especial atención en la protección del razonamiento interno o cadena de pensamiento.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security",
+    "sections": [
+      {
+        "heading": "Qué es la destilación adversarial y por qué preocupa en seguridad",
+        "paragraphs": [
+          "A medida que los modelos de inteligencia artificial de frontera ganan capacidad, las medidas de seguridad resultan fundamentales para su uso responsable. Sin embargo, la destilación adversarial abre una vía para que atacantes reproduzcan estas capacidades sin los controles adecuados. Un atacante puede utilizar las salidas de un modelo de frontera sin autorización para entrenar otro sistema con funciones similares y desplegarlo sin las protecciones comparables.",
+          "Este riesgo es especialmente evidente en dominios de doble uso como la ciberseguridad y la biología. Un modelo diseñado para ayudar a los defensores a hallar vulnerabilidades en software también puede ser empleado por un atacante para explotarlas, o un asistente de investigación biológica podría facilitar el desarrollo de patógenos dañinos si se transfiere a un sistema con salvaguardas más débiles."
+        ]
+      },
+      {
+        "heading": "La importancia de proteger las trazas exactas de razonamiento",
+        "paragraphs": [
+          "OpenAI destaca la necesidad de proteger el razonamiento protegido de sus modelos, es decir, los pasos intermedios que un sistema genera internamente mientras trabaja en una respuesta, conocidos como la cadena de pensamiento. Estos registros pueden contener información que la respuesta final omite, lo que los convierte en datos de entrenamiento sumamente valiosos para otros desarrolladores.",
+          "En un estudio interno sobre la transferencia de capacidades cibernéticas, la compañía observó que los estudiantes entrenados con trazas exactas de razonamiento superaban a aquellos entrenados únicamente con resúmenes de razonamiento, incluso después de aplicar rondas de aprendizaje por refuerzo en entornos de programación y ciberseguridad."
+        ]
+      },
+      {
+        "heading": "Capas de defensa: desde las peticiones individuales hasta las campañas coordinadas",
+        "paragraphs": [
+          "Para contrarrestar estas prácticas, la organización implementa un enfoque de múltiples niveles que combina mitigaciones a nivel de petición y de campaña. A nivel de peticiones, emplea entrenamiento adversarial para que los modelos reconozcan intentos de extracción y se nieguen a revelar su razonamiento protegido, preservando al mismo tiempo la asistencia legítima.",
+          "Además, utiliza clasificadores de entrada y salida para detectar intentos de extracción y fugas en los mensajes y argumentos de llamadas a herramientas. A nivel de campaña, los sistemas analizan patrones en señales de cuentas y peticiones para identificar intentos coordinados de extracción, investigar las cuentas responsables e interrumpir dichas redes."
+        ]
+      },
+      {
+        "heading": "Evaluación de mejoras y la reducción en las tasas de éxito de ataque",
+        "paragraphs": [
+          "Para medir la efectividad de sus salvaguardas en escenarios de producción, OpenAI realiza pruebas estáticas y adaptativas mediante pruebas de penetración automatizadas. En las evaluaciones adaptativas de caja negra aplicadas a GPT-6.2 Astra con sus protecciones actualizadas, la tasa de éxito promedio de los ataques se redujo sustancialmente en comparación con las versiones anteriores.",
+          "Específicamente, en las pruebas para extraer razonamiento protegido de peticiones anteriores, la tasa de éxito de los ataques descendió desde el 54,0% con las salvaguardas originales hasta el 0,2% con las protecciones actualizadas."
+        ]
+      },
+      {
+        "heading": "Implicaciones geopolíticas y colaboración en la industria",
+        "paragraphs": [
+          "El documento también señala que la destilación adversarial conlleva riesgos para la seguridad nacional cuando actores extranjeros reproducen capacidades avanzadas de modelos estadounidenses para desplegarlas sin restricciones. En este contexto, OpenAI ha compartido información con el Congreso de los Estados Unidos e informado sobre intentos de destilación por parte de desarrolladores extranjeros.",
+          "La organización defiende la colaboración industrial mediante la difusión de indicadores de compromiso con otros proveedores de modelos y el apoyo a normativas y controles de exportación que limiten el acceso al hardware necesario para entrenar modelos de frontera, manteniendo así un estándar elevado de seguridad en todo el sector."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI publicó el informe sobre combate a la destilación adversarial el 20 de noviembre de 2026.",
+        "evidence_id": "e-5d7c2863fe07-0"
+      },
+      {
+        "claim": "La tasa de éxito de ataques adaptativos para extraer razonamiento protegido de un pedido anterior cayó del 54,0% en GPT-6 Astra al 0,2% en GPT-6.2 Astra.",
+        "evidence_id": "e-5d7c2863fe07-10368"
+      },
+      {
+        "claim": "OpenAI informó haber sesionado con el Congreso en febrero respecto a intentos de DeepSeek por destilar modelos avanzados de Estados Unidos.",
+        "evidence_id": "e-5d7c2863fe07-11347"
+      },
+      {
+        "claim": "La compañía vinculó parte de la actividad de extracción investigada en septiembre a individuos asociados con Moonshot AI, creadores de Kimi.",
+        "evidence_id": "e-5d7c2863fe07-11347"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Combatting adversarial distillation",
+    "sources": [
+      "https://openai.com/index/combatting-adversarial-distillation"
+    ],
+    "date": "2026-11-20T10:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
