@@ -1,0 +1,79 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NVIDIA y Microsoft amplían la computación acelerada desde Azure hasta PC con Windows",
+    "lead": "NVIDIA y Microsoft han anunciado el 19 de noviembre de 2026 una ampliación de su colaboración en infraestructura inteligente, integrando sistemas avanzados en la nube de Azure, modelos abiertos en Microsoft Foundry y nuevas capacidades para entornos locales y dispositivos con Windows.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack and laptop",
+    "sections": [
+      {
+        "heading": "Ampliación de infraestructura y modelos en la nube",
+        "paragraphs": [
+          "El 19 de noviembre de 2026, en el marco de Microsoft Ignite, las compañías anunciaron que los centros de datos de Azure incorporan sistemas NVIDIA Vera Rubin NVL72 para tareas exigentes de razonamiento, agentes inteligentes y entrenamiento de modelos a gran escala.",
+          "Asimismo, Microsoft Foundry facilita el acceso a modelos abiertos y opciones de personalización de NVIDIA. Esto permite a los desarrolladores gestionar flujos de trabajo posteriores al entrenamiento mientras la infraestructura subyacente permanece administrada."
+        ]
+      },
+      {
+        "heading": "Desempeño verificado en pruebas de rendimiento",
+        "paragraphs": [
+          "Los resultados recientes de MLPerf Training versión 6.1 muestran que Azure escaló hasta 10.240 GPU NVIDIA con sistemas GB200 NVL72 utilizando el modelo DeepSeek-V3, alcanzando la mayor escala registrada en esa ronda de evaluaciones.",
+          "En las pruebas de inferencia MLPerf v6.1, los sistemas GB300 NVL72 de Azure lideraron las propuestas en la nube en rendimiento interactivo para DeepSeek-R1, superando los resultados previos en más de un 10 por ciento."
+        ]
+      },
+      {
+        "heading": "Personalización empresarial con modelos Nemotron",
+        "paragraphs": [
+          "Organizaciones como EY han utilizado las herramientas de entrenamiento en Microsoft Foundry para adaptar modelos abiertos NVIDIA Nemotron en la clasificación de registros corporativos, logrando mejoras notables en precisión y eficiencia frente a alternativas de propósito general.",
+          "La familia Nemotron 3.5 incluye variantes como Super, diseñada para agentes de larga duración en programación y análisis, junto a versiones orientadas a respuestas rápidas, resumen documental y seguridad de contenidos."
+        ]
+      },
+      {
+        "heading": "Despliegue local y en dispositivos perimetrales",
+        "paragraphs": [
+          "Más allá de la nube pública, la colaboración lleva capacidades de razonamiento y uso de herramientas a entornos locales mediante Azure Local, integrando soporte para hardware especializado y plataformas orientadas a la robótica industrial.",
+          "En el ecosistema de computación personal, las compañías muestran experiencias locales con modelos de lenguaje de gran tamaño en PC con Windows equipadas con componentes NVIDIA RTX Spark, acercando la inteligencia artificial directamente a los dispositivos de usuario."
+        ]
+      },
+      {
+        "heading": "Aceleración científica y desarrollo interno",
+        "paragraphs": [
+          "En el ámbito de la investigación, herramientas como BioNeMo Agent Toolkit se integran en la plataforma Microsoft Discovery para acelerar flujos de trabajo en ciencias de la vida, biología computacional y descubrimiento de fármacos.",
+          "Por su parte, Microsoft utiliza software de NVIDIA como Dynamo para optimizar el despliegue de inferencia y la gestión de flotas de procesamiento en el desarrollo de sus propios modelos y servicios de inteligencia artificial."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "NVIDIA y Microsoft ampliaron su colaboración en infraestructura inteligente durante el evento Microsoft Ignite celebrado el 19 de noviembre de 2026.",
+        "evidence_id": "e-0b4575d014d3-0"
+      },
+      {
+        "claim": "Azure incorporó sistemas NVIDIA Vera Rubin NVL72 en sus centros de datos para tareas de razonamiento e inferencia a gran escala.",
+        "evidence_id": "e-0b4575d014d3-775"
+      },
+      {
+        "claim": "En las pruebas MLPerf Training v6.1, Azure escaló hasta 10.240 GPU NVIDIA con sistemas GB200 NVL72 sobre el modelo DeepSeek-V3.",
+        "evidence_id": "e-0b4575d014d3-1747"
+      },
+      {
+        "claim": "EY utilizó Programmed Training en Microsoft Foundry para adaptar modelos NVIDIA Nemotron en la clasificación de registros corporativos.",
+        "evidence_id": "e-0b4575d014d3-2711"
+      }
+    ]
+  },
+  "topic": {
+    "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+    "sources": [
+      "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/"
+    ],
+    "date": "2026-11-19T20:00:15+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

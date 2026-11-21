@@ -1,0 +1,70 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Cómo conectar servidores Model Context Protocol internos en Cloud Run a Gemini Enterprise",
+    "lead": "Google Cloud anunció el 20 de noviembre de 2026 una arquitectura para conectar servidores Model Context Protocol alojados en Cloud Run a Gemini Enterprise de forma segura, resolviendo los retos de tráfico privado, autenticación de doble capa y resolución de DNS en redes compartidas.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack cloud network",
+    "sections": [
+      {
+        "heading": "Novedad en la conectividad privada de Cloud Run y Gemini Enterprise",
+        "paragraphs": [
+          "El 20 de noviembre de 2026, el equipo de ingeniería de Google Cloud presentó una solución técnica detallada para enlazar servidores personalizados de Model Context Protocol (MCP) en Cloud Run con instancias de Gemini Enterprise. Las empresas que despliegan agentes de inteligencia artificial necesitan conectar estos sistemas con bases de datos y flujos de trabajo internos, lo que habitualmente choca con las políticas de seguridad que exigen bloquear el acceso público en internet."
+        ]
+      },
+      {
+        "heading": "Tres desafíos de seguridad y redes al llevar MCP a producción",
+        "paragraphs": [
+          "Cuando un servidor MCP pasa de prototipo a un entorno de producción empresarial, surgen tres obstáculos principales. En primer lugar, la exigencia de ingress exclusivamente interno rechaza las llamadas públicas predeterminadas con un error HTTP 404 en los bordes de Google. En segundo lugar, se requieren dos verificaciones de identidad independientes: Cloud Run IAM debe comprobar que la petición proviene de la instancia autorizada de Gemini Enterprise, y el código de la aplicación debe validar el token de acceso OAuth 2.0 del usuario humano. En tercer lugar, la escala en redes VPC compartidas puede generar colisiones de nombres de dominio si se altera de forma global el dominio raíz run.app."
+        ]
+      },
+      {
+        "heading": "Arquitectura de enrutamiento privado y DNS con ámbito FQDN",
+        "paragraphs": [
+          "Para superar estos obstáculos sin comprometer otras cargas de trabajo, la arquitectura integra tres mecanismos principales. Por un lado, se utiliza un enrutamiento en dos saltos mediante un Egress Agent Gateway regional en modo Agent-to-Anywhere conectado a un Private Service Connect Network Attachment, combinado con acceso privado a Google o un punto final PSC global. Por otro lado, la resolución de nombres recurre a zonas privadas de Cloud DNS con ámbito restringido al nombre de dominio completo exacto del servicio MCP, evitando alterar la resolución para el resto de servicios de la red compartida."
+        ]
+      },
+      {
+        "heading": "Autenticación de doble capa para infraestructura y usuarios",
+        "paragraphs": [
+          "La seguridad de cada llamada se apoya en dos cabeceras de autorización distintas. La capa de infraestructura envía una cabecera con un token OIDC firmado por Google para el agente de servicio de Gemini Enterprise, el cual es validado por Cloud Run IAM antes de llegar al contenedor. De forma simultánea, la capa de aplicación mantiene intacta la cabecera con el token de acceso OAuth 2.0 del usuario final, lo que permite al middleware del servidor MCP verificar la identidad del emisor y aplicar permisos específicos por usuario."
+        ]
+      },
+      {
+        "heading": "Guía de implementación y verificación de la integración",
+        "paragraphs": [
+          "La guía técnica publicada incluye referencias a un repositorio en GitHub con código de servidor en Python, scripts de configuración y comprobaciones mediante Cloud Logging. Los pasos de despliegue abarcan desde la configuración del acceso interno en Cloud Run y el aprovisionamiento de la pasarela de salida hasta el registro del almacén de datos MCP en la consola de Gemini Enterprise y la verificación de las trazas de ejecución."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Cloud anunció el 20 de noviembre de 2026 una arquitectura para conectar servidores Model Context Protocol internos en Cloud Run a Gemini Enterprise.",
+        "evidence_id": "e-7a527bbdf6e6-0"
+      },
+      {
+        "claim": "Las políticas de seguridad empresariales requieren que los servidores MCP bloqueen todo el tráfico público y acepten peticiones únicamente desde redes VPC privadas.",
+        "evidence_id": "e-7a527bbdf6e6-708"
+      },
+      {
+        "claim": "Gemini Enterprise envía dos cabeceras de autorización distintas en cada petición para la capa de infraestructura y la capa de aplicación.",
+        "evidence_id": "e-7a527bbdf6e6-4994"
+      }
+    ]
+  },
+  "topic": {
+    "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
+    "sources": [
+      "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/"
+    ],
+    "date": "2026-11-20"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

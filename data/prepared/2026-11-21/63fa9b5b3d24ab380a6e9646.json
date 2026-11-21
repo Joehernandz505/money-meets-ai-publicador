@@ -1,0 +1,214 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Hebbia mejora la investigación financiera con GPT-6 Astra en pruebas recientes",
+    "lead": "Hebbia evaluó GPT-6 Astra para agilizar la búsqueda de fuentes y la redacción de presentaciones financieras complejas, superando a otras alternativas en precisión y cumplimiento de requisitos.",
+    "person": "",
+    "facts": [],
+    "image_query": "financial research data room",
+    "sections": [
+      {
+        "heading": "Pruebas de GPT-6 Astra en la investigación financiera",
+        "paragraphs": [
+          "El 20 de noviembre de 2026, Hebbia informó sobre mejoras en la investigación financiera tras probar el modelo GPT-6 Astra. Antes de que un banquero recomiende una adquisición, debe analizar estados financieros, contratos de clientes y presentaciones directivas. La herramienta Matrix de Hebbia agrupa dicha investigación y conecta cada respuesta con los documentos originales.",
+          "En las evaluaciones realizadas, la tecnología examinó su capacidad para localizar fuentes y elaborar presentaciones que sigan las pautas profesionales de los analistas."
+        ],
+        "quote": {
+          "text": "GPT-6 Astra shines compared to any other model we’ve tested before on these two fronts.",
+          "source_url": "https://openai.com/business/customer-stories/hebbia/",
+          "credit": "Kavita Anand"
+        }
+      },
+      {
+        "heading": "De los documentos originales a las diapositivas nativas",
+        "paragraphs": [
+          "Un caso hipotético analizado consiste en revisar cerca de 2,000 archivos para evaluar la adquisición de una empresa de software industrial. Mediante Matrix, el sistema permite cargar la sala de datos para examinar la concentración de clientes, las condiciones de los contratos y la rotación en celdas citadas con precisión.",
+          "Asimismo, el modelo puede incorporar informes de la competencia e información reciente del sector para redactar un resumen de diligencia debida y una valoración en la plantilla corporativa del usuario."
+        ]
+      },
+      {
+        "heading": "Resultados de rendimiento frente a otras alternativas",
+        "paragraphs": [
+          "Durante los ensayos realizados entre agosto y septiembre de 2026, GPT-6 Astra destacó al combinar una cobertura más amplia de fuentes con citas altamente relevantes. Superó en 13.6 puntos porcentuales al mejor competidor en la selección de los tipos de fuentes requeridos, y el 99.5 % de los extractos citados resultaron pertinentes.",
+          "En cuanto al formato de las diapositivas, cumplió con el 97.9 % de los requisitos aplicables, situándose 14.4 puntos por delante de la competencia en ese indicador de calidad visual y apego a las directrices."
+        ]
+      },
+      {
+        "heading": "Trazabilidad y verificación de los datos",
+        "paragraphs": [
+          "La trazabilidad resulta fundamental cuando los profesionales basan decisiones de millones de dólares en los resultados generados por la inteligencia artificial. Las notas al pie en las diapositivas y las ventanas de citas permiten comprobar el texto original antes de enviar un documento al comité de inversión.",
+          "El objetivo principal de estas herramientas es reducir el tiempo dedicado a reformatear presentaciones y verificar referencias, permitiendo que los analistas se concentren en evaluar las operaciones comerciales."
+        ]
+      },
+      {
+        "heading": "Perspectivas futuras y agentes autónomos",
+        "paragraphs": [
+          "De cara al futuro, Hebbia contempla el uso de agentes capaces de supervisar información en segundo plano para detectar señales clave antes que la competencia. Estas capacidades buscan desbloquear nuevas oportunidades de análisis en el sector financiero sin necesidad de búsquedas manuales constantes."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/deep-review-la-ia-entra-en-la-revision.html"
+    ],
+    "claims": [
+      {
+        "claim": "Hebbia informó sobre mejoras en la investigación financiera con GPT-6 Astra el 20 de noviembre de 2026.",
+        "evidence_id": "e-ccfa8e53d02f-0",
+        "source_url": "https://openai.com/business/customer-stories/hebbia/",
+        "quote": "November 20, 2026 Hebbia sees improvements in financial research with GPT‑6 Astra Hebbia sees gains in financial research in tests of GPT‑6 Astra. Join the community Company size: Startup Region: North America Industry: Technology Products: API Required source types cited 13.6 Percentage-point lead over the best alternative tested in Hebbia’s tests. Citation relevance 99.5 Percent of cited excerpts relevant to the question in Hebbia’s tests. Presentation requirements met 97.9 Percent of applicable presentation requirements met in Hebbia’s tests. Presentation requirement lead 14.4 Percentage-point lead over the best alternative tested on presentation requirements. Share Before a banker can recommend an acquisition to their client, they need to make sense of financial statements, customer contracts and management presentations. Hebbia’s Matrix helps bring that research together, linking answers to the documents behind them. ",
+        "source_start": 0,
+        "source_end": 936
+      },
+      {
+        "claim": "GPT-6 Astra superó al mejor competidor en 13.6 puntos porcentuales en la citación de los tipos de fuentes requeridos.",
+        "evidence_id": "e-ccfa8e53d02f-1858",
+        "source_url": "https://openai.com/business/customer-stories/hebbia/",
+        "quote": "Matrix could bring in peer filings and industry news to help develop the deal thesis, then turn that research into a diligence summary and valuation deck in the firm’s template. In that workflow, GPT‑6 Astra selects documents or Matrix cells to support an answer, then turns the analysis into native PowerPoint slides that follow the user’s structure and guidelines. “Traceability is really important to our users because they’re basing millions of dollars of decisions on what the AI actually comes back with,” Kavita says. “Citations help with traceability as well as giving users confidence that the AI found the right answer.” In Hebbia’s tests, GPT‑6 Astra combined broader source coverage with highly relevant citations. It scored 13.6 percentage points above the best alternative tested on citing the required types of sources, while 99.5% of the excerpts it cited were relevant to the question. ",
+        "source_start": 1858,
+        "source_end": 2761
+      },
+      {
+        "claim": "El modelo cumplió con el 97.9 % de los requisitos de presentación en las pruebas de Hebbia.",
+        "evidence_id": "e-ccfa8e53d02f-2761",
+        "source_url": "https://openai.com/business/customer-stories/hebbia/",
+        "quote": "Hebbia tested a prerelease build in August-September 2026, using the same financial research cases and grading criteria for each model. Domain experts wrote or audited the criteria against source documents. “When you’re looking at a data room with thousands of documents, that’s extremely important. Even a single percentage-point gain can yield a lot of marginal benefit,” Kavita says. A presentation also has to look like work the banker would send to a client. “I don’t want to create a deck and send that to my partner that looks like AI made it,” Kavita says. “I want it to be made in my firm’s branding, and I want it to look like a human-made slide.” GPT‑6 Astra led on both following the brief and presentation quality. In Hebbia’s tests, it met 97.9% of the applicable presentation requirements, putting it 14.4 percentage points ahead of the best alternative tested on that measure. Other models traded off polish and adherence to the brief; GPT‑6 Astra ranked first on both. ",
+        "source_start": 2761,
+        "source_end": 3747
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "63fa9b5b3d24ab380a6e9646",
+  "sources": [
+    {
+      "url": "https://openai.com/business/customer-stories/hebbia/",
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra | OpenAI",
+      "text": "November 20, 2026 Hebbia sees improvements in financial research with GPT‑6 Astra Hebbia sees gains in financial research in tests of GPT‑6 Astra. Join the community Company size: Startup Region: North America Industry: Technology Products: API Required source types cited 13.6 Percentage-point lead over the best alternative tested in Hebbia’s tests. Citation relevance 99.5 Percent of cited excerpts relevant to the question in Hebbia’s tests. Presentation requirements met 97.9 Percent of applicable presentation requirements met in Hebbia’s tests. Presentation requirement lead 14.4 Percentage-point lead over the best alternative tested on presentation requirements. Share Before a banker can recommend an acquisition to their client, they need to make sense of financial statements, customer contracts and management presentations. Hebbia’s Matrix helps bring that research together, linking answers to the documents behind them. Hebbia tested OpenAI’s GPT‑6 Astra to improve two parts of that work: finding the sources a question requires and building a presentation that follows the banker’s brief. “We’ve been strong partners with OpenAI over the course of Hebbia’s lifetime, and the leaps GPT-6 Astra has made in terms of quality outputs and accuracy have truly been surprising. GPT-6 Astra shines compared to any other model we’ve tested before on these two fronts.” —Kavita Anand, Member of Technical Staff, Product, Hebbia From source documents to presentations It could work like this: a banker is helping their client assess a strategic acquisition of an industrial-software company, with roughly 2,000 files to review. What makes its revenue durable? How does it compare with peers? In Hebbia’s hypothetical example, the banker could load the data room into Matrix and examine customer concentration, contract terms and churn in cited cells. Matrix could bring in peer filings and industry news to help develop the deal thesis, then turn that research into a diligence summary and valuation deck in the firm’s template. In that workflow, GPT‑6 Astra selects documents or Matrix cells to support an answer, then turns the analysis into native PowerPoint slides that follow the user’s structure and guidelines. “Traceability is really important to our users because they’re basing millions of dollars of decisions on what the AI actually comes back with,” Kavita says. “Citations help with traceability as well as giving users confidence that the AI found the right answer.” In Hebbia’s tests, GPT‑6 Astra combined broader source coverage with highly relevant citations. It scored 13.6 percentage points above the best alternative tested on citing the required types of sources, while 99.5% of the excerpts it cited were relevant to the question. Hebbia tested a prerelease build in August-September 2026, using the same financial research cases and grading criteria for each model. Domain experts wrote or audited the criteria against source documents. “When you’re looking at a data room with thousands of documents, that’s extremely important. Even a single percentage-point gain can yield a lot of marginal benefit,” Kavita says. A presentation also has to look like work the banker would send to a client. “I don’t want to create a deck and send that to my partner that looks like AI made it,” Kavita says. “I want it to be made in my firm’s branding, and I want it to look like a human-made slide.” GPT‑6 Astra led on both following the brief and presentation quality. In Hebbia’s tests, it met 97.9% of the applicable presentation requirements, putting it 14.4 percentage points ahead of the best alternative tested on that measure. Other models traded off polish and adherence to the brief; GPT‑6 Astra ranked first on both. “In the past, we’ve seen models that really shine on one or the other of these dimensions where they’re really good at craft, but the instruction following and adhering to guidelines is not strong, or vice versa. GPT‑6 Astra is the first model we’ve seen where it’s number one on both of those fronts,” Kavita says. In Hebbia, users can open a citation to see the underlying document and highlighted passage; slide footnotes lead back to the source material, too. A review could be as specific as checking a customer-concentration figure against the source table and correcting the reporting period before the deck goes to the investment committee. Hebbia wants bankers to spend less time reformatting decks and checking sources, and more time assessing a deal. Kavita describes what a better first draft could make possible: “What’s amazing about GPT-6 Astra is its ability to create really precise outputs and artifacts that adhere to user guidelines. You can imagine the hours this will save professionals when you get a deck that is closer to your final output. The overnighters that you have to pull get reduced to a few minutes of reviewing GPT-6 Astra’s output.” —Kavita Anand, Member of Technical Staff, Product, Hebbia A future role for agents Kavita sees a future role for agents that monitor information in the background and surface signals for finance professionals to assess. “Imagine getting an important signal a few hours before your competitors,” she says. “You can get started thinking about it and see and process more opportunities that a human is not manually hunting. It can unlock a lot of value for our users.” Hebbia wants to build on these results to help finance professionals assess deals with research they can trace back to its sources. OpenAI <3 startups Join the community Start building (opens in a new window) Get OpenAI for Business updates Product updates, practical guides, upcoming events, and more. Email address * By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy ⁠ . Subscribe Keep reading Model ML completes finance work more efficiently with GPT-5.6 Sol Startup Aug 10, 2026 Parallel cut research time and cost in half with GPT‑6 Astra Startup Sep 22, 2026 Hex turns complex analysis into visual reports with GPT‑6 Astra Startup Sep 16, 2026",
+      "published_at": null,
+      "retrieved_at": "2026-11-21T20:33:29.824185+00:00",
+      "sha256": "e872088de3eb0bd288f92dd1185ebb7cd1ecc1de12f3dd9e6aad03a2e6c51841"
+    }
+  ],
+  "image": {
+    "topic": "Hebbia sees improvements in financial research with GPT-6 Astra",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Boston_City_Financial_district.jpg/1280px-Boston_City_Financial_district.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boston_City_Financial_district.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Marc-Lautenbacher",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Ilustración de la arquitectura del distrito financiero de Boston, relacionando el entorno urbano con las finanzas.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-21T20:34:17.930314+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2024-04-21 22:05:52",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Boston City Financial district",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "2015 in Boston|Financial District, Boston|Self-published work|May 2015 in Massachusetts",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Financial district in Boston, Massachusetts in the United States. You see Columbian National Life and Boston Savings buildings.The Financial District of Boston is located in Downtown Boston, near Government Center and Chinatown.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2015-05-23 15:37:48",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Marc-Lautenbacher\" title=\"User:Marc-Lautenbacher\">Marc-Lautenbacher</a>",
+        "source": "commons-desc-page"
+      },
+      "Permission": {
+        "value": "<span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Logo_against_the_use_of_Facebook.png\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/3/30/Logo_against_the_use_of_Facebook.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"225\" height=\"225\" class=\"mw-file-element\" data-file-width=\"225\" data-file-height=\"225\"></a></span>",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "a82e696aec4079047af5a1ebda1d067b80c2d585878f18d7f61d9896625be1bc"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">Hebbia evaluó GPT-6 Astra para agilizar la búsqueda de fuentes y la redacción de presentaciones financieras complejas, superando a otras alternativas en precisión y cumplimiento de requisitos.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Boston_City_Financial_district.jpg/1280px-Boston_City_Financial_district.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Ilustración de la arquitectura del distrito financiero de Boston, relacionando el entorno urbano con las finanzas.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Marc-Lautenbacher, vía <a href=\"https://commons.wikimedia.org/wiki/File:Boston_City_Financial_district.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Pruebas de GPT-6 Astra en la investigación financiera</h2><p>El 20 de noviembre de 2026, Hebbia informó sobre mejoras en la investigación financiera tras probar el modelo GPT-6 Astra. Antes de que un banquero recomiende una adquisición, debe analizar estados financieros, contratos de clientes y presentaciones directivas. La herramienta Matrix de Hebbia agrupa dicha investigación y conecta cada respuesta con los documentos originales.</p><p>En las evaluaciones realizadas, la tecnología examinó su capacidad para localizar fuentes y elaborar presentaciones que sigan las pautas profesionales de los analistas.</p><blockquote style=\"border-left:4px solid #c8f750;padding:16px 22px;margin:28px 0;background:#edf1e8\"><p>GPT-6 Astra shines compared to any other model we’ve tested before on these two fronts.</p><footer><a href=\"https://openai.com/business/customer-stories/hebbia/\">Kavita Anand</a></footer></blockquote><h2>De los documentos originales a las diapositivas nativas</h2><p>Un caso hipotético analizado consiste en revisar cerca de 2,000 archivos para evaluar la adquisición de una empresa de software industrial. Mediante Matrix, el sistema permite cargar la sala de datos para examinar la concentración de clientes, las condiciones de los contratos y la rotación en celdas citadas con precisión.</p><p>Asimismo, el modelo puede incorporar informes de la competencia e información reciente del sector para redactar un resumen de diligencia debida y una valoración en la plantilla corporativa del usuario.</p><h2>Resultados de rendimiento frente a otras alternativas</h2><p>Durante los ensayos realizados entre agosto y septiembre de 2026, GPT-6 Astra destacó al combinar una cobertura más amplia de fuentes con citas altamente relevantes. Superó en 13.6 puntos porcentuales al mejor competidor en la selección de los tipos de fuentes requeridos, y el 99.5 % de los extractos citados resultaron pertinentes.</p><p>En cuanto al formato de las diapositivas, cumplió con el 97.9 % de los requisitos aplicables, situándose 14.4 puntos por delante de la competencia en ese indicador de calidad visual y apego a las directrices.</p><h2>Trazabilidad y verificación de los datos</h2><p>La trazabilidad resulta fundamental cuando los profesionales basan decisiones de millones de dólares en los resultados generados por la inteligencia artificial. Las notas al pie en las diapositivas y las ventanas de citas permiten comprobar el texto original antes de enviar un documento al comité de inversión.</p><p>El objetivo principal de estas herramientas es reducir el tiempo dedicado a reformatear presentaciones y verificar referencias, permitiendo que los analistas se concentren en evaluar las operaciones comerciales.</p><h2>Perspectivas futuras y agentes autónomos</h2><p>De cara al futuro, Hebbia contempla el uso de agentes capaces de supervisar información en segundo plano para detectar señales clave antes que la competencia. Estas capacidades buscan desbloquear nuevas oportunidades de análisis en el sector financiero sin necesidad de búsquedas manuales constantes.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://openai.com/business/customer-stories/hebbia/\">Hebbia sees improvements in financial research with GPT-6 Astra | OpenAI</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-21.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/deep-review-la-ia-entra-en-la-revision.html\">Deep Review: la IA entra en la revisión de documentos y deja una pregunta sobre quién verifica al verificador</a></li></ul></div>",
+  "news_published_at": "2026-11-20T00:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "5dff302441b50de1af56b59bdd8c6d9d37f788a2be3ce2edd6ff0d89c3947d6b",
+  "validation_sha256": "7ccb8e3fd7366989887d0ebc464d076ce934405228a74f47ddef645918760582"
+}

@@ -1,0 +1,79 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Hebbia mejora la investigación financiera con GPT-6 Astra en pruebas recientes",
+    "lead": "Hebbia evaluó GPT-6 Astra para agilizar la búsqueda de fuentes y la redacción de presentaciones financieras complejas, superando a otras alternativas en precisión y cumplimiento de requisitos.",
+    "person": "",
+    "facts": [],
+    "image_query": "financial research data room",
+    "sections": [
+      {
+        "heading": "Pruebas de GPT-6 Astra en la investigación financiera",
+        "paragraphs": [
+          "El 20 de noviembre de 2026, Hebbia informó sobre mejoras en la investigación financiera tras probar el modelo GPT-6 Astra. Antes de que un banquero recomiende una adquisición, debe analizar estados financieros, contratos de clientes y presentaciones directivas. La herramienta Matrix de Hebbia agrupa dicha investigación y conecta cada respuesta con los documentos originales.",
+          "En las evaluaciones realizadas, la tecnología examinó su capacidad para localizar fuentes y elaborar presentaciones que sigan las pautas profesionales de los analistas."
+        ],
+        "quote": {
+          "text": "GPT-6 Astra shines compared to any other model we’ve tested before on these two fronts.",
+          "source_url": "https://openai.com/business/customer-stories/hebbia/",
+          "credit": "Kavita Anand"
+        }
+      },
+      {
+        "heading": "De los documentos originales a las diapositivas nativas",
+        "paragraphs": [
+          "Un caso hipotético analizado consiste en revisar cerca de 2,000 archivos para evaluar la adquisición de una empresa de software industrial. Mediante Matrix, el sistema permite cargar la sala de datos para examinar la concentración de clientes, las condiciones de los contratos y la rotación en celdas citadas con precisión.",
+          "Asimismo, el modelo puede incorporar informes de la competencia e información reciente del sector para redactar un resumen de diligencia debida y una valoración en la plantilla corporativa del usuario."
+        ]
+      },
+      {
+        "heading": "Resultados de rendimiento frente a otras alternativas",
+        "paragraphs": [
+          "Durante los ensayos realizados entre agosto y septiembre de 2026, GPT-6 Astra destacó al combinar una cobertura más amplia de fuentes con citas altamente relevantes. Superó en 13.6 puntos porcentuales al mejor competidor en la selección de los tipos de fuentes requeridos, y el 99.5 % de los extractos citados resultaron pertinentes.",
+          "En cuanto al formato de las diapositivas, cumplió con el 97.9 % de los requisitos aplicables, situándose 14.4 puntos por delante de la competencia en ese indicador de calidad visual y apego a las directrices."
+        ]
+      },
+      {
+        "heading": "Trazabilidad y verificación de los datos",
+        "paragraphs": [
+          "La trazabilidad resulta fundamental cuando los profesionales basan decisiones de millones de dólares en los resultados generados por la inteligencia artificial. Las notas al pie en las diapositivas y las ventanas de citas permiten comprobar el texto original antes de enviar un documento al comité de inversión.",
+          "El objetivo principal de estas herramientas es reducir el tiempo dedicado a reformatear presentaciones y verificar referencias, permitiendo que los analistas se concentren en evaluar las operaciones comerciales."
+        ]
+      },
+      {
+        "heading": "Perspectivas futuras y agentes autónomos",
+        "paragraphs": [
+          "De cara al futuro, Hebbia contempla el uso de agentes capaces de supervisar información en segundo plano para detectar señales clave antes que la competencia. Estas capacidades buscan desbloquear nuevas oportunidades de análisis en el sector financiero sin necesidad de búsquedas manuales constantes."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/deep-review-la-ia-entra-en-la-revision.html"
+    ],
+    "claims": [
+      {
+        "claim": "Hebbia informó sobre mejoras en la investigación financiera con GPT-6 Astra el 20 de noviembre de 2026.",
+        "evidence_id": "e-ccfa8e53d02f-0"
+      },
+      {
+        "claim": "GPT-6 Astra superó al mejor competidor en 13.6 puntos porcentuales en la citación de los tipos de fuentes requeridos.",
+        "evidence_id": "e-ccfa8e53d02f-1858"
+      },
+      {
+        "claim": "El modelo cumplió con el 97.9 % de los requisitos de presentación en las pruebas de Hebbia.",
+        "evidence_id": "e-ccfa8e53d02f-2761"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+    "sources": [
+      "https://openai.com/business/customer-stories/hebbia"
+    ],
+    "date": "2026-11-20T00:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
