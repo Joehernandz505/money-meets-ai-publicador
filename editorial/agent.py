@@ -141,12 +141,13 @@ def discover(category, config, existing):
         for item in queue:
             if not duplicate(item['title'], existing, item['person']):
                 return item
-        response = get_official('https://computerhistory.org/about/awards/fellow-awards/', config)
+        response = get_official('https://mathshistory.st-andrews.ac.uk/Honours/Turing_Award/', config)
         soup = BeautifulSoup(response.content, 'html.parser')
         for anchor in soup.select('a[href]'):
             url = urljoin(response.url, anchor['href'])
             name = anchor.get_text(' ', strip=True)
-            if urlparse(url).path.startswith('/profile/') and 4 <= len(name) <= 70 and not duplicate(name, existing, name):
+            if (urlparse(url).hostname == 'mathshistory.st-andrews.ac.uk' and
+                    re.fullmatch(r'/+Biographies/[A-Za-z0-9_-]+/', urlparse(url).path)) and 4 <= len(name) <= 70 and not duplicate(name, existing, name):
                 return {'person': name, 'title': name + ': trayectoria y contribuciones', 'sources': [url]}
         raise Blocked('Cola biográfica sin personaje nuevo con fuentes oficiales')
     candidates = []
