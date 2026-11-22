@@ -32,10 +32,10 @@ class ModelResilienceTests(unittest.TestCase):
         self.assertEqual(result, {'ok': True})
         self.assertEqual((used, sent), (2, 2))
 
-    def test_repeated_503_stops_after_two_requests(self):
-        result, used, sent = self.call_model([Mock(ok=False, status_code=503)] * 2)
+    def test_repeated_503_stops_after_three_requests(self):
+        result, used, sent = self.call_model([Mock(ok=False, status_code=503)] * 3)
         self.assertIsInstance(result, agent.ModelUnavailable)
-        self.assertEqual((used, sent), (2, 2))
+        self.assertEqual((used, sent), (3, 3))
 
     def test_503_cannot_retry_past_budget(self):
         result, used, sent = self.call_model([Mock(ok=False, status_code=503)], cap=1)
@@ -52,11 +52,11 @@ class ModelResilienceTests(unittest.TestCase):
         self.assertIsInstance(result, agent.ModelUnavailable)
         self.assertEqual((used, sent), (1, 1))
 
-    def test_connection_and_503_share_two_attempt_cap(self):
+    def test_connection_and_503_share_three_attempt_cap(self):
         import requests
-        result, used, sent = self.call_model([requests.ReadTimeout(), Mock(ok=False, status_code=503)])
+        result, used, sent = self.call_model([requests.ReadTimeout(), Mock(ok=False, status_code=503), Mock(ok=False, status_code=503)])
         self.assertIsInstance(result, agent.ModelUnavailable)
-        self.assertEqual((used, sent), (2, 2))
+        self.assertEqual((used, sent), (3, 3))
 
     def test_failure_report_reads_saved_categories_without_network(self):
         import json
