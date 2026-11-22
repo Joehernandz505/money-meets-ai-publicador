@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Conectar servidores Cloud Run MCP internos a Gemini Enterprise de forma segura",
+    "lead": "Google Cloud detalló el 20 de noviembre de 2026 una arquitectura para conectar servidores Model Context Protocol internos y sin exposición pública a Gemini Enterprise mediantepasarelas de acceso y DNS privado.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack network cables",
+    "sections": [
+      {
+        "heading": "Desafíos de seguridad en entornos de producción",
+        "paragraphs": [
+          "El traslado de un servidor Model Context Protocol personalizado desde una fase de prototipo hacia un entorno corporativo plantea tres retos principales de seguridad y redes. Las políticas empresariales de seguridad suelen exigir que estos servidores bloqueen todo el tráfico de internet público y acepten solicitudes de manera exclusiva desde redes privadas virtuales.",
+          "Cuando un servicio en la nube activa el ingreso interno, las llamadas públicas predeterminadas desde herramientas de inteligencia artificial son rechazadas en el borde con un error de tipo HTTP 404. Asimismo, los despliegues productivos demandan dos verificaciones de identidad independientes en cada llamada a herramientas para asegurar el origen autorizado y validar el token de acceso del usuario humano."
+        ]
+      },
+      {
+        "heading": "Arquitectura de enrutamiento privado",
+        "paragraphs": [
+          "Para conectar Gemini Enterprise con un servidor sin servidor que cuenta con restricciones de acceso, la infraestructura debe superar dos saltos de red y una consulta DNS adaptada. El sistema recurre a una pasarela de agentes de salida regional que se conecta a un archivo adjunto de red en una subred regional.",
+          "Este mecanismo coloca una interfaz de red gestionada dentro de la red virtual privada sin necesidad de direcciones IP públicas ni reglas de entrada en cortafuegos. Una vez dentro de la subred, el paquete alcanza de forma privada el frontend del servicio para que reconozca la procedencia y cumpla con las reglas de ingreso interno."
+        ]
+      },
+      {
+        "heading": "Resolución de nombres mediante DNS privado",
+        "paragraphs": [
+          "Cuando la pasarela de salida recibe una llamada destinada a la URL del servidor, resuelve el nombre de host una sola vez antes de inyectar el paquete en la red virtual. Para evitar alterar la resolución de dominios en redes compartidas extensas, se crea una zona de DNS privado delimitada de forma exclusiva al nombre de dominio completo del servicio.",
+          "Gracias a la coincidencia por sufijo más largo, los demás servicios en la misma red continúan resolviendo sus direcciones con normalidad mientras la pasarela abre su conexión HTTPS con el identificador privado y preserva el nombre de host original en la cabecera HTTP."
+        ]
+      },
+      {
+        "heading": "Autenticación de infraestructura y usuarios",
+        "paragraphs": [
+          "Al conectarse con el servidor, la herramienta de Gemini Enterprise transmite dos cabeceras de autorización distintas en cada solicitud enviada. La capa de infraestructura incluye un token de identidad firmado por Google que el sistema verifica en el borde del servidor para validar el rol correspondiente antes de eliminar la cabecera.",
+          "Por su parte, la capa de aplicación transporta intacto el token de acceso del usuario con sesión activa, lo que permite que el código intermediario dentro del servidor verifique la identidad del emisor y aplique los permisos correspondientes a cada persona."
+        ]
+      },
+      {
+        "heading": "Implementación y pasos de verificación",
+        "paragraphs": [
+          "La documentación compartida por el proveedor incluye guías prácticas y scripts para automatizar el despliegue de un servidor de protocolo en contenedores con middleware de validación de tokens. Los administradores pueden configurar la pasarela de agentes, registrar el almacén de datos del servidor y verificar en los registros de la nube que las llamadas de inicialización y ejecución se ejecutan de forma privada.",
+          "Esta configuración permite cumplir con los controles corporativos de seguridad sin comprometer la conectividad entre los agentes de inteligencia artificial y los recursos internos de bases de datos o interfaces de programación de aplicaciones."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Cloud detalló el 20 de noviembre de 2026 una arquitectura para conectar servidores Model Context Protocol internos a Gemini Enterprise.",
+        "evidence_id": "e-7a527bbdf6e6-0"
+      },
+      {
+        "claim": "Las políticas empresariales de seguridad requieren bloquear el tráfico público en servidores internos de Model Context Protocol.",
+        "evidence_id": "e-7a527bbdf6e6-708"
+      },
+      {
+        "claim": "La arquitectura utiliza una pasarela de agentes de salida y DNS privado para conectar el entorno gestionado con los servicios internos.",
+        "evidence_id": "e-7a527bbdf6e6-1626"
+      }
+    ]
+  },
+  "topic": {
+    "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
+    "sources": [
+      "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/"
+    ],
+    "date": "2026-11-20"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

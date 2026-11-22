@@ -17,7 +17,8 @@
     "2026-11-18": 22,
     "2026-11-19": 13,
     "2026-11-20": 15,
-    "2026-11-21": 23
+    "2026-11-21": 23,
+    "2026-11-22": 18
   },
   "records": [
     {
@@ -658,6 +659,106 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-11-15T19:53:49.154831+00:00",
         "sha256": "a4b1077181ab68c8ec2f27f547d65e0679f64f01b55df25dde9e6b4dd137a548"
+      }
+    },
+    {
+      "id": "8033988027824844944",
+      "key": "03921458684b04bdf743fdbb",
+      "day": "2026-11-22",
+      "category": "IA",
+      "news_published_at": "2026-11-20T10:00:00+00:00",
+      "content_sha256": "8af8f20cc1693ac17f6e36f878f3563ba17042077b9c22a87feb0afd596309dd",
+      "sources": [
+        {
+          "url": "https://openai.com/index/combatting-adversarial-distillation/",
+          "retrieved_at": "2026-11-22T20:44:48.045825+00:00",
+          "sha256": "d026c5997e16aa5d3d2e725bc2cdfcd42ce63b1287b292fe0bc94be50712ce75"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Spangdahlem_AB_becomes_first_DoD_installation_to_implement_BlastWave_cyber_security_solution_%288296220%29.jpg/1280px-Spangdahlem_AB_becomes_first_DoD_installation_to_implement_BlastWave_cyber_security_solution_%288296220%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Spangdahlem_AB_becomes_first_DoD_installation_to_implement_BlastWave_cyber_security_solution_(8296220).jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "U.S. Air Force photo by Senior Airman Imani West",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-22T20:45:20.276896+00:00",
+        "sha256": "30a32a9f4c2ff1e7e6a9ddf253867840ce5a55ee8bb14cca8f981405547694cc"
+      }
+    },
+    {
+      "id": "8929396334562127592",
+      "key": "247c40eeef8c841ec1b7b70f",
+      "day": "2026-11-22",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-11-20",
+      "content_sha256": "e73157a061c8fcf2a728bba7ab25ecc50eded0aa5c6bb5715de8139909e70e10",
+      "sources": [
+        {
+          "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+          "retrieved_at": "2026-11-22T20:45:46.819133+00:00",
+          "sha256": "2b3533b342581bc0c2d768a86eb8f789a4e22dc64e73144c9ad3a577dc32045e"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Server_Rack_with_Spaghetti-Like_Mass_of_Network_Cables.jpg/1280px-Server_Rack_with_Spaghetti-Like_Mass_of_Network_Cables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Server_Rack_with_Spaghetti-Like_Mass_of_Network_Cables.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Kim Scarborough from Chicago, IL",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-22T20:46:21.808368+00:00",
+        "sha256": "f6a0b60496ef03ca6bd1a3e6fc416cbc0e6e7daeb787b886100d142d4fddafc2"
+      }
+    },
+    {
+      "id": "1020837201402339346",
+      "key": "5b8c66e90aadba70c582f9aa",
+      "day": "2026-11-22",
+      "category": "Tecnología",
+      "news_published_at": "2026-11-19T20:00:15+00:00",
+      "content_sha256": "e1954c9650f4e1bcf4b8a7a41f4c465143af9bfad2e4ddd19ae7a8d4b58feb4c",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+          "retrieved_at": "2026-11-22T20:46:43.218030+00:00",
+          "sha256": "ff9f254a5395dcf1d4e81b931abeaca6c83679dad5a9cdaf5a810178af76edfe"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/1280px-Wikimedia_Foundation_Servers-8055_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Victor Grigas",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-22T20:47:15.094950+00:00",
+        "sha256": "7827be879577f691e143dde82b86e15ade676bbaa69e824c3f213ac3183764a1"
+      }
+    },
+    {
+      "id": "5267897002128279123",
+      "key": "ce7671afdc8247440ec3bcb8",
+      "day": "2026-11-22",
+      "category": "Economía",
+      "news_published_at": "2026-11-20T21:15:00+00:00",
+      "content_sha256": "327c4dd65b61c8a432745d602441d74bb49439c6e1976726842b82cd80599a76",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+          "retrieved_at": "2026-11-22T20:49:20.006363+00:00",
+          "sha256": "5e8e291cbb08fd1127fb3b73dec1a9f4422133264210e16775af228fcdffc58b"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Federal_Reserve_Bank_Building_%2836344p%29.jpg/1280px-Federal_Reserve_Bank_Building_%2836344p%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank_Building_(36344p).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Rhododendrites",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-22T20:49:50.467927+00:00",
+        "sha256": "6972dc67934ef891c8b95eebad5d1c3e77f7d05992b67e31be421085e000d99b"
       }
     }
   ]

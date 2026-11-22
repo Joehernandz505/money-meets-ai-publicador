@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NVIDIA y Microsoft expanden la computación acelerada desde Azure hasta PC con Windows",
+    "lead": "NVIDIA y Microsoft amplían su colaboración tecnológica para integrar infraestructura en la nube, herramientas de personalización de modelos y computación local en Windows.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack infrastructure",
+    "sections": [
+      {
+        "heading": "Ampliación de infraestructura en la nube",
+        "paragraphs": [
+          "El 19 de noviembre de 2026, NVIDIA y Microsoft anunciaron la expansión de su colaboración en el marco del evento Microsoft Ignite. Entre las principales novedades destaca el acceso general a máquinas virtuales en Azure impulsadas por sistemas NVIDIA Vera Rubin NVL72.",
+          "Estos sistemas están diseñados para respaldar tareas de razonamiento avanzado, aplicaciones de agentes inteligentes y entrenamiento de modelos a gran escala dentro de los centros de datos de Azure."
+        ]
+      },
+      {
+        "heading": "Personalización y desarrollo con Microsoft Foundry",
+        "paragraphs": [
+          "Las empresas también integraron opciones para acceder a modelos abiertos y capacidades de personalización a través de Microsoft Foundry. Herramientas como Programmed Training permiten a los desarrolladores ajustar flujos de trabajo posteriores al entrenamiento mientras la infraestructura subyacente es administrada de forma centralizada.",
+          "Un ejemplo documentado en las pruebas indica que la firma EY utilizó estas herramientas para adaptar modelos abiertos NVIDIA Nemotron, logrando mejorar la precisión en la clasificación de registros corporativos y reducir los costos operativos en comparación con modelos propietarios."
+        ]
+      },
+      {
+        "heading": "Despliegue local y en PC con Windows",
+        "paragraphs": [
+          "Además de la nube, la colaboración contempla llevar capacidades de inteligencia artificial directamente a entornos locales mediante Foundry Local y Azure Local. Esto incluye compatibilidad con unidades de procesamiento gráfico NVIDIA RTX PRO 6000 Blackwell y plataformas de inteligencia artificial en el borde como NVIDIA Jetson Thor.",
+          "En el ecosistema de computadoras personales, ambas compañías demostraron experiencias locales de modelos grandes de lenguaje en dispositivos equipados con tecnología NVIDIA RTX Spark, orientadas a desarrolladores y usuarios avanzados."
+        ]
+      },
+      {
+        "heading": "Aceleración científica y de modelos propios",
+        "paragraphs": [
+          "Para la investigación científica, herramientas como BioNeMo Agent Toolkit y ALCHEMI Toolkit se integraron en el catálogo de Microsoft Discovery, facilitando flujos de trabajo computacionales en ciencias de la vida y descubrimiento de fármacos.",
+          "Paralelamente, Microsoft utiliza tecnologías de NVIDIA en sus propios servicios de inteligencia artificial, empleando software como NVIDIA Dynamo para optimizar el proceso de inferencia y aprendizaje por refuerzo en su flota de unidades de procesamiento gráfico."
+        ]
+      },
+      {
+        "heading": "Consideraciones sobre la adopción empresarial",
+        "paragraphs": [
+          "Una analogía útil para comprender este despliegue es la de una cadena de montaje industrial: contar con motores más potentes en la planta central (Azure) no elimina la necesidad de adaptar las herramientas específicas en cada estación de trabajo local (Windows o entornos locales).",
+          "Para evaluar la incorporación de estas tecnologías, las organizaciones deben analizar tanto los requerimientos de procesamiento en la nube como la viabilidad de ejecutar cargas de trabajo directamente en sus propias instalaciones o dispositivos."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "NVIDIA y Microsoft ampliaron el acceso a máquinas virtuales en Azure impulsadas por sistemas NVIDIA Vera Rubin NVL72 durante Microsoft Ignite.",
+        "evidence_id": "e-0b4575d014d3-0"
+      },
+      {
+        "claim": "Los sistemas NVIDIA Vera Rubin NVL72 operan en centros de datos de Azure para tareas de razonamiento y entrenamiento de modelos.",
+        "evidence_id": "e-0b4575d014d3-775"
+      },
+      {
+        "claim": "EY utilizó Programmed Training en Microsoft Foundry para adaptar modelos abiertos NVIDIA Nemotron en la clasificación de registros corporativos.",
+        "evidence_id": "e-0b4575d014d3-2711"
+      }
+    ]
+  },
+  "topic": {
+    "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+    "sources": [
+      "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/"
+    ],
+    "date": "2026-11-19T20:00:15+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

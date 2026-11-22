@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "La Universidad de California en Los Ángeles gana el College Fed Challenge 2026",
+    "lead": "El equipo de la Universidad de California en Los Ángeles obtuvo el primer lugar en la vigesimotercera edición anual del College Fed Challenge, una competencia organizada por la Reserva Federal.",
+    "person": "",
+    "facts": [],
+    "image_query": "students university competition team",
+    "sections": [
+      {
+        "heading": "Desarrollo de la competencia",
+        "paragraphs": [
+          "El 20 de noviembre de 2026, la Reserva Federal anunció que el equipo de la Universidad de California en Los Ángeles (UCLA) se coronó campeón de la vigesimotercera edición anual del College Fed Challenge.",
+          "Esta competición estudiantil está diseñada para fomentar que los estudiantes universitarios de pregrado profundicen en el conocimiento de la economía de Estados Unidos, la formulación de políticas monetarias y el funcionamiento del Sistema de la Reserva Federal."
+        ]
+      },
+      {
+        "heading": "Simulación y análisis económico",
+        "paragraphs": [
+          "Durante el certamen, los equipos participantes analizan diversas condiciones económicas y financieras para luego formular una recomendación de política monetaria, imitando el funcionamiento del Comité Federal de Mercado Abierto.",
+          "El grupo ganador representó al Distrito de San Francisco y estuvo integrado por Aarushi Maheshwari, Annika Chan, Atul Prasanth, Caitlyn Cox y Finn Karish, además de varios integrantes en calidad de suplentes."
+        ]
+      },
+      {
+        "heading": "Participación récord en la edición",
+        "paragraphs": [
+          "El torneo de este año registró la participación de 141 escuelas provenientes de 34 estados del país, marcando la mayor concurrencia en la historia de la competición.",
+          "Las fases previas incluyeron presentaciones en video y torneos locales celebrados el mes anterior, de los cuales surgieron veintiún equipos semifinalistas y siete finalistas que acudieron a la Junta de la Gobernadores."
+        ]
+      },
+      {
+        "heading": "Podio y finalistas nacionales",
+        "paragraphs": [
+          "Tras las sesiones de preguntas y respuestas en las finales nacionales, el segundo puesto fue ocupado por la Universidad de Chicago, mientras que el tercer lugar correspondió a la Universidad de Maryland, College Park.",
+          "Asimismo, se otorgaron menciones honoríficas a instituciones como la Universidad Estatal de Cleveland, el Harvard College, la Universidad Estatal de Pensilvania y la Universidad de St. Lawrence."
+        ]
+      },
+      {
+        "heading": "Criterios de evaluación",
+        "paragraphs": [
+          "Los equipos fueron evaluados rigurosamente por jueces especializados tomando en cuenta la profundidad de su análisis económico, las respuestas ofrecidas ante las preguntas del jurado, la coordinación del equipo y la calidad general de las presentaciones.",
+          "Las autoridades destacaron el talento y el rigor demostrado por los jóvenes al abordar las mismas preguntas complejas que enfrentan cotidianamente los responsables de la política monetaria."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/el-fmi-preve-un-crecimiento-mundial-del.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html"
+    ],
+    "claims": [
+      {
+        "claim": "La Universidad de California en Los Ángeles ganó la 23ª edición anual del College Fed Challenge.",
+        "evidence_id": "e-95c668302aea-477"
+      },
+      {
+        "claim": "El certamen incluyó 141 escuelas de 34 estados, siendo la mayor participación en su historia.",
+        "evidence_id": "e-95c668302aea-2254"
+      },
+      {
+        "claim": "La Universidad de Chicago obtuvo el segundo lugar de la competencia.",
+        "evidence_id": "e-95c668302aea-2254"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Federal Reserve announces College Fed Challenge winners",
+    "sources": [
+      "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm"
+    ],
+    "date": "2026-11-20T21:15:00+00:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

@@ -1,0 +1,79 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "OpenAI detalla su estrategia contra la destilación adversarial y el robo de razonamiento",
+    "lead": "El 20 de noviembre de 2026, OpenAI expuso los riesgos de seguridad que implica la destilación adversarial de modelos de lenguaje de frontera, destacando medidas para proteger los pasos de razonamiento interno frente a extracciones no autorizadas.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security",
+    "sections": [
+      {
+        "heading": "El riesgo de la destilación adversarial",
+        "paragraphs": [
+          "A medida que los modelos de inteligencia artificial de frontera adquieren capacidades avanzadas, las salvaguardas de seguridad cobran un papel fundamental para garantizar un uso responsable. Sin embargo, la destilación adversarial permite que actores malintencionados reproduzcan dichas capacidades en otros modelos sin incorporar las protecciones adecuadas.",
+          "Esta práctica representa un desafío particular en dominios de doble uso, como la ciberseguridad y la biología. Un modelo entrenado mediante destilación con datos extraídos de manera no autorizada podría ofrecer asistencia para explotar vulnerabilidades o desarrollar agentes dañinos que el sistema original habría bloqueado."
+        ]
+      },
+      {
+        "heading": "La protección del razonamiento interno",
+        "paragraphs": [
+          "OpenAI ha puesto especial énfasis en evitar que los atacantes extraigan el razonamiento protegido de sus sistemas, es decir, los pasos intermedios que genera el modelo de forma interna antes de llegar a una respuesta. Estas trazas de la cadena de pensamiento a menudo contienen información crucial que la respuesta final omite.",
+          "Para frenar este tipo de abuso, la compañía ha reforzado las defensas en modelos como GPT-6.2 Astra y GPT-6.2 Sol, vinculando de manera estricta el razonamiento protegido al historial de la conversación que lo generó y aplicando controles a nivel de API."
+        ]
+      },
+      {
+        "heading": "Evaluaciones de seguridad y tasa de éxito de ataques",
+        "paragraphs": [
+          "Mediante evaluaciones adaptativas internas con pruebas de penetración automatizadas, la organización analizó si los atacantes lograban recuperar el razonamiento protegido generado en peticiones anteriores. Los resultados mostraron que la tasa de éxito de los ataques se redujo drásticamente.",
+          "En el caso de GPT-6 Astra con sus salvaguardas originales, la tasa de éxito promedio alcanzaba el 54,0%, mientras que en GPT-6.2 Astra con las defensas actualizadas descendió hasta el 0,2%, demostrando una mejora sustancial en la resistencia frente a extracciones."
+        ]
+      },
+      {
+        "heading": "Implicaciones geopolíticas y seguridad nacional",
+        "paragraphs": [
+          "La destilación adversarial también plantea preocupaciones en materia de seguridad nacional al permitir que actores extranjeros desplieguen capacidades avanzadas eludiendo los controles de sus desarrolladores originales. Ante esta situación, OpenAI ha informado a las autoridades sobre intentos de extracción vinculados a desarrolladores de otros países.",
+          "Asimismo, la compañía apoya iniciativas legislativas y normativas destinadas a endurecer los controles de exportación sobre el hardware necesario para entrenar modelos de frontera, dificultando así la adquisición ilícita de tecnologías críticas."
+        ]
+      },
+      {
+        "heading": "Colaboración y estándares en la industria",
+        "paragraphs": [
+          "La defensa frente a la destilación no recae únicamente en una plataforma individual. OpenAI comparte indicadores de compromiso y hallazgos relevantes con otros proveedores de modelos y organismos gubernamentales para coordinar la respuesta ante campañas de extracción.",
+          "Estas acciones buscan establecer un estándar elevado de salvaguardas en toda la industria, asegurando que el avance de la inteligencia artificial general se desarrolle bajo marcos seguros que beneficien a la sociedad."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI publicó el 20 de noviembre de 2026 un informe sobre la mitigación de los riesgos de seguridad asociados a la destilación adversarial en modelos de IA.",
+        "evidence_id": "e-7a20bb627eb3-0"
+      },
+      {
+        "claim": "La tasa de éxito de los ataques de extracción adaptativa en GPT-6 Astra con las salvaguardas originales era del 54,0%.",
+        "evidence_id": "e-7a20bb627eb3-1797"
+      },
+      {
+        "claim": "La tasa de éxito de los ataques de extracción adaptativa en GPT-6.2 Astra con las salvaguardas actualizadas se redujo al 0,2%.",
+        "evidence_id": "e-7a20bb627eb3-1797"
+      },
+      {
+        "claim": "OpenAI informó a principios de año al Congreso de Estados Unidos sobre intentos de DeepSeek para destilar modelos avanzados estadounidenses.",
+        "evidence_id": "e-7a20bb627eb3-11347"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Combatting adversarial distillation",
+    "sources": [
+      "https://openai.com/index/combatting-adversarial-distillation"
+    ],
+    "date": "2026-11-20T10:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
