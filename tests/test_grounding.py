@@ -142,7 +142,9 @@ class GroundingTests(unittest.TestCase):
     def test_api_contract_failure_does_not_retry_another_topic(self):
         blogger = Mock(refresh_token_expires_in=None)
         blogger.posts.return_value = []
+        read = agent.read
         with patch.object(agent.Path, 'exists', return_value=False), \
+             patch.object(agent, 'read', side_effect=lambda name: dict(read(name), allow_partial_batch=False) if name == 'config.json' else read(name)), \
              patch.object(agent, 'activation_valid'), \
              patch.object(agent, 'Blogger', return_value=blogger), \
              patch.object(agent, 'verified_topic', side_effect=agent.ModelUnavailable('HTTP 400')) as topics:
@@ -313,7 +315,8 @@ class GroundingTests(unittest.TestCase):
                 shutil.copytree(agent.ROOT / name, root / name,
                                 ignore=shutil.ignore_patterns('prepared', 'proposals', '__pycache__'))
             previous = len(list((root / 'data/prepared').glob('*/*.json')))
-            shutil.copy(agent.ROOT / 'config.json', root / 'config.json')
+            config = dict(agent.read('config.json'), allow_partial_batch=False)
+            (root / 'config.json').write_text(json.dumps(config), encoding='utf-8')
             shutil.copy(agent.ROOT / 'validation.json', root / 'validation.json')
             with patch.object(agent, 'ROOT', root), patch.object(agent, 'activation_valid'), \
                  patch.object(agent, 'Blogger', return_value=blogger), \
