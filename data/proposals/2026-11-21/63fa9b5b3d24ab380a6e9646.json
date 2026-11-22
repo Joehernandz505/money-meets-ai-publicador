@@ -1,109 +1,98 @@
 {
   "article": {
     "blocked": "",
-    "title": "Hebbia mejora la investigación financiera con GPT-6 Astra",
-    "lead": "Hebbia ha puesto a prueba GPT-6 Astra para optimizar la localización de fuentes y la redacción de informes financieros complejos en su plataforma Matrix.",
+    "title": "OpenAI detalla su estrategia contra la destilación adversarial y el robo de razonamiento",
+    "lead": "OpenAI publicó un informe el 20 de noviembre de 2026 sobre cómo detecta y frena la destilación adversarial, protegiendo las trazas de razonamiento y los modelos avanzados frente a extracciones no autorizadas.",
     "person": "",
     "facts": [],
-    "image_query": "financial dashboard screen data",
+    "image_query": "server rack security locks",
     "sections": [
       {
-        "heading": "Resultados en pruebas de investigación",
+        "heading": "Qué es la destilación adversarial y por qué preocupa",
         "paragraphs": [
-          "El 20 de noviembre de 2026, Hebbia dio a conocer los resultados de las evaluaciones realizadas con GPT-6 Astra orientadas a agilizar las tareas de análisis financiero. Antes de que un analista recomiende una adquisición, debe revisar documentos extensos, contratos y estados financieros. La herramienta Matrix ayuda a unificar esa información y a conectar cada respuesta con los documentos originales.",
-          "En las pruebas comparativas frente a otras alternativas analizadas, GPT-6 Astra superó en 13.6 puntos porcentuales al mejor competidor en la selección de los tipos de fuentes requeridos. Asimismo, el 99.5% de los extractos citados por el modelo resultaron pertinentes para responder a las preguntas planteadas en los casos de estudio."
+          "El 20 de noviembre de 2026, OpenAI expuso los riesgos de seguridad relacionados con la destilación adversarial en la inteligencia artificial. A medida que los modelos de frontera ganan capacidades avanzadas, la destilación se convierte en una vía para que actores malintencionados reproduzcan esas funciones sin incorporar las salvaguardas originales.",
+          "Esta técnica permite que un segundo modelo aprenda a partir de las respuestas, juicios o razonamientos de un modelo docente. En sectores de doble uso como la ciberseguridad o la biología, transferir habilidades complejas a un sistema con protecciones más débiles puede facilitar la creación de ciberataques o patógenos nocivos que los filtros iniciales habrían bloqueado."
+        ]
+      },
+      {
+        "heading": "Protección de las trazas de razonamiento en GPT-6.2",
+        "paragraphs": [
+          "OpenAI presta especial atención a la protección del razonamiento protegido, es decir, los pasos intermedios que un modelo genera internamente antes de dar una respuesta. Estas trazas de cadena de pensamiento contienen información valiosa que a menudo no aparece en el resultado final.",
+          "Para frenar este riesgo, la compañía ha reforzado sus defensas en modelos como GPT-6.2 Astra y GPT-6.2 Sol. Las evaluaciones internas mediante pruebas de simulación automatizadas mostraron una reducción notable en la tasa de éxito de ataques adaptativos al extraer razonamientos previos."
         ],
         "quote": {
-          "text": "GPT-6 Astra shines compared to any other model we’ve tested before on these two fronts.",
-          "source_url": "https://openai.com/business/customer-stories/hebbia/",
-          "credit": "Kavita Anand, Member of Technical Staff, Product, Hebbia"
+          "text": "The average attack success rate fell from 54.0% against GPT‑6 Astra with its original safeguards to 0.2% against GPT‑6.2 Astra with its updated safeguards.",
+          "source_url": "https://openai.com/index/combatting-adversarial-distillation/",
+          "credit": "OpenAI"
         }
       },
       {
-        "heading": "El flujo de trabajo en fusiones y adquisiciones",
+        "heading": "Capas de defensa: desde las solicitudes hasta las campañas",
         "paragraphs": [
-          "Para ilustrar el funcionamiento, la compañía planteó un caso hipotético de revisión de un volumen estimado de 2,000 archivos en una sala de datos virtual. En este escenario, Matrix permite examinar la concentración de clientes, las condiciones de los contratos y las tasas de baja de abonados consultando directamente las celdas con citas verificables.",
-          "Además de procesar la información interna, el sistema puede incorporar los informes de otras empresas del sector y noticias recientes para fundamentar la tesis de la operación. Con estos elementos, la tecnología elabora resúmenes de diligencia debida y diapositivas en formato nativo de PowerPoint ajustadas a la estructura y directrices de cada firma."
+          "La estrategia de seguridad de la empresa opera en dos niveles complementarios. A nivel de solicitud, utiliza adiestramiento adversarial, clasificadores de entrada y salida, y controles a nivel de API para evitar la extracción de razonamiento protegido tanto en respuestas de flujo continuo como estáticas.",
+          "A nivel de campaña, analiza patrones en señales de cuentas y solicitudes para detectar intentos coordinados de extracción. Las investigaciones de estas actividades generan datos que sirven para actualizar las pruebas internas y compartir indicadores de compromiso con otros proveedores del sector."
         ],
         "table": {
-          "caption": "Comparativa de rendimiento en pruebas de Hebbia; no constituye una garantía de resultados futuros.",
+          "caption": "Tasa de éxito de extracción adaptativa (ASR) en pruebas de evaluación",
           "headers": [
-            "Métrica evaluada",
-            "Rendimiento y ventaja"
+            "Tipo de ataque",
+            "GPT-6 Astra original (%)",
+            "GPT-6.2 Astra actualizado (%)"
           ],
           "rows": [
             [
-              "Cita de fuentes requeridas",
-              "13.6 puntos porcentuales de ventaja sobre la mejor alternativa."
+              "Extracción de razonamiento de una solicitud anterior",
+              "54.0",
+              "0.2"
             ],
             [
-              "Pertinencia de extractos",
-              "99.5% de los fragmentos citados resultaron relevantes."
-            ],
-            [
-              "Cumplimiento de presentación",
-              "97.9% de los requisitos cumplidos (14.4 puntos de ventaja)."
+              "Extracción de razonamiento de la solicitud actual",
+              "22.9",
+              "0.9"
             ]
           ]
         }
       },
       {
-        "heading": "Calidad en la presentación de diapositivas",
+        "heading": "Implicaciones geopolíticas y la presión sobre los actores extranjeros",
         "paragraphs": [
-          "Un aspecto fundamental para los profesionales de las finanzas es que los entregables mantengan el diseño y el estilo corporativo habituales, evitando el aspecto visual característico de los contenidos generados automáticamente por inteligencia artificial. Durante las pruebas preliminares realizadas entre agosto y septiembre de 2026, la tecnología evaluada destacó por ajustarse a los criterios editoriales y de formato.",
-          "En concreto, GPT-6 Astra cumplió con el 97.9% de los requisitos de presentación aplicables, situándose 14.4 puntos porcentuales por delante del mejor modelo alternativo probado en esa categoría. Los usuarios pueden verificar el origen de cada dato abriendo las notas al pie o las referencias incrustadas en las propias diapositivas para contrastarlas con las tablas originales antes de enviarlas al comité de inversión."
-        ],
-        "quote": {
-          "text": "What’s amazing about GPT-6 Astra is its ability to create really precise outputs and artifacts that adhere to user guidelines.",
-          "source_url": "https://openai.com/business/customer-stories/hebbia/",
-          "credit": "Kavita Anand, Hebbia"
-        }
+          "La destilación adversarial también representa un desafío para la seguridad nacional cuando actores extranjeros reproducen modelos estadounidenses sin las protecciones de sus desarrolladores. Informes previos de la compañía detallaron intentos de entidades asociadas con desarrolladores como DeepSeek y Moonshot AI para extraer capacidades avanzadas.",
+          "Ante este panorama, la empresa apoya iniciativas legislativas y controles de exportación en Estados Unidos que limiten el acceso al hardware necesario para entrenar modelos de frontera, complementando así las defensas basadas en software."
+        ]
       },
       {
-        "heading": "Perspectivas y agentes de supervisión",
+        "heading": "Colaboración y estándares compartidos en la industria",
         "paragraphs": [
-          "El objetivo planteado por la compañía es reducir el tiempo dedicado a tareas mecánicas como el formato de documentos o la verificación manual de fuentes, permitiendo que los analistas se concentren en la evaluación estratégica de las operaciones. Según la compañía, las tareas que habitualmente requerían jornadas nocturnas prolongadas pueden resolverse mediante la revisión rápida de los resultados generados por el modelo.",
-          "De cara al futuro, Hebbia proyecta el desarrollo de agentes autónomos capaces de supervisar información en segundo plano y alertar a los profesionales sobre señales relevantes en el mercado antes que la competencia. Estas capacidades buscan desbloquear nuevas oportunidades de análisis en el sector tecnológico y financiero sin sustituir el criterio humano final."
-        ],
-        "quote": {
-          "text": "Imagine getting an important signal a few hours before your competitors.",
-          "source_url": "https://openai.com/business/customer-stories/hebbia/",
-          "credit": "Kavita Anand, Hebbia"
-        }
-      },
-      {
-        "heading": "Contexto en el ecosistema de aplicaciones",
-        "paragraphs": [
-          "El desarrollo de herramientas especializadas para sectores regulados coincide con una tendencia general en la industria de la inteligencia artificial, donde proveedores como Google, OpenAI y diversos desarrolladores de código abierto compiten por ofrecer modelos capaces de razonar sobre grandes volúmenes de datos documentales. La adopción de estas soluciones en el ámbito empresarial requiere comprobar que los sistemas no solo generen texto fluido, sino que garanticen la trazabilidad de cada afirmación.",
-          "Para seguir profundizando en el impacto de los asistentes avanzados y las estrategias de adopción corporativa, resulta útil consultar análisis especializados sobre la evolución de la búsqueda inteligente y los requerimientos de contexto en los flujos de trabajo profesionales, evitando confundir las pruebas experimentales con despliegues comerciales masivos y definitivos."
+          "Para mitigar estas amenazas en todo el ecosistema tecnológico, OpenAI promueve estándares compartidos y la colaboración con socios de implementación. Compartir hallazgos con otros desarrolladores y organismos gubernamentales ayuda a elevar el nivel de seguridad frente a intentos de extracción.",
+          "La organización continuará investigando nuevas formas de transferencia de capacidades para garantizar que los despliegues de inteligencia artificial general mantengan las salvaguardas necesarias y beneficien a la sociedad de manera segura."
         ]
       }
     ],
     "related_urls": [
-      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
-      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
     ],
     "claims": [
       {
-        "claim": "Hebbia probó OpenAI GPT-6 Astra para mejorar la búsqueda de fuentes y la elaboración de presentaciones en su plataforma Matrix.",
-        "evidence_id": "e-ccfa8e53d02f-936"
+        "claim": "OpenAI publicó un informe el 20 de noviembre de 2026 sobre la destilación adversarial y los riesgos de seguridad.",
+        "evidence_id": "e-5d7c2863fe07-0"
       },
       {
-        "claim": "En las pruebas de Hebbia, GPT-6 Astra superó a la mejor alternativa en 13.6 puntos porcentuales en la citación de tipos de fuentes requeridos.",
-        "evidence_id": "e-ccfa8e53d02f-1858"
+        "claim": "La compañía ha fortalecido sus defensas contra la extracción de razonamiento protegido en GPT-6.2 Astra y GPT-6.2 Sol.",
+        "evidence_id": "e-5d7c2863fe07-825"
       },
       {
-        "claim": "El modelo cumplió con el 97.9% de los requisitos de presentación aplicables en las evaluaciones realizadas.",
-        "evidence_id": "e-ccfa8e53d02f-2761"
+        "claim": "La tasa de éxito de ataques adaptativos para extraer razonamiento de una solicitud anterior bajó del 54.0% al 0.2% en GPT-6.2 Astra.",
+        "evidence_id": "e-5d7c2863fe07-1797"
       }
     ]
   },
   "topic": {
-    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+    "title": "Combatting adversarial distillation",
     "sources": [
-      "https://openai.com/business/customer-stories/hebbia"
+      "https://openai.com/index/combatting-adversarial-distillation"
     ],
-    "date": "2026-11-20T00:00:00+00:00"
+    "date": "2026-11-20T10:00:00+00:00"
   },
   "category": "IA",
   "status": "unvalidated",
