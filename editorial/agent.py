@@ -397,6 +397,15 @@ def spanish_title_valid(title):
     return isinstance(title, str) and bool(title.strip()) and not re.search(untranslated, title, re.I)
 
 
+def exact_excerpt(quote, source_text):
+    # HTML text extraction can change nonbreaking spaces and Unicode forms.
+    # Do not accept translated, paraphrased, or merely similar quotations.
+    import unicodedata
+    def canon(value):
+        return ' '.join(unicodedata.normalize('NFKC', value).split())
+    return canon(quote) in canon(source_text)
+
+
 def evidence_valid(article, sources):
     """Require verifiable original-language evidence; tolerate only whitespace and Unicode differences."""
     require(not article.get('blocked'), 'Modelo no pudo fundamentar el artículo')
@@ -410,13 +419,6 @@ def evidence_valid(article, sources):
         bind(article, sources)
     by_url = {s['url']: s['text'] for s in sources}
 
-    def exact_excerpt(quote, source_text):
-        # HTML text extraction can change nonbreaking spaces and Unicode forms.
-        # Do not accept translated, paraphrased, or merely similar quotations.
-        import unicodedata
-        def canon(value):
-            return ' '.join(unicodedata.normalize('NFKC', value).split())
-        return canon(quote) in canon(source_text)
 
     for claim in article['claims']:
         quote = claim.get('quote', '')
