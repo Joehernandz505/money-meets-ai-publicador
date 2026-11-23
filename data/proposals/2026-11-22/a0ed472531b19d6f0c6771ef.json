@@ -1,29 +1,29 @@
 {
   "article": {
     "blocked": "",
-    "title": "Dorothy Vaughan: trayectoria y contribuciones a la NASA",
-    "lead": "Dorothy Vaughan fue una matemática pionera de la NACA y la NASA, destacada por su liderazgo en la computación aeroespacial y su adaptación a la era digital.",
-    "person": "Dorothy Vaughan",
+    "title": "Richard Hamming: trayectoria y contribuciones",
+    "lead": "Richard Hamming fue un influyente matemático y científico de la computación estadounidense conocido por sus trabajos fundamentales en teoría de códigos y computación científica. Su biografía reúne su paso por los laboratorios Bell, el proyecto Manhattan y su labor docente.",
+    "person": "Richard Hamming",
     "facts": [
       {
         "label": "Nacimiento",
-        "value": "20 de septiembre de 1910"
+        "value": "11 de febrero de 1915"
       },
       {
         "label": "Lugar",
-        "value": "Kansas City, Missouri, Estados Unidos"
+        "value": "Chicago, Illinois, Estados Unidos"
       },
       {
         "label": "Formación",
-        "value": "Licenciatura en Matemáticas, Wilberforce University, 1929"
+        "value": "Matemáticas, Universidad de Chicago, Universidad de Nebraska y Universidad de Illinois"
       },
       {
         "label": "Aporte principal",
-        "value": "Supervisión del grupo West Area Computing y experta en FORTRAN"
+        "value": "Creación de los códigos de Hamming para detección y corrección de errores"
       },
       {
         "label": "Proyectos",
-        "value": "West Area Computing Unit, Análisis y Computación Division y Scout Launch Vehicle Program"
+        "value": "Manhattan Project, laboratorios Bell, Naval Postgraduate School"
       },
       {
         "label": "Actualización",
@@ -33,78 +33,64 @@
     "image_query": "historic computer lab",
     "sections": [
       {
-        "heading": "Primeros años y formación académica",
+        "heading": "Formación académica e inicios",
         "paragraphs": [
-          "Dorothy J. Vaughan nació en Kansas City, Missouri, en 1910, y su familia se trasladó posteriormente a Morgantown, West Virginia. Gracias a una beca completa, cursó sus estudios superiores en la Wilberforce University, donde obtuvo una licenciatura en artes con especialización en matemáticas a la edad de diecinueve años.",
-          "Tras graduarse, ejerció como profesora de matemáticas en el Robert Russa Moton High School ubicado en Farmville, Virginia. En 1932 contrajo matrimonio con Howard Vaughan, Jr., y el matrimonio tuvo seis hijos, consolidando una etapa previa a su incorporación a la investigación aeronáutica."
+          "Richard Wesley Hamming nació el 11 de febrero de 1915 en Chicago, Illinois. Se formó en matemáticas y obtuvo su licenciatura en la Universidad de Chicago en 1937, su maestría en la Universidad de Nebraska en 1939 y su doctorado en matemáticas en 1942 en la Universidad de Illinois en Urbana-Champaign."
         ]
       },
       {
-        "heading": "Ingreso en la NACA y la unidad West Computing",
+        "heading": "Participación en el Proyecto Manhattan",
         "paragraphs": [
-          "En diciembre de 1943, en plena Segunda Guerra Mundial, Vaughan se incorporó al Langley Memorial Aeronautical Laboratory de la NACA como matemática en calidad de trabajadora de apoyo temporal. Fue asignada al West Area Computing, una unidad segregada compuesta exclusivamente por mujeres afroamericanas que realizaban complejos cálculos para los ingenieros aeronáuticos.",
-          "El trabajo del grupo implicaba el uso de reglas de cálculo, calculadoras mecánicas y lecturas de película para procesar datos de túneles de viento y vuelos. Una comparación editorial habitual ayuda a entender este rol: estas profesionales actuaban como el motor de procesamiento analítico necesario antes de la llegada de los sistemas electrónicos automatizados."
+          "En 1945 se incorporó al proyecto Manhattan en Los Álamos, una iniciativa de investigación del gobierno de Estados Unidos. En dicha instalación se encargó de operar las computadoras IBM que utilizaban los científicos y físicos para sus cálculos, lo que le permitió trabajar junto a figuras destacadas de la física del siglo XX."
         ]
       },
       {
-        "heading": "Liderazgo y supervisión en una época segregada",
+        "heading": "Trabajo en los laboratorios Bell y códigos de corrección",
         "paragraphs": [
-          "En 1949, Vaughan fue ascendida a jefa de sección del West Area Computing, lo que la convirtió en la primera supervisora negra de la NACA y en una de las pocas mujeres en puestos de dirección en esa etapa. Su nombramiento le otorgó visibilidad en todo el laboratorio y colaboró con otras especialistas en la compilación de manuales de métodos algebraicos para máquinas de cálculo.",
-          "Durante su gestión, defendió de forma firme los derechos y las promociones salariales de las empleadas a su cargo, independientemente de su origen. Su capacidad técnica y organizativa hizo que los ingenieros solicitaran de forma habitual su supervisión directa para los proyectos y cálculos más complejos."
+          "A partir de 1946 comenzó a trabajar en el departamento de matemáticas de los laboratorios Bell en Nueva Jersey, donde coincidió con Claude Shannon y John Tukey. En este entorno desarrolló su investigación sobre códigos de detección y corrección de errores, presentando en 1950 el artículo que daría origen a los códigos de Hamming en la teoría de la información."
         ]
       },
       {
-        "heading": "Transición a la NASA y programación FORTRAN",
+        "heading": "Docencia y publicaciones",
         "paragraphs": [
-          "En 1958, con la transformación de la NACA en la NASA, se abolieron las instalaciones segregadas. Vaughan y muchos de los antiguos miembros del West Computing se integraron en la Analysis and Computation Division, un grupo mixto en la vanguardia de la computación electrónica.",
-          "En esta nueva etapa, se especializó como programadora experta en FORTRAN y aportó su experiencia al Scout Launch Vehicle Program. Su labor contribuyó de manera directa a los objetivos aeroespaciales de Estados Unidos desde los inicios de la aviación de alta velocidad hasta la era espacial."
+          "Tras concluir su relación laboral con Bell Telephone en 1976, Hamming se orientó hacia la enseñanza y aceptó un puesto como profesor de ciencias de la computación en la Naval Postgraduate School de Monterey, California, donde continuó escribiendo libros de texto enfocados en cambiar los métodos tradicionales de enseñanza en matemáticas y análisis numérico."
         ]
       },
       {
-        "heading": "Legado y últimos años de trayectoria",
+        "heading": "Reconocimientos y legado",
         "paragraphs": [
-          "Dorothy Vaughan se jubiló de la NASA en 1971, tras una carrera de veintiocho años marcada por la superación de barreras raciales y de género. Respecto a las restricciones de su época, señaló en entrevistas posteriores que cambió lo que pudo y soportó lo que no estuvo en su mano modificar.",
-          "Falleció el 10 de noviembre de 2008 en Hampton, Virginia, a los noventa y ocho años de edad. Su legado persiste en las trayectorias de numerosas matemáticas e ingenieras que siguieron sus pasos y en el reconocimiento histórico de sus contribuciones científicas."
+          "A lo largo de su carrera recibió galardones destacados, como el Premio Turing de la Association for Computing Machinery en 1968 por sus contribuciones a los métodos numéricos y sistemas de codificación automática. Falleció en enero de 1998 en Monterey, California, dejando un legado duradero en la arquitectura de computadoras y la informática."
         ]
       }
     ],
     "related_urls": [
       "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
-      "https://moneymeets-ai.blogspot.com/2026/11/katherine-johnson-las-matematicas.html"
+      "https://moneymeets-ai.blogspot.com/2026/11/donald-knuth-algoritmos-ensenanza-y.html"
     ],
     "claims": [
       {
-        "claim": "Dorothy Vaughan nació el 20 de septiembre de 1910 en Kansas City, Missouri.",
-        "evidence_id": "e-4d1a495fb0b6-0"
+        "claim": "Richard Hamming nació el 11 de febrero de 1915 en Chicago, Illinois, Estados Unidos.",
+        "evidence_id": "e-9f756fe3565f-0"
       },
       {
-        "claim": "Se licenció en matemáticas en Wilberforce University en 1929 a la edad de 19 años.",
-        "evidence_id": "e-a0c7f194af99-0"
+        "claim": "Hamming se incorporó al proyecto Manhattan en 1945.",
+        "evidence_id": "e-9f756fe3565f-1865"
       },
       {
-        "claim": "Fue contratada por la NACA en diciembre de 1943 tras dejar su puesto de profesora en Farmville, Virginia.",
-        "evidence_id": "e-4d1a495fb0b6-1825"
+        "claim": "En 1946 comenzó a trabajar en el departamento de matemáticas de los laboratorios Bell en Nueva Jersey.",
+        "evidence_id": "e-9f756fe3565f-4724"
       },
       {
-        "claim": "En 1949 fue ascendida para liderar el West Area Computing, convirtiéndose en la primera supervisora negra de la NACA.",
-        "evidence_id": "e-4d1a495fb0b6-984"
-      },
-      {
-        "claim": "Tras la creación de la NASA en 1958, se unió a la Analysis and Computation Division y se convirtió en experta programadora en FORTRAN.",
-        "evidence_id": "e-4d1a495fb0b6-2814"
-      },
-      {
-        "claim": "Se jubiló de la NASA en el año 1971 y falleció el 10 de noviembre de 2008.",
-        "evidence_id": "e-a0c7f194af99-2748"
+        "claim": "Hamming recibió el Premio Turing de la Association for Computing Machinery en 1968.",
+        "evidence_id": "e-9f756fe3565f-13965"
       }
     ]
   },
   "topic": {
-    "person": "Dorothy Vaughan",
-    "title": "Dorothy Vaughan: trayectoria y contribuciones a la NASA",
+    "person": "Richard Hamming",
+    "title": "Richard Hamming: trayectoria y contribuciones",
     "sources": [
-      "https://www.nasa.gov/people/dorothy-vaughan/",
-      "https://www.nasa.gov/centers-and-facilities/langley/dorothy-j-vaughan/"
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming/"
     ]
   },
   "category": "Biografías",
