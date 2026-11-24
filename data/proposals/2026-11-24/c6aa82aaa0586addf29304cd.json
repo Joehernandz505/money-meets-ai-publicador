@@ -1,0 +1,104 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Richard Hamming: trayectoria, contribuciones y cÃ³digos de detecciÃ³n",
+    "lead": "Richard Hamming fue un matemÃ¡tico y cientÃ­fico de la computaciÃ³n estadounidense, recordado fundamentalmente por sus cÃ³digos de detecciÃ³n y correcciÃ³n de errores en los sistemas digitales.",
+    "person": "Richard Hamming",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "11 de febrero de 1915."
+      },
+      {
+        "label": "Lugar",
+        "value": "Chicago, Illinois, Estados Unidos."
+      },
+      {
+        "label": "FormaciÃ³n",
+        "value": "MatemÃ¡ticas, Universidad de Chicago y Universidad de Illinois."
+      },
+      {
+        "label": "Aporte principal",
+        "value": "CreaciÃ³n de los cÃ³digos de Hamming para la detecciÃ³n y correcciÃ³n de errores."
+      },
+      {
+        "label": "Proyectos",
+        "value": "Proyecto Manhattan, Bell Telephone Laboratories y Naval Postgraduate School."
+      },
+      {
+        "label": "ActualizaciÃ³n",
+        "value": "24 de noviembre de 2026."
+      }
+    ],
+    "image_query": "historic computer console",
+    "sections": [
+      {
+        "heading": "FormaciÃ³n acadÃ©mica y primeros pasos",
+        "paragraphs": [
+          "Richard Wesley Hamming naciÃ³ en Chicago en 1915. Aunque inicialmente tenÃ­a la intenciÃ³n de estudiar ingenierÃ­a, la única beca disponible provino de la Universidad de Chicago, una instituci4³n que en ese momento carecía de un departamento especÃ­fico de ingenierÃ­a. Se graduÃ³ en matemÃ¡ticas en 1937.",
+          "Posteriormente obtuvo una maestrÃ­a en la Universidad de Nebraska en 1939 y completÃ³ su doctorado en matemÃ¡ticas en la Universidad de Illinois en Urbana-Champaign en 1942, con una tesis centrada en ecuaciones diferenciales lineales bajo la supervisiÃ³n de Waldemar Trjitzinsky."
+        ]
+      },
+      {
+        "heading": "ParticipaciÃ³n en el Proyecto Manhattan",
+        "paragraphs": [
+          "En 1945, Hamming se uniÃ³ al Proyecto Manhattan en Los Alamos, la iniciativa gubernamental estadounidense destinada a desarrollar las primeras armas nucleares. Su funciÃ³n principal consistiÃ³ en coordinar y operar las computadoras IBM utilizadas para realizar los complejos cÃ¡lculos requeridos por los físicos.",
+          "Esta experiencia de trabajo directo con la computaciÃ³n aplicada influyÃ³ profundamente en su visiÃ³n de las matemÃ¡ticas, alejÃ¡ndolo de los enfoques excesivamente abstractos y convenciÃ©ndole de la importancia capital del cálculo computacional."
+        ]
+      },
+      {
+        "heading": "Labor en los Laboratorios Bell y teorÃ­a de la informaciÃ³n",
+        "paragraphs": [
+          "Tras su paso por Los Alamos, Hamming comenzÃ³ a trabajar en el departamento de matemÃ¡ticas de los Laboratorios Bell en 1964, donde colaborÃ³ con figuras clave como Claude Shannon y John Tukey. Durante esa etapa compartieron oficina e investigaron de forma paralela los fundamentos teÃ³ricos de la transmisiÃ³n de datos.",
+          "Su trabajo en los Laboratorios Bell abarcó mÃ³ltiples campos de las telecomunicaciones y la computaciÃ³n, incluyendo el anÃ¡lisis numÃ©rico, la estabilidad de sistemas complejos de comunicaciÃ³n y el diseÃ³n de tubos de onda progresiva."
+        ]
+      },
+      {
+        "heading": "Los cÃ³digos de detecciÃ³n y correcciÃ³n de errores",
+        "paragraphs": [
+          "El hito mÃ¡s conocido de Hamming surgiÃ³ de un problema prÃ¡ctico en los ordenadores de los Laboratorios Bell. Durante un fin de semana de 1947, un error en la ejecuciÃ³n de un programa arruinÃ³ el resultado esperado, lo que le llevÃ³ a plantearse la necesidad de que las máquinas pudieran identificar y corregir fallos automÃ¡ticamente.",
+          "En abril de 1950 publicÃ³ el artículo fundamental donde describiÃ³ los sistemas de redundancia mediante bits de paridad adicionales. Conceptos como la distancia de Hamming y las métricas de codificaciÃ³n se convirtieron en herramientas esenciales para el diseÃ³n informÃ¡tico y la teorÃ­a de la informaciÃ³n."
+        ]
+      },
+      {
+        "heading": "Docencia, publicaciones y reconocimientos",
+        "paragraphs": [
+          "DespuÃ©s de retirarse de los Laboratorios Bell en 1976, Hamming ejerciÃ³ como profesor de ciencias de la computaciÃ³n en la Escuela Naval de Posgrado en Monterey, California, centrando sus esfuerzos en la enseÃ³n y la redacciÃ³n de libros de texto innovadores para repensar las matemÃ¡ticas.",
+          "A lo largo de su carrera recibiÃ³ numerosos galardones, entre los que destacan el Premio Turing de la ACM en 1968 por sus contribuciones a los métodos numÃ¡ticos y códigos de correcciÃ³n, asÃ­ como el Premio Emanuel R. Piore de la IEEE y la medalla que lleva su propio nombre."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/tim-berners-lee-el-creador-de-la-web.html"
+    ],
+    "claims": [
+      {
+        "claim": "Richard Hamming obtuvo su doctorado en matemÃ¡ticas en 1942 en la Universidad de Illinois en Urbana-Champaign.",
+        "evidence_id": "e-9f756fe3565f-0"
+      },
+      {
+        "claim": "En 1945, Hamming se uniÃ³ al Proyecto Manhattan en Los Alamos.",
+        "evidence_id": "e-9f756fe3565f-1865"
+      },
+      {
+        "claim": "Hamming publicÃ³ su artÃ­culo fundamental sobre cÃ³digos de detecciÃ³n y correcciÃ³n de errores en abril de 1950.",
+        "evidence_id": "e-9f756fe3565f-10156"
+      },
+      {
+        "claim": "En 1968, Hamming fue galardonado con el Premio Turing por la Association for Computing Machinery.",
+        "evidence_id": "e-9f756fe3565f-13965"
+      }
+    ]
+  },
+  "topic": {
+    "person": "Richard Hamming",
+    "title": "Richard Hamming: trayectoria y contribuciones",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming/"
+    ]
+  },
+  "category": "Biografías",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

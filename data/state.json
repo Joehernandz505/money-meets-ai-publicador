@@ -19,7 +19,8 @@
     "2026-11-20": 15,
     "2026-11-21": 23,
     "2026-11-22": 24,
-    "2026-11-23": 24
+    "2026-11-23": 24,
+    "2026-11-24": 24
   },
   "records": [
     {
@@ -835,6 +836,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-11-24T01:46:36.781139+00:00",
         "sha256": "4250cad44edbb4c7edfea51b77398e82aa49b0899514d5df86fd44ad4035baa3"
+      }
+    },
+    {
+      "id": "8313531633711977856",
+      "key": "a156096f5d91688864444f91",
+      "day": "2026-11-24",
+      "category": "IA",
+      "news_published_at": "2026-11-24T13:00:00+00:00",
+      "content_sha256": "37da691311e0f432c81e908bb2638a9e446863d08c945fc96599f15286c6f703",
+      "sources": [
+        {
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+          "retrieved_at": "2026-11-24T23:29:53.327551+00:00",
+          "sha256": "9111eb8ef13a471d65e776922b2e589737bdd7d20d438fb338025bce2b362a59"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/1280px-Virginia_Tech_-_data_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Christopher Bowns",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-24T23:32:00.396536+00:00",
+        "sha256": "507fef2cad7ea58d8338cf3e76999fea77d90f2362b8208799bc356e328c0bec"
+      }
+    },
+    {
+      "id": "4718838655772792119",
+      "key": "cbfdae3100fe01f6869ee06c",
+      "day": "2026-11-24",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-11-24T16:00:00+00:00",
+      "content_sha256": "63953adc39a0f4b1ea6310ffb53a21aa9cf7d3dca43f84202b15a1e3fd13f54b",
+      "sources": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+          "retrieved_at": "2026-11-24T23:32:35.568942+00:00",
+          "sha256": "f7bf2f388ac50966ed2a9ba8b9dc86d5de23026eaa7e45d39792ed1370e9407b"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bouncing_ball_strobe_edit.jpg/1280px-Bouncing_ball_strobe_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bouncing_ball_strobe_edit.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "MichaelMaggs Edit by Richard Bartz",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-24T23:33:37.738784+00:00",
+        "sha256": "da7f21248839f83728c1223dff4abf12055536c98df7ccbace362777721b7bef"
       }
     }
   ]

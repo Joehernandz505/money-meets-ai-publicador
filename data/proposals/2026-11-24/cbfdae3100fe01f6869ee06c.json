@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Google Gemini se integra en los equipos y estadios de los Golden State Warriors",
+    "lead": "El 24 de noviembre de 2026, Google anunció la ampliación de su acuerdo con la organización Golden State para incorporar la tecnología Gemini en todo el ecosistema de los Warriors, las Valkyries de la WNBA y el Chase Center.",
+    "person": "",
+    "facts": [],
+    "image_query": "basketball arena digital videoboard",
+    "sections": [
+      {
+        "heading": "Una alianza ampliada en el deporte profesional",
+        "paragraphs": [
+          "El 24 de noviembre de 2026, Google informó que Google Gemini se convierte en el asistente de inteligencia artificial oficial y el socio oficial de IA generativa y modelos de lenguaje empresarial para los Warriors, las Valkyries de la WNBA —campeonas en 2026— y el recinto Chase Center.",
+          "Esta colaboración extiende una relación previa iniciada en 2019, cuando Golden State comenzó a utilizar herramientas de inteligencia artificial de Google como socio fundador del Chase Center para optimizar sus operaciones cotidianas."
+        ]
+      },
+      {
+        "heading": "Experiencias interactivas para los aficionados",
+        "paragraphs": [
+          "La integración de Gemini busca transformar la experiencia en los días de partido tanto para quienes asisten al Chase Center como para los seguidores que sintonizan los encuentros desde sus hogares.",
+          "Dentro del estadio, la tecnología se aplicará a través de funciones interactivas en las pantallas gigantes. En los canales digitales, facilitará nuevas formas de interacción para la comunidad de seguidores en todo el mundo."
+        ]
+      },
+      {
+        "heading": "Operaciones internas y agentes personalizados",
+        "paragraphs": [
+          "Más allá de la experiencia de los espectadores, la organización deportiva implementará Gemini para empresas con el propósito de diseñar agentes de inteligencia artificial personalizados.",
+          "Esta aplicación interna está diseñada para optimizar los flujos de trabajo y ayudar a los equipos a gestionar con mayor eficiencia tanto las operaciones comerciales como las actividades vinculadas al baloncesto."
+        ]
+      },
+      {
+        "heading": "El papel de las herramientas de inteligencia artificial empresarial",
+        "paragraphs": [
+          "El uso de modelos de lenguaje en entornos corporativos requiere definir tareas concretas y conectar la tecnología con fuentes de datos confiables, un enfoque similar al que analizan diversas plataformas tecnológicas en sus implementaciones recientes.",
+          "Mientras que algunas aplicaciones se orientan a la atención al cliente o al análisis de documentos, iniciativas como la adoptada por los Warriors muestran cómo los equipos profesionales adaptan los asistentes avanzados a sus propias necesidades organizativas."
+        ]
+      },
+      {
+        "heading": "Contexto y perspectivas de la colaboración",
+        "paragraphs": [
+          "El anuncio refleja el crecimiento de las asociaciones estratégicas entre proveedores de inteligencia artificial y grandes organizaciones de entretenimiento y deportes.",
+          "La implementación se desarrollará de forma gradual en las distintas áreas del club, marcando una nueva etapa en la aplicación práctica de la tecnología de Google en el sector del deporte profesional."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 24 de noviembre de 2026, Google anunció la ampliación de su asociación con Golden State para convertir a Google Gemini en el asistente de inteligencia artificial oficial y socio oficial de IA generativa y LLM empresarial de los Warriors, las Valkyries y el Chase Center.",
+        "evidence_id": "e-2addc4e4b5ae-0"
+      },
+      {
+        "claim": "La colaboración integra Gemini en todo el ecosistema de la franquicia para ofrecer una experiencia interactiva en los días de partido en el Chase Center y en canales digitales.",
+        "evidence_id": "e-2addc4e4b5ae-0"
+      },
+      {
+        "claim": "Golden State utiliza Gemini para empresas en sus operaciones internas con el fin de construir agentes de inteligencia artificial personalizados para la gestión comercial y de baloncesto.",
+        "evidence_id": "e-2addc4e4b5ae-0"
+      }
+    ]
+  },
+  "topic": {
+    "title": "How Gemini is changing the game for Golden State's organization and fans.",
+    "sources": [
+      "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+    ],
+    "date": "2026-11-24T16:00:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
