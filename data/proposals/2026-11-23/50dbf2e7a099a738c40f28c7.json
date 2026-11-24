@@ -1,0 +1,83 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Gemini Enterprise añade autenticación personalizada para interfaces de usuario y agentes",
+    "lead": "El 20 de noviembre de 2026, Google Cloud detalló tres patrones de autenticación y flujos de OAuth para conectar interfaces de usuario personalizadas y agentes de desarrollo de aplicaciones con Gemini Enterprise.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack code",
+    "sections": [
+      {
+        "heading": "Qué novedades presenta Gemini Enterprise en autenticación",
+        "paragraphs": [
+          "El 20 de noviembre de 2026, Google Cloud publicó una guía técnica para resolver la gestión de identidad y accesos al desarrollar interfaces y servicios personalizados que interactúan con Gemini Enterprise mediante la API StreamAssist. Mientras que la aplicación web integrada gestiona la seguridad de forma interna, una interfaz propia traslada esa responsabilidad al código del cliente.",
+          "Para cubrir los diferentes escenarios de despliegue, el proveedor documentó tres esquemas de autenticación y flujos específicos para conectores federados y agentes de inteligencia artificial que emplean herramientas protegidas por credenciales externas."
+        ]
+      },
+      {
+        "heading": "Patrones de acceso para usuarios y servicios de backend",
+        "paragraphs": [
+          "El primer patrón, denominado 1A, utiliza Google Identity para que la interfaz pase directamente el token de acceso del empleado autenticado a la API StreamAssist sin pasos adicionales. El patrón 1B está concebido para organizaciones que emplean proveedores de identidad externos como Microsoft Entra ID u Okta, intercambiando tokens mediante el servicio de seguridad de Google tras configurar un grupo de federación.",
+          "Para bots de backend y servicios compartidos que operan sin intervención humana directa, el patrón 1C recurre a Workload Identity Federation para autenticar cargas de trabajo mediante un token de máquina, evitando el uso de claves de cuenta de servicio almacenadas en disco."
+        ]
+      },
+      {
+        "heading": "Conectores federados y autorización mediante OAuth",
+        "paragraphs": [
+          "Cuando los usuarios consultan fuentes externas en tiempo real como Google Drive, SharePoint, Jira o ServiceNow a través de una interfaz propia, la aplicación debe descubrir los conectores disponibles y comprobar si existe un token válido en el almacén de claves del motor.",
+          "Si el usuario no ha autorizado previamente el conector, el sistema activa una ventana emergente de autenticación basada en OAuth de tres vías. Una vez aprobado el acceso, el token de actualización se almacena de forma centralizada para que el backend pueda incluir los identificadores de datos en las consultas posteriores."
+        ]
+      },
+      {
+        "heading": "Autenticación bajo demanda en agentes con Vertex AI",
+        "paragraphs": [
+          "Al desplegar agentes construidos con el kit de desarrollo en Vertex AI Agent Engine que interactúan con múltiples sistemas, proteger todo el asistente con una configuración estática en el registro raíz bloquea las consultas generales hasta que se completen todas las identificaciones.",
+          "La solución técnica descrita consiste en envolver las funciones de las herramientas protegidas con un proveedor específico y activar la identidad de agente. De este modo, el sistema solicita un flujo de autorización únicamente en el momento en que se invoca la herramienta que requiere credenciales."
+        ]
+      },
+      {
+        "heading": "Requisitos de licencia y despliegue técnico",
+        "paragraphs": [
+          "El uso de la API StreamAssist requiere que cada entidad que realice llamadas disponga del rol de IAM de usuario del motor de descubrimiento en el proyecto de Google Cloud, además de una licencia activa asignada en la consola de administración para los patrones de usuarios humanos.",
+          "Google Cloud empaquetó los ejemplos de código, scripts de línea de comandos y interfaces de prueba para estas tres capas en un repositorio público para facilitar su implementación en arquitecturas empresariales personalizadas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 20 de noviembre de 2026, Google Cloud publicó guías para gestionar la autenticación en interfaces personalizadas de Gemini Enterprise.",
+        "evidence_id": "e-a4f7a49f7d3c-0"
+      },
+      {
+        "claim": "El patrón 1A de autenticación emplea Google Identity para enviar el token del empleado directamente a la API StreamAssist.",
+        "evidence_id": "e-a4f7a49f7d3c-3788"
+      },
+      {
+        "claim": "El patrón 1C utiliza Workload Identity Federation para autenticar servicios de backend sin necesidad de claves de cuenta de servicio.",
+        "evidence_id": "e-a4f7a49f7d3c-5365"
+      },
+      {
+        "claim": "Los conectores federados almacenan los tokens de actualización de los usuarios en un almacén de claves gestionado.",
+        "evidence_id": "e-a4f7a49f7d3c-6290"
+      },
+      {
+        "claim": "Cada entidad que llama a StreamAssist debe contar con el rol de IAM Discovery Engine User en el proyecto de GCP.",
+        "evidence_id": "e-a4f7a49f7d3c-2836"
+      }
+    ]
+  },
+  "topic": {
+    "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
+    "sources": [
+      "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/"
+    ],
+    "date": "2026-11-20"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

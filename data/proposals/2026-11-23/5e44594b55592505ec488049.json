@@ -1,0 +1,74 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Tecnologia y hardware de NVIDIA para juegos y creacion en la temporada de fiestas",
+    "lead": "NVIDIA presenta sus opciones en hardware y software para actualizar equipos de juego, proyectos de creacion y desarrollo de robotica con motivo de las fiestas de final de ano.",
+    "person": "",
+    "facts": [],
+    "image_query": "computer graphics card workshop",
+    "sections": [
+      {
+        "heading": "Equipos y rendimiento para juegos",
+        "paragraphs": [
+          "La temporada de fiestas llega con alternativas para actualizar equipos orientados a videojuegos, desde ordenadores de sobremesa hasta portatiles y opciones de juego en la nube. Los dispositivos basados en la serie GeForce RTX 50 incorporan la arquitectura Blackwell con cores de decima generacion para graficos mejorados por inteligencia artificial y trazado de rayos.",
+          "El servicio de juego en la nube GeForce NOW permite acceder a mas de 4500 titulos en diversos dispositivos compatibles, facilitando la ejecucion de juegos propios comprados en tiendas digitales sin requerir un equipo de gama alta local."
+        ]
+      },
+      {
+        "heading": "Herramientas para creadores de contenido",
+        "paragraphs": [
+          "Los creadores de proyectos audiovisuales, edicion de video y diseno en tres dimensiones disponen de soporte mediante los controladores NVIDIA Studio y herramientas de aceleracion por inteligencia artificial. Estas tecnologias buscan agilizar flujos de trabajo pesados y ofrecer mayor margen de experimentacion en aplicaciones compatibles."
+        ]
+      },
+      {
+        "heading": "Robotica y desarrollo con Jetson",
+        "paragraphs": [
+          "El ambito de la robotica educativa y experimental cuenta con plataformas como NVIDIA Jetson, que combina hardware compacto con el kit de desarrollo de software JetPack. Estas herramientas permiten disenar proyectos centrados en vision artificial y procesamiento local.",
+          "Sistemas modulares avanzados y modelos abiertos permiten desplegar capacidades de comprension de lenguaje natural e interaccion fisica en prototipos autonomos."
+        ]
+      },
+      {
+        "heading": "Soluciones de hardware y software en la industria",
+        "paragraphs": [
+          "Las tecnologias de la empresa abarcan tambien colaboraciones en infraestructura y supercomputacion, orientadas a desarrolladores que buscan integrar agentes autonomos y capacidades de calculo avanzado en diversos entornos profesionales.",
+          "El uso de bibliotecas especializadas contribuye a acelerar procesos en campos que van desde la investigacion cientifica hasta el desarrollo de redes de telecomunicaciones de nueva generacion."
+        ]
+      },
+      {
+        "heading": "Perspectivas para desarrolladores",
+        "paragraphs": [
+          "La oferta de herramientas y entornos de prueba busca facilitar la transicion desde prototipos iniciales hasta sistemas desplegables en produccion, manteniendo el procesamiento de datos directamente en el dispositivo cuando resulta necesario.",
+          "El seguimiento de estas innovaciones permite a la comunidad tecnica evaluar el impacto real de los avances en inteligencia artificial aplicada al hardware cotidiano."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Las series GeForce RTX 50 de portatiles y ordenadores de sobremesa estan basadas en la arquitectura NVIDIA Blackwell.",
+        "evidence_id": "e-0928a8c3be58-926"
+      },
+      {
+        "claim": "El servicio de juego en la nube GeForce NOW cuenta con mas de 4,500 titulos disponibles en la plataforma.",
+        "evidence_id": "e-0928a8c3be58-1849"
+      },
+      {
+        "claim": "La plataforma NVIDIA Jetson combina ordenadores compactos con el kit de desarrollo de software JetPack.",
+        "evidence_id": "e-0928a8c3be58-2823"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
+    "sources": [
+      "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/"
+    ],
+    "date": "2026-11-23T17:00:08+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

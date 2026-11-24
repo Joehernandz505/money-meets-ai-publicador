@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "OpenAI y Cisco presentan Shirudo para proteger sistemas Linux",
+    "lead": "OpenAI y Cisco lanzaron Shirudo el 23 de noviembre de 2026, un entorno de ejecución de código abierto que ayuda a los operadores a proteger sistemas Linux en ejecución sin esperar parches ni reinicios.",
+    "person": "",
+    "facts": [],
+    "image_query": "linux server terminal screen",
+    "sections": [
+      {
+        "heading": "Qué es Shirudo y cómo protege sistemas en marcha",
+        "paragraphs": [
+          "El 23 de noviembre de 2026, OpenAI y Cisco anunciaron el lanzamiento de Shirudo, un entorno de ejecución de código abierto diseñado para ayudar a los equipos de seguridad a proteger sistemas Linux mientras preparan e implementan parches definitivos. Probar y desplegar una actualización puede demorar días o semanas, y mantener un servicio protegido en ese intervalo resulta complejo porque un ataque y una petición legítima pueden depender de la misma operación del núcleo.",
+          "Shirudo, cuyo nombre proviene del término japonés para escudo, permite evaluar protecciones temporales llamadas escudos que bloquean el comportamiento que expone una vulnerabilidad mientras permiten el tráfico legítimo. Una vez que el operador aprueba el escudo, este se aplica con el servicio en marcha sin requerir reinicios."
+        ]
+      },
+      {
+        "heading": "Funcionamiento mediante la tecnología eBPF",
+        "paragraphs": [
+          "El sistema utiliza eBPF, una tecnología de Linux que permite ejecutar programas pequeños en puntos específicos dentro del núcleo del sistema operativo. Esto facilita observar actividad sospechosa y aplicar protecciones de seguridad dirigidas en sistemas activos. OpenAI y Cisco diseñaron Shirudo basándose en cuatro capacidades principales: protección en vivo mediante eBPF, defensas a velocidad de máquina, despliegue confiable y verificación respaldada por hardware.",
+          "Los escudos se firman criptográficamente y se verifican antes de cargarse, mientras que el verificador eBPF de Linux comprueba los programas frente a sus reglas de seguridad. Además, Shirudo emplea un Módulo de Plataforma Confiable para conservar un registro verificable de las protecciones que se cargan o se retiran."
+        ]
+      },
+      {
+        "heading": "Pruebas prácticas contra vulnerabilidades reales",
+        "paragraphs": [
+          "En una prueba controlada utilizando Codex, un escudo generado automáticamente añadió una comprobación de entrada al descodificador Base64 de Java y se acopló directamente a un proceso en ejecución de Elasticsearch. Cuando se intentó explotar una vulnerabilidad identificada como Java4Shell, el escudo rechazó la entrada maliciosa y bloqueó el ataque mientras el servicio continuaba operativo.",
+          "La iniciativa reúne la investigación de inteligencia artificial de OpenAI con la experiencia en infraestructura y seguridad de Cisco. Las entidades buscan construir estas herramientas en abierto para que cuando un equipo descubra una mejor forma de proteger un sistema, los demás no tengan que partir de cero."
+        ]
+      },
+      {
+        "heading": "Capacidades orientadas a agentes y futuro de la infraestructura",
+        "paragraphs": [
+          "El proyecto contempla dar a los agentes de inteligencia artificial controles programables para investigar vulnerabilidades, desarrollar escudos orientados y validar su efectividad frente a cargas de trabajo reales. La visión a largo plazo consiste en permitir que defensores e IA identifiquen sistemas afectados de manera rápida, validen las protecciones e implementen escudos que detengan exploits sin interrumpir las operaciones.",
+          "La adopción de prácticas de seguridad avanzadas también se relaciona con otras tecnologías de infraestructura de red descritas en análisis recientes, como las herramientas de código abierto de NVIDIA que impulsan el desarrollo de redes 6G."
+        ]
+      },
+      {
+        "heading": "Acceso abierto y colaboración en la comunidad",
+        "paragraphs": [
+          "OpenAI y Cisco decidieron publicar el código bajo licencia BSD 2-Clause, con sus programas BPF bajo doble licencia BSD y GPL, permitiendo que desarrolladores, investigadores y operadores de infraestructura inspeccionen el código y contribuyan al desarrollo. El objetivo es ofrecer escudos probados junto con las divulgaciones de vulnerabilidades.",
+          "Los operadores interesados pueden seguir la guía de inicio rápido en máquina virtual, explorar laboratorios guiados o registrarse en el seminario web técnico programado para el 15 de diciembre de 2026. Esta estrategia abierta fomenta la participación directa de quienes construyen y aseguran los sistemas Linux cotidianos."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI y Cisco lanzaron Shirudo el 23 de noviembre de 2026 como un entorno de ejecución de código abierto.",
+        "evidence_id": "e-bd5b37209bc0-0"
+      },
+      {
+        "claim": "Shirudo utiliza la tecnología eBPF de Linux para ejecutar programas pequeños dentro del sistema operativo y aplicar protecciones en sistemas activos.",
+        "evidence_id": "e-bd5b37209bc0-1835"
+      },
+      {
+        "claim": "Shirudo emplea un Módulo de Plataforma Confiable para respaldar un registro verificable de las protecciones cargadas o retiradas.",
+        "evidence_id": "e-bd5b37209bc0-2800"
+      }
+    ]
+  },
+  "topic": {
+    "title": "OpenAI and Cisco introduce Shirudo",
+    "sources": [
+      "https://openai.com/index/introducing-shirudo"
+    ],
+    "date": "2026-11-23T21:20:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

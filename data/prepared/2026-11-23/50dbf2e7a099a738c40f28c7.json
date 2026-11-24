@@ -1,0 +1,234 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Gemini Enterprise añade autenticación personalizada para interfaces de usuario y agentes",
+    "lead": "El 20 de noviembre de 2026, Google Cloud detalló tres patrones de autenticación y flujos de OAuth para conectar interfaces de usuario personalizadas y agentes de desarrollo de aplicaciones con Gemini Enterprise.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack code",
+    "sections": [
+      {
+        "heading": "Qué novedades presenta Gemini Enterprise en autenticación",
+        "paragraphs": [
+          "El 20 de noviembre de 2026, Google Cloud publicó una guía técnica para resolver la gestión de identidad y accesos al desarrollar interfaces y servicios personalizados que interactúan con Gemini Enterprise mediante la API StreamAssist. Mientras que la aplicación web integrada gestiona la seguridad de forma interna, una interfaz propia traslada esa responsabilidad al código del cliente.",
+          "Para cubrir los diferentes escenarios de despliegue, el proveedor documentó tres esquemas de autenticación y flujos específicos para conectores federados y agentes de inteligencia artificial que emplean herramientas protegidas por credenciales externas."
+        ]
+      },
+      {
+        "heading": "Patrones de acceso para usuarios y servicios de backend",
+        "paragraphs": [
+          "El primer patrón, denominado 1A, utiliza Google Identity para que la interfaz pase directamente el token de acceso del empleado autenticado a la API StreamAssist sin pasos adicionales. El patrón 1B está concebido para organizaciones que emplean proveedores de identidad externos como Microsoft Entra ID u Okta, intercambiando tokens mediante el servicio de seguridad de Google tras configurar un grupo de federación.",
+          "Para bots de backend y servicios compartidos que operan sin intervención humana directa, el patrón 1C recurre a Workload Identity Federation para autenticar cargas de trabajo mediante un token de máquina, evitando el uso de claves de cuenta de servicio almacenadas en disco."
+        ]
+      },
+      {
+        "heading": "Conectores federados y autorización mediante OAuth",
+        "paragraphs": [
+          "Cuando los usuarios consultan fuentes externas en tiempo real como Google Drive, SharePoint, Jira o ServiceNow a través de una interfaz propia, la aplicación debe descubrir los conectores disponibles y comprobar si existe un token válido en el almacén de claves del motor.",
+          "Si el usuario no ha autorizado previamente el conector, el sistema activa una ventana emergente de autenticación basada en OAuth de tres vías. Una vez aprobado el acceso, el token de actualización se almacena de forma centralizada para que el backend pueda incluir los identificadores de datos en las consultas posteriores."
+        ]
+      },
+      {
+        "heading": "Autenticación bajo demanda en agentes con Vertex AI",
+        "paragraphs": [
+          "Al desplegar agentes construidos con el kit de desarrollo en Vertex AI Agent Engine que interactúan con múltiples sistemas, proteger todo el asistente con una configuración estática en el registro raíz bloquea las consultas generales hasta que se completen todas las identificaciones.",
+          "La solución técnica descrita consiste en envolver las funciones de las herramientas protegidas con un proveedor específico y activar la identidad de agente. De este modo, el sistema solicita un flujo de autorización únicamente en el momento en que se invoca la herramienta que requiere credenciales."
+        ]
+      },
+      {
+        "heading": "Requisitos de licencia y despliegue técnico",
+        "paragraphs": [
+          "El uso de la API StreamAssist requiere que cada entidad que realice llamadas disponga del rol de IAM de usuario del motor de descubrimiento en el proyecto de Google Cloud, además de una licencia activa asignada en la consola de administración para los patrones de usuarios humanos.",
+          "Google Cloud empaquetó los ejemplos de código, scripts de línea de comandos y interfaces de prueba para estas tres capas en un repositorio público para facilitar su implementación en arquitecturas empresariales personalizadas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 20 de noviembre de 2026, Google Cloud publicó guías para gestionar la autenticación en interfaces personalizadas de Gemini Enterprise.",
+        "evidence_id": "e-a4f7a49f7d3c-0",
+        "source_url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+        "quote": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI\n            \n            \n            - Google Developers Blog How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI NOV. 20, 2026 Neeraj Agrawal Forward Deployed Engineer Google Cloud Share Facebook Twitter LinkedIn Mail When using the out-of-the-box Gemini Enterprise web application, identity and access management happen behind the scenes. Employees sign in through Google Identity or Workforce Identity Federation (such as Microsoft Entra ID or Okta), search results automatically respect per-user access controls (ACLs), and third-party login prompts for Federated Connectors or custom agents appear automatically in the chat UI. In practice, however, many enterprises build their own Customer UI to embed Gemini Enterprise into an internal portal, intranet, or line-of-business application. To do this, Customer BE calls the Gemini Enterprise StreamAssist API . ",
+        "source_start": 0,
+        "source_end": 983
+      },
+      {
+        "claim": "El patrón 1A de autenticación emplea Google Identity para enviar el token del empleado directamente a la API StreamAssist.",
+        "evidence_id": "e-a4f7a49f7d3c-3788",
+        "source_url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+        "quote": "For human user patterns ( Pattern 1A and Pattern 1B ), the user (or Workforce Pool group) must also have an active Gemini Enterprise user license assigned in the Admin Console. Pattern 1A: Pure Google Identity (Google Login UI to StreamAssist) When employees sign in with Google Workspace or Cloud Identity and the Gemini Enterprise engine is configured for Google Identity, the flow has zero extra hops: Customer UI signs the employee in using Google Identity Services (OAuth 2.0) with the Google Cloud Platform scope. Google returns a user access token scoped to the signed-in employee. Customer BE sends that Bearer token directly to the StreamAssist API. ",
+        "source_start": 3788,
+        "source_end": 4447
+      },
+      {
+        "claim": "El patrón 1C utiliza Workload Identity Federation para autenticar servicios de backend sin necesidad de claves de cuenta de servicio.",
+        "evidence_id": "e-a4f7a49f7d3c-5365",
+        "source_url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+        "quote": "Pattern 1C: Workload Identity Federation (Backend / Shared Bot to Google STS to StreamAssist) When a backend service, Slack/Teams webhook, or non-personalized knowledge bot needs to call StreamAssist without any Service Account JSON keys, use a project-scoped Workload Identity Pool : Obtain a machine JWT from the external IdP: Customer BE requests an application token from the external IdP (for example, using OAuth 2.0 client credentials in Entra ID). Exchange at Google STS: Customer BE exchanges that machine JWT at Google STS against the project's Workload Identity Pool Provider with zero keys on disk. Call StreamAssist: Customer BE sends the returned Google STS token to StreamAssist. When to use Pattern 1C vs. Patterns 1A and 1B: Because Workload Identity Federation authenticates a machine rather than an individual human employee, Gemini Enterprise sees every request as coming from the same workload identity. ",
+        "source_start": 5365,
+        "source_end": 6290
+      },
+      {
+        "claim": "Los conectores federados almacenan los tokens de actualización de los usuarios en un almacén de claves gestionado.",
+        "evidence_id": "e-a4f7a49f7d3c-6290",
+        "source_url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+        "quote": "Use Pattern 1C for non-personalized bots over shared knowledge bases, and use Pattern 1A or Pattern 1B whenever you need per-user document ACLs, user-specific 3LO connectors, or restricted custom agents. Part 2: Authenticating Federated Connectors through a custom UI Once Customer UI and Customer BE are calling StreamAssist as the signed-in employee, users can query native Federated Connectors (such as Google Drive, Microsoft SharePoint Online, Jira, Box, ServiceNow, and Confluence) that search live third-party APIs in real time. Because Federated Connectors enforce user-level permissions in the third-party system, each employee authorizes the connector once using 3-Legged OAuth (3LO). Gemini Enterprise stores those per-user refresh tokens inside its own managed Keystore , so Customer BE never has to store third-party credentials in its own database. ",
+        "source_start": 6290,
+        "source_end": 7153
+      },
+      {
+        "claim": "Cada entidad que llama a StreamAssist debe contar con el rol de IAM Discovery Engine User en el proyecto de GCP.",
+        "evidence_id": "e-a4f7a49f7d3c-2836",
+        "source_url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+        "quote": "This guide walks through the architecture, component flows, and runnable code for all three layers ( Figure 1 ): Figure 1: End-to-end authentication architecture across StreamAssist login (Google Identity, Workforce STS, or Workload STS), Federated Connectors (Keystore), and custom ADK agents (Vertex AI Agent Engine + GCP Auth Manager Token Vault). Part 1: Three patterns to authenticate to StreamAssist (User & Workload) Depending on whether Customer UI is acting on behalf of an individual employee or running as a shared backend bot, customer architectures follow three keyless authentication patterns: Figure 2: Comparing Pattern 1A (Pure Google Identity), Pattern 1B (Workforce Identity Federation + Google STS), and Pattern 1C (Workload Identity Federation + Google STS) for calling StreamAssist. Required IAM Role and License: Every principal calling the StreamAssist API must be granted the Discovery Engine User IAM role on the GCP project. ",
+        "source_start": 2836,
+        "source_end": 3788
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "50dbf2e7a099a738c40f28c7",
+  "sources": [
+    {
+      "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+      "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI\n            \n            \n            - Google Developers Blog",
+      "text": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI\n            \n            \n            - Google Developers Blog How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI NOV. 20, 2026 Neeraj Agrawal Forward Deployed Engineer Google Cloud Share Facebook Twitter LinkedIn Mail When using the out-of-the-box Gemini Enterprise web application, identity and access management happen behind the scenes. Employees sign in through Google Identity or Workforce Identity Federation (such as Microsoft Entra ID or Okta), search results automatically respect per-user access controls (ACLs), and third-party login prompts for Federated Connectors or custom agents appear automatically in the chat UI. In practice, however, many enterprises build their own Customer UI to embed Gemini Enterprise into an internal portal, intranet, or line-of-business application. To do this, Customer BE calls the Gemini Enterprise StreamAssist API . The moment an application builds a custom UI and calls the StreamAssist API directly, the three authentication flows that the built-in web app handled automatically become the responsibility of Customer UI and Customer BE : Authenticating to StreamAssist (User Identity vs. Workload Identity): For user-facing applications where document ACLs, isolated chat history, and restricted agent permissions matter, Customer UI and Customer BE must pass the signed-in employee's identity via Google Identity ( Pattern 1A ) or Workforce Identity Federation ( Pattern 1B ). For non-personalized backend bots or shared service portals, Customer BE can authenticate keyless using Workload Identity Federation ( Pattern 1C ). Authenticating Federated Connectors through Customer UI: Real-time Federated Connectors use 3-Legged OAuth (3LO) so they only retrieve Google Drive files, SharePoint sites, Jira issues, or ServiceNow incidents that the signed-in employee is allowed to see. Because Customer UI does not have Gemini Enterprise's built-in Connect button, Customer BE and Customer UI must discover the engine's connectors, check the Keystore for a valid token, trigger the 3LO consent popup when needed, save the refresh token in the Keystore , and include the connector data stores in StreamAssist queries. Handling per-tool OAuth for custom ADK agents: When deploying a custom ADK agent on Vertex AI Agent Engine that connects to multiple enterprise systems (such as Google Drive and Microsoft SharePoint), attaching static OAuth configs at the root agent registration level blocks the entire agent upfront. Instead, by wrapping protected sub-agent tools with GcpAuthProvider (backed by GCP Auth Manager's Token Vault ) and deploying the agent with Agent Identity turned on, StreamAssist triggers an on-demand 3LO popup only when a protected tool is called. This guide walks through the architecture, component flows, and runnable code for all three layers ( Figure 1 ): Figure 1: End-to-end authentication architecture across StreamAssist login (Google Identity, Workforce STS, or Workload STS), Federated Connectors (Keystore), and custom ADK agents (Vertex AI Agent Engine + GCP Auth Manager Token Vault). Part 1: Three patterns to authenticate to StreamAssist (User & Workload) Depending on whether Customer UI is acting on behalf of an individual employee or running as a shared backend bot, customer architectures follow three keyless authentication patterns: Figure 2: Comparing Pattern 1A (Pure Google Identity), Pattern 1B (Workforce Identity Federation + Google STS), and Pattern 1C (Workload Identity Federation + Google STS) for calling StreamAssist. Required IAM Role and License: Every principal calling the StreamAssist API must be granted the Discovery Engine User IAM role on the GCP project. For human user patterns ( Pattern 1A and Pattern 1B ), the user (or Workforce Pool group) must also have an active Gemini Enterprise user license assigned in the Admin Console. Pattern 1A: Pure Google Identity (Google Login UI to StreamAssist) When employees sign in with Google Workspace or Cloud Identity and the Gemini Enterprise engine is configured for Google Identity, the flow has zero extra hops: Customer UI signs the employee in using Google Identity Services (OAuth 2.0) with the Google Cloud Platform scope. Google returns a user access token scoped to the signed-in employee. Customer BE sends that Bearer token directly to the StreamAssist API. Pattern 1B: Workforce Identity Federation (External IdP UI to Google STS to StreamAssist ) When employees sign into Customer UI with Microsoft Entra ID or Okta and Gemini Enterprise uses Workforce Identity Federation (WIF) , you reuse the same Workforce Pool that is already connected to Gemini Enterprise: Register Customer UI on the existing WIF Provider: Add the custom web app's Entra ID or Okta Client ID to the Google Cloud Workforce Pool OIDC Provider. Exchange the IdP token at Google STS: After the employee signs into Customer UI and receives an OIDC token from Entra ID or Okta, Customer BE exchanges that token at Google Security Token Service (STS) against the Workforce Pool Provider. Call StreamAssist with the federated user token: Google STS returns a short-lived Google access token representing that specific Workforce Pool user, enforcing all of the employee's group permissions and document ACLs. Pattern 1C: Workload Identity Federation (Backend / Shared Bot to Google STS to StreamAssist) When a backend service, Slack/Teams webhook, or non-personalized knowledge bot needs to call StreamAssist without any Service Account JSON keys, use a project-scoped Workload Identity Pool : Obtain a machine JWT from the external IdP: Customer BE requests an application token from the external IdP (for example, using OAuth 2.0 client credentials in Entra ID). Exchange at Google STS: Customer BE exchanges that machine JWT at Google STS against the project's Workload Identity Pool Provider with zero keys on disk. Call StreamAssist: Customer BE sends the returned Google STS token to StreamAssist. When to use Pattern 1C vs. Patterns 1A and 1B: Because Workload Identity Federation authenticates a machine rather than an individual human employee, Gemini Enterprise sees every request as coming from the same workload identity. Use Pattern 1C for non-personalized bots over shared knowledge bases, and use Pattern 1A or Pattern 1B whenever you need per-user document ACLs, user-specific 3LO connectors, or restricted custom agents. Part 2: Authenticating Federated Connectors through a custom UI Once Customer UI and Customer BE are calling StreamAssist as the signed-in employee, users can query native Federated Connectors (such as Google Drive, Microsoft SharePoint Online, Jira, Box, ServiceNow, and Confluence) that search live third-party APIs in real time. Because Federated Connectors enforce user-level permissions in the third-party system, each employee authorizes the connector once using 3-Legged OAuth (3LO). Gemini Enterprise stores those per-user refresh tokens inside its own managed Keystore , so Customer BE never has to store third-party credentials in its own database. Figure 3: Component architecture and 11-step 3LO flow for authenticating a Gemini Enterprise Federated Connector across Customer UI, Customer BE, 3P Auth Server, GE FE Server, GE Server, and Keystore. Phase 1: Discover connectors and check Keystore (Steps 1 to 4): Customer UI requests the available connectors from Customer BE ( Step 1 ). Customer BE calls GE Server with the user's Part 1 Bearer token to list the Federated Connectors attached to the engine and check whether the user already has a valid access token for each connector ( Step 2 ). GE Server checks the Keystore : if the user has authorized the connector before, GE Server refreshes and returns the token automatically; if not, it returns an authorization URL ( Step 3 ). Customer BE returns the connector list to Customer UI , which renders an Authorize Button for any connector that needs consent ( Step 4 ). Phase 2: 3LO consent popup and redirect relay (Steps 5 to 7): When the user clicks the Authorize Button , Customer UI opens the authorization URL in a popup window at the 3P Auth Server ( Step 5 ). After the user signs in and approves access, the popup redirects to Google's GE FE Server OAuth redirect page ( Step 6 ), which sends the callback URL (containing the authorization code and state) back to Customer UI via browser postMessage and closes the popup ( Step 7 ). Phase 3: Exchange code, store refresh token in Keystore, and confirm (Steps 8 to 11): Customer UI forwards the callback URL to Customer BE ( Step 8 ), which calls GE Server to exchange the authorization code with the third-party token endpoint and save the user's refresh token inside the Keystore ( Step 9 ). GE Server confirms to Customer BE ( Step 10 ) and Customer UI ( Step 11 ) that the connector is now authorized. Once authorized, Customer BE includes the connector's data store ID in its StreamAssist requests so Gemini Enterprise searches the live third-party connector at query time. Note for Custom UIs: Enabling Automatic Popup Handoff from GE FE Server: All Gemini Enterprise Federated Connectors use Google's managed /oauth-redirect endpoint on GE FE Server as their fixed callback URL. By default, that page only sends browser postMessage events to the built-in Gemini Enterprise web app origin. When deploying Customer UI on a custom domain, work with your Gemini Enterprise team to enable the custom origin flag so Step 7 automatically posts the callback URL to Customer UI and closes the popup. Part 3: Individual tool-level OAuth for custom ADK agents via GCP Auth Manager Vault Native Federated Connectors are ideal for federated search and built-in actions. When a workflow requires multi-step reasoning, custom Python logic, or orchestrating across multiple enterprise APIs in a single assistant, teams build a custom ADK agent , deploy it on Vertex AI Agent Engine , and register it in Gemini Enterprise. Why root-level OAuth on the agent registration blocks multi-tool custom UIs When registering an ADK agent in Gemini Enterprise, attaching static OAuth configurations directly to the root agent registration creates two issues for a custom UI: Upfront blocking across all tools: Root-level OAuth gates the entire agent before the first turn even reaches your agent code. If an assistant connects to both Google Drive and Microsoft SharePoint Online , a user cannot ask a general policy question or query just SharePoint without being forced through every OAuth login upfront. Built-in UI coupling: Root-level agent authorization is designed around the built-in Gemini Enterprise web UI rather than returning tool-specific authorization prompts over the StreamAssist API. The solution: On-demand tool OAuth with Agent Identity and GCP Auth Manager To trigger 3-Legged OAuth on demand per tool and let Gemini Enterprise and Google Cloud manage the per-user Token Vault automatically, follow three simple setup steps: Create sub-agent tools and wrap protected tools in GcpAuthProvider: Standard tools that do not need user login run as normal Python functions with zero OAuth prompts. For tools that call protected third-party APIs (such as SharePoint or Google Drive), wrap the tool function in ADK's AuthenticatedFunctionTool and GcpAuthProvider pointing to the Auth Provider resource in GCP Auth Manager. Deploy the ADK agent to Vertex AI Agent Engine with Agent Identity turned on: Deploy the Root Router Agent and its sub-agents to Vertex AI Agent Engine with Agent Identity enabled. This provides a built-in SPIFFE identity for the agent. Grant that agent identity the Agent Identity Service Agent IAM role on the GCP project so it can retrieve tokens from the GCP Auth Manager Token Vault . Add a 3LO Auth Provider in Google Cloud Console (Auth Manager): In the Google Cloud Console, create a 3LO Auth Provider for each third-party OAuth app (such as SharePoint and Google Workspace), set the Default Continue URI to <website-url>/validateUserId on Customer UI, and add the GCP Auth Manager callback URL ( /oauthcallback ) as the Redirect URI inside your Microsoft Entra ID or third party app. Figure 4: Component architecture and 19-step on-demand tool 3LO flow across Customer UI, Customer BE, GE Server, Vertex AI Agent Engine, and GCP Auth Manager. Phase 1: Query routing and Token Vault check (Steps 1 to 7): The user sends a prompt from Customer UI to Customer BE ( Step 1 ), which calls the StreamAssist API on GE Server with the user's Part 1 Bearer token ( Step 2 ). GE Server invokes the custom ADK agent on Vertex AI Agent Engine ( Step 3 ). Before running the protected tool, the sub-agent checks the GCP Auth Manager Token Vault using its Agent Identity ( Step 4 ). On a first-time call (cache miss), GCP Auth Manager returns an authorization URL, which flows back from Vertex AI Agent Engine to GE Server ( Step 5 ), Customer BE ( Step 6 ), and Customer UI ( Step 7 ). Phase 2: 3LO consent popup and callback redirect (Steps 8 to 10): Customer UI displays an Authorize Button that opens the authorization URL in a popup window, where the user signs in and approves access at the 3P Auth Server ( Step 8 ). The 3P Auth Server redirects the popup to GCP Auth Manager's managed OAuth callback endpoint, which exchanges the authorization code for third-party tokens and holds them pending validation ( Step 9 ). GCP Auth Manager then redirects the popup to the /validateUserId callback page on Customer UI with a validation state token ( Step 10 ). Phase 3: Validate user authorization and save token in Token Vault (Steps 11 to 14): Customer UI passes the validation state token to Customer BE and closes the popup ( Step 11 ). Customer BE calls the Validate User Authorization API on GE Server with the user's Part 1 Bearer token ( Step 12 ). GE Server verifies the session owner and calls FinalizeCredentials on GCP Auth Manager , which permanently saves the user's 3LO token in the Token Vault and returns success ( Step 13 ). GE Server then returns HTTP 200 OK to Customer BE ( Step 14 ). Phase 4: Automatic query retry and cached execution (Steps 15 to 19): As soon as Customer BE receives HTTP 200 OK in Step 14, Customer BE automatically retries the StreamAssist query on the same session ( Step 15 ). GE Server invokes the ADK agent on Vertex AI Agent Engine ( Step 16 ), which now gets a Token Vault cache hit, calls the third-party API (such as Microsoft Graph or Google Drive) with the 3LO token, and streams the grounded answer back through GE Server ( Step 17 ), Customer BE ( Step 18 ), and Customer UI ( Step 19 ). All subsequent queries run in a single turn with no popups. Explore the runnable code blueprint We have packaged all three authentication layers, along with interactive web test UIs, CLI scripts, and curl commands into the gemini-enterprise-custom-ui-auth GitHub repository : Part 1: User & Workload Auth to StreamAssist (01_user_auth_streamassist/) : Standalone Python scripts and curl commands for Google Identity, Workforce Identity Federation, and Workload Identity Federation. Part 2: Federated Connector 3LO Flow (02_federated_connector_oauth/) : CLI helper and interactive web Test UI. Part 3: Custom ADK Agent On-Demand Tool 3LO (03_adk_agent_oauth/) : Multi-agent ADK implementation, Vertex AI Agent Engine deployment script, and interactive web Test UI. posted in: Cloud Learn Explore ADK Workload Identity Federation Resources Gemini Enterprise Workforce Identity Federation Agent Development Kit Previous Next Related Posts AI Cloud Announcements Agent Anomaly Detection: Safeguarding agents across other clouds NOV. 20, 2026 Cloud Learn Explore How to securely connect internal Cloud Run MCP servers to Gemini Enterprise NOV. 20, 2026 AI Cloud Case Studies Solutions Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies NOV. 23, 2026 Gemini AI Cloud Announcements Best Practices Check what your AI agents do before they do it, with Semantic governance policies NOV. 20, 2026",
+      "published_at": "2026-11-20",
+      "retrieved_at": "2026-11-24T01:43:06.495995+00:00",
+      "sha256": "b2ffdb52d389169afc02179fa7112d815572f0fc86281fded4d831bc96a39a78"
+    }
+  ],
+  "image": {
+    "topic": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Notebook_computer.jpeg/1280px-Notebook_computer.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Notebook_computer.jpeg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "KK IN HK",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Tablet con pantalla bloqueada que muestra la hora y un fondo colorido de un globo aerostático",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-24T01:44:42.403325+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2024-10-19 11:30:29",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Notebook computer",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "GFDL|Free screenshots|Mobile computers|License migration redundant|CC-BY-SA-4.0,3.0,2.5,2.0,1.0|Self-published work|Surface Pro|Taken with Sony ZV-1 II",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Notebook computer",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2024-10-10",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/File:Windows_11_pre-login.png\" title=\"File:Windows 11 pre-login.png\">Windows 11 pre-login.png</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:%CE%9A%CE%9A_%CE%99%CE%9D_%CE%97%CE%9A\" title=\"User:ΚΚ ΙΝ ΗΚ\">KK IN HK</a>",
+        "source": "commons-desc-page"
+      },
+      "Permission": {
+        "value": "You may select the license of your choice.",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "d12f8f485e65f217e4fd3e254fad64f247f1c5148f0b040015d250b542b6483d"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      },
+      {
+        "claim_index": 4,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 20 de noviembre de 2026, Google Cloud detalló tres patrones de autenticación y flujos de OAuth para conectar interfaces de usuario personalizadas y agentes de desarrollo de aplicaciones con Gemini Enterprise.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Notebook_computer.jpeg/1280px-Notebook_computer.jpeg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Tablet con pantalla bloqueada que muestra la hora y un fondo colorido de un globo aerostático\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">KK IN HK, vía <a href=\"https://commons.wikimedia.org/wiki/File:Notebook_computer.jpeg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Qué novedades presenta Gemini Enterprise en autenticación</h2><p>El 20 de noviembre de 2026, Google Cloud publicó una guía técnica para resolver la gestión de identidad y accesos al desarrollar interfaces y servicios personalizados que interactúan con Gemini Enterprise mediante la API StreamAssist. Mientras que la aplicación web integrada gestiona la seguridad de forma interna, una interfaz propia traslada esa responsabilidad al código del cliente.</p><p>Para cubrir los diferentes escenarios de despliegue, el proveedor documentó tres esquemas de autenticación y flujos específicos para conectores federados y agentes de inteligencia artificial que emplean herramientas protegidas por credenciales externas.</p><h2>Patrones de acceso para usuarios y servicios de backend</h2><p>El primer patrón, denominado 1A, utiliza Google Identity para que la interfaz pase directamente el token de acceso del empleado autenticado a la API StreamAssist sin pasos adicionales. El patrón 1B está concebido para organizaciones que emplean proveedores de identidad externos como Microsoft Entra ID u Okta, intercambiando tokens mediante el servicio de seguridad de Google tras configurar un grupo de federación.</p><p>Para bots de backend y servicios compartidos que operan sin intervención humana directa, el patrón 1C recurre a Workload Identity Federation para autenticar cargas de trabajo mediante un token de máquina, evitando el uso de claves de cuenta de servicio almacenadas en disco.</p><h2>Conectores federados y autorización mediante OAuth</h2><p>Cuando los usuarios consultan fuentes externas en tiempo real como Google Drive, SharePoint, Jira o ServiceNow a través de una interfaz propia, la aplicación debe descubrir los conectores disponibles y comprobar si existe un token válido en el almacén de claves del motor.</p><p>Si el usuario no ha autorizado previamente el conector, el sistema activa una ventana emergente de autenticación basada en OAuth de tres vías. Una vez aprobado el acceso, el token de actualización se almacena de forma centralizada para que el backend pueda incluir los identificadores de datos en las consultas posteriores.</p><h2>Autenticación bajo demanda en agentes con Vertex AI</h2><p>Al desplegar agentes construidos con el kit de desarrollo en Vertex AI Agent Engine que interactúan con múltiples sistemas, proteger todo el asistente con una configuración estática en el registro raíz bloquea las consultas generales hasta que se completen todas las identificaciones.</p><p>La solución técnica descrita consiste en envolver las funciones de las herramientas protegidas con un proveedor específico y activar la identidad de agente. De este modo, el sistema solicita un flujo de autorización únicamente en el momento en que se invoca la herramienta que requiere credenciales.</p><h2>Requisitos de licencia y despliegue técnico</h2><p>El uso de la API StreamAssist requiere que cada entidad que realice llamadas disponga del rol de IAM de usuario del motor de descubrimiento en el proyecto de Google Cloud, además de una licencia activa asignada en la consola de administración para los patrones de usuarios humanos.</p><p>Google Cloud empaquetó los ejemplos de código, scripts de línea de comandos y interfaces de prueba para estas tres capas en un repositorio público para facilitar su implementación en arquitecturas empresariales personalizadas.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/\">How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI\n            \n            \n            - Google Developers Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-23.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html\">Gemini 4 Argon apunta al código y la ciberseguridad con un despliegue gradual</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html\">Costo por tarea: cómo elegir modelos Gemini y niveles de razonamiento</a></li></ul></div>",
+  "news_published_at": "2026-11-20",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "bcc9a18c5665f629ebb4d9a9226f98bad9ba8483e082f22bf70b70097991c971"
+}

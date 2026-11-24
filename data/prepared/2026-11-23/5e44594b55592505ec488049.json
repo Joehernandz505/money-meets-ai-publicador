@@ -1,0 +1,209 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Tecnologia y hardware de NVIDIA para juegos y creacion en la temporada de fiestas",
+    "lead": "NVIDIA presenta sus opciones en hardware y software para actualizar equipos de juego, proyectos de creacion y desarrollo de robotica con motivo de las fiestas de final de ano.",
+    "person": "",
+    "facts": [],
+    "image_query": "computer graphics card workshop",
+    "sections": [
+      {
+        "heading": "Equipos y rendimiento para juegos",
+        "paragraphs": [
+          "La temporada de fiestas llega con alternativas para actualizar equipos orientados a videojuegos, desde ordenadores de sobremesa hasta portatiles y opciones de juego en la nube. Los dispositivos basados en la serie GeForce RTX 50 incorporan la arquitectura Blackwell con cores de decima generacion para graficos mejorados por inteligencia artificial y trazado de rayos.",
+          "El servicio de juego en la nube GeForce NOW permite acceder a mas de 4500 titulos en diversos dispositivos compatibles, facilitando la ejecucion de juegos propios comprados en tiendas digitales sin requerir un equipo de gama alta local."
+        ]
+      },
+      {
+        "heading": "Herramientas para creadores de contenido",
+        "paragraphs": [
+          "Los creadores de proyectos audiovisuales, edicion de video y diseno en tres dimensiones disponen de soporte mediante los controladores NVIDIA Studio y herramientas de aceleracion por inteligencia artificial. Estas tecnologias buscan agilizar flujos de trabajo pesados y ofrecer mayor margen de experimentacion en aplicaciones compatibles."
+        ]
+      },
+      {
+        "heading": "Robotica y desarrollo con Jetson",
+        "paragraphs": [
+          "El ambito de la robotica educativa y experimental cuenta con plataformas como NVIDIA Jetson, que combina hardware compacto con el kit de desarrollo de software JetPack. Estas herramientas permiten disenar proyectos centrados en vision artificial y procesamiento local.",
+          "Sistemas modulares avanzados y modelos abiertos permiten desplegar capacidades de comprension de lenguaje natural e interaccion fisica en prototipos autonomos."
+        ]
+      },
+      {
+        "heading": "Soluciones de hardware y software en la industria",
+        "paragraphs": [
+          "Las tecnologias de la empresa abarcan tambien colaboraciones en infraestructura y supercomputacion, orientadas a desarrolladores que buscan integrar agentes autonomos y capacidades de calculo avanzado en diversos entornos profesionales.",
+          "El uso de bibliotecas especializadas contribuye a acelerar procesos en campos que van desde la investigacion cientifica hasta el desarrollo de redes de telecomunicaciones de nueva generacion."
+        ]
+      },
+      {
+        "heading": "Perspectivas para desarrolladores",
+        "paragraphs": [
+          "La oferta de herramientas y entornos de prueba busca facilitar la transicion desde prototipos iniciales hasta sistemas desplegables en produccion, manteniendo el procesamiento de datos directamente en el dispositivo cuando resulta necesario.",
+          "El seguimiento de estas innovaciones permite a la comunidad tecnica evaluar el impacto real de los avances en inteligencia artificial aplicada al hardware cotidiano."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Las series GeForce RTX 50 de portatiles y ordenadores de sobremesa estan basadas en la arquitectura NVIDIA Blackwell.",
+        "evidence_id": "e-0928a8c3be58-926",
+        "source_url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
+        "quote": "Built on the NVIDIA Blackwell architecture, they feature fifth-generation Tensor Cores and fourth-generation RT Cores for AI-enhanced graphics, detailed ray-traced worlds and high frames-per-second gaming. NVIDIA RTX Spark PCs combine RTX graphics with NVIDIA’s full-stack AI platform on a single superchip, bringing decades of NVIDIA innovation to slim, premium laptops and compact desktops on the familiar Windows platform. One PC can handle every workflow, from accelerated creation and immersive gaming to powerful local AI  — with a variety of designs and all-day battery life. See games in a new light with NVIDIA DLSS 5 technology, which boosts performance and enhances image quality. The newest feature, DLSS 3D-Guided Neural Rendering, infuses scenes with lifelike lighting and materials in supported games. Get a glimpse of NBA 2K27 with DLSS 5 . NVIDIA Reflex and G-SYNC make gameplay more responsive and fluid. ",
+        "source_start": 926,
+        "source_end": 1849
+      },
+      {
+        "claim": "El servicio de juego en la nube GeForce NOW cuenta con mas de 4,500 titulos disponibles en la plataforma.",
+        "evidence_id": "e-0928a8c3be58-1849",
+        "source_url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
+        "quote": "Reflex reduces system latency in supported games, while G-SYNC displays use variable refresh rates to deliver smooth, tear-free gaming. The GeForce NOW cloud gaming service enables playing top titles anywhere. Stream supported games on compatible laptops, TVs, handhelds and more. Connect to supported game stores to play owned PC games, with more than 4,500 titles available across the service. Make Something Worth Sharing For creators with a project that’s been on the backburner, the right gift this season can be the push to finally make it happen. Maybe it’s holiday clips becoming a short film, a snowy scene coming together in 3D or a livestream that brings friends across time zones to the same virtual table. Creators can use NVIDIA systems — such as GeForce RTX 50 Series and RTX Spark devices — to keep up with the workflows, along with NVIDIA Studio tools and technologies for AI acceleration. Studio Drivers support video editing, 3D design and livestreaming. ",
+        "source_start": 1849,
+        "source_end": 2823
+      },
+      {
+        "claim": "La plataforma NVIDIA Jetson combina ordenadores compactos con el kit de desarrollo de software JetPack.",
+        "evidence_id": "e-0928a8c3be58-2823",
+        "source_url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
+        "quote": "In supported applications, faster processing gives more room to experiment and refine. Build a Robot That Thinks Every robot starts somewhere. This season, it could be under the tree. Building a robot is an experiment in teaching a device to see or sense its surroundings. A first project might be as simple as using a camera to identify a candy cane or a gingerbread man, then moving on to an app that probes what the camera sees. Testing brings new questions. Can the robot recognize the candy cane under twinkling lights? Can it tell a frosted gingerbread man from an unfrosted one? Each experiment leaves more to improve and explore. The NVIDIA Jetson edge AI platform provides the hardware and software to build projects like these. It combines compact computers with the NVIDIA JetPack software development kit to help makers build robots, autonomous machines and intelligent devices. ",
+        "source_start": 2823,
+        "source_end": 3714
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "5e44594b55592505ec488049",
+  "sources": [
+    {
+      "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
+      "title": "Play, Build and Create With NVIDIA Technologies This Holiday Season | NVIDIA Blog",
+      "text": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the next level. For some, that means diving into a new game. For others, it’s video editing or even building a robot. NVIDIA technologies offer something for everyone on Santa’s list. Read on to unwrap the details. Make Time for One More Game With the holiday break here, everyone can be online to score bragging rights or explore a world that’s only been seen in video game trailers. For some players, an upgrade means a desktop that brings out the detail in every scene. For others, it’s a laptop they can take along when visiting family, or a way to play in the cloud on a device they already own. The right setup depends on where and what to play: GeForce RTX 50 Series laptops and desktops power the action. Built on the NVIDIA Blackwell architecture, they feature fifth-generation Tensor Cores and fourth-generation RT Cores for AI-enhanced graphics, detailed ray-traced worlds and high frames-per-second gaming. NVIDIA RTX Spark PCs combine RTX graphics with NVIDIA’s full-stack AI platform on a single superchip, bringing decades of NVIDIA innovation to slim, premium laptops and compact desktops on the familiar Windows platform. One PC can handle every workflow, from accelerated creation and immersive gaming to powerful local AI  — with a variety of designs and all-day battery life. See games in a new light with NVIDIA DLSS 5 technology, which boosts performance and enhances image quality. The newest feature, DLSS 3D-Guided Neural Rendering, infuses scenes with lifelike lighting and materials in supported games. Get a glimpse of NBA 2K27 with DLSS 5 . NVIDIA Reflex and G-SYNC make gameplay more responsive and fluid. Reflex reduces system latency in supported games, while G-SYNC displays use variable refresh rates to deliver smooth, tear-free gaming. The GeForce NOW cloud gaming service enables playing top titles anywhere. Stream supported games on compatible laptops, TVs, handhelds and more. Connect to supported game stores to play owned PC games, with more than 4,500 titles available across the service. Make Something Worth Sharing For creators with a project that’s been on the backburner, the right gift this season can be the push to finally make it happen. Maybe it’s holiday clips becoming a short film, a snowy scene coming together in 3D or a livestream that brings friends across time zones to the same virtual table. Creators can use NVIDIA systems — such as GeForce RTX 50 Series and RTX Spark devices — to keep up with the workflows, along with NVIDIA Studio tools and technologies for AI acceleration. Studio Drivers support video editing, 3D design and livestreaming. In supported applications, faster processing gives more room to experiment and refine. Build a Robot That Thinks Every robot starts somewhere. This season, it could be under the tree. Building a robot is an experiment in teaching a device to see or sense its surroundings. A first project might be as simple as using a camera to identify a candy cane or a gingerbread man, then moving on to an app that probes what the camera sees. Testing brings new questions. Can the robot recognize the candy cane under twinkling lights? Can it tell a frosted gingerbread man from an unfrosted one? Each experiment leaves more to improve and explore. The NVIDIA Jetson edge AI platform provides the hardware and software to build projects like these. It combines compact computers with the NVIDIA JetPack software development kit to help makers build robots, autonomous machines and intelligent devices. A Jetson Developer Kit is a gift to explore computer vision, generative AI and multimodal robot control, with the option to add cameras and sensors suited to various projects. AI runs directly on the device, processing information from its surroundings. When ready to take a prototype further, production systems powered by Jetson modules provide a path to deployment. See how Microduck comes to life with NVIDIA Jetson Orin Nano Super , bringing together robot movement, visual understanding and natural-language interaction. With Hermes Agent and NVIDIA Cosmos, developers can explore how AI connects everyday requests with actions in the physical world. Bring an SO-101 arm to life with NVIDIA Jetson Orin and explore agentic robotics. Give OpenClaw a simple request, and watch it plan the steps, call NVIDIA tools and check the results. OpenShell runs the agent securely in a sandbox, controlling its access to models and robot tools. Based on ASPIRE skills, the system reuses lessons from past attempts to guide future tasks. Build a robot companion that chats, moves and understands what it sees, with NVIDIA Nemotron 3.5 Bolt and Cosmos open models running locally on Jetson Orin Nano 8GB. For more advanced projects, explore vision language action models and world action models to enable increasingly sophisticated robotic behaviors — beyond simple perception and predefined actions toward understanding natural language instructions, reasoning, planning multistep tasks and interacting with the physical world. Dive into setup guides and project tutorials in Jetson AI Lab . Whether it’s a gaming upgrade, a creative project or a first robot, the right tools can open up new possibilities well beyond the holidays. Explore NVIDIA’s holiday lineup for gamers, creators and makers. The Best of GTC Berlin Deep dive on tech advances. Watch On Demand Recent News AI Infrastructure NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs November 19, 2026 Robotics Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents November 19, 2026 Gaming Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW November 19, 2026 Supercomputing NVIDIA Earns 15 HPCwire Readers’ and Editors’ Choice Awards at SC26 November 18, 2026 View All Recent News Categories: AI Gaming Hardware Robotics Software Tags: GeForce NOW GeForce RTX Jetson NVIDIA RTX NVIDIA Studio OpenShell Related News Supercomputing Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents Nov 17, 2026 Networking Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics Nov 16, 2026 AI Infrastructure NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing Nov 16, 2026 AI Infrastructure NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery Nov 16, 2026",
+      "published_at": "2026-11-23T17:00:08+00:00",
+      "retrieved_at": "2026-11-24T01:45:02.897838+00:00",
+      "sha256": "32e9f03744954219c5cc37a90429f7e24eaaa3ef9b02c51824ad4b45cf2ea9dd"
+    }
+  ],
+  "image": {
+    "topic": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/ATX_Computer_cases%2C_back_view.jpg/1280px-ATX_Computer_cases%2C_back_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:ATX_Computer_cases,_back_view.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Dmitry Makeev",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Vista trasera de una carcasa de ordenador ATX mostrando los puertos de E/S, el ventilador con rejilla hexagonal y las ranuras de expansión.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-24T01:46:36.781139+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2019-12-30 20:20:55",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "ATX Computer cases, back view",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Images with annotations|Self-published work|Images with 10+ annotations|ATX computer cases|Rear views of computer cases|Images of Russia by Dmitry Makeev|Photographs by Dmitry Makeev/Electronics",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "quality",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "ATX Computer cases, back view.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2018-03-17 19:14:58",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Knopik-som\" title=\"User:Knopik-som\">Dmitry Makeev</a>",
+        "source": "commons-desc-page"
+      },
+      "Permission": {
+        "value": "<div style=\"clear:both; border:2px solid #00cc00; background-color:#f7f7f7; margin-top:6px;\">\n<table><tbody><tr><td style=\"padding:4px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Telif_inceleme.png\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/a/a5/Telif_inceleme.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" data-file-width=\"110\" data-file-height=\"110\"></a></span>\n</td><td style=\"padding:4px;\"><div style=\"margin-top:0.5em;\">This image is <b>not <a href=\"https://en.wikipedia.org/wiki/Public_domain\" class=\"extiw\" title=\"en:Public domain\">public domain</a></b>. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically <b>excludes use in social media</b>, if applicable terms of the licenses listed here not appropriate.</div>\n</td></tr></tbody></table>\n<table><tbody><tr><td style=\"padding:4px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Upload-problem2.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Upload-problem2.svg/120px-Upload-problem2.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"57\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Upload-problem2.svg/250px-Upload-problem2.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"159\" data-file-height=\"142\"></a></span>\n</td><td style=\"padding:4px;\"><div style=\"margin-top:0.5em;\">Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.<br>Please if you think that any changes should be required, please inform the author.<br>Otherwise you can upload a new image with a new name. Please use one of the templates <a href=\"//commons.wikimedia.org/wiki/Template:Derived_from\" title=\"Template:Derived from\">derivative</a> or <a href=\"//commons.wikimedia.org/wiki/Template:Extracted_from\" title=\"Template:Extracted from\">extract</a>.</div>\n</td></tr></tbody></table></div>",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "4250cad44edbb4c7edfea51b77398e82aa49b0899514d5df86fd44ad4035baa3"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">NVIDIA presenta sus opciones en hardware y software para actualizar equipos de juego, proyectos de creacion y desarrollo de robotica con motivo de las fiestas de final de ano.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/ATX_Computer_cases%2C_back_view.jpg/1280px-ATX_Computer_cases%2C_back_view.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Vista trasera de una carcasa de ordenador ATX mostrando los puertos de E/S, el ventilador con rejilla hexagonal y las ranuras de expansión.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Dmitry Makeev, vía <a href=\"https://commons.wikimedia.org/wiki/File:ATX_Computer_cases,_back_view.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Equipos y rendimiento para juegos</h2><p>La temporada de fiestas llega con alternativas para actualizar equipos orientados a videojuegos, desde ordenadores de sobremesa hasta portatiles y opciones de juego en la nube. Los dispositivos basados en la serie GeForce RTX 50 incorporan la arquitectura Blackwell con cores de decima generacion para graficos mejorados por inteligencia artificial y trazado de rayos.</p><p>El servicio de juego en la nube GeForce NOW permite acceder a mas de 4500 titulos en diversos dispositivos compatibles, facilitando la ejecucion de juegos propios comprados en tiendas digitales sin requerir un equipo de gama alta local.</p><h2>Herramientas para creadores de contenido</h2><p>Los creadores de proyectos audiovisuales, edicion de video y diseno en tres dimensiones disponen de soporte mediante los controladores NVIDIA Studio y herramientas de aceleracion por inteligencia artificial. Estas tecnologias buscan agilizar flujos de trabajo pesados y ofrecer mayor margen de experimentacion en aplicaciones compatibles.</p><h2>Robotica y desarrollo con Jetson</h2><p>El ambito de la robotica educativa y experimental cuenta con plataformas como NVIDIA Jetson, que combina hardware compacto con el kit de desarrollo de software JetPack. Estas herramientas permiten disenar proyectos centrados en vision artificial y procesamiento local.</p><p>Sistemas modulares avanzados y modelos abiertos permiten desplegar capacidades de comprension de lenguaje natural e interaccion fisica en prototipos autonomos.</p><h2>Soluciones de hardware y software en la industria</h2><p>Las tecnologias de la empresa abarcan tambien colaboraciones en infraestructura y supercomputacion, orientadas a desarrolladores que buscan integrar agentes autonomos y capacidades de calculo avanzado en diversos entornos profesionales.</p><p>El uso de bibliotecas especializadas contribuye a acelerar procesos en campos que van desde la investigacion cientifica hasta el desarrollo de redes de telecomunicaciones de nueva generacion.</p><h2>Perspectivas para desarrolladores</h2><p>La oferta de herramientas y entornos de prueba busca facilitar la transicion desde prototipos iniciales hasta sistemas desplegables en produccion, manteniendo el procesamiento de datos directamente en el dispositivo cuando resulta necesario.</p><p>El seguimiento de estas innovaciones permite a la comunidad tecnica evaluar el impacto real de los avances en inteligencia artificial aplicada al hardware cotidiano.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/\">Play, Build and Create With NVIDIA Technologies This Holiday Season | NVIDIA Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-23.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html\">Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html\">NVIDIA Vera: la CPU orientada a agentes de inteligencia artificial y eficiencia energética</a></li></ul></div>",
+  "news_published_at": "2026-11-23T17:00:08+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "dc9ebbcadefc52a78750f56fcbf09c2c1d4ab7436c2eab372133439365dead5d",
+  "validation_sha256": "dcf096c2a525a2a3064b9c73bb04d0d34f3c1b5990f5397ac73a08ad024822fd"
+}

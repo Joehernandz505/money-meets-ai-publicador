@@ -18,7 +18,8 @@
     "2026-11-19": 13,
     "2026-11-20": 15,
     "2026-11-21": 23,
-    "2026-11-22": 24
+    "2026-11-22": 24,
+    "2026-11-23": 24
   },
   "records": [
     {
@@ -759,6 +760,81 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-11-22T20:49:50.467927+00:00",
         "sha256": "6972dc67934ef891c8b95eebad5d1c3e77f7d05992b67e31be421085e000d99b"
+      }
+    },
+    {
+      "id": "5275852088149134197",
+      "key": "2ab9102c6a4738ced4cdb164",
+      "day": "2026-11-23",
+      "category": "IA",
+      "news_published_at": "2026-11-23T21:20:00+00:00",
+      "content_sha256": "8259ba085ad07f4358eb08c70fd4a6f30397b44a93d4309277bc97bad72fba03",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-shirudo/",
+          "retrieved_at": "2026-11-24T01:41:02.663348+00:00",
+          "sha256": "993b2f0571b2acdf1384d1c2adf9a744716c2903d24b9c08b1aebc88936be359"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Computer_Laboratory.jpg/1280px-Computer_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Computer_Laboratory.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Kiruthikapalani",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-24T01:42:36.274024+00:00",
+        "sha256": "36dccc1b4c2af82711ef756e50a20ef8da1c0a049cf319d67f4e01da90290e29"
+      }
+    },
+    {
+      "id": "5051445886780319532",
+      "key": "50dbf2e7a099a738c40f28c7",
+      "day": "2026-11-23",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-11-20",
+      "content_sha256": "90699e03d271aadd928abc671f3342c536a32067eb4f35c3fd07014b6e60c1c5",
+      "sources": [
+        {
+          "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+          "retrieved_at": "2026-11-24T01:43:06.495995+00:00",
+          "sha256": "b2ffdb52d389169afc02179fa7112d815572f0fc86281fded4d831bc96a39a78"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Notebook_computer.jpeg/1280px-Notebook_computer.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Notebook_computer.jpeg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "KK IN HK",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-24T01:44:42.403325+00:00",
+        "sha256": "d12f8f485e65f217e4fd3e254fad64f247f1c5148f0b040015d250b542b6483d"
+      }
+    },
+    {
+      "id": "3867503425176022679",
+      "key": "5e44594b55592505ec488049",
+      "day": "2026-11-23",
+      "category": "Tecnología",
+      "news_published_at": "2026-11-23T17:00:08+00:00",
+      "content_sha256": "51df7fab42beab2f600d1f007a7866e88dc4d0dc8c1adb255661c671f263ca00",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
+          "retrieved_at": "2026-11-24T01:45:02.897838+00:00",
+          "sha256": "32e9f03744954219c5cc37a90429f7e24eaaa3ef9b02c51824ad4b45cf2ea9dd"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/ATX_Computer_cases%2C_back_view.jpg/1280px-ATX_Computer_cases%2C_back_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ATX_Computer_cases,_back_view.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Dmitry Makeev",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-24T01:46:36.781139+00:00",
+        "sha256": "4250cad44edbb4c7edfea51b77398e82aa49b0899514d5df86fd44ad4035baa3"
       }
     }
   ]
