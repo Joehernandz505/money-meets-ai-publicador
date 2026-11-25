@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Búsqueda de exoplanetas con inteligencia artificial y telescopios",
+    "lead": "Dos astrónomos aficionados utilizaron herramientas de inteligencia artificial para analizar datos de telescopios públicos, identificando candidatos a exoplanetas que ahora investigan los científicos profesionales.",
+    "person": "",
+    "facts": [],
+    "image_query": "planet observing telescope night sky",
+    "sections": [
+      {
+        "heading": "Astrónomos aficionados y herramientas de inteligencia artificial",
+        "paragraphs": [
+          "El 24 de noviembre de 2026, OpenAI publicó detalles sobre cómo dos astrónomos aficionados emplearon modelos de lenguaje y programación para buscar indicios de planetas más allá de nuestro sistema solar utilizando datos públicos de telescopios.",
+          "Desde el anuncio de los primeros exoplanetas en 1992, la comunidad global de aficionados ha colaborado en estas investigaciones buscando pequeñas disminuciones periódicas en el brillo estelar."
+        ]
+      },
+      {
+        "heading": "El papel de los modelos en el análisis estelar",
+        "paragraphs": [
+          "Kevin Bond, un ingeniero que trabaja en OpenAI, utilizó la codificación asistida para examinar observaciones de aproximadamente 100.000 estrellas recopiladas por la misión Kepler entre 2009 y 2018.",
+          "De manera independiente, Ethan Byrd empleó asistentes de IA para analizar datos de unos 19 millones de estrellas procedentes de archivos públicos de misiones espaciales."
+        ]
+      },
+      {
+        "heading": "Detección de tránsitos y candidatos destacados",
+        "paragraphs": [
+          "Cuando un planeta cruza frente a su estrella desde nuestra perspectiva en la Tierra, bloquea una porción diminuta de luz estelar, generando una disminución que los astrónomos denominan tránsito.",
+          "El programa desarrollado por Bond examinó más de 200 señales y destacó dos estrellas en particular: KIC 5689121, con un ciclo de brillo de 13,8 días, y KIC 6691030, con variaciones cada 4,8 días."
+        ]
+      },
+      {
+        "heading": "Evaluación independiente por científicos",
+        "paragraphs": [
+          "Ambos creadores compartieron sus hallazgos con investigadores profesionales para someterlos a una verificación independiente.",
+          "Un astrónomo del Instituto SETI localizó de forma independiente dos de las señales encontradas por Bond en los datos de Kepler, mientras que Byrd envió sus candidatos más sólidos a los equipos del satélite TESS para su análisis detallado."
+        ]
+      },
+      {
+        "heading": "Formas de participación ciudadana en la astronomía",
+        "paragraphs": [
+          "Existen iniciativas internacionales que permiten a cualquier interesado colaborar en la ciencia ciudadana, como Exoplanet Watch de la NASA o el programa de la AAVSO para medir cambios en la luz estelar.",
+          "Estas plataformas ofrecen guías y solicitudes de datos para que los voluntarios procesen información y compartan sus observaciones con los equipos de investigación."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html"
+    ],
+    "claims": [
+      {
+        "claim": "Dos astrónomos aficionados utilizaron Codex y Astra para buscar señales de planetas en datos públicos de telescopios.",
+        "evidence_id": "e-544a776e93b3-0"
+      },
+      {
+        "claim": "Kevin Bond utilizó Codex para buscar observaciones de aproximadamente 100.000 estrellas del telescopio Kepler.",
+        "evidence_id": "e-544a776e93b3-1902"
+      },
+      {
+        "claim": "Ethan Byrd utilizó Astra para analizar datos de telescopios de unos 19 millones de estrellas.",
+        "evidence_id": "e-544a776e93b3-1902"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Searching for distant planets with Astra",
+    "sources": [
+      "https://openai.com/index/searching-for-distant-planets-with-astra"
+    ],
+    "date": "2026-11-24T11:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

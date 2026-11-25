@@ -1,0 +1,210 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Búsqueda de exoplanetas con inteligencia artificial y telescopios",
+    "lead": "Dos astrónomos aficionados utilizaron herramientas de inteligencia artificial para analizar datos de telescopios públicos, identificando candidatos a exoplanetas que ahora investigan los científicos profesionales.",
+    "person": "",
+    "facts": [],
+    "image_query": "planet observing telescope night sky",
+    "sections": [
+      {
+        "heading": "Astrónomos aficionados y herramientas de inteligencia artificial",
+        "paragraphs": [
+          "El 24 de noviembre de 2026, OpenAI publicó detalles sobre cómo dos astrónomos aficionados emplearon modelos de lenguaje y programación para buscar indicios de planetas más allá de nuestro sistema solar utilizando datos públicos de telescopios.",
+          "Desde el anuncio de los primeros exoplanetas en 1992, la comunidad global de aficionados ha colaborado en estas investigaciones buscando pequeñas disminuciones periódicas en el brillo estelar."
+        ]
+      },
+      {
+        "heading": "El papel de los modelos en el análisis estelar",
+        "paragraphs": [
+          "Kevin Bond, un ingeniero que trabaja en OpenAI, utilizó la codificación asistida para examinar observaciones de aproximadamente 100.000 estrellas recopiladas por la misión Kepler entre 2009 y 2018.",
+          "De manera independiente, Ethan Byrd empleó asistentes de IA para analizar datos de unos 19 millones de estrellas procedentes de archivos públicos de misiones espaciales."
+        ]
+      },
+      {
+        "heading": "Detección de tránsitos y candidatos destacados",
+        "paragraphs": [
+          "Cuando un planeta cruza frente a su estrella desde nuestra perspectiva en la Tierra, bloquea una porción diminuta de luz estelar, generando una disminución que los astrónomos denominan tránsito.",
+          "El programa desarrollado por Bond examinó más de 200 señales y destacó dos estrellas en particular: KIC 5689121, con un ciclo de brillo de 13,8 días, y KIC 6691030, con variaciones cada 4,8 días."
+        ]
+      },
+      {
+        "heading": "Evaluación independiente por científicos",
+        "paragraphs": [
+          "Ambos creadores compartieron sus hallazgos con investigadores profesionales para someterlos a una verificación independiente.",
+          "Un astrónomo del Instituto SETI localizó de forma independiente dos de las señales encontradas por Bond en los datos de Kepler, mientras que Byrd envió sus candidatos más sólidos a los equipos del satélite TESS para su análisis detallado."
+        ]
+      },
+      {
+        "heading": "Formas de participación ciudadana en la astronomía",
+        "paragraphs": [
+          "Existen iniciativas internacionales que permiten a cualquier interesado colaborar en la ciencia ciudadana, como Exoplanet Watch de la NASA o el programa de la AAVSO para medir cambios en la luz estelar.",
+          "Estas plataformas ofrecen guías y solicitudes de datos para que los voluntarios procesen información y compartan sus observaciones con los equipos de investigación."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html"
+    ],
+    "claims": [
+      {
+        "claim": "Dos astrónomos aficionados utilizaron Codex y Astra para buscar señales de planetas en datos públicos de telescopios.",
+        "evidence_id": "e-544a776e93b3-0",
+        "source_url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+        "quote": "An illustrated view of HD 164604 b zooms out to the Milky Way. Boxes mark a selection of systems with confirmed exoplanets. Distances are scaled to the zoom and show the distance from Earth at the widest view. Hover over or tap a box to read its label. Use the arrow keys to browse labels and Escape to dismiss them. November 24, 2026 Science Searching for distant planets with Astra Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. Now they’ve given professional astronomers a few places to look more closely. Share Astronomers have confirmed more than 6,400 planets beyond our solar system ⁠ (opens in a new window) since the first ones were announced in 1992 ⁠ (opens in a new window) . A worldwide community of amateur astronomers has long been part of that search. Some comb through public telescope data for small, repeated dips in a star’s brightness that could signal an orbiting planet. ",
+        "source_start": 0,
+        "source_end": 947
+      },
+      {
+        "claim": "Kevin Bond utilizó Codex para buscar observaciones de aproximadamente 100.000 estrellas del telescopio Kepler.",
+        "evidence_id": "e-544a776e93b3-1902",
+        "source_url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+        "quote": "Kevin Bond, an engineer at OpenAI, came to astronomy through his love of photographing the night sky. He used Codex to search observations of about 100,000 stars from the Kepler telescope, a planet-hunting mission that ran from 2009 to 2018. Ethan Byrd, founder of the email infrastructure start-up Primitive, has always loved astronomy. Working independently of Bond, he tried several AI models before choosing Astra to help him analyze telescope data from about 19 million stars. Both searches identified potential exoplanets. Bond and Byrd have now turned to astronomers for an independent assessment of their results. Bond contacted an astronomer at the SETI Institute, who ran an independent search and found two of the same signals in the Kepler data. Byrd sent one of his strongest candidates to researchers working on NASA’s Transiting Exoplanet Survey Satellite (TESS) mission. It’s in line for further analysis, and two more candidates are awaiting submission. ",
+        "source_start": 1902,
+        "source_end": 2873
+      },
+      {
+        "claim": "Ethan Byrd utilizó Astra para analizar datos de telescopios de unos 19 millones de estrellas.",
+        "evidence_id": "e-544a776e93b3-1902",
+        "source_url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+        "quote": "Kevin Bond, an engineer at OpenAI, came to astronomy through his love of photographing the night sky. He used Codex to search observations of about 100,000 stars from the Kepler telescope, a planet-hunting mission that ran from 2009 to 2018. Ethan Byrd, founder of the email infrastructure start-up Primitive, has always loved astronomy. Working independently of Bond, he tried several AI models before choosing Astra to help him analyze telescope data from about 19 million stars. Both searches identified potential exoplanets. Bond and Byrd have now turned to astronomers for an independent assessment of their results. Bond contacted an astronomer at the SETI Institute, who ran an independent search and found two of the same signals in the Kepler data. Byrd sent one of his strongest candidates to researchers working on NASA’s Transiting Exoplanet Survey Satellite (TESS) mission. It’s in line for further analysis, and two more candidates are awaiting submission. ",
+        "source_start": 1902,
+        "source_end": 2873
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "97772216f3c5a255132fc836",
+  "sources": [
+    {
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+      "title": "Searching for distant planets with Astra | OpenAI",
+      "text": "An illustrated view of HD 164604 b zooms out to the Milky Way. Boxes mark a selection of systems with confirmed exoplanets. Distances are scaled to the zoom and show the distance from Earth at the widest view. Hover over or tap a box to read its label. Use the arrow keys to browse labels and Escape to dismiss them. November 24, 2026 Science Searching for distant planets with Astra Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. Now they’ve given professional astronomers a few places to look more closely. Share Astronomers have confirmed more than 6,400 planets beyond our solar system ⁠ (opens in a new window) since the first ones were announced in 1992 ⁠ (opens in a new window) . A worldwide community of amateur astronomers has long been part of that search. Some comb through public telescope data for small, repeated dips in a star’s brightness that could signal an orbiting planet. Others use their own telescopes to watch for the next dip and share what they see with researchers. *Data from the NASA Exoplanet Archive’s Planetary Systems Composite Parameters table ⁠ (opens in a new window) . 2026 data are year to date through November 24, 2026. How astronomers discover exoplanets Astronomers have used AI in this search for years. In 2017, researchers trained a neural network on 15,000 signals from NASA’s Kepler Space Telescope ⁠ (opens in a new window) that astronomers had already examined. From those examples, the model learned to recognize which patterns in starlight were most likely to come from a planet. When the researchers used it to examine weaker signals, one led them to an eighth planet orbiting a star called Kepler-90 ⁠ (opens in a new window) . Now, tools like Astra are helping amateur astronomers design and run searches of their own, often on data that has already yielded the more obvious exoplanet signals. Kevin Bond, an engineer at OpenAI, came to astronomy through his love of photographing the night sky. He used Codex to search observations of about 100,000 stars from the Kepler telescope, a planet-hunting mission that ran from 2009 to 2018. Ethan Byrd, founder of the email infrastructure start-up Primitive, has always loved astronomy. Working independently of Bond, he tried several AI models before choosing Astra to help him analyze telescope data from about 19 million stars. Both searches identified potential exoplanets. Bond and Byrd have now turned to astronomers for an independent assessment of their results. Bond contacted an astronomer at the SETI Institute, who ran an independent search and found two of the same signals in the Kepler data. Byrd sent one of his strongest candidates to researchers working on NASA’s Transiting Exoplanet Survey Satellite (TESS) mission. It’s in line for further analysis, and two more candidates are awaiting submission. Looking for dips in starlight One of the most common ways to find an exoplanet is to watch the star it orbits. When a planet passes in front of its star from our point of view on Earth, it blocks a tiny amount of starlight. Astronomers call that crossing a transit. On a graph of the star’s brightness over time, known as a light curve, a transit shows up as a dip. If the dip keeps coming back at regular intervals, astronomers know when to watch for it again. Searching for that pattern across thousands of stars is partly a coding problem. Astronomers have published methods for picking out faint, recurring dips in years of measurements. Bond used Codex to compare those methods, combine them in a search program, and test whether changes to the code improved the search. One AI agent scanned the light curves for promising signals. Another ran more detailed checks on the candidates the first one flagged. Bond ran the program on public data from the Kepler Space Telescope. The search flagged more than 200 signals, including 10 from previously confirmed planets. Finding those known planets gave Bond confidence that the program could pick out the kinds of signals he was looking for. Two stars stood out. The first, KIC 5689121, is a relatively cool star about half the size of our sun in the constellation Lyra. The Codex search found a dip in brightness every 13.8 days. If a planet is causing it, the amount of light it blocks suggests it could be about 2.4 times Earth’s diameter. These four curves show the same Kepler observations aligned on a 13.77-day cycle. The second star, KIC 6691030, is faint and lies in the northern sky. The Codex search found a dip in its brightness every 4.8 days, consistent with a planet smaller than Neptune. These were the two signals the SETI Institute astronomer found independently. Confirming what caused them could take months or years. “Kevin’s work shows how citizen scientists, equipped with AI, can help astronomers explore the Kepler Bonus Catalog—a vast collection of stars beyond Kepler’s original targets. His pipeline has surfaced promising candidates in data traditional searches may have missed. Our initial checks are encouraging, and follow-up observations will tell us more.” Vishal Gajjar, associate director for international SETI programs at the SETI Institute Byrd used Astra to design two searches. One looked broadly for exoplanet candidates. The other focused on stars’ habitable zones. A habitable zone is the range of distances from a star where a planet with a suitable atmosphere could support liquid water on its surface. Byrd then asked Astra to review published methods, build the search software, and run initial checks on promising signals. His searches drew on observations from TESS, which NASA launched in 2018, and from other public telescope archives. Kepler watched one field for four years. TESS surveyed both hemispheres in its first 26 sectors, from 2018 to 2020. The star field comes from NASA’s TESS mosaic through September 2025 ⁠ (opens in a new window) , clipped to that original survey footprint. The wider gap shows where TESS pointed farther north during six observing sectors. The inset marks KIC 5689121 ⁠ (opens in a new window) in the original Kepler field ⁠ (opens in a new window) . See NASA’s final prime-mission coverage maps ⁠ (opens in a new window) and its earlier field-of-view animation ⁠ (opens in a new window) . The first pass through the data turned up 49 candidates. Byrd sent one of his strongest candidates to researchers working on the TESS mission, where it is awaiting further analysis. His search is still running. What does it take to confirm a planet? When astronomers see a star dim, they have to consider what else might explain it. Two stars passing in front of one another can produce a similar dip. Even a change in temperature aboard a telescope can affect its instruments enough to make a star appear to dim. Astronomers can use statistics to show that an exoplanet is the most likely explanation for a series of dips. They can also collect more observations, sometimes using a different method. For example, an orbiting planet’s gravity tugs on its star, causing it to move slightly toward and away from us. That motion, called radial velocity, shows up as tiny shifts in the color of the star’s light. Astronomers then publish their findings in a peer-reviewed journal so others can examine the evidence. For Bond and Byrd, each candidate is a question that can be tested. If a planet is passing in front of the star in Lyra every 13.8 days, astronomers can watch for the next crossing. Further observations can help establish whether the dip repeats as expected, while additional checks can help determine what is causing it. Photographs by Kevin Bond Taking part in the search You can contribute without owning a telescope. NASA’s Exoplanet Watch ⁠ (opens in a new window) lets you request data and learn to plot a light curve yourself. Its broader exoplanet citizen science programs ⁠ (opens in a new window) offer other ways to participate. If you have access to a telescope, Exoplanet Watch walks users through how to collect data on transiting exoplanets and participate in observation campaigns. AAVSO’s Exoplanet Observing Program ⁠ (opens in a new window) can show you how to measure a dip in starlight and share your observations with the researchers studying that planet. And the Unistellar Network Investigating TESS Exoplanets ⁠ (opens in a new window) coordinates volunteers around the world with a certain type of telescope to observe the same star, helping astronomers catch transits that can last longer than a single night. Astronomy has a long history of people around the world following their curiosity and sharing what they find. Bond and Byrd are part of that tradition. Their searches are still open, but they turned a love of the night sky into leads that other astronomers can investigate. We want more people to have that opportunity, in astronomy and across science. If you want to follow along with new findings, practical guidance, and perspectives from researchers using AI to advance science check out the OpenAI science blog ⁠ . 2026 Author OpenAI About the visualization The opening animation uses planet names and host star positions from the NASA Exoplanet Archive ⁠ (opens in a new window) , operated by Caltech for NASA’s Exoplanet Exploration Program. The catalog snapshot was retrieved on November 19, 2026. The planet and galaxy are illustrations. As the view widens, the distance labels increase until they reach the catalog values. Keep reading View all GPT-6 models demonstrate intrinsic protein-design capabilities Science Nov 24, 2026 MedChemBench: Benchmarking AI for medicinal chemistry Research Nov 20, 2026 Broadening access to AI for scientists Research Nov 16, 2026",
+      "published_at": null,
+      "retrieved_at": "2026-11-25T23:11:08.580269+00:00",
+      "sha256": "0c30534d2a9151f94c731ccc3e0812d8318c77a077f33699f486826625f5832d"
+    }
+  ],
+  "image": {
+    "topic": "Searching for distant planets with Astra",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Framing_the_Night_Sky.jpg/1280px-Framing_the_Night_Sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Framing_the_Night_Sky.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "author": "ESO/G. Brammer",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Fotografía panorámica en ojo de pez del cielo nocturno estrellado y la Vía Láctea sobre la plataforma del Very Large Telescope, con un telescopio lanzando un rayo láser hacia el espacio.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-25T23:11:40.926518+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2025-07-19 17:04:55",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Framing the Night Sky",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "European Southern Observatory Images|Night at Paranal Observatory|March 2014 in Chile|Photographs taken on 2014-03-24|Observatories in Chile photographed in 2014|Panoramas of the Very Large Telescope|VLT Laser Guide Star",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "ESO's observatories are privileged spots where astrophotographers can catch amazing views of the cosmos. But that's not all — sometimes, they are ideal locations from which to capture otherworldly images of our own planet, too. In this shot, ESO photo ambassador Gabriel Brammer has used a fish-eye lens to create this spectacular round effect. The clear sky over Paranal looks like a glass ball full of stars, with the Very Large Telescope (VLT) platform framing the picture.\n<p>In the bottom left the four VLT Unit Telescopes, each some 25 metres tall, are observing the night sky, one of them pointing its laser up into the night. Scattered around the top left of the frame, the round domes of the VLT Auxiliary Telescopes are easily spotted under the bright Milky Way. The two blurry smudges just above the laser are the Large and Small Magellanic Clouds, two of the closest galaxies to our own.\n</p>\nThis image is created from a number of different wide-angle pictures, stitched together to show the complete view.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2014-03-24 10:00:00",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.eso.org/public/images/potw1412a/\">https://www.eso.org/public/images/potw1412a/</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "ESO/G. Brammer",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Attribution": {
+        "value": "ESO",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "c9eebb901f62850d76c487291cf86d78d7ccc81662372c0944f0beb71a9b51aa"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">Dos astrónomos aficionados utilizaron herramientas de inteligencia artificial para analizar datos de telescopios públicos, identificando candidatos a exoplanetas que ahora investigan los científicos profesionales.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Framing_the_Night_Sky.jpg/1280px-Framing_the_Night_Sky.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Fotografía panorámica en ojo de pez del cielo nocturno estrellado y la Vía Láctea sobre la plataforma del Very Large Telescope, con un telescopio lanzando un rayo láser hacia el espacio.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">ESO/G. Brammer, vía <a href=\"https://commons.wikimedia.org/wiki/File:Framing_the_Night_Sky.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Astrónomos aficionados y herramientas de inteligencia artificial</h2><p>El 24 de noviembre de 2026, OpenAI publicó detalles sobre cómo dos astrónomos aficionados emplearon modelos de lenguaje y programación para buscar indicios de planetas más allá de nuestro sistema solar utilizando datos públicos de telescopios.</p><p>Desde el anuncio de los primeros exoplanetas en 1992, la comunidad global de aficionados ha colaborado en estas investigaciones buscando pequeñas disminuciones periódicas en el brillo estelar.</p><h2>El papel de los modelos en el análisis estelar</h2><p>Kevin Bond, un ingeniero que trabaja en OpenAI, utilizó la codificación asistida para examinar observaciones de aproximadamente 100.000 estrellas recopiladas por la misión Kepler entre 2009 y 2018.</p><p>De manera independiente, Ethan Byrd empleó asistentes de IA para analizar datos de unos 19 millones de estrellas procedentes de archivos públicos de misiones espaciales.</p><h2>Detección de tránsitos y candidatos destacados</h2><p>Cuando un planeta cruza frente a su estrella desde nuestra perspectiva en la Tierra, bloquea una porción diminuta de luz estelar, generando una disminución que los astrónomos denominan tránsito.</p><p>El programa desarrollado por Bond examinó más de 200 señales y destacó dos estrellas en particular: KIC 5689121, con un ciclo de brillo de 13,8 días, y KIC 6691030, con variaciones cada 4,8 días.</p><h2>Evaluación independiente por científicos</h2><p>Ambos creadores compartieron sus hallazgos con investigadores profesionales para someterlos a una verificación independiente.</p><p>Un astrónomo del Instituto SETI localizó de forma independiente dos de las señales encontradas por Bond en los datos de Kepler, mientras que Byrd envió sus candidatos más sólidos a los equipos del satélite TESS para su análisis detallado.</p><h2>Formas de participación ciudadana en la astronomía</h2><p>Existen iniciativas internacionales que permiten a cualquier interesado colaborar en la ciencia ciudadana, como Exoplanet Watch de la NASA o el programa de la AAVSO para medir cambios en la luz estelar.</p><p>Estas plataformas ofrecen guías y solicitudes de datos para que los voluntarios procesen información y compartan sus observaciones con los equipos de investigación.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://openai.com/index/searching-for-distant-planets-with-astra/\">Searching for distant planets with Astra | OpenAI</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-25.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html\">La IA entra en la investigación médica: qué puede aportar y qué debe demostrar</a></li></ul></div>",
+  "news_published_at": "2026-11-24T11:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "3fef45e90cc76dfb20993a3b93ebc666d7827fc9acc4e7396eee2cab45496d5b"
+}

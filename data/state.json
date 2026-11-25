@@ -20,7 +20,8 @@
     "2026-11-21": 23,
     "2026-11-22": 24,
     "2026-11-23": 24,
-    "2026-11-24": 24
+    "2026-11-24": 24,
+    "2026-11-25": 24
   },
   "records": [
     {
@@ -886,6 +887,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-11-24T23:33:37.738784+00:00",
         "sha256": "da7f21248839f83728c1223dff4abf12055536c98df7ccbace362777721b7bef"
+      }
+    },
+    {
+      "id": "1878804160707797412",
+      "key": "97772216f3c5a255132fc836",
+      "day": "2026-11-25",
+      "category": "IA",
+      "news_published_at": "2026-11-24T11:00:00+00:00",
+      "content_sha256": "038c9f81d583c6578192c76a3c29c5d6fdbd61e52b5ff047297d8d2c454ad741",
+      "sources": [
+        {
+          "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+          "retrieved_at": "2026-11-25T23:11:08.580269+00:00",
+          "sha256": "0c30534d2a9151f94c731ccc3e0812d8318c77a077f33699f486826625f5832d"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Framing_the_Night_Sky.jpg/1280px-Framing_the_Night_Sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Framing_the_Night_Sky.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "ESO/G. Brammer",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-25T23:11:40.926518+00:00",
+        "sha256": "c9eebb901f62850d76c487291cf86d78d7ccc81662372c0944f0beb71a9b51aa"
+      }
+    },
+    {
+      "id": "812069207249713381",
+      "key": "e28d8e5280748b2ee99460e9",
+      "day": "2026-11-25",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-11-24T00:00:00+00:00",
+      "content_sha256": "6bd1b87986673c69e381e012de807a91d9c9adeba066a33cd6c6a48a021a0aca",
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/clay-plugins-openai/",
+          "retrieved_at": "2026-11-25T23:12:31.154623+00:00",
+          "sha256": "4c034578766370d70200557ea7ba231e7a20f0c8f6cd7960e6ab15ad3a99dbf2"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Notebook_computer.jpg/1280px-Notebook_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Notebook_computer.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "KK IN HK",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-25T23:13:12.111110+00:00",
+        "sha256": "73e8cc2c47609b3d2ca6cda4bcec732c09a2acb70001481f03ae6569732bbca8"
       }
     }
   ]

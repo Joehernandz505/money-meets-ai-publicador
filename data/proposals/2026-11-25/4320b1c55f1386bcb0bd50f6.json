@@ -1,0 +1,100 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Richard Hamming: trayectoria y contribuciones a la informática",
+    "lead": "Richard Hamming fue un destacado matemático y científico de la computación estadounidense, reconocido fundamentalmente por el desarrollo de los códigos de detección y corrección de errores que llevan su nombre y por su trabajo en el Proyecto Manhattan.",
+    "person": "Richard Hamming",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "11 de febrero de 1915"
+      },
+      {
+        "label": "Lugar",
+        "value": "Chicago, Illinois, Estados Unidos"
+      },
+      {
+        "label": "Formación",
+        "value": "Matemáticas en la Universidad de Chicago, Universidad de Nebraska y Universidad de Illinois"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Códigos de Hamming y contribuciones a la teoría de la información y la computación"
+      },
+      {
+        "label": "Proyectos",
+        "value": "Manhattan Project, Bell Telephone Laboratories y Naval Postgraduate School"
+      },
+      {
+        "label": "Actualización",
+        "value": "Enero de 2012"
+      }
+    ],
+    "image_query": "historic computer lab",
+    "sections": [
+      {
+        "heading": "Primeros años y formación académica",
+        "paragraphs": [
+          "Richard Wesley Hamming nació en Chicago, Illinois, el 11 de febrero de 1915. Desde joven demostró aptitudes para las matemáticas y cursó sus estudios superiores en la Universidad de Chicago, donde obtuvo su título de grado en 1937 tras especializarse en matemáticas.",
+          "Posteriormente continuó su formación en la Universidad de Nebraska, logrando su maestría en 1939, y culminó su doctorado en matemáticas en 1942 en la Universidad de Illinois en Urbana-Champaign. Su tesis doctoral versó sobre la teoría de valores frontera en ecuaciones diferenciales lineales."
+        ]
+      },
+      {
+        "heading": "Participación en el Proyecto Manhattan",
+        "paragraphs": [
+          "En 1945, Hamming se incorporó al Proyecto Manhattan en Los Alamos, un proyecto de investigación del gobierno de Estados Unidos para el desarrollo de armamento atómico. Su responsabilidad principal consistía en operar las computadoras IBM empleadas para respaldar los cálculos científicos del proyecto.",
+          "Durante su estancia en Los Alamos, colaboró estrechamente con destacados físicos de la época y vivió episodios de gran relevancia sobre la seguridad de los cálculos teóricos. Tras finalizar el proyecto, permaneció seis meses adicionales documentando los procesos matemáticos realizados."
+        ]
+      },
+      {
+        "heading": "Labor en los Laboratorios Bell",
+        "paragraphs": [
+          "En 1946 se integró al departamento de matemáticas de los Laboratorios Bell en Nueva Jersey, donde mantuvo un entorno de trabajo altamente productivo junto a figuras como Claude Shannon y John Tukey. Participó en diversos problemas de telecomunicaciones y sistemas complejos de comunicación.",
+          "Su enfoque poco convencional y su búsqueda de soluciones prácticas generó tanto debates estimulantes con sus colegas físicos como ciertas críticas por su estilo directo. Continuó su labor en Bell Telephone hasta el año 1976."
+        ]
+      },
+      {
+        "heading": "Los códigos de Hamming y la teoría de información",
+        "paragraphs": [
+          "El hito más notable de su carrera ocurrió a partir de un problema práctico en 1947, cuando un fallo en los ordenadores de Bell Labs durante un fin de semana le impidió obtener resultados limpios. A raíz de este inconveniente, ideó un mecanismo matemático para detectar y corregir errores en transmisiones binarias.",
+          "Publicado en abril de 1950 en el Bell System Technical Journal, su artículo sobre códigos detectores y correctores de errores dio origen a conceptos esenciales en la teoría de la codificación y el diseño de ordenadores modernos, como la distancia de Hamming y la métrica de Hamming."
+        ]
+      },
+      {
+        "heading": "Docencia y reconocimiento internacional",
+        "paragraphs": [
+          "Tras jubilarse de Bell Labs en 1976, aceptó una cátedra de ciencias de la computación en la Escuela Naval de Posgrado en Monterrey, California, donde se dedicó plenamente a la enseñanza y a la autoría de libros de texto especializados para reformular la educación matemática.",
+          "A lo largo de su trayectoria recibió numerosos galardones, incluyendo el Premio Turing de la ACM en 1968, el Premio Emanuel R. Piore y la Medalla Richard W. Hamming otorgada por el IEEE. Falleció en enero de 1998 tras haber mantenido su actividad docente hasta los últimos meses de su vida."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/donald-knuth-algoritmos-ensenanza-y.html"
+    ],
+    "claims": [
+      {
+        "claim": "Richard Wesley Hamming nació el 11 de febrero de 1915 en Chicago, Illinois.",
+        "evidence_id": "e-9f756fe3565f-0"
+      },
+      {
+        "claim": "Hamming se incorporó al Proyecto Manhattan en 1945 para operar las computadoras IBM.",
+        "evidence_id": "e-9f756fe3565f-1865"
+      },
+      {
+        "claim": "El artículo fundamental sobre códigos detectores y correctores de errores fue publicado en abril de 1950 en el Bell System Technical Journal.",
+        "evidence_id": "e-9f756fe3565f-10156"
+      }
+    ]
+  },
+  "topic": {
+    "person": "Richard Hamming",
+    "title": "Richard Hamming: trayectoria y contribuciones",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming/"
+    ]
+  },
+  "category": "Biografías",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Clay integra Codex y ChatGPT con modelos GPT-6 para potenciar equipos de ventas",
+    "lead": "El 24 de noviembre de 2026, Clay anunció la integración de sus capacidades con Codex y ChatGPT de OpenAI, incorporando modelos de razonamiento avanzado como GPT-6 para optimizar la investigación de cuentas y la creación de flujos comerciales.",
+    "person": "",
+    "facts": [],
+    "image_query": "sales software dashboard laptop",
+    "sections": [
+      {
+        "heading": "Qué ocurrió y fecha original del anuncio",
+        "paragraphs": [
+          "El 24 de noviembre de 2026, Clay informó sobre la ampliación de sus herramientas para equipos de ventas mediante la integración directa con Codex y ChatGPT. La plataforma busca ayudar a los profesionales a procesar grandes volúmenes de datos sobre clientes potenciales y estructurar estrategias comerciales de manera automatizada.",
+          "Esta novedad sitúa a los agentes de inteligencia artificial como un apoyo directo en las tareas cotidianas de prospección. El anuncio detalla cómo los usuarios pueden interactuar con la plataforma utilizando interfaces de lenguaje natural y plugins especializados sin abandonar las herramientas que ya emplean en su trabajo diario."
+        ]
+      },
+      {
+        "heading": "Usos verificables en la investigación comercial",
+        "paragraphs": [
+          "La plataforma emplea diferentes modelos según la complejidad de la tarea requerida. GPT-6 Sol actúa como el modelo principal para la gestión de estrategias comerciales, mientras que GPT-6 Astra se encarga de operaciones más complejas y GPT-6 Luna se destina a aquellas actividades donde se busca optimizar los costos operativos.",
+          "Los equipos de ventas pueden combinar información procedente de sus propios sistemas internos con conjuntos de datos públicos. Esto facilita la comprensión de las necesidades de cada cliente y permite a los representantes estructurar mensajes orientados a comunicar de manera más precisa el valor de sus productos o servicios."
+        ]
+      },
+      {
+        "heading": "Acceso e integración mediante complementos",
+        "paragraphs": [
+          "El enfoque principal de esta actualización es llevar las capacidades de Clay a los espacios donde los usuarios ya desarrollan sus labores habituales. A través de complementos específicos para Codex y ChatGPT, los constructores de flujos y los agentes de ventas obtienen acceso a bases de datos estructuradas de empresas y personas.",
+          "Esta arquitectura permite realizar investigaciones de cuentas, calificar prospectos y coordinar diferentes agentes automatizados desde una misma interfaz. La utilización de la Responses API facilita el acceso a distintos niveles de inteligencia y costo bajo un entorno unificado para los desarrolladores."
+        ]
+      },
+      {
+        "heading": "Desarrollo de software y automatización de pruebas",
+        "paragraphs": [
+          "Más allá del ámbito estrictamente comercial, la integración con modelos avanzados como GPT-6 Astra ha transformado la manera en que los creadores de la herramienta desarrollan y comprueban nuevas funciones de software.",
+          "Anteriormente, la verificación de características requería una revisión manual constante por parte de los ingenieros. Ahora, el sistema puede redactar código, incorporar pruebas automatizadas, ejecutar los controles y registrar los resultados en los procesos de desarrollo interno sin la intervención directa del usuario."
+        ]
+      },
+      {
+        "heading": "Limitaciones y perspectivas de desarrollo futuro",
+        "paragraphs": [
+          "Aunque la plataforma facilita la automatización de flujos de trabajo de principio a fin, el desarrollo de características de ventas entrantes aún se encuentra en fase de evolución. La ambición del proyecto es lograr que los agentes mejoren su rendimiento a medida que aprenden de los resultados obtenidos en cada interacción con prospectos.",
+          "Es importante distinguir entre los anuncios de disponibilidad de funciones y los resultados definitivos en la operación diaria de una empresa. Las capacidades descritas requieren la validación constante de los equipos humanos para asegurar que la información generada responda adecuadamente a cada contexto comercial."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 24 de noviembre de 2026, Clay anunció sus integraciones con Codex y ChatGPT para ayudar a los equipos de ventas.",
+        "evidence_id": "e-c64b1716a2a8-0"
+      },
+      {
+        "claim": "Clay utiliza GPT-6 Sol como su modelo principal para la ejecución de estrategias comerciales y go-to-market.",
+        "evidence_id": "e-c64b1716a2a8-1861"
+      },
+      {
+        "claim": "GPT-6 Astra permite a los desarrolladores escribir código, añadir pruebas y ejecutar los controles de calidad de forma automatizada.",
+        "evidence_id": "e-c64b1716a2a8-2762"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "sources": [
+      "https://openai.com/business/customer-stories/clay-plugins-openai"
+    ],
+    "date": "2026-11-24T00:00:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

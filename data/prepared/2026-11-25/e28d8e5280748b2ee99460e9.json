@@ -1,0 +1,210 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Clay integra Codex y ChatGPT con modelos GPT-6 para potenciar equipos de ventas",
+    "lead": "El 24 de noviembre de 2026, Clay anunció la integración de sus capacidades con Codex y ChatGPT de OpenAI, incorporando modelos de razonamiento avanzado como GPT-6 para optimizar la investigación de cuentas y la creación de flujos comerciales.",
+    "person": "",
+    "facts": [],
+    "image_query": "sales software dashboard laptop",
+    "sections": [
+      {
+        "heading": "Qué ocurrió y fecha original del anuncio",
+        "paragraphs": [
+          "El 24 de noviembre de 2026, Clay informó sobre la ampliación de sus herramientas para equipos de ventas mediante la integración directa con Codex y ChatGPT. La plataforma busca ayudar a los profesionales a procesar grandes volúmenes de datos sobre clientes potenciales y estructurar estrategias comerciales de manera automatizada.",
+          "Esta novedad sitúa a los agentes de inteligencia artificial como un apoyo directo en las tareas cotidianas de prospección. El anuncio detalla cómo los usuarios pueden interactuar con la plataforma utilizando interfaces de lenguaje natural y plugins especializados sin abandonar las herramientas que ya emplean en su trabajo diario."
+        ]
+      },
+      {
+        "heading": "Usos verificables en la investigación comercial",
+        "paragraphs": [
+          "La plataforma emplea diferentes modelos según la complejidad de la tarea requerida. GPT-6 Sol actúa como el modelo principal para la gestión de estrategias comerciales, mientras que GPT-6 Astra se encarga de operaciones más complejas y GPT-6 Luna se destina a aquellas actividades donde se busca optimizar los costos operativos.",
+          "Los equipos de ventas pueden combinar información procedente de sus propios sistemas internos con conjuntos de datos públicos. Esto facilita la comprensión de las necesidades de cada cliente y permite a los representantes estructurar mensajes orientados a comunicar de manera más precisa el valor de sus productos o servicios."
+        ]
+      },
+      {
+        "heading": "Acceso e integración mediante complementos",
+        "paragraphs": [
+          "El enfoque principal de esta actualización es llevar las capacidades de Clay a los espacios donde los usuarios ya desarrollan sus labores habituales. A través de complementos específicos para Codex y ChatGPT, los constructores de flujos y los agentes de ventas obtienen acceso a bases de datos estructuradas de empresas y personas.",
+          "Esta arquitectura permite realizar investigaciones de cuentas, calificar prospectos y coordinar diferentes agentes automatizados desde una misma interfaz. La utilización de la Responses API facilita el acceso a distintos niveles de inteligencia y costo bajo un entorno unificado para los desarrolladores."
+        ]
+      },
+      {
+        "heading": "Desarrollo de software y automatización de pruebas",
+        "paragraphs": [
+          "Más allá del ámbito estrictamente comercial, la integración con modelos avanzados como GPT-6 Astra ha transformado la manera en que los creadores de la herramienta desarrollan y comprueban nuevas funciones de software.",
+          "Anteriormente, la verificación de características requería una revisión manual constante por parte de los ingenieros. Ahora, el sistema puede redactar código, incorporar pruebas automatizadas, ejecutar los controles y registrar los resultados en los procesos de desarrollo interno sin la intervención directa del usuario."
+        ]
+      },
+      {
+        "heading": "Limitaciones y perspectivas de desarrollo futuro",
+        "paragraphs": [
+          "Aunque la plataforma facilita la automatización de flujos de trabajo de principio a fin, el desarrollo de características de ventas entrantes aún se encuentra en fase de evolución. La ambición del proyecto es lograr que los agentes mejoren su rendimiento a medida que aprenden de los resultados obtenidos en cada interacción con prospectos.",
+          "Es importante distinguir entre los anuncios de disponibilidad de funciones y los resultados definitivos en la operación diaria de una empresa. Las capacidades descritas requieren la validación constante de los equipos humanos para asegurar que la información generada responda adecuadamente a cada contexto comercial."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 24 de noviembre de 2026, Clay anunció sus integraciones con Codex y ChatGPT para ayudar a los equipos de ventas.",
+        "evidence_id": "e-c64b1716a2a8-0",
+        "source_url": "https://openai.com/business/customer-stories/clay-plugins-openai/",
+        "quote": "November 24, 2026 Clay helps sales teams win with Codex and ChatGPT ChatGPT and Codex integrations help Clay users research deals and turn data into go-to-market plays, and GPT‑6 models handle the reasoning. Start building with OpenAI Company size: Startup Region: North America Industry: Technology Products: API, Codex, ChatGPT Share Even when sales teams have plenty of data about a prospect, they can still struggle to understand what matters most and develop a winning pitch. Clay ⁠ (opens in a new window) is a self-learning revenue engine designed to help. Using GPT‑6 Astra, GPT‑6 Sol, and other models, Clay enables users to build lists of companies and people, enrich those records using agents, and use that information in go-to-market plays. Clay also brings these capabilities to where customers are already working with plugins for Codex and ChatGPT, making it easier to create and run go-to-market workflows and research accounts and deals. ",
+        "source_start": 0,
+        "source_end": 956
+      },
+      {
+        "claim": "Clay utiliza GPT-6 Sol como su modelo principal para la ejecución de estrategias comerciales y go-to-market.",
+        "evidence_id": "e-c64b1716a2a8-1861",
+        "source_url": "https://openai.com/business/customer-stories/clay-plugins-openai/",
+        "quote": "Jeff says, “It’s been a big success.” Matching intelligence and cost to the task OpenAI models power Claygent’s research, qualification, enrichment, and signal detection, as well as the agent that helps users build workflows and coordinate other Clay agents. Clay uses GPT‑6 Sol as its primary model, with GPT‑6 Astra for harder tasks and GPT‑6 Luna for cost-sensitive work. That range supports background research and copywriting as well as agents that users work with directly. “GPT-6 Sol is a really great model for go-to-market plays. It has really good intuition and can build long-horizon, outcome-based go-to-market tasks.” —Jeff Barg, Head of AI, Clay The Responses API lets Clay use different levels of intelligence and cost through the same interface. “Having the same Responses API across the different price points is something that’s super appealing to us with OpenAI models,” said Jeff. ",
+        "source_start": 1861,
+        "source_end": 2762
+      },
+      {
+        "claim": "GPT-6 Astra permite a los desarrolladores escribir código, añadir pruebas y ejecutar los controles de calidad de forma automatizada.",
+        "evidence_id": "e-c64b1716a2a8-2762",
+        "source_url": "https://openai.com/business/customer-stories/clay-plugins-openai/",
+        "quote": "Building end-to-end plays that self-improve over time GPT‑6 Astra also helps Jeff build and test software. He used to spend much of his time manually checking features he had built; now he can ask GPT‑6 Astra to handle more of that work. He explains, “GPT‑6 Astra really changed how I build software because it fully closed the loop on the engineering process. Now I can have Astra write code, add tests, and then actually run the tests and test the feature and record that and upload that in the PR. It simplifies my life a lot.” For Clay’s customers, Jeff sees GPT‑Live‑1 as a way to use Clay and Codex by voice and help prospects learn about a product. Clay is working on inbound sales development features that would let an agent show a product or service to a prospect. He also sees the Decisions API as another way to integrate models into Clay and open up new use cases. ",
+        "source_start": 2762,
+        "source_end": 3640
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "e28d8e5280748b2ee99460e9",
+  "sources": [
+    {
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai/",
+      "title": "Clay helps sales teams win with Codex and ChatGPT | OpenAI",
+      "text": "November 24, 2026 Clay helps sales teams win with Codex and ChatGPT ChatGPT and Codex integrations help Clay users research deals and turn data into go-to-market plays, and GPT‑6 models handle the reasoning. Start building with OpenAI Company size: Startup Region: North America Industry: Technology Products: API, Codex, ChatGPT Share Even when sales teams have plenty of data about a prospect, they can still struggle to understand what matters most and develop a winning pitch. Clay ⁠ (opens in a new window) is a self-learning revenue engine designed to help. Using GPT‑6 Astra, GPT‑6 Sol, and other models, Clay enables users to build lists of companies and people, enrich those records using agents, and use that information in go-to-market plays. Clay also brings these capabilities to where customers are already working with plugins for Codex and ChatGPT, making it easier to create and run go-to-market workflows and research accounts and deals. “Clay in ChatGPT gives sales reps a way to understand more about the customers they’re trying to sell to. It brings all of that rich context to the places they’re already working.” —Jeff Barg, Head of AI, Clay Giving sales reps more context to act on Clay’s Codex integration lets builders create and run go-to-market plays in Codex, while giving sales reps access to data they can use to research an account or understand a deal they’re trying to close. Jeff has seen reps combine information from their own systems and public datasets to determine how to best communicate their product’s value to a customer. “Customers love using Codex for a lot of different tasks in sales,” he says. “We’ve seen the best sales reps be the most empowered by this.” Clay’s ChatGPT plugin brings the same customer data into another tool reps already use, helping them learn more about prospects without leaving ChatGPT. Jeff says, “It’s been a big success.” Matching intelligence and cost to the task OpenAI models power Claygent’s research, qualification, enrichment, and signal detection, as well as the agent that helps users build workflows and coordinate other Clay agents. Clay uses GPT‑6 Sol as its primary model, with GPT‑6 Astra for harder tasks and GPT‑6 Luna for cost-sensitive work. That range supports background research and copywriting as well as agents that users work with directly. “GPT-6 Sol is a really great model for go-to-market plays. It has really good intuition and can build long-horizon, outcome-based go-to-market tasks.” —Jeff Barg, Head of AI, Clay The Responses API lets Clay use different levels of intelligence and cost through the same interface. “Having the same Responses API across the different price points is something that’s super appealing to us with OpenAI models,” said Jeff. Building end-to-end plays that self-improve over time GPT‑6 Astra also helps Jeff build and test software. He used to spend much of his time manually checking features he had built; now he can ask GPT‑6 Astra to handle more of that work. He explains, “GPT‑6 Astra really changed how I build software because it fully closed the loop on the engineering process. Now I can have Astra write code, add tests, and then actually run the tests and test the feature and record that and upload that in the PR. It simplifies my life a lot.” For Clay’s customers, Jeff sees GPT‑Live‑1 as a way to use Clay and Codex by voice and help prospects learn about a product. Clay is working on inbound sales development features that would let an agent show a product or service to a prospect. He also sees the Decisions API as another way to integrate models into Clay and open up new use cases. Clay’s ambition is to carry go-to-market workflows from start to finish, with agents that improve as they learn from the results. For Jeff, the goal is to empower builders “to bring the same shift that happened in software engineering to go-to-market.” OpenAI <3 startups Join the community Start building (opens in a new window) Get OpenAI for Business updates Product updates, practical guides, upcoming events, and more. Email address * By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy ⁠ . Subscribe Keep reading Richpanel helps companies automate 50% of support in 30 days Startup Nov 23, 2026 Hebbia sees improvements in financial research with GPT-6 Astra Nov 20, 2026 Cogent and OpenAI build cyber defense factories for enterprises Startup Nov 10, 2026",
+      "published_at": null,
+      "retrieved_at": "2026-11-25T23:12:31.154623+00:00",
+      "sha256": "4c034578766370d70200557ea7ba231e7a20f0c8f6cd7960e6ab15ad3a99dbf2"
+    }
+  ],
+  "image": {
+    "topic": "Clay helps sales teams win with Codex and ChatGPT",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Notebook_computer.jpg/1280px-Notebook_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Notebook_computer.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "KK IN HK",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Ordenador portátil convertible tipo tableta con teclado azul y un lápiz táctil apoyado en una superficie blanca, ilustrando tecnología y herramientas de IA.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-25T23:13:12.111110+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2024-10-20 11:00:29",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Notebook computer",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "GFDL|Free screenshots|Mobile computers|License migration redundant|CC-BY-SA-4.0,3.0,2.5,2.0,1.0|Self-published work|Surface Pro|Taken with Sony ZV-1 II",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Notebook computer",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2024-10-10",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "Screen: <a href=\"//commons.wikimedia.org/wiki/File:Windows_11_pre-login.png\" title=\"File:Windows 11 pre-login.png\">Windows 11 pre-login.png</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:%CE%9A%CE%9A_%CE%99%CE%9D_%CE%97%CE%9A\" title=\"User:ΚΚ ΙΝ ΗΚ\">KK IN HK</a>",
+        "source": "commons-desc-page"
+      },
+      "Permission": {
+        "value": "You may select the license of your choice.",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "73e8cc2c47609b3d2ca6cda4bcec732c09a2acb70001481f03ae6569732bbca8"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 24 de noviembre de 2026, Clay anunció la integración de sus capacidades con Codex y ChatGPT de OpenAI, incorporando modelos de razonamiento avanzado como GPT-6 para optimizar la investigación de cuentas y la creación de flujos comerciales.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Notebook_computer.jpg/1280px-Notebook_computer.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Ordenador portátil convertible tipo tableta con teclado azul y un lápiz táctil apoyado en una superficie blanca, ilustrando tecnología y herramientas de IA.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">KK IN HK, vía <a href=\"https://commons.wikimedia.org/wiki/File:Notebook_computer.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Qué ocurrió y fecha original del anuncio</h2><p>El 24 de noviembre de 2026, Clay informó sobre la ampliación de sus herramientas para equipos de ventas mediante la integración directa con Codex y ChatGPT. La plataforma busca ayudar a los profesionales a procesar grandes volúmenes de datos sobre clientes potenciales y estructurar estrategias comerciales de manera automatizada.</p><p>Esta novedad sitúa a los agentes de inteligencia artificial como un apoyo directo en las tareas cotidianas de prospección. El anuncio detalla cómo los usuarios pueden interactuar con la plataforma utilizando interfaces de lenguaje natural y plugins especializados sin abandonar las herramientas que ya emplean en su trabajo diario.</p><h2>Usos verificables en la investigación comercial</h2><p>La plataforma emplea diferentes modelos según la complejidad de la tarea requerida. GPT-6 Sol actúa como el modelo principal para la gestión de estrategias comerciales, mientras que GPT-6 Astra se encarga de operaciones más complejas y GPT-6 Luna se destina a aquellas actividades donde se busca optimizar los costos operativos.</p><p>Los equipos de ventas pueden combinar información procedente de sus propios sistemas internos con conjuntos de datos públicos. Esto facilita la comprensión de las necesidades de cada cliente y permite a los representantes estructurar mensajes orientados a comunicar de manera más precisa el valor de sus productos o servicios.</p><h2>Acceso e integración mediante complementos</h2><p>El enfoque principal de esta actualización es llevar las capacidades de Clay a los espacios donde los usuarios ya desarrollan sus labores habituales. A través de complementos específicos para Codex y ChatGPT, los constructores de flujos y los agentes de ventas obtienen acceso a bases de datos estructuradas de empresas y personas.</p><p>Esta arquitectura permite realizar investigaciones de cuentas, calificar prospectos y coordinar diferentes agentes automatizados desde una misma interfaz. La utilización de la Responses API facilita el acceso a distintos niveles de inteligencia y costo bajo un entorno unificado para los desarrolladores.</p><h2>Desarrollo de software y automatización de pruebas</h2><p>Más allá del ámbito estrictamente comercial, la integración con modelos avanzados como GPT-6 Astra ha transformado la manera en que los creadores de la herramienta desarrollan y comprueban nuevas funciones de software.</p><p>Anteriormente, la verificación de características requería una revisión manual constante por parte de los ingenieros. Ahora, el sistema puede redactar código, incorporar pruebas automatizadas, ejecutar los controles y registrar los resultados en los procesos de desarrollo interno sin la intervención directa del usuario.</p><h2>Limitaciones y perspectivas de desarrollo futuro</h2><p>Aunque la plataforma facilita la automatización de flujos de trabajo de principio a fin, el desarrollo de características de ventas entrantes aún se encuentra en fase de evolución. La ambición del proyecto es lograr que los agentes mejoren su rendimiento a medida que aprenden de los resultados obtenidos en cada interacción con prospectos.</p><p>Es importante distinguir entre los anuncios de disponibilidad de funciones y los resultados definitivos en la operación diaria de una empresa. Las capacidades descritas requieren la validación constante de los equipos humanos para asegurar que la información generada responda adecuadamente a cada contexto comercial.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://openai.com/business/customer-stories/clay-plugins-openai/\">Clay helps sales teams win with Codex and ChatGPT | OpenAI</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-25.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html\">La IA en la empresa: el salto difícil ocurre después de abrir el chatbot</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li></ul></div>",
+  "news_published_at": "2026-11-24T00:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "2605a43cecf628b5b749602b73085769ac21d4515db5a5908d5318e9489baaf0"
+}
