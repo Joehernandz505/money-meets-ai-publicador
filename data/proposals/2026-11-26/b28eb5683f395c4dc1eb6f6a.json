@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Geforce NOW incorpora War Thunder con DLSS 5 y novedades para la comunidad",
+    "lead": "El servicio de juego en la nube de NVIDIA anuncia la llegada de la tecnología DLSS 5 a War Thunder para miembros Ultimate, junto con el paquete Ready for Battle y doce nuevos títulos disponibles en la plataforma.",
+    "person": "",
+    "facts": [],
+    "image_query": "cloud gaming server rack",
+    "sections": [
+      {
+        "heading": "Actualizaciones gráficas y rendimiento en la nube",
+        "paragraphs": [
+          "El 26 de noviembre de 2026, NVIDIA detalló las novedades semanales de GeForce NOW, destacando la integración de la tecnología DLSS 5 en el juego War Thunder para los suscriptores de la modalidad Ultimate. Esta actualización utiliza renderizado neural guiado en 3D para mejorar la iluminación y los materiales en combates aéreos, terrestres y navales.",
+          "Los usuarios de esta categoría pueden ejecutar el título con un rendimiento comparable al de una tarjeta gráfica GeForce RTX 5080 mediante streaming en la nube. Esta capacidad permite experimentar mejoras visuales en dispositivos compatibles sin necesidad de actualizar el hardware local de un ordenador personal."
+        ]
+      },
+      {
+        "heading": "Recompensas para la comunidad y plazos de canje",
+        "paragraphs": [
+          "Junto con la mejora gráfica, la plataforma habilitó un incentivo denominado Ready for Battle Pack para todos los niveles de suscripción. Este paquete incluye vehículos como el tanque M3A1 Stuart y la aeronave F2A-1, además de bonificaciones temporales y recursos dentro del juego.",
+          "El código para reclamar la recompensa debe obtenerse desde el portal de la cuenta de GeForce NOW y activarse en la página oficial de Gaijin Entertainment. La promoción se mantiene disponible hasta el 25 de diciembre de 2026, sujeto a límites de una unidad por cliente y disponibilidad de existencias."
+        ]
+      },
+      {
+        "heading": "Ampliación del catálogo de juegos disponibles",
+        "paragraphs": [
+          "La actualización semanal también incorpora doce nuevos videojuegos a la biblioteca de la plataforma, abarcando lanzamientos recientes y títulos integrados desde servicios asociados. Entre las incorporaciones figuran opciones para distintas tiendas digitales y consolas.",
+          "Los usuarios pueden encontrar propuestas como Arctic Drive, Appulse, Incursion Red River y World of Tanks: Blitz, además de la inclusión de juegos procedentes del catálogo de Xbox Game Pass. La disponibilidad exacta de cada título se despliega de forma gradual a lo largo de la semana."
+        ]
+      },
+      {
+        "heading": "Ofertas vigentes y opciones de acceso flexible",
+        "paragraphs": [
+          "La compañía recordó la vigencia de sus promociones comerciales de Black Friday, que permiten obtener descuentos del 30 por ciento en las modalidades Performance y Ultimate para suscripciones de seis meses. Esta rebaja se aplica a nuevas altas y actualizaciones elegibles en regiones seleccionadas.",
+          "Asimismo, el servicio mantiene alternativas para probar la plataforma mediante pases diarios orientados a evaluar el funcionamiento antes de adquirir un compromiso mensual, permitiendo deducir parte del costo inicial en determinadas condiciones."
+        ]
+      },
+      {
+        "heading": "Infraestructura tecnológica y contexto de uso",
+        "paragraphs": [
+          "El funcionamiento del servicio se apoya en una red de servidores remotos encargados de gestionar descargas, parches y actualizaciones de los títulos compatibles. Esto libera espacio de almacenamiento en los dispositivos locales de los usuarios.",
+          "Para comprender el impacto de estas tecnologías, una analogía útil es la de un servicio de alquiler de maquinaria pesada: el usuario maneja la herramienta desde su espacio de trabajo sin necesidad de almacenar ni mantener el motor principal en su propio domicilio, delegando esa tarea en el proveedor."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "War Thunder incorpora la tecnología NVIDIA DLSS 5 en GeForce NOW para miembros Ultimate.",
+        "evidence_id": "e-e9d3928c90eb-0"
+      },
+      {
+        "claim": "El Ready for Battle Pack incluye un tanque M3A1 Stuart y una aeronave F2A-1.",
+        "evidence_id": "e-e9d3928c90eb-4715"
+      },
+      {
+        "claim": "Doce nuevos juegos se suman a la biblioteca de GeForce NOW durante la semana.",
+        "evidence_id": "e-e9d3928c90eb-0"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Come for the Games, Stay for the Community With GeForce NOW",
+    "sources": [
+      "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/"
+    ],
+    "date": "2026-11-26T14:00:22+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

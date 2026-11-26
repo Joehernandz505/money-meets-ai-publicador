@@ -1,0 +1,201 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Geforce NOW incorpora War Thunder con DLSS 5 y novedades para la comunidad",
+    "lead": "El servicio de juego en la nube de NVIDIA anuncia la llegada de la tecnología DLSS 5 a War Thunder para miembros Ultimate, junto con el paquete Ready for Battle y doce nuevos títulos disponibles en la plataforma.",
+    "person": "",
+    "facts": [],
+    "image_query": "cloud gaming server rack",
+    "sections": [
+      {
+        "heading": "Actualizaciones gráficas y rendimiento en la nube",
+        "paragraphs": [
+          "El 26 de noviembre de 2026, NVIDIA detalló las novedades semanales de GeForce NOW, destacando la integración de la tecnología DLSS 5 en el juego War Thunder para los suscriptores de la modalidad Ultimate. Esta actualización utiliza renderizado neural guiado en 3D para mejorar la iluminación y los materiales en combates aéreos, terrestres y navales.",
+          "Los usuarios de esta categoría pueden ejecutar el título con un rendimiento comparable al de una tarjeta gráfica GeForce RTX 5080 mediante streaming en la nube. Esta capacidad permite experimentar mejoras visuales en dispositivos compatibles sin necesidad de actualizar el hardware local de un ordenador personal."
+        ]
+      },
+      {
+        "heading": "Recompensas para la comunidad y plazos de canje",
+        "paragraphs": [
+          "Junto con la mejora gráfica, la plataforma habilitó un incentivo denominado Ready for Battle Pack para todos los niveles de suscripción. Este paquete incluye vehículos como el tanque M3A1 Stuart y la aeronave F2A-1, además de bonificaciones temporales y recursos dentro del juego.",
+          "El código para reclamar la recompensa debe obtenerse desde el portal de la cuenta de GeForce NOW y activarse en la página oficial de Gaijin Entertainment. La promoción se mantiene disponible hasta el 25 de diciembre de 2026, sujeto a límites de una unidad por cliente y disponibilidad de existencias."
+        ]
+      },
+      {
+        "heading": "Ampliación del catálogo de juegos disponibles",
+        "paragraphs": [
+          "La actualización semanal también incorpora doce nuevos videojuegos a la biblioteca de la plataforma, abarcando lanzamientos recientes y títulos integrados desde servicios asociados. Entre las incorporaciones figuran opciones para distintas tiendas digitales y consolas.",
+          "Los usuarios pueden encontrar propuestas como Arctic Drive, Appulse, Incursion Red River y World of Tanks: Blitz, además de la inclusión de juegos procedentes del catálogo de Xbox Game Pass. La disponibilidad exacta de cada título se despliega de forma gradual a lo largo de la semana."
+        ]
+      },
+      {
+        "heading": "Ofertas vigentes y opciones de acceso flexible",
+        "paragraphs": [
+          "La compañía recordó la vigencia de sus promociones comerciales de Black Friday, que permiten obtener descuentos del 30 por ciento en las modalidades Performance y Ultimate para suscripciones de seis meses. Esta rebaja se aplica a nuevas altas y actualizaciones elegibles en regiones seleccionadas.",
+          "Asimismo, el servicio mantiene alternativas para probar la plataforma mediante pases diarios orientados a evaluar el funcionamiento antes de adquirir un compromiso mensual, permitiendo deducir parte del costo inicial en determinadas condiciones."
+        ]
+      },
+      {
+        "heading": "Infraestructura tecnológica y contexto de uso",
+        "paragraphs": [
+          "El funcionamiento del servicio se apoya en una red de servidores remotos encargados de gestionar descargas, parches y actualizaciones de los títulos compatibles. Esto libera espacio de almacenamiento en los dispositivos locales de los usuarios.",
+          "Para comprender el impacto de estas tecnologías, una analogía útil es la de un servicio de alquiler de maquinaria pesada: el usuario maneja la herramienta desde su espacio de trabajo sin necesidad de almacenar ni mantener el motor principal en su propio domicilio, delegando esa tarea en el proveedor."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "War Thunder incorpora la tecnología NVIDIA DLSS 5 en GeForce NOW para miembros Ultimate.",
+        "evidence_id": "e-e9d3928c90eb-0",
+        "source_url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
+        "quote": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love cloud gaming. Those ready to find their own can get 30% off six-month Performance and Ultimate memberships in the Black Friday sale and a special seasonal offer through Amazon Fire TV Sticks. Plus, War Thunder gets a new look with NVIDIA DLSS 5 for Ultimate members and a Ready for Battle Pack reward is now available across all membership tiers. Rounding out the week, 12 new games join the GeForce NOW library . The Gamers Behind the Cloud Behind every screenshot, helpful tip and play session is a gamer with a story. GeForce NOW Ambassadors share what keeps them playing. ",
+        "source_start": 0,
+        "source_end": 894
+      },
+      {
+        "claim": "El Ready for Battle Pack incluye un tanque M3A1 Stuart y una aeronave F2A-1.",
+        "evidence_id": "e-e9d3928c90eb-4715",
+        "source_url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
+        "quote": "Gaijin Entertainment’s War Thunder now supports NVIDIA DLSS 5 on GeForce NOW, bringing air, land and naval combat into sharper focus. Its 3D-Guided Neural Rendering technology adds lifelike lighting and materials, from tank armor to the water around a warship. Ultimate members can experience the visual update with GeForce RTX 5080-class performance in the cloud across supported devices, without an expensive PC upgrade. Keep the focus on the next maneuver and let GeForce NOW handle the power in the cloud. To celebrate, GeForce NOW members across all membership tiers can claim the Ready for Battle Pack, now available. The pack includes an M3A1 Stuart tank and F2A-1 aircraft, each with a unique skin, seven days of Premium account time, 100,000 Silver Lions, a 50% booster for Research Points and Silver Lions, and the “Overclocked” title. Sign in to a GeForce NOW account and head to the Account Portal to claim the reward code, then activate it on Gaijin’s redemption page . ",
+        "source_start": 4715,
+        "source_end": 5698
+      },
+      {
+        "claim": "Doce nuevos juegos se suman a la biblioteca de GeForce NOW durante la semana.",
+        "evidence_id": "e-e9d3928c90eb-0",
+        "source_url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
+        "quote": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love cloud gaming. Those ready to find their own can get 30% off six-month Performance and Ultimate memberships in the Black Friday sale and a special seasonal offer through Amazon Fire TV Sticks. Plus, War Thunder gets a new look with NVIDIA DLSS 5 for Ultimate members and a Ready for Battle Pack reward is now available across all membership tiers. Rounding out the week, 12 new games join the GeForce NOW library . The Gamers Behind the Cloud Behind every screenshot, helpful tip and play session is a gamer with a story. GeForce NOW Ambassadors share what keeps them playing. ",
+        "source_start": 0,
+        "source_end": 894
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "b28eb5683f395c4dc1eb6f6a",
+  "sources": [
+    {
+      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
+      "title": "GFN Thursday: Community ‘War Thunder’ Reward | NVIDIA Blog",
+      "text": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love cloud gaming. Those ready to find their own can get 30% off six-month Performance and Ultimate memberships in the Black Friday sale and a special seasonal offer through Amazon Fire TV Sticks. Plus, War Thunder gets a new look with NVIDIA DLSS 5 for Ultimate members and a Ready for Battle Pack reward is now available across all membership tiers. Rounding out the week, 12 new games join the GeForce NOW library . The Gamers Behind the Cloud Behind every screenshot, helpful tip and play session is a gamer with a story. GeForce NOW Ambassadors share what keeps them playing. For Discord moderator Luna, a low-spec laptop was the start of lasting connections: “Without GFN, I might’ve not been able to meet certain close friends … It has extended to me being given the privilege to be a moderator of an ever-growing community that links people together and continues to allow friends or partners to play with each other, regardless of what they own at home.” After years helping moderate the community’s Reddit and Discord spaces, Hamza went from an aging laptop to cloud gaming across a TV, phone, tablet and desktop: “ I’m genuinely thankful not just for the technology that keeps me gaming effortlessly wherever I am, but for the amazing community and friendships I’ve built along the way, and I look forward to what the future holds for cloud gaming.” GeForce NOW kept new releases within reach for moderator Flacz , without needing frequent hardware upgrades: “GeForce NOW allowed me to enjoy games and adventures I’ve never imagined to be possible and it continues to be a part of my daily gaming experience till this day.” The cloud brings the games. The community brings them to life. “Cyberpunk 2077” photo by Flacz. For creators such as Warwick , playing is only part of the picture: “GFN has allowed me to play the games I want, as soon as they come out. The support GFN has given me to create content for them and be partnered with them means the world and encourages me to get better each day.” Freedom to play and create resonates with Nads : “Being able to jump into my favorite games in an instant without worrying about downloads, storage limits or constant hardware upgrades feels like magic … Being able to play my game and stream on YouTube at the same time is something I never could have imagined before.” Nigiri21Sushi also turns to the cloud when games stretch a local PC: “As a gaming content-creator, my current PC sometimes struggles showcasing new-release games that are CPU/GPU-intensive … Hence, huge thank you to GFN for allowing me to produce fluid content via cloud-gaming.” For Marchief , demanding games on Steam Deck are the draw: “I’m thankful that GeForce NOW allows me to play the top AAA games on the Steam Deck … Having the power of an RTX 5080 in a handheld is just absolutely mindblowing.” Markys enjoys the comfort of the couch with his favorite game, World of Warcraft: Forever : “No high-end gaming PC needed, just my controller, my TV and the freedom to play wherever I want.” Anytime Anywhere Gaming shared a video that shared why GeForce NOW is  “ really fantastic in a whole lot of ways. ” Keep the conversation going on the community-run GeForce NOW Reddit and Discord . More Play, Less to Pay A little less spending. A lot more playing. There’s still time to save 30% on the first six-month term of a Performance or Ultimate membership . The Black Friday sale runs through Monday, Nov. 30, for new memberships and eligible upgrades in select regions, while supplies last. Go Ultimate for GeForce RTX 5080-class performance across PCs, Macs, Steam Deck and other supported handhelds, mobile devices, compatible TVs and more . Experience DLSS 5 in supported games, ray tracing and streaming at up to 5K resolution or up to 360 frames per second, with sessions lasting up to eight hours. GeForce NOW handles downloads, patches and updates for Ready-to-Play games, saving local storage for everyday essentials. Choose a six-month membership before the sale wraps up and settle in for a season of gaming. For big-screen play, GeForce NOW also supports Amazon Fire TV Stick devices, with a separate offer for 90% off the first month of Performance or Ultimate when purchased directly through Amazon in participating regions. Check out the supported devices and offer details . Ready for Battle, Rewarded in the Cloud A new look. A battle-ready bonus. Gaijin Entertainment’s War Thunder now supports NVIDIA DLSS 5 on GeForce NOW, bringing air, land and naval combat into sharper focus. Its 3D-Guided Neural Rendering technology adds lifelike lighting and materials, from tank armor to the water around a warship. Ultimate members can experience the visual update with GeForce RTX 5080-class performance in the cloud across supported devices, without an expensive PC upgrade. Keep the focus on the next maneuver and let GeForce NOW handle the power in the cloud. To celebrate, GeForce NOW members across all membership tiers can claim the Ready for Battle Pack, now available. The pack includes an M3A1 Stuart tank and F2A-1 aircraft, each with a unique skin, seven days of Premium account time, 100,000 Silver Lions, a 50% booster for Research Points and Silver Lions, and the “Overclocked” title. Sign in to a GeForce NOW account and head to the Account Portal to claim the reward code, then activate it on Gaijin’s redemption page . The reward is available through Friday, Dec. 25, at 11:59 p.m. PT, or while supplies last, with a limit of one per customer. Keep the great gaming going with this week’s additions to the GeForce NOW library: Sniper Ghost Warrior Contracts 2 ( Xbox , available on Game Pass Nov. 24) Arctic Drive (New release on Steam , Nov. 25) Appulse (New release on Steam , Nov. 26) GONE Fishing ( Steam ) Incursion Red River ( Steam ) John Carpenter’s Toxic Commando ( Xbox , available on Game Pass) Quasimorph ( Steam ) Ski-E-O! Ski Resort Tycoon ( Steam ) The Spell Brigade ( Steam ) World of Tanks: Blitz ( Wargaming.net ) Village in the Shade ( Steam ) Zombies Aren’t Real ( Steam ) Plus, Ultimate Members streaming from RTX 5080 cloud gaming rigs can experience Where Winds Mee t with DLSS 5 , enhancing the environments and characters of its wuxia open-world action role-playing game. Dates listed above reflect when games are released on their respective stores. GeForce NOW availability may vary, as games are onboarded after release and added throughout the week. Keep an eye on GeForce NOW channels and GFN Thursdays for availability updates on announced titles. Experience the best in GeForce NOW cloud gaming. Grab a day pass to try Performance or Ultimate before committing to a monthly membership, with the day pass cost applicable toward that first month. What’s the best part of gaming with GeForce NOW? Share it on X or in the comments below. The Best of GTC Berlin Deep dive on tech advances. Watch On Demand Recent News AI Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season November 23, 2026 AI Infrastructure NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs November 19, 2026 Robotics Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents November 19, 2026 Gaming Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW November 19, 2026 View All Recent News Categories: Gaming Tags: Cloud Gaming Gaming GeForce NOW Related News Gaming Come for the Games, Stay for the Community With GeForce NOW Nov 26, 2026 AI Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season Nov 23, 2026 Gaming A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW Nov 12, 2026 Gaming ‘Hogwarts Legacy’ Gets a Magical NVIDIA DLSS 5 Upgrade on GeForce NOW Nov 5, 2026",
+      "published_at": "2026-11-26T14:00:22+00:00",
+      "retrieved_at": "2026-11-26T23:04:27.139239+00:00",
+      "sha256": "274888cf3dc8bb83983448e0c449bea8418ac522bb86e41b8a2a1d9863fb8d96"
+    }
+  ],
+  "image": {
+    "topic": "Come for the Games, Stay for the Community With GeForce NOW",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Floridaserversfront1.jpg/1280px-Floridaserversfront1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Floridaserversfront1.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "author": "No machine-readable author provided. SolarKennedy~commonswiki assumed (based on copyright claims).",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Fotografía de archivo de bastidores de servidores informáticos en un centro de datos, representando la infraestructura tecnológica relacionada con GeForce NOW.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-26T23:05:58.383613+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2025-02-02 13:45:10",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Floridaserversfront1",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Computer racks|Super Micro Computer|Files with no machine-readable source|Self-published work|PD-self|Assumed own work|Photographs taken on 2005-09-27|Wikimedia servers in 2005",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "<p>Kyle Anderson<br>\n</p>\nWikimedia Servers Front, Tampa, Florida, USA",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "27 September 2005 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/w/index.php?title=User:SolarKennedy~commonswiki&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:SolarKennedy~commonswiki (page does not exist)\">SolarKennedy~commonswiki</a> assumed (based on copyright claims).",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "36af99eedfe28847ee804c77fbcf1db1fb9a81fe5b44a61cc6f5e8a6ce70f670"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">El servicio de juego en la nube de NVIDIA anuncia la llegada de la tecnología DLSS 5 a War Thunder para miembros Ultimate, junto con el paquete Ready for Battle y doce nuevos títulos disponibles en la plataforma.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Floridaserversfront1.jpg/1280px-Floridaserversfront1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Fotografía de archivo de bastidores de servidores informáticos en un centro de datos, representando la infraestructura tecnológica relacionada con GeForce NOW.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">No machine-readable author provided. SolarKennedy~commonswiki assumed (based on copyright claims)., vía <a href=\"https://commons.wikimedia.org/wiki/File:Floridaserversfront1.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Actualizaciones gráficas y rendimiento en la nube</h2><p>El 26 de noviembre de 2026, NVIDIA detalló las novedades semanales de GeForce NOW, destacando la integración de la tecnología DLSS 5 en el juego War Thunder para los suscriptores de la modalidad Ultimate. Esta actualización utiliza renderizado neural guiado en 3D para mejorar la iluminación y los materiales en combates aéreos, terrestres y navales.</p><p>Los usuarios de esta categoría pueden ejecutar el título con un rendimiento comparable al de una tarjeta gráfica GeForce RTX 5080 mediante streaming en la nube. Esta capacidad permite experimentar mejoras visuales en dispositivos compatibles sin necesidad de actualizar el hardware local de un ordenador personal.</p><h2>Recompensas para la comunidad y plazos de canje</h2><p>Junto con la mejora gráfica, la plataforma habilitó un incentivo denominado Ready for Battle Pack para todos los niveles de suscripción. Este paquete incluye vehículos como el tanque M3A1 Stuart y la aeronave F2A-1, además de bonificaciones temporales y recursos dentro del juego.</p><p>El código para reclamar la recompensa debe obtenerse desde el portal de la cuenta de GeForce NOW y activarse en la página oficial de Gaijin Entertainment. La promoción se mantiene disponible hasta el 25 de diciembre de 2026, sujeto a límites de una unidad por cliente y disponibilidad de existencias.</p><h2>Ampliación del catálogo de juegos disponibles</h2><p>La actualización semanal también incorpora doce nuevos videojuegos a la biblioteca de la plataforma, abarcando lanzamientos recientes y títulos integrados desde servicios asociados. Entre las incorporaciones figuran opciones para distintas tiendas digitales y consolas.</p><p>Los usuarios pueden encontrar propuestas como Arctic Drive, Appulse, Incursion Red River y World of Tanks: Blitz, además de la inclusión de juegos procedentes del catálogo de Xbox Game Pass. La disponibilidad exacta de cada título se despliega de forma gradual a lo largo de la semana.</p><h2>Ofertas vigentes y opciones de acceso flexible</h2><p>La compañía recordó la vigencia de sus promociones comerciales de Black Friday, que permiten obtener descuentos del 30 por ciento en las modalidades Performance y Ultimate para suscripciones de seis meses. Esta rebaja se aplica a nuevas altas y actualizaciones elegibles en regiones seleccionadas.</p><p>Asimismo, el servicio mantiene alternativas para probar la plataforma mediante pases diarios orientados a evaluar el funcionamiento antes de adquirir un compromiso mensual, permitiendo deducir parte del costo inicial en determinadas condiciones.</p><h2>Infraestructura tecnológica y contexto de uso</h2><p>El funcionamiento del servicio se apoya en una red de servidores remotos encargados de gestionar descargas, parches y actualizaciones de los títulos compatibles. Esto libera espacio de almacenamiento en los dispositivos locales de los usuarios.</p><p>Para comprender el impacto de estas tecnologías, una analogía útil es la de un servicio de alquiler de maquinaria pesada: el usuario maneja la herramienta desde su espacio de trabajo sin necesidad de almacenar ni mantener el motor principal en su propio domicilio, delegando esa tarea en el proveedor.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/\">GFN Thursday: Community ‘War Thunder’ Reward | NVIDIA Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-26.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html\">Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html\">NVIDIA Vera: la CPU orientada a agentes de inteligencia artificial y eficiencia energética</a></li></ul></div>",
+  "news_published_at": "2026-11-26T14:00:22+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "dc9ebbcadefc52a78750f56fcbf09c2c1d4ab7436c2eab372133439365dead5d",
+  "validation_sha256": "eae847985761f5d2ca54dc2bcd2c9e23b099364e5c1fd1c0fc86303cf4155700"
+}

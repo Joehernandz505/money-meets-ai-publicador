@@ -1,0 +1,83 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Búsqueda y extracción de documentos en agentes de IA sin programar canalizaciones",
+    "lead": "Google Cloud anunció el 24 de noviembre de 2026 dos características en vista pública para Agent Retrieval, llamadas ingestión gestionada y SearchDocuments, que permiten procesar y buscar en archivos PDF, de Office y vídeos mediante una única llamada de API sin escribir código de extracción.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack vector database",
+    "sections": [
+      {
+        "heading": "Qué novedades introdujo Google Cloud en Agent Retrieval",
+        "paragraphs": [
+          "El 24 de noviembre de 2026, Google Developers Blog informó sobre la incorporación de la ingestión gestionada y SearchDocuments en Agent Retrieval, anteriormente conocido como Vector Search 2.0 y actualmente en vista pública. Estas funciones están diseñadas para simplificar la integración de documentos y vídeos en aplicaciones de inteligencia artificial.",
+          "Anteriormente, preparar archivos para que un agente pudiera consultarlos exigía diseñar una canalización personalizada: analizar cada fichero, dividirlo en fragmentos, generar incrustaciones y almacenarlas en una base de datos vectorial. Las nuevas herramientas automatizan este proceso al conectar directamente un almacén de datos con archivos alojados en Cloud Storage."
+        ]
+      },
+      {
+        "heading": "Funcionamiento de la ingestión gestionada y SearchDocuments",
+        "paragraphs": [
+          "La ingestión gestionada se encarga de analizar, segmentar y generar incrustaciones utilizando Gemini Embedding 2 cuando se apunta a un directorio de archivos. Por su parte, la función SearchDocuments permite consultar ese almacén con una sola llamada de texto, combinando de forma automática búsqueda semántica y de texto completo para recuperar pasajes relevantes junto con sus números de página o marcas de tiempo.",
+          "El sistema ofrece modos de segmentación por página y por fragmentos para documentos, y ventanas de tiempo configurables para vídeos con modo de audio opcional. Esto posibilita que un agente recupere la referencia exacta de dónde proviene una respuesta, ya sea un rango de páginas en un documento PDF o un intervalo específico en una grabación audiovisual."
+        ]
+      },
+      {
+        "heading": "Casos de uso verificables y rendimiento documentado",
+        "paragraphs": [
+          "En las pruebas publicadas por Google, un conjunto de dieciocho archivos PDF de inversores de Alphabet pasó de un bucket público a ofrecer resultados citados por página en aproximadamente nueve minutos. Asimismo, diecinueve minutos de vídeo se volvieron consultables tanto por contenido visual como por audio hablado con tiempos de respuesta de entre 0,3 y 0,5 segundos por consulta.",
+          "La herramienta también admite filtrado por metadatos, identificadores de documentos específicos y una opción de reordenamiento mediante la API de clasificación y el modelo semántico rápido de VertexRanker, lo que ayuda a priorizar fragmentos que contienen información específica frente a páginas genéricas."
+        ]
+      },
+      {
+        "heading": "Consideraciones de acceso, costes y limitaciones",
+        "paragraphs": [
+          "Durante la fase de vista pública, estas funciones operan a través de REST en la versión v1beta y se restringen a las regiones us-east4 y europe-west4. Respecto a la planificación económica, la ingestión gestionada no incurre en cargos separados durante este periodo de prueba, aunque el almacenamiento subyacente de la colección se factura según las tarifas estándar de Agent Retrieval.",
+          "Para la gestión operativa, la documentación técnica señala que la eliminación de un almacén de datos requiere parámetros específicos para borrar también la colección asociada de forma correcta, y se recomienda realizar las importaciones de vídeo de manera secuencial para optimizar el procesamiento de transcodificación y segmentación."
+        ]
+      },
+      {
+        "heading": "Para seguir profundizando en la recuperación de información",
+        "paragraphs": [
+          "El desarrollo de herramientas que conectan repositorios de documentos con modelos de lenguaje abre debates sobre cómo se estructuran las fuentes antes de ser consultadas. La correcta atribución de páginas y fragmentos facilita la verificación de las respuestas generadas por los asistentes virtuales.",
+          "Para explorar temáticas afines sobre la gestión de fuentes y el funcionamiento de la búsqueda automatizada, se pueden consultar los análisis sobre las tecnologías de indexación y los marcos de trabajo para agentes en el catálogo especializado."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/gemini-notebook-como-investigar-con-tus.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Cloud anunció las características de ingestión gestionada y SearchDocuments en Agent Retrieval el 24 de noviembre de 2026.",
+        "evidence_id": "e-1c3daccd28f3-0"
+      },
+      {
+        "claim": "La ingestión gestionada utiliza Gemini Embedding 2 para analizar, segmentar y generar incrustaciones a partir de archivos en Cloud Storage.",
+        "evidence_id": "e-1c3daccd28f3-953"
+      },
+      {
+        "claim": "En las pruebas documentadas, dieciocho archivos PDF de inversores pasaron a estar disponibles para búsquedas con citas de página en aproximadamente nueve minutos.",
+        "evidence_id": "e-1c3daccd28f3-953"
+      },
+      {
+        "claim": "Las consultas de vídeo permitieron recuperar fragmentos basados en descripciones de escenas y audio con tiempos de respuesta de 0,3 a 0,5 segundos por consulta.",
+        "evidence_id": "e-1c3daccd28f3-953"
+      },
+      {
+        "claim": "Durante la vista pública, las APIs de almacén de datos y SearchDocuments operan mediante REST en la versión v1beta en las regiones us-east4 y europe-west4.",
+        "evidence_id": "e-1c3daccd28f3-3802"
+      }
+    ]
+  },
+  "topic": {
+    "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
+    "sources": [
+      "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/"
+    ],
+    "date": "2026-11-24"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

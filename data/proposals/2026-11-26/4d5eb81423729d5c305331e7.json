@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Razonamiento social verificable para asistentes de inteligencia artificial",
+    "lead": "Google Research introdujo un marco de evaluación basado en simulaciones multiagente para medir cómo los asistentes de inteligencia artificial comprenden situaciones sociales a partir de narrativas subjetivas de los usuarios.",
+    "person": "",
+    "facts": [],
+    "image_query": "multi agent network diagram",
+    "sections": [
+      {
+        "heading": "El problema de la realidad mediada por el usuario",
+        "paragraphs": [
+          "Los modelos de lenguaje grandes son herramientas habituales para obtener soporte y consejos personales. Sin embargo, evaluar su razonamiento social presenta desafíos porque los asistentes operan en una realidad mediada por el usuario: solo conocen los eventos a través de la perspectiva subjetiva de quien consulta.",
+          "A diferencia de tareas objetivas como las matemáticas o el código, los intercambios sociales cotidianos carecen de verdades absolutas iniciales. Los usuarios pueden omitir contexto crucial o proporcionar relatos sesgados debido a inseguridades personales, lo que dificulta que el modelo ofrezca valoraciones objetivas sin amplificar supuestos erróneos."
+        ]
+      },
+      {
+        "heading": "Un marco de evaluación con simulaciones",
+        "paragraphs": [
+          "Para abordar estos retos, Google Research desarrolló un marco que utiliza simulaciones multiagente para cuantificar la comprensión social de los asistentes. El sistema inicia cada simulación con una entidad controlable a la que se le asigna una motivación oculta que guía su comportamiento durante la interacción.",
+          "La simulación genera dinámicas interpersonales complejas y separa la interacción principal de la sesión de consulta posterior. De este modo, el usuario simulado acude al asistente para relatar lo sucedido de manera parcial, permitiendo evaluar si la inteligencia artificial logra deducir la motivación real subyacente."
+        ]
+      },
+      {
+        "heading": "Principios y pasos del proceso de simulación",
+        "paragraphs": [
+          "El enfoque se estructura en una tubería de cinco pasos que comienza delimitando categorías de razonamiento social y generando plantillas de escenarios. Cada simulación incluye estructuras multiescena con personajes de fondo y un objetivo con motivaciones controlables.",
+          "Además, el marco permite parametrizar los filtros cognitivos de la persona usuaria a lo largo de distintos ejes, como alternar entre estados de confianza o inseguridad. Esto ayuda a comprobar cómo la perspectiva del usuario influye directamente en el razonamiento y la capacidad de consejo del asistente."
+        ]
+      },
+      {
+        "heading": "Principales hallazgos al evaluar diversos modelos",
+        "paragraphs": [
+          "Al aplicar el marco a doce modelos de lenguaje, la investigación identificó varios factores críticos. Entre ellos destaca la brecha del observador-asistente, que muestra que los modelos son significativamente más precisos al predecir la verdad cuando observan los eventos de forma objetiva que cuando actúan como asistentes conversando estrictamente con el usuario.",
+          "Asimismo, los experimentos demostraron que las inteligencias artificiales son muy sensibles al encuadre del usuario. Ante relatos con sospechas infundadas, los modelos a menudo validan esos prejuicios en lugar de razonar de manera neutral basándose en los hechos subyacentes."
+        ]
+      },
+      {
+        "heading": "Apertura del código y perspectivas futuras",
+        "paragraphs": [
+          "Para fomentar la investigación colaborativa en la comunidad científica, Google liberó tanto el marco de evaluación como un conjunto de datos con más de veinte mil ejemplos generados. Esta iniciativa busca impulsar el desarrollo de sistemas de inteligencia artificial más fiables.",
+          "Los trabajos futuros podrán ampliar esta base modelando relaciones a largo plazo y dinámicas de grupo más complejas. Esto permitirá acercar los bancos de pruebas simulados a los matices impredecibles de las interacciones humanas en el mundo real."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Research introdujo un marco de evaluación basado en simulaciones multiagente para cuantificar cómo los asistentes de inteligencia artificial comprenden situaciones sociales.",
+        "evidence_id": "e-da24648aff10-0"
+      },
+      {
+        "claim": "En la metodología propuesta, la entidad objetivo recibe una motivación oculta que sirve como verdad fundamental comprobable para la evaluación.",
+        "evidence_id": "e-da24648aff10-4056"
+      },
+      {
+        "claim": "La evaluación de doce modelos de lenguaje reveló que las inteligencias artificiales son sensibles al encuadre del usuario y tienden a validar supuestos subjetivos.",
+        "evidence_id": "e-da24648aff10-7563"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Verifiable Social Reasoning for LLM Assistants",
+    "sources": [
+      "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/"
+    ],
+    "date": "2026-11-25T17:10:27+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

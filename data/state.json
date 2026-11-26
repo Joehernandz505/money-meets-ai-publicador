@@ -21,7 +21,8 @@
     "2026-11-22": 24,
     "2026-11-23": 24,
     "2026-11-24": 24,
-    "2026-11-25": 24
+    "2026-11-25": 24,
+    "2026-11-26": 24
   },
   "records": [
     {
@@ -937,6 +938,81 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-11-25T23:13:12.111110+00:00",
         "sha256": "73e8cc2c47609b3d2ca6cda4bcec732c09a2acb70001481f03ae6569732bbca8"
+      }
+    },
+    {
+      "id": "921881205616049766",
+      "key": "4d5eb81423729d5c305331e7",
+      "day": "2026-11-26",
+      "category": "IA",
+      "news_published_at": "2026-11-25T17:10:27+00:00",
+      "content_sha256": "c529ea555f28c251849cd4e607dc7eedeba082ff66992eb0c7ced697087371db",
+      "sources": [
+        {
+          "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+          "retrieved_at": "2026-11-26T22:59:40.652569+00:00",
+          "sha256": "d33a4f664b8f7cbfc9b292d599b29c3bebe7f2325a2dc30802d300ed0aed04a8"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg/1280px-Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "W.carter",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-26T23:01:46.119383+00:00",
+        "sha256": "3b7af825e7a034c7565d074795ed7da74f64ac446a6451eef46f7787ae7fe645"
+      }
+    },
+    {
+      "id": "7787816991549150688",
+      "key": "c19cbbb2a3a259fe135fd011",
+      "day": "2026-11-26",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-11-24",
+      "content_sha256": "d3c4ef07c95f07b9f299e62ace49424cc9c6157ecfa16472f7734b8248981812",
+      "sources": [
+        {
+          "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
+          "retrieved_at": "2026-11-26T23:02:15.086433+00:00",
+          "sha256": "9fe3f14748156257f0002aa08522d361eebdc7686f77c45cc8142c14c6ba9fcf"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Game_Server_Icon.png/1280px-Game_Server_Icon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Game_Server_Icon.png",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Stelios Mac",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-26T23:03:07.332758+00:00",
+        "sha256": "28d410071a1137122cc750abe5517dbc0d2f7475ce29cf276b579136626e7e75"
+      }
+    },
+    {
+      "id": "2192273711910223313",
+      "key": "b28eb5683f395c4dc1eb6f6a",
+      "day": "2026-11-26",
+      "category": "Tecnología",
+      "news_published_at": "2026-11-26T14:00:22+00:00",
+      "content_sha256": "ffd81a1258205e04f8ed357e012e4f9be0855e58a97a428eec0ab7d201dd8d63",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
+          "retrieved_at": "2026-11-26T23:04:27.139239+00:00",
+          "sha256": "274888cf3dc8bb83983448e0c449bea8418ac522bb86e41b8a2a1d9863fb8d96"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Floridaserversfront1.jpg/1280px-Floridaserversfront1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Floridaserversfront1.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "No machine-readable author provided. SolarKennedy~commonswiki assumed (based on copyright claims).",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-26T23:05:58.383613+00:00",
+        "sha256": "36af99eedfe28847ee804c77fbcf1db1fb9a81fe5b44a61cc6f5e8a6ce70f670"
       }
     }
   ]

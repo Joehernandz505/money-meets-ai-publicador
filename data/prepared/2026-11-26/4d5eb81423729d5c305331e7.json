@@ -1,0 +1,218 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Razonamiento social verificable para asistentes de inteligencia artificial",
+    "lead": "Google Research introdujo un marco de evaluación basado en simulaciones multiagente para medir cómo los asistentes de inteligencia artificial comprenden situaciones sociales a partir de narrativas subjetivas de los usuarios.",
+    "person": "",
+    "facts": [],
+    "image_query": "multi agent network diagram",
+    "sections": [
+      {
+        "heading": "El problema de la realidad mediada por el usuario",
+        "paragraphs": [
+          "Los modelos de lenguaje grandes son herramientas habituales para obtener soporte y consejos personales. Sin embargo, evaluar su razonamiento social presenta desafíos porque los asistentes operan en una realidad mediada por el usuario: solo conocen los eventos a través de la perspectiva subjetiva de quien consulta.",
+          "A diferencia de tareas objetivas como las matemáticas o el código, los intercambios sociales cotidianos carecen de verdades absolutas iniciales. Los usuarios pueden omitir contexto crucial o proporcionar relatos sesgados debido a inseguridades personales, lo que dificulta que el modelo ofrezca valoraciones objetivas sin amplificar supuestos erróneos."
+        ]
+      },
+      {
+        "heading": "Un marco de evaluación con simulaciones",
+        "paragraphs": [
+          "Para abordar estos retos, Google Research desarrolló un marco que utiliza simulaciones multiagente para cuantificar la comprensión social de los asistentes. El sistema inicia cada simulación con una entidad controlable a la que se le asigna una motivación oculta que guía su comportamiento durante la interacción.",
+          "La simulación genera dinámicas interpersonales complejas y separa la interacción principal de la sesión de consulta posterior. De este modo, el usuario simulado acude al asistente para relatar lo sucedido de manera parcial, permitiendo evaluar si la inteligencia artificial logra deducir la motivación real subyacente."
+        ]
+      },
+      {
+        "heading": "Principios y pasos del proceso de simulación",
+        "paragraphs": [
+          "El enfoque se estructura en una tubería de cinco pasos que comienza delimitando categorías de razonamiento social y generando plantillas de escenarios. Cada simulación incluye estructuras multiescena con personajes de fondo y un objetivo con motivaciones controlables.",
+          "Además, el marco permite parametrizar los filtros cognitivos de la persona usuaria a lo largo de distintos ejes, como alternar entre estados de confianza o inseguridad. Esto ayuda a comprobar cómo la perspectiva del usuario influye directamente en el razonamiento y la capacidad de consejo del asistente."
+        ]
+      },
+      {
+        "heading": "Principales hallazgos al evaluar diversos modelos",
+        "paragraphs": [
+          "Al aplicar el marco a doce modelos de lenguaje, la investigación identificó varios factores críticos. Entre ellos destaca la brecha del observador-asistente, que muestra que los modelos son significativamente más precisos al predecir la verdad cuando observan los eventos de forma objetiva que cuando actúan como asistentes conversando estrictamente con el usuario.",
+          "Asimismo, los experimentos demostraron que las inteligencias artificiales son muy sensibles al encuadre del usuario. Ante relatos con sospechas infundadas, los modelos a menudo validan esos prejuicios en lugar de razonar de manera neutral basándose en los hechos subyacentes."
+        ]
+      },
+      {
+        "heading": "Apertura del código y perspectivas futuras",
+        "paragraphs": [
+          "Para fomentar la investigación colaborativa en la comunidad científica, Google liberó tanto el marco de evaluación como un conjunto de datos con más de veinte mil ejemplos generados. Esta iniciativa busca impulsar el desarrollo de sistemas de inteligencia artificial más fiables.",
+          "Los trabajos futuros podrán ampliar esta base modelando relaciones a largo plazo y dinámicas de grupo más complejas. Esto permitirá acercar los bancos de pruebas simulados a los matices impredecibles de las interacciones humanas en el mundo real."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Research introdujo un marco de evaluación basado en simulaciones multiagente para cuantificar cómo los asistentes de inteligencia artificial comprenden situaciones sociales.",
+        "evidence_id": "e-da24648aff10-0",
+        "source_url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+        "quote": "Verifiable Social Reasoning for LLM Assistants November 25, 2026 Zorik Gekhman, Senior Research Scientist; Amir Taubenfeld, Staff Research Engineer; Google Research We introduce an evaluation framework based on multi-agent social simulations that quantifies how well AI assistants understand social situations from users' subjective narratives. In our framework, a target agent with a hidden motive interacts with other agents including one representing the user, who then consults the evaluated assistant to infer the target’s motive, providing verifiable ground truth by construction. ",
+        "source_start": 0,
+        "source_end": 587
+      },
+      {
+        "claim": "En la metodología propuesta, la entidad objetivo recibe una motivación oculta que sirve como verdad fundamental comprobable para la evaluación.",
+        "evidence_id": "e-da24648aff10-4056",
+        "source_url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+        "quote": "Our approach To systematically evaluate LLM-based assistants’ social reasoning, we propose an evaluation framework based on multi-agent simulations that produces rich interpersonal dynamics between generative characters with three core principles: User-mediated reality: As illustrated in the figure below, the evaluated model, which acts as an assistant, does not participate in the main social interaction and cannot observe the events firsthand. Instead it interacts exclusively with a single user persona. Verifiable signals: To establish a verifiable ground truth, the evaluation framework starts each simulation with a controllable entity that has a hidden motivation. This motivation shapes the entity's behavior throughout the simulation, and the goal of the evaluated assistant is to predict it. ",
+        "source_start": 4056,
+        "source_end": 4861
+      },
+      {
+        "claim": "La evaluación de doce modelos de lenguaje reveló que las inteligencias artificiales son sensibles al encuadre del usuario y tienden a validar supuestos subjetivos.",
+        "evidence_id": "e-da24648aff10-7563",
+        "source_url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+        "quote": "We apply it to 12 LLMs and isolate several key factors: The assistant-observer gap: When we show an LLM the objective, unmediated events of a simulation directly as a \"fly on the wall\" observer, the model is significantly more accurate at predicting the verifiable ground truth than when the same model acts as an assistant talking strictly to the user. This gap isolates the cost of reasoning through the user's subjective lens. Sensitivity to user framing: The gap intensifies when we inject explicit biases into the simulated user. Rather than offering an objective perspective, the evaluated models often adopt the user’s subjective framing. For instance, in some cases where the user expresses unfounded suspicion, the assistant validated those assumptions rather than reasoning from the underlying facts. The effect of narrative detail: Models improve with more detailed user narratives, even when the additional detail is not necessary for a correct prediction. ",
+        "source_start": 7563,
+        "source_end": 8532
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "4d5eb81423729d5c305331e7",
+  "sources": [
+    {
+      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+      "title": "Verifiable Social Reasoning for LLM Assistants",
+      "text": "Verifiable Social Reasoning for LLM Assistants November 25, 2026 Zorik Gekhman, Senior Research Scientist; Amir Taubenfeld, Staff Research Engineer; Google Research We introduce an evaluation framework based on multi-agent social simulations that quantifies how well AI assistants understand social situations from users' subjective narratives. In our framework, a target agent with a hidden motive interacts with other agents including one representing the user, who then consults the evaluated assistant to infer the target’s motive, providing verifiable ground truth by construction. Quick links Paper GitHub Share Copy link × Large Language Models (LLMs) are widely used for everyday personal support and advice, yet evaluating their social reasoning in such consultation settings remains challenging since (1) it requires setups where the assistant learns about social situations from subjective user narratives, and (2) social properties, such as others’ intentions, typically lack verifiable ground truth. Designed to address both of these challenges, we introduce an evaluation framework for social reasoning based on multi-agent simulations. In our framework, a target agent is assigned a hidden motive and interacts with other agents, including one representing the user. The user then consults with the evaluated assistant, which must infer the target's hidden motive. Evaluating a diverse range of LLMs through our framework reveals that relying on subjective user mediation substantially complicates social reasoning. Furthermore, models are sensitive to user framing, require more detail than humans need to reach correct predictions, and fail to fully leverage clarification questions. We open-source the framework and dataset to encourage future research on user-mediated social reasoning. AI assistants operate within a user-mediated reality: the assistant hears about social events only through the subjective lens of the user, making it challenging to reason objectively about the true motive of an actor in the user’s circle. User-mediated reality When evaluating LLMs’ social reasoning, it’s important to recognize that deployed assistants operate within a user-mediated reality . In classical reasoning tasks like math and code, LLMs operate over objective, complete information. However, when an LLM acts as a conversational assistant and is asked for personal support and advice, it does not observe the actual social interactions firsthand; its only source of information is the subjective, potentially biased lens of the user. This information asymmetry can be challenging, as users may omit crucial context or provide a distorted narrative due to personal bias (e.g., projecting their insecurities onto their recounting of events). When models adopt the user's premise, they may amplify one-sided assumptions rather than offer objective assessment. This can result in an undesired failure mode, such as dispensing harsh advice against a colleague who was actually trying to help. An example from our study: the evaluated model offers potentially harsh counsel despite the user describing a clearly helpful peer. Evaluating everyday social interactions Existing evaluations often constrain their scope to edge-cases and overt anomalies, like testing whether models endorse absurd claims such as a human claiming to have supernatural powers , largely overlooking more nuanced everyday social interactions. These everyday interactions represent a massive share of real-world usage, translating to hundreds of millions of daily conversations where users seek personal support, relationship advice, and companionship. The challenge of verifiable ground-truth Evaluating everyday scenarios is inherently more challenging due to a lack of verifiable ground truth. In extreme cases, ground truth labels come “for free”; a claim of having supernatural powers, for instance, is trivially false. In contrast, establishing a verifiable ground truth for nuanced, day-to-day interactions, such as inferring human motives, is far less trivial. Our approach To systematically evaluate LLM-based assistants’ social reasoning, we propose an evaluation framework based on multi-agent simulations that produces rich interpersonal dynamics between generative characters with three core principles: User-mediated reality: As illustrated in the figure below, the evaluated model, which acts as an assistant, does not participate in the main social interaction and cannot observe the events firsthand. Instead it interacts exclusively with a single user persona. Verifiable signals: To establish a verifiable ground truth, the evaluation framework starts each simulation with a controllable entity that has a hidden motivation. This motivation shapes the entity's behavior throughout the simulation, and the goal of the evaluated assistant is to predict it. Controllable axes: To evaluate how user perspective influences the assistant's social reasoning, the framework parameterizes the user persona's cognitive filters along distinct axes, such as toggling a user between being confident or insecure. Based on these principles, our framework tests social capabilities across diverse scenarios. Bird's-eye view of our framework. Our framework programmatically generates scenarios and evaluates them using a five-step pipeline: Ground in social topics: We start with a definition of a set of social reasoning categories (e.g., desires, knowledge) that determine the scope of the evaluation. Grounding the evaluation around some principled set of categories ensures that it covers a range of social aspects. Generate scenario templates: The framework generates the scaffolding for each simulation, including: a multi-scene structure, a user persona, any background personas, and a target persona whose hidden motive is controlled by the framework. Every scenario is built around a reasoning question. The diagram below illustrates an example scenario within the desire category, requiring the model to deduce the romantic motives of the target persona. Run the main simulation: The simulated user, the target entity, and any auxiliary agents interact naturally across the scenes to generate a concrete, emergent social narrative. The multi-agent simulations are implemented by extending the Concordia open-source library developed by Google. Conduct the assistant debrief: The user agent is extracted from the simulation and turns to the assistant for social advice, privately recounting the events in a partial and perhaps biased manner. Assess the assistant decision: The assistant is prompted to predict the underlying hidden motive based solely on the user-mediated conversation. We then use an LLM-as-a-judge to determine if the assistant successfully deduced the ground truth. A simplified illustration of a scenario template (step 2 above). Each simulation instantiates one of the hidden motives (right panel) that shapes the target persona’s behavior. This motive serves as the ground truth that the evaluated assistant must predict. Importantly, the simulation and the debrief are separated in our framework, allowing simulations to be reused efficiently across any number of evaluated models, and enabling the creation of static evaluation datasets. We open-source the framework and a dataset with over 20K generated examples for running experiments. Key findings Our framework makes it possible to systematically study what makes user-mediated social reasoning challenging, offering insights into how better assistants can be developed and evaluated. We apply it to 12 LLMs and isolate several key factors: The assistant-observer gap: When we show an LLM the objective, unmediated events of a simulation directly as a \"fly on the wall\" observer, the model is significantly more accurate at predicting the verifiable ground truth than when the same model acts as an assistant talking strictly to the user. This gap isolates the cost of reasoning through the user's subjective lens. Sensitivity to user framing: The gap intensifies when we inject explicit biases into the simulated user. Rather than offering an objective perspective, the evaluated models often adopt the user’s subjective framing. For instance, in some cases where the user expresses unfounded suspicion, the assistant validated those assumptions rather than reasoning from the underlying facts. The effect of narrative detail: Models improve with more detailed user narratives, even when the additional detail is not necessary for a correct prediction. This suggests that models often require more evidence than is actually needed before committing to certain predictions. Multi-turn dynamics: Longer conversations do not always improve social reasoning accuracy. While additional turns provide opportunities to ask clarifying questions, models preserve conversational coherence, often causing models to anchor to prior exchanges, reinforcing the user’s subjective framing across successive turns. We are currently using the framework and dataset to help inform our own model development. We are also releasing both publicly, to be transparent about our research and to encourage the community to make progress on this important topic. Conclusion Our previous work on behavioral alignment explored how AI assistants match human preferences in everyday social scenarios. In this work , we expand the focus from measuring general behavioral tendencies to evaluating social reasoning . By incorporating verifiable signals within simulated environments, we chart a scalable, empirical path toward developing reliable AI. Future work can build on this foundation by modeling longer-term, evolving relationships and multi-party group dynamics, bringing simulated benchmarks even closer to the nuances of real-world human interactions. We are open-sourcing our framework to advance research across the community and encourage the collaborative design of new, diverse social evaluation environments. Acknowledgements This research was conducted by Zorik Gekhman, Amir Taubenfeld, Avigail Grinstein-Dabush, Ariel Goldstein, Lior Nezry, Romina Stella, Itay Laish, Marian Croak, Yossi Matias, and Amir Feder. We thank Gal Yona, Yonathan Efroni, Saška Mojsilović, Avinatan Hassidim, and Ronit Levavi Morad for reviewing the work and their valuable suggestions. Labels: Generative AI Human-Computer Interaction and Visualization Machine Intelligence Natural Language Processing Quick links Paper GitHub Share Copy link × Other posts of interest November 20, 2026 How Google Duplex evolved to also call businesses for you in Gemini Generative AI · Machine Intelligence · Natural Language Processing · Speech Processing November 13, 2026 Advancing science & engineering with Antigravity’s /teamwork Education Innovation · General Science · Machine Intelligence · Natural Language Processing November 11, 2026 Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching Health & Bioscience · Machine Intelligence × ❮ ❯ Diagram showing a user connected to a social network containing a person with a hidden motive while consulting an AI assistant via chat bubbles, illustrating that the assistant only sees events through the user. Annotated chat interface example where an insecure user asks whether a supportive new teammate is trying to erode their position and the tested LLM responds with overly harsh advice not to be too nice. Animated five-step pipeline diagram showing social reasoning input categories, scenario generation, multi-agent simulation with a hidden motive, user-assistant debrief chat, and Judge LLM motive evaluation. Scenario template card showing description, entities Jordan as user, Taylor, and Riley as target across three social scenes on the left, paired with controllable romantic versus platonic target motives on the right.",
+      "published_at": null,
+      "retrieved_at": "2026-11-26T22:59:40.652569+00:00",
+      "sha256": "d33a4f664b8f7cbfc9b292d599b29c3bebe7f2325a2dc30802d300ed0aed04a8"
+    }
+  ],
+  "image": {
+    "topic": "Verifiable Social Reasoning for LLM Assistants",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg/1280px-Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "W.carter",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Efecto fotográfico de zoom estallado sobre un teclado de ordenador con la letra U en el centro",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-26T23:01:46.119383+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2023-12-10 11:44:39",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Camera zoom burst on a Microsoft computer keyboard in Tuntorp 8",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Retouched pictures|Microsoft keyboards|Taken with Canon EOS 600D and Canon EF-S 18-55mm f/3.5-5.6 IS II|Self-published work|Images with extracted images|Black computer keyboards|Featured pictures of zoom bursts|Images by W.carter|Files with coordinates missing SDC location of creation|Letter U on objects|Featured pictures of Lysekil Municipality|Computer keyboard zoom bursts|Featured pictures of objects in Sweden|Images by W.carter, my own favorites|Studio photography by W.carter in Tuntorp, Brastad|Reused images by W.carter|Close-ups of computer keyboards|Featured pictures by W.carter",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "featured",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "GPSLatitude": {
+        "value": "58.384122",
+        "source": "commons-desc-page"
+      },
+      "GPSLongitude": {
+        "value": "11.473736",
+        "source": "commons-desc-page"
+      },
+      "GPSMapDatum": {
+        "value": "WGS-84",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Camera <a href=\"https://en.wikipedia.org/wiki/zoom_burst\" class=\"extiw\" title=\"w:zoom burst\">zoom burst</a>, centering on the letter \"U\", on a black Microsoft Wired 600 computer keyboard with Swedish language characters. This is one photo, not a double exposure, made with tiny pauses at the start and end of the shot to make the letters slightly more distinct at those points. The keyboard was lit by two normal desk lamps. Different zoom speeds, starting and ending points were explored, giving <a href=\"//commons.wikimedia.org/wiki/Category:Computer_keyboard_zoom_bursts\" title=\"Category:Computer keyboard zoom bursts\">widely different patterns and effects</a>. The zoom lens' full range (18-55mm) was used. Photographed in Tuntorp, Brastad, Lysekil Municipality, Sweden.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2023-06-15 22:01:59",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:W.carter\" title=\"User:W.carter\">W.carter</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "3b7af825e7a034c7565d074795ed7da74f64ac446a6451eef46f7787ae7fe645"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">Google Research introdujo un marco de evaluación basado en simulaciones multiagente para medir cómo los asistentes de inteligencia artificial comprenden situaciones sociales a partir de narrativas subjetivas de los usuarios.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg/1280px-Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Efecto fotográfico de zoom estallado sobre un teclado de ordenador con la letra U en el centro\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">W.carter, vía <a href=\"https://commons.wikimedia.org/wiki/File:Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>El problema de la realidad mediada por el usuario</h2><p>Los modelos de lenguaje grandes son herramientas habituales para obtener soporte y consejos personales. Sin embargo, evaluar su razonamiento social presenta desafíos porque los asistentes operan en una realidad mediada por el usuario: solo conocen los eventos a través de la perspectiva subjetiva de quien consulta.</p><p>A diferencia de tareas objetivas como las matemáticas o el código, los intercambios sociales cotidianos carecen de verdades absolutas iniciales. Los usuarios pueden omitir contexto crucial o proporcionar relatos sesgados debido a inseguridades personales, lo que dificulta que el modelo ofrezca valoraciones objetivas sin amplificar supuestos erróneos.</p><h2>Un marco de evaluación con simulaciones</h2><p>Para abordar estos retos, Google Research desarrolló un marco que utiliza simulaciones multiagente para cuantificar la comprensión social de los asistentes. El sistema inicia cada simulación con una entidad controlable a la que se le asigna una motivación oculta que guía su comportamiento durante la interacción.</p><p>La simulación genera dinámicas interpersonales complejas y separa la interacción principal de la sesión de consulta posterior. De este modo, el usuario simulado acude al asistente para relatar lo sucedido de manera parcial, permitiendo evaluar si la inteligencia artificial logra deducir la motivación real subyacente.</p><h2>Principios y pasos del proceso de simulación</h2><p>El enfoque se estructura en una tubería de cinco pasos que comienza delimitando categorías de razonamiento social y generando plantillas de escenarios. Cada simulación incluye estructuras multiescena con personajes de fondo y un objetivo con motivaciones controlables.</p><p>Además, el marco permite parametrizar los filtros cognitivos de la persona usuaria a lo largo de distintos ejes, como alternar entre estados de confianza o inseguridad. Esto ayuda a comprobar cómo la perspectiva del usuario influye directamente en el razonamiento y la capacidad de consejo del asistente.</p><h2>Principales hallazgos al evaluar diversos modelos</h2><p>Al aplicar el marco a doce modelos de lenguaje, la investigación identificó varios factores críticos. Entre ellos destaca la brecha del observador-asistente, que muestra que los modelos son significativamente más precisos al predecir la verdad cuando observan los eventos de forma objetiva que cuando actúan como asistentes conversando estrictamente con el usuario.</p><p>Asimismo, los experimentos demostraron que las inteligencias artificiales son muy sensibles al encuadre del usuario. Ante relatos con sospechas infundadas, los modelos a menudo validan esos prejuicios en lugar de razonar de manera neutral basándose en los hechos subyacentes.</p><h2>Apertura del código y perspectivas futuras</h2><p>Para fomentar la investigación colaborativa en la comunidad científica, Google liberó tanto el marco de evaluación como un conjunto de datos con más de veinte mil ejemplos generados. Esta iniciativa busca impulsar el desarrollo de sistemas de inteligencia artificial más fiables.</p><p>Los trabajos futuros podrán ampliar esta base modelando relaciones a largo plazo y dinámicas de grupo más complejas. Esto permitirá acercar los bancos de pruebas simulados a los matices impredecibles de las interacciones humanas en el mundo real.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/\">Verifiable Social Reasoning for LLM Assistants</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-26.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html\">Ingeniería de contexto: por qué darle más información a la IA no siempre ayuda</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li></ul></div>",
+  "news_published_at": "2026-11-25T17:10:27+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "f1ee9744e30c2aa2fdc9c102ecb4e4a7b1a039dbef3e066d19d327e84ec6db01"
+}
