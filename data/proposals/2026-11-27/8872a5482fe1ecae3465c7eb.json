@@ -1,0 +1,80 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Cómo Intentful usa puntos de inteligencia artificial para ganar tiempo y crecer",
+    "lead": "El 24 de noviembre de 2026, la fundadora Marina Petrova detalló cómo utiliza un asistente inteligente conectado a ChatGPT, Gmail y Slack para automatizar propuestas y tareas repetitivas.",
+    "person": "",
+    "facts": [],
+    "image_query": "laptop desk",
+    "sections": [
+      {
+        "heading": "Qué ocurrió esta semana",
+        "paragraphs": [
+          "El 24 de noviembre de 2026, OpenAI destacó el caso de Intentful, una pequeña empresa especializada en marketing interactivo y herramientas preparadas para inteligencia artificial. Su fundadora y consejera delegada, Marina Petrova, explicó cómo integró un asistente personalizado al que llama Aria para encargarse de investigaciones, redacción de propuestas y gestión de mensajes.",
+          "La compañía, que opera en América del Norte, ayuda a marcas de diversos sectores y trabaja con organizaciones de turismo en la elaboración de paquetes de servicios. La automatización de tareas rutinarias busca dar espacio al trabajo estratégico y al crecimiento del negocio."
+        ]
+      },
+      {
+        "heading": "De la investigación manual a la propuesta en horas",
+        "paragraphs": [
+          "Para preparar una propuesta destinada a un cliente del sector turístico que abarcaba cientos de negocios locales, Petrova necesitaba analizar los sitios web de los candidatos y revisar tarifas anteriores. Antes de la integración del asistente, este proceso podía tomar varios días de recopilación y formato.",
+          "Mediante el uso de complementos conectados a ChatGPT, el asistente revisó datos de ventas anteriores y registros en HubSpot para extraer precios previos y estructurar un modelo de tarifas basado en el número de páginas. Posteriormente, el sistema redactó una propuesta de una página basada en las plantillas corporativas almacenadas en Google Drive."
+        ],
+        "quote": {
+          "text": "My dot looked through about 300 website sitemaps",
+          "source_url": "https://openai.com/business/customer-stories/intentful-dots/",
+          "credit": "Marina Petrova"
+        }
+      },
+      {
+        "heading": "Gestión de mensajes y herramientas cotidianas",
+        "paragraphs": [
+          "Además de la redacción comercial, el asistente revisa conversaciones y notificaciones en Gmail y Slack para identificar asuntos pendientes. El sistema avisa a la fundadora sobre mensajes importantes cuando se encuentra fuera de la oficina o de viaje.",
+          "La integración permite dictar instrucciones por teléfono mientras se conduce, repasando actualizaciones para propuestas de clientes que el asistente ya conoce en cuanto a estructura y formato. Asimismo, interactúa directamente con herramientas de gestión como Asana para asignar tareas."
+        ]
+      },
+      {
+        "heading": "Control humano en cada paso del proceso",
+        "paragraphs": [
+          "A pesar de la autonomía del asistente, la fundadora conserva la supervisión directa sobre las acciones clave. Ella decide a qué información puede acceder el sistema y revisa siempre los correos electrónicos salientes antes de su envío definitivo.",
+          "Este enfoque permite mantener el flujo de trabajo operativo sin delegar la decisión final. En documentos extensos, la inteligencia artificial utiliza modos de sugerencia para que los cambios queden visibles y puedan ser aprobados o modificados de manera transparente."
+        ]
+      },
+      {
+        "heading": "Aplicación práctica en la formación sobre inteligencia artificial",
+        "paragraphs": [
+          "Intentful también traslada esta experiencia a sus sesiones formativas sobre agentes inteligentes. Durante la preparación de un curso introductorio, la fundadora utilizó el asistente para construir los materiales didácticos, demostrando las pautas clave para delegar tareas con el contexto adecuado.",
+          "Tras las sesiones, el sistema ayudó a gestionar solicitudes de acceso a archivos y a detectar incidencias técnicas en los enlaces de las grabaciones, resolviendo problemas operativos antes de que afectaran a los participantes."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "Marina Petrova es la directora ejecutiva y cofundadora de Intentful.",
+        "evidence_id": "e-b9fed97c88d7-0"
+      },
+      {
+        "claim": "El asistente ayudó a revisar alrededor de 300 mapas de sitio web para una oferta dirigida a negocios locales.",
+        "evidence_id": "e-b9fed97c88d7-1921"
+      },
+      {
+        "claim": "El sistema utiliza los complementos de Gmail y Slack dentro de ChatGPT para ponerse al día con las conversaciones y tareas abiertas.",
+        "evidence_id": "e-b9fed97c88d7-2893"
+      }
+    ]
+  },
+  "topic": {
+    "title": "How Intentful uses dots to make more time for growth",
+    "sources": [
+      "https://openai.com/business/customer-stories/intentful-dots"
+    ],
+    "date": "2026-11-24T00:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

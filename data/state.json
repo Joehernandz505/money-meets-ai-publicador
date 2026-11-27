@@ -22,7 +22,8 @@
     "2026-11-23": 24,
     "2026-11-24": 24,
     "2026-11-25": 24,
-    "2026-11-26": 24
+    "2026-11-26": 24,
+    "2026-11-27": 14
   },
   "records": [
     {
@@ -1013,6 +1014,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-11-26T23:05:58.383613+00:00",
         "sha256": "36af99eedfe28847ee804c77fbcf1db1fb9a81fe5b44a61cc6f5e8a6ce70f670"
+      }
+    },
+    {
+      "id": "6998661581145077303",
+      "key": "8872a5482fe1ecae3465c7eb",
+      "day": "2026-11-27",
+      "category": "IA",
+      "news_published_at": "2026-11-24T00:00:00+00:00",
+      "content_sha256": "006468d30f8877ed197b21e27358915390fd2e59a10ea28a4e4107f30af0ff08",
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/intentful-dots/",
+          "retrieved_at": "2026-11-27T22:42:49.043714+00:00",
+          "sha256": "b9b131e5268f977bedf287062de9dc2b094b714fff85f76ff40fda079a88ea47"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/1280px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Laptop_on_desk_book_stacks_(Unsplash).jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "freddie marriage fredmarriage",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-27T22:43:21.387868+00:00",
+        "sha256": "418afa22105928a95994b19c4e4e2cf85e04b371b591504bf8537b33f4f4219e"
+      }
+    },
+    {
+      "id": "2339349457720706238",
+      "key": "52584aca2ae738f7a8e1f4a1",
+      "day": "2026-11-27",
+      "category": "Economía",
+      "news_published_at": "2026-11-27T15:00:00+01:00",
+      "content_sha256": "198252f01a9fbfc6ccf1f3e86f6463b7ef73559818737b548589ecd630453f01",
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+          "retrieved_at": "2026-11-27T22:45:45.951921+00:00",
+          "sha256": "72020b6d068ab2cee9cbca2355d7b65c5aa572ea710470282065248f2b7538cc"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Deutsche-Bank-Frankfurt-am-Main.jpg/1280px-Deutsche-Bank-Frankfurt-am-Main.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Deutsche-Bank-Frankfurt-am-Main.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Raimond Spekking",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-27T22:46:48.330613+00:00",
+        "sha256": "76a1224d0436720aa9b669aed923a5db5bf90037f9107969c9b56c8a602cf686"
       }
     }
   ]

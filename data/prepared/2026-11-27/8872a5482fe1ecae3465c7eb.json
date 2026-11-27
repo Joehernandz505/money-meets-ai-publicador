@@ -1,0 +1,210 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Cómo Intentful usa puntos de inteligencia artificial para ganar tiempo y crecer",
+    "lead": "El 24 de noviembre de 2026, la fundadora Marina Petrova detalló cómo utiliza un asistente inteligente conectado a ChatGPT, Gmail y Slack para automatizar propuestas y tareas repetitivas.",
+    "person": "",
+    "facts": [],
+    "image_query": "laptop desk",
+    "sections": [
+      {
+        "heading": "Qué ocurrió esta semana",
+        "paragraphs": [
+          "El 24 de noviembre de 2026, OpenAI destacó el caso de Intentful, una pequeña empresa especializada en marketing interactivo y herramientas preparadas para inteligencia artificial. Su fundadora y consejera delegada, Marina Petrova, explicó cómo integró un asistente personalizado al que llama Aria para encargarse de investigaciones, redacción de propuestas y gestión de mensajes.",
+          "La compañía, que opera en América del Norte, ayuda a marcas de diversos sectores y trabaja con organizaciones de turismo en la elaboración de paquetes de servicios. La automatización de tareas rutinarias busca dar espacio al trabajo estratégico y al crecimiento del negocio."
+        ]
+      },
+      {
+        "heading": "De la investigación manual a la propuesta en horas",
+        "paragraphs": [
+          "Para preparar una propuesta destinada a un cliente del sector turístico que abarcaba cientos de negocios locales, Petrova necesitaba analizar los sitios web de los candidatos y revisar tarifas anteriores. Antes de la integración del asistente, este proceso podía tomar varios días de recopilación y formato.",
+          "Mediante el uso de complementos conectados a ChatGPT, el asistente revisó datos de ventas anteriores y registros en HubSpot para extraer precios previos y estructurar un modelo de tarifas basado en el número de páginas. Posteriormente, el sistema redactó una propuesta de una página basada en las plantillas corporativas almacenadas en Google Drive."
+        ],
+        "quote": {
+          "text": "My dot looked through about 300 website sitemaps",
+          "source_url": "https://openai.com/business/customer-stories/intentful-dots/",
+          "credit": "Marina Petrova"
+        }
+      },
+      {
+        "heading": "Gestión de mensajes y herramientas cotidianas",
+        "paragraphs": [
+          "Además de la redacción comercial, el asistente revisa conversaciones y notificaciones en Gmail y Slack para identificar asuntos pendientes. El sistema avisa a la fundadora sobre mensajes importantes cuando se encuentra fuera de la oficina o de viaje.",
+          "La integración permite dictar instrucciones por teléfono mientras se conduce, repasando actualizaciones para propuestas de clientes que el asistente ya conoce en cuanto a estructura y formato. Asimismo, interactúa directamente con herramientas de gestión como Asana para asignar tareas."
+        ]
+      },
+      {
+        "heading": "Control humano en cada paso del proceso",
+        "paragraphs": [
+          "A pesar de la autonomía del asistente, la fundadora conserva la supervisión directa sobre las acciones clave. Ella decide a qué información puede acceder el sistema y revisa siempre los correos electrónicos salientes antes de su envío definitivo.",
+          "Este enfoque permite mantener el flujo de trabajo operativo sin delegar la decisión final. En documentos extensos, la inteligencia artificial utiliza modos de sugerencia para que los cambios queden visibles y puedan ser aprobados o modificados de manera transparente."
+        ]
+      },
+      {
+        "heading": "Aplicación práctica en la formación sobre inteligencia artificial",
+        "paragraphs": [
+          "Intentful también traslada esta experiencia a sus sesiones formativas sobre agentes inteligentes. Durante la preparación de un curso introductorio, la fundadora utilizó el asistente para construir los materiales didácticos, demostrando las pautas clave para delegar tareas con el contexto adecuado.",
+          "Tras las sesiones, el sistema ayudó a gestionar solicitudes de acceso a archivos y a detectar incidencias técnicas en los enlaces de las grabaciones, resolviendo problemas operativos antes de que afectaran a los participantes."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "Marina Petrova es la directora ejecutiva y cofundadora de Intentful.",
+        "evidence_id": "e-b9fed97c88d7-0",
+        "source_url": "https://openai.com/business/customer-stories/intentful-dots/",
+        "quote": "November 24, 2026 How Intentful uses dots to make more time for growth How a small business founder’s dot helps her with research and proposals, while alerting her to critical messages and resolving issues. Explore ChatGPT for small businesses Company size: SMB Region: North America Industry: Services Products: ChatGPT Share Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive, with products such as ads that answer customers’ questions in real time and tools that make website information readable by AI. The company also advises and trains marketers on using AI. In travel and tourism, Intentful works with destination organizations and local businesses such as hotels, restaurants, and attractions. A custom proposal is part of how Marina wins their business, showing prospects what’s possible and what it would take to deliver. ",
+        "source_start": 0,
+        "source_end": 922
+      },
+      {
+        "claim": "El asistente ayudó a revisar alrededor de 300 mapas de sitio web para una oferta dirigida a negocios locales.",
+        "evidence_id": "e-b9fed97c88d7-1921",
+        "source_url": "https://openai.com/business/customer-stories/intentful-dots/",
+        "quote": "For example, a site needed a readable sitemap listing no more than 3,000 pages. “My dot looked through about 300 website sitemaps, helped me figure out which sites to include in a new offer for local businesses, and pulled pricing from past agreements.” —Marina Petrova, CEO and cofounder, Intentful Next, Aria helped Marina research pricing. Through ChatGPT ⁠ (opens in a new window) plugins, Aria reviewed Intentful’s sales data, including past engagements and discussions in HubSpot. It surfaced pricing from earlier agreements and context from Intentful’s plans for the following year. Using that data, Marina and Aria then built a pricing model: page counts determined the pricing tier, and previous customer agreements also informed the price. “We worked through a custom pricing model together, and then Aria turned it into a one-page proposal I reviewed and edited,” said Marina. When drafting proposals, Aria knows to use Intentful’s templates from Google Drive. ",
+        "source_start": 1921,
+        "source_end": 2893
+      },
+      {
+        "claim": "El sistema utiliza los complementos de Gmail y Slack dentro de ChatGPT para ponerse al día con las conversaciones y tareas abiertas.",
+        "evidence_id": "e-b9fed97c88d7-2893",
+        "source_url": "https://openai.com/business/customer-stories/intentful-dots/",
+        "quote": "Marina can also point Aria to an earlier proposal as a reference, so the draft follows Intentful’s style from the start. “I need to say what needs to be in a proposal, but I don’t need to spend an hour figuring out its layout. My dot handles that,” Marina says. Aria can also spot things Marina hadn’t thought to check. When Marina asked Aria to reuse pricing from an earlier proposal, it noticed that the original renewal date didn’t match the timing she remembered. Aria flagged the discrepancy and left the date out of the new draft. Staying ahead of messages, tasks, and team updates Marina uses the Gmail and Slack plugins in ChatGPT to catch up on conversations, find open tasks, and see where the team needs her. Aria checks for messages that need Marina’s attention. While Marina was offline, Aria spotted a reply she had been waiting for and let her know it included an invitation for a call that morning. ",
+        "source_start": 2893,
+        "source_end": 3808
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "8872a5482fe1ecae3465c7eb",
+  "sources": [
+    {
+      "url": "https://openai.com/business/customer-stories/intentful-dots/",
+      "title": "How Intentful uses dots to make more time for growth | OpenAI",
+      "text": "November 24, 2026 How Intentful uses dots to make more time for growth How a small business founder’s dot helps her with research and proposals, while alerting her to critical messages and resolving issues. Explore ChatGPT for small businesses Company size: SMB Region: North America Industry: Services Products: ChatGPT Share Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive, with products such as ads that answer customers’ questions in real time and tools that make website information readable by AI. The company also advises and trains marketers on using AI. In travel and tourism, Intentful works with destination organizations and local businesses such as hotels, restaurants, and attractions. A custom proposal is part of how Marina wins their business, showing prospects what’s possible and what it would take to deliver. To keep Intentful growing, she needed more room for that strategic work, but she was spending too much time on research, hunting for files, and formatting decks. Her dot ⁠ changed all that, taking on tasks and meeting Marina’s needs before she even had to ask. “My dot makes me feel like I gained a new superpower.” —Marina Petrova, CEO and cofounder, Intentful From 300 websites to a proposal in hours instead of days For one of Intentful’s tourism clients, Marina wanted to propose a package of Intentful’s AI services for hundreds of local businesses in the destination. Before she could price the package, she needed to work out which businesses’ websites the package could cover and what Intentful had charged other clients for similar work. She brought in her dot, which she named Aria, to help her get from research to a proposal she could put her name on in a few hours instead of several days. First, Marina gave Aria a spreadsheet of URLs and criteria for deciding which sites to include. For example, a site needed a readable sitemap listing no more than 3,000 pages. “My dot looked through about 300 website sitemaps, helped me figure out which sites to include in a new offer for local businesses, and pulled pricing from past agreements.” —Marina Petrova, CEO and cofounder, Intentful Next, Aria helped Marina research pricing. Through ChatGPT ⁠ (opens in a new window) plugins, Aria reviewed Intentful’s sales data, including past engagements and discussions in HubSpot. It surfaced pricing from earlier agreements and context from Intentful’s plans for the following year. Using that data, Marina and Aria then built a pricing model: page counts determined the pricing tier, and previous customer agreements also informed the price. “We worked through a custom pricing model together, and then Aria turned it into a one-page proposal I reviewed and edited,” said Marina. When drafting proposals, Aria knows to use Intentful’s templates from Google Drive. Marina can also point Aria to an earlier proposal as a reference, so the draft follows Intentful’s style from the start. “I need to say what needs to be in a proposal, but I don’t need to spend an hour figuring out its layout. My dot handles that,” Marina says. Aria can also spot things Marina hadn’t thought to check. When Marina asked Aria to reuse pricing from an earlier proposal, it noticed that the original renewal date didn’t match the timing she remembered. Aria flagged the discrepancy and left the date out of the new draft. Staying ahead of messages, tasks, and team updates Marina uses the Gmail and Slack plugins in ChatGPT to catch up on conversations, find open tasks, and see where the team needs her. Aria checks for messages that need Marina’s attention. While Marina was offline, Aria spotted a reply she had been waiting for and let her know it included an invitation for a call that morning. Marina also uses Aria to talk through ideas, find conversations, check an account’s history in the CRM, or open and assign tasks in Asana. She often briefs Aria by phone while she travels. “On a long drive, I call my dot and talk through what needs to get done. We chat through updates for client proposals, and my dot already knows the structure, the formatting, and what needs to be done.” —Marina Petrova, CEO and cofounder, Intentful Marina loves that her dot works in the tools she already uses. When Aria writes a draft, Marina can leave comments in Google Docs exactly where she wants changes. On longer documents, she asks Aria to use suggesting mode so she can see what changed. Aria also keeps up with changes in shared work without being asked. For a conference presentation, Marina created the deck and a colleague added two slides. “Aria noticed the new slides, updated the speaker notes without being asked, and let me know,” Marina says. Marina chooses which information Aria can access and always reviews outgoing email. She can keep work moving without handing over the final call. Using dots to teach others about AI When Marina prepared an AI 101 session on agents, she used Aria to help build the lesson. The process was itself an example of what she wanted attendees to learn: delegate a real task, give the agent enough context, challenge the result, and stay in control of what goes out. Aria’s support continued even after the class. After a flight, Marina saw a participant’s request for access to a training file. When she checked with Aria, it had already shared the file. And after a session for 50 marketers, Aria noticed that a software glitch was preventing participants from opening the recording. It flagged the access issue and offered to fix it before the link was shared. “With my dot, I can focus on strategic things. I can focus on ideas and growth.” —Marina Petrova, CEO and cofounder, Intentful Join the new era of work More than 1 million businesses around the world are achieving meaningful results with OpenAI. Contact sales Get OpenAI for Business updates Product updates, practical guides, upcoming events, and more. Email address * By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy ⁠ . Subscribe Keep reading Steuerrecht.com delivers faster legal analysis with ChatGPT Oct 27, 2025 Gondola doubles revenue as its team builds more with Codex Startup Nov 12, 2026 Franchisee reconciles cash in 94% less time with ChatGPT Work Oct 20, 2026",
+      "published_at": null,
+      "retrieved_at": "2026-11-27T22:42:49.043714+00:00",
+      "sha256": "b9b131e5268f977bedf287062de9dc2b094b714fff85f76ff40fda079a88ea47"
+    }
+  ],
+  "image": {
+    "topic": "How Intentful uses dots to make more time for growth",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/1280px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Laptop_on_desk_book_stacks_(Unsplash).jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "freddie marriage fredmarriage",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Ilustración de archivo de un escritorio de madera minimalista con un ordenador portátil abierto, una lámpara de mesa negra y pilas de libros y documentos, sobre un fondo blanco.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-27T22:43:21.387868+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2017-08-17 11:51:53",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Laptop on desk book stacks (Unsplash)",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "CC-Zero|Images uploaded by Fæ|Computer desks|Images from Unsplash|Books on tables|2010s laptops|MacBook Pro (Intel-based)",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "freddie marriage 2017",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2017-05-22",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://unsplash.com/photos/vSchPA-YA_A\">https://unsplash.com/photos/vSchPA-YA_A</a>\n<bdi lang=\"en\" dir=\"ltr\" title=\"archived on 28 June 2017 at the Wayback Machine\"><a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20170628203743/https%3A//images.unsplash.com/photo-1495465798138-718f86d1a4bc\">Image</a> at the <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Wayback_Machine\" class=\"extiw\" title=\"en:Wayback Machine\"><span lang=\"en\" dir=\"ltr\">Wayback Machine</span></a></span></bdi>\n</p>\n<bdi lang=\"en\" dir=\"ltr\" title=\"archived on 23 June 2017 at the Wayback Machine\"><a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20170623211611/https%3A//unsplash.com/photos/vSchPA-YA_A\">Gallery</a> at the <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Wayback_Machine\" class=\"extiw\" title=\"en:Wayback Machine\"><span lang=\"en\" dir=\"ltr\">Wayback Machine</span></a></span></bdi>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "freddie marriage <a rel=\"nofollow\" class=\"external text\" href=\"https://unsplash.com/@fredmarriage\">fredmarriage</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Zero, Public Domain Dedication",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "418afa22105928a95994b19c4e4e2cf85e04b371b591504bf8537b33f4f4219e"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 24 de noviembre de 2026, la fundadora Marina Petrova detalló cómo utiliza un asistente inteligente conectado a ChatGPT, Gmail y Slack para automatizar propuestas y tareas repetitivas.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/1280px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Ilustración de archivo de un escritorio de madera minimalista con un ordenador portátil abierto, una lámpara de mesa negra y pilas de libros y documentos, sobre un fondo blanco.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">freddie marriage fredmarriage, vía <a href=\"https://commons.wikimedia.org/wiki/File:Laptop_on_desk_book_stacks_(Unsplash).jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Qué ocurrió esta semana</h2><p>El 24 de noviembre de 2026, OpenAI destacó el caso de Intentful, una pequeña empresa especializada en marketing interactivo y herramientas preparadas para inteligencia artificial. Su fundadora y consejera delegada, Marina Petrova, explicó cómo integró un asistente personalizado al que llama Aria para encargarse de investigaciones, redacción de propuestas y gestión de mensajes.</p><p>La compañía, que opera en América del Norte, ayuda a marcas de diversos sectores y trabaja con organizaciones de turismo en la elaboración de paquetes de servicios. La automatización de tareas rutinarias busca dar espacio al trabajo estratégico y al crecimiento del negocio.</p><h2>De la investigación manual a la propuesta en horas</h2><p>Para preparar una propuesta destinada a un cliente del sector turístico que abarcaba cientos de negocios locales, Petrova necesitaba analizar los sitios web de los candidatos y revisar tarifas anteriores. Antes de la integración del asistente, este proceso podía tomar varios días de recopilación y formato.</p><p>Mediante el uso de complementos conectados a ChatGPT, el asistente revisó datos de ventas anteriores y registros en HubSpot para extraer precios previos y estructurar un modelo de tarifas basado en el número de páginas. Posteriormente, el sistema redactó una propuesta de una página basada en las plantillas corporativas almacenadas en Google Drive.</p><blockquote style=\"border-left:4px solid #c8f750;padding:16px 22px;margin:28px 0;background:#edf1e8\"><p>My dot looked through about 300 website sitemaps</p><footer><a href=\"https://openai.com/business/customer-stories/intentful-dots/\">Marina Petrova</a></footer></blockquote><h2>Gestión de mensajes y herramientas cotidianas</h2><p>Además de la redacción comercial, el asistente revisa conversaciones y notificaciones en Gmail y Slack para identificar asuntos pendientes. El sistema avisa a la fundadora sobre mensajes importantes cuando se encuentra fuera de la oficina o de viaje.</p><p>La integración permite dictar instrucciones por teléfono mientras se conduce, repasando actualizaciones para propuestas de clientes que el asistente ya conoce en cuanto a estructura y formato. Asimismo, interactúa directamente con herramientas de gestión como Asana para asignar tareas.</p><h2>Control humano en cada paso del proceso</h2><p>A pesar de la autonomía del asistente, la fundadora conserva la supervisión directa sobre las acciones clave. Ella decide a qué información puede acceder el sistema y revisa siempre los correos electrónicos salientes antes de su envío definitivo.</p><p>Este enfoque permite mantener el flujo de trabajo operativo sin delegar la decisión final. En documentos extensos, la inteligencia artificial utiliza modos de sugerencia para que los cambios queden visibles y puedan ser aprobados o modificados de manera transparente.</p><h2>Aplicación práctica en la formación sobre inteligencia artificial</h2><p>Intentful también traslada esta experiencia a sus sesiones formativas sobre agentes inteligentes. Durante la preparación de un curso introductorio, la fundadora utilizó el asistente para construir los materiales didácticos, demostrando las pautas clave para delegar tareas con el contexto adecuado.</p><p>Tras las sesiones, el sistema ayudó a gestionar solicitudes de acceso a archivos y a detectar incidencias técnicas en los enlaces de las grabaciones, resolviendo problemas operativos antes de que afectaran a los participantes.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://openai.com/business/customer-stories/intentful-dots/\">How Intentful uses dots to make more time for growth | OpenAI</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-27.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html\">La IA en la empresa: el salto difícil ocurre después de abrir el chatbot</a></li></ul></div>",
+  "news_published_at": "2026-11-24T00:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "8ba7b859e17e1ecbfeb7504f79b36260f9b580ca11a1aa3ce1a0d4a78a914fa6"
+}

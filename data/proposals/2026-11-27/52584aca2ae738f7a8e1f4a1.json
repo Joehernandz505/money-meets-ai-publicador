@@ -1,0 +1,83 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "El Banco Central Europeo aprueba decisiones sobre T2, pagos y estabilidad financiera",
+    "lead": "El Consejo de Gobierno del Banco Central Europeo adoptó diversas decisiones clave en noviembre de 2026, abarcando la integración de Suecia en el sistema T2, la aceptación de activos digitales como garantía y la publicación de informes sobre estabilidad financiera e inteligencia artificial.",
+    "person": "",
+    "facts": [],
+    "image_query": "central bank building currency",
+    "sections": [
+      {
+        "heading": "Integración de Suecia y pagos",
+        "paragraphs": [
+          "El 25 de noviembre de 2026, el Banco Central Europeo anunció la conclusión de un acuerdo con Sveriges Riksbank para que Suecia se incorpore a T2, el sistema de liquidación bruta en tiempo real del Eurosistema. La firma oficial contó con la participación de la presidenta del BCE, Christine Lagarde, y el gobernador del banco central sueco, Erik Thedéen.",
+          "Esta medida se alinea con los esfuerzos de actualización de las infraestructuras financieras y los medios de pago en Europa, facilitando la operatividad monetaria transfronteriza y la eficiencia en la liquidación de fondos."
+        ]
+      },
+      {
+        "heading": "Activos digitales y garantía en operaciones de crédito",
+        "paragraphs": [
+          "El Consejo de Gobierno aprobó el 19 de noviembre de 2026 la aceptación de activos negociables emitidos en plataformas de tecnología de libro mayor distribuido o DLT, bajo el régimen piloto de la Unión Europea. Estos activos podrán ser utilizados como garantía admisible para las operaciones de crédito del Eurosistema a partir de junio de 2027.",
+          "Esta decisión forma parte de una hoja de ruta estratégica para explorar la expansión de la elegibilidad a instrumentos emitidos y liquidados íntegramente en redes DLT, garantizando al mismo tiempo la seguridad, la eficiencia y unas condiciones de competencia equitativas en el marco de garantías."
+        ]
+      },
+      {
+        "heading": "Estabilidad financiera e inteligencia artificial",
+        "paragraphs": [
+          "Durante su reunión del 12 de noviembre de 2026, el Consejo examinó la edición correspondiente a ese mes de la Revisión de Estabilidad Financiera. Dicho informe analiza las principales vulnerabilidades en el área del euro e incluye apartados especiales dedicados a examinar las implicaciones de la adopción de la inteligencia artificial en la economía real y en el sector financiero.",
+          "Asimismo, el documento profundiza en la compleja interacción entre la inteligencia artificial y la ciberseguridad, así como en los efectos derivados de las grandes ofertas públicas iniciales de acciones y su relación con la tendencia hacia la inversión pasiva."
+        ]
+      },
+      {
+        "heading": "Estudios de consumo y supervisión bancaria",
+        "paragraphs": [
+          "En la misma fecha, el Consejo tomó nota de los resultados del estudio sobre las actitudes de pago de los consumidores en la zona del euro correspondientes a 2026. Los datos reflejan que los ciudadanos emplean cada vez más medios digitales, mientras el efectivo conserva un papel relevante y las preferencias de pago se mantienen estables.",
+          "En el ámbito de la supervisión bancaria, se autorizó la publicación de las metodologías del Proceso de Revisión y Evaluación Supervisory o SREP para 2026, abarcando aspectos de riesgo operativo, tecnológico, adecuación de capital y gobernanza interna en las entidades significativas supervisadas directamente por el organismo."
+        ]
+      },
+      {
+        "heading": "Cooperación internacional y dictámenes normativos",
+        "paragraphs": [
+          "El Consejo aprobó la participación del Eurosistema, representado por el Banque de France, en la segunda fase del Proyecto Agorá del Centro de Innovación de BIS, la cual se extenderá hasta diciembre de 2027.",
+          "Adicionalmente, se adoptaron dictámenes consultivos y opiniones a petición de distintas autoridades nacionales europeas en materia de supervisión, independencia institucional y estadísticas, consolidando el marco de cooperación legislativa y técnica en la región."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/depositos-plazo-y-dinero-disponible-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 25 de noviembre de 2026 el BCE anunció un acuerdo con Sveriges Riksbank para que Suecia se incorpore al sistema T2.",
+        "evidence_id": "e-5fbc94b93272-0"
+      },
+      {
+        "claim": "El 19 de noviembre de 2026 el Consejo de Gobierno aprobó la aceptación de activos emitidos en plataformas DLT reguladas como garantía para operaciones de crédito.",
+        "evidence_id": "e-5fbc94b93272-582"
+      },
+      {
+        "claim": "La revisión de estabilidad financiera de noviembre de 2026 incluye un análisis sobre las implicaciones de la inteligencia artificial en la economía y la ciberseguridad.",
+        "evidence_id": "e-5fbc94b93272-1512"
+      },
+      {
+        "claim": "El 12 de noviembre de 2026 se examinaron los resultados del estudio sobre hábitos de pago de los consumidores en la eurozona.",
+        "evidence_id": "e-5fbc94b93272-2360"
+      },
+      {
+        "claim": "El 18 de noviembre de 2026 se aprobó la participación del Eurosistema en la fase II del Proyecto Agorá del BIS.",
+        "evidence_id": "e-5fbc94b93272-4100"
+      }
+    ]
+  },
+  "topic": {
+    "title": " Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+    "sources": [
+      "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html"
+    ],
+    "date": "2026-11-27T15:00:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
