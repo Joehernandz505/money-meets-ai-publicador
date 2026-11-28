@@ -23,7 +23,8 @@
     "2026-11-24": 24,
     "2026-11-25": 24,
     "2026-11-26": 24,
-    "2026-11-27": 20
+    "2026-11-27": 20,
+    "2026-11-28": 21
   },
   "records": [
     {
@@ -1064,6 +1065,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-11-27T22:46:48.330613+00:00",
         "sha256": "76a1224d0436720aa9b669aed923a5db5bf90037f9107969c9b56c8a602cf686"
+      }
+    },
+    {
+      "id": "5875695301953039482",
+      "key": "92847d17e5d5663467ff9ed9",
+      "day": "2026-11-28",
+      "category": "IA",
+      "news_published_at": "2026-11-24T00:00:00+00:00",
+      "content_sha256": "7ac7ce4c2d744a0b8e089102ab2a3eab43ff9b553af9d9523070f7fbb6d49638",
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/ifood/",
+          "retrieved_at": "2026-11-28T21:45:52.517056+00:00",
+          "sha256": "b27795ab4d6100695ce430c37d14f407ff33d8da3c17664c34ded1a456de5799"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/De_La_Salle_University_%E2%80%93_Dasmari%C3%B1as_%28DLSU%E2%80%93D%29_Information_and_Communications_Technology_Center_%28ICTC%29_laboratory_room_203_%28ICT203%29_%E2%80%94_fisheye_view.jpg/1280px-De_La_Salle_University_%E2%80%93_Dasmari%C3%B1as_%28DLSU%E2%80%93D%29_Information_and_Communications_Technology_Center_%28ICTC%29_laboratory_room_203_%28ICT203%29_%E2%80%94_fisheye_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:De_La_Salle_University_%E2%80%93_Dasmari%C3%B1as_(DLSU%E2%80%93D)_Information_and_Communications_Technology_Center_(ICTC)_laboratory_room_203_(ICT203)_%E2%80%94_fisheye_view.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "UndueMarmot",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-28T21:46:39.692971+00:00",
+        "sha256": "b42e07a71729589f818b31dbe51fcaa63ed851f7d7428190323ef823922a6bdd"
+      }
+    },
+    {
+      "id": "4062901334749029836",
+      "key": "61ee2bcff0d4c23b8379dede",
+      "day": "2026-11-28",
+      "category": "Economía",
+      "news_published_at": "2026-11-27T10:00:00+01:00",
+      "content_sha256": "d918283725682e23d34960ca1dac5a9a0a00e1c1e22a065bbd6a88c769bf81c3",
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+          "retrieved_at": "2026-11-28T21:51:25.255699+00:00",
+          "sha256": "57033578c8bf5b513ea76f7488f9c742e037ac77346bed0ce52cc78b37df76e5"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Barclays_Bank%2C_West_Kirby.jpg/1280px-Barclays_Bank%2C_West_Kirby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Barclays_Bank,_West_Kirby.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Rodhullandemu",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-11-28T21:51:57.207115+00:00",
+        "sha256": "771f5ce2ecd7185a94a5d2935fc741e7d2987d1b60349e682ae0917f7dad7684"
       }
     }
   ]

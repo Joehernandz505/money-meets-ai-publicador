@@ -1,0 +1,114 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Resultados de la encuesta de expectativas del consumidor del BCE: octubre de 2026",
+    "lead": "El Banco Central Europeo publicó el 27 de noviembre de 2026 los resultados de su encuesta de expectativas de los consumidores correspondiente a octubre de 2026, mostrando un incremento en la percepción de inflación y ajustes en el crecimiento económico y el mercado laboral.",
+    "person": "",
+    "facts": [],
+    "image_query": "financial chart inflation report",
+    "sections": [
+      {
+        "heading": "Qué muestran las percepciones de inflación",
+        "paragraphs": [
+          "En octubre de 2026, la tasa mediana de inflación percibida por los consumidores sobre los últimos doce meses aumentó hasta el 4,1 %, superando el 3,6 % registrado en septiembre y situándose en su nivel más alto desde julio de 2024. Las expectativas de inflación a doce meses vista también subieron del 3,1 % al 3,5 %, manteniéndose por debajo de la marca alcanzada al comienzo del conflicto en marzo de 2026, que fue del 4,0 %.",
+          "Por otro lado, las expectativas a tres años vista repuntaron ligeramente al 3,0 %, mientras que las previsiones a cinco años se mantuvieron estables en el 2,5 % por tercer mes consecutivo. El Banco Central Europeo señaló que los grupos de menores ingresos continúan reportando percepciones y expectativas inflacionarias más elevadas en promedio que el quintil superior."
+        ],
+        "quote": {
+          "text": "median consumer perceptions of inflation over the past 12 months and expectations for inflation over the next 12 months increased significantly",
+          "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+          "credit": "Banco Central Europeo"
+        }
+      },
+      {
+        "heading": "Ingresos y consumo de los hogares",
+        "paragraphs": [
+          "Las expectativas de crecimiento nominal de los ingresos para los próximos doce meses disminuyeron del 1,1 % en septiembre al 0,6 % en octubre. Esta moderación se observó de forma generalizada en todos los quintiles de ingresos, con caídas más acusadas en los extremos de la distribución.",
+          "En cuanto al gasto, la percepción sobre el crecimiento nominal del consumo en los últimos doce meses aumentó ligeramente hasta el 5,4 %, al tiempo que las expectativas de gasto nominal para el próximo año se mantuvieron sin cambios en el 3,7 %. Estos datos reflejan cómo las familias evalúan la evolución de su presupuesto cotidiano frente al encarecimiento de los bienes y servicios."
+        ]
+      },
+      {
+        "heading": "Perspectivas de crecimiento económico y empleo",
+        "paragraphs": [
+          "Las expectativas de crecimiento económico para los próximos doce meses mejoraron de forma marginal en octubre, pasando de un -1,5 % a un -1,3 %. Paralelamente, la tasa de desempleo prevista a doce meses vista disminuyó del 11,3 % al 11,0 %, sugiriendo una estabilidad relativa en la lectura general del mercado laboral.",
+          "Sin embargo, persisten diferencias marcadas según el nivel de renta, ya que los hogares situados en el quintil inferior anticipan una tasa de desempleo del 13,3 %, frente al 9,5 % estimado por los sectores de mayores ingresos. Los datos trimestrales también reflejaron matices, como una menor probabilidad percibida por los desempleados de hallar un puesto de trabajo en el corto plazo."
+        ]
+      },
+      {
+        "heading": "Vivienda y condiciones de acceso al crédito",
+        "paragraphs": [
+          "Las previsiones sobre la evolución del precio de la vivienda propia para los próximos doce meses se situaron en el 3,3 %, por debajo del 3,5 % reportado en septiembre. Las expectativas de tasas de interés hipotecarias a un año vista no registraron variaciones, manteniéndose en el 4,9 %.",
+          "El informe del Banco Central Europeo también destacó un aumento en el porcentaje neto de hogares que reportan un endurecimiento en el acceso al crédito en comparación con el mes anterior. La encuesta completa abarca actualmente a unos 19.000 consumidores adultos en once países de la zona del euro y sirve como complemento para el análisis de política monetaria."
+        ],
+        "table": {
+          "caption": "Resumen de indicadores clave de la encuesta del BCE en octubre de 2026",
+          "headers": [
+            "Indicador",
+            "Dato de septiembre de 2026",
+            "Dato de octubre de 2026"
+          ],
+          "rows": [
+            [
+              "Inflación percibida (12 meses atrás)",
+              "3,6 %",
+              "4,1 %"
+            ],
+            [
+              "Expectativa de inflación (12 meses adelante)",
+              "3,1 %",
+              "3,5 %"
+            ],
+            [
+              "Crecimiento nominal de ingresos (12 meses adelante)",
+              "1,1 %",
+              "0,6 %"
+            ],
+            [
+              "Expectativa de desempleo (12 meses adelante)",
+              "11,3 %",
+              "11,0 %"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Próximas publicaciones y alcance de la encuesta",
+        "paragraphs": [
+          "El trabajo de campo para esta ronda de la encuesta se desarrolló entre el 1 de octubre y el 2 de noviembre de 2026. La publicación de los resultados correspondientes a noviembre está programada para el 7 de enero de 2027 en los canales oficiales de la institución monetaria.",
+          "Es importante señalar que las estadísticas presentadas corresponden a la media winsorizada al 2 % y reflejan las opiniones de los participantes en el sondeo online, sin constituir necesariamente la postura oficial de los órganos de decisión del Banco Central Europeo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/depositos-plazo-y-dinero-disponible-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html"
+    ],
+    "claims": [
+      {
+        "claim": "La tasa mediana de inflación percibida en los últimos 12 meses aumentó al 4,1 % en octubre de 2026.",
+        "evidence_id": "e-ecdab0c4810a-840"
+      },
+      {
+        "claim": "Las expectativas de crecimiento nominal de los ingresos para los próximos 12 meses cayeron al 0,6 %.",
+        "evidence_id": "e-ecdab0c4810a-1832"
+      },
+      {
+        "claim": "Las expectativas de la tasa de desempleo a 12 meses vista disminuyeron al 11,0 % en octubre.",
+        "evidence_id": "e-ecdab0c4810a-1832"
+      },
+      {
+        "claim": "Las expectativas de tasas de interés hipotecarias a 12 meses se mantuvieron en el 4,9 %.",
+        "evidence_id": "e-ecdab0c4810a-3769"
+      }
+    ]
+  },
+  "topic": {
+    "title": " ECB Consumer Expectations Survey results – October 2026",
+    "sources": [
+      "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html"
+    ],
+    "date": "2026-11-27T10:00:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

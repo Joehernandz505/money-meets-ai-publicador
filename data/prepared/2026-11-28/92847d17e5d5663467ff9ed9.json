@@ -1,0 +1,229 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Cómo iFood automatiza 15.000 repositorios de código con la plataforma de agentes de OpenAI",
+    "lead": "iFood gestiona más de 15.000 repositorios de código con una plataforma interna basada en la API de agentes de OpenAI. Esta infraestructura combina pasos deterministas con ejecución autónoma para resolver tareas repetitivas a gran escala con un costo promedio de cuatro centavos de dólar por ejecución.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack code repository workspace",
+    "sections": [
+      {
+        "heading": "La infraestructura detrás de la automatización a gran escala",
+        "paragraphs": [
+          "iFood mantiene más de 15.000 repositorios de código que requieren revisiones periódicas, validaciones de estándares y correcciones de dependencias vulnerables. Aunque ninguna de estas tareas es compleja de forma aislada, la dificultad surge al multiplicar el volumen en toda la organización. Para resolver este desafío, la compañía desarrolló una plataforma centralizada que traslada las tareas de ingeniería a llamadas de API.",
+          "Antes de esta solución, cada equipo interno aplicaba enfoques fragmentados que terminaban chocando contra la misma barrera: la falta de una infraestructura de ejecución dedicada. La nueva plataforma permite que los equipos se concentren en resolver sus problemas de negocio mientras delegan la ejecución en un entorno remoto y aislado."
+        ]
+      },
+      {
+        "heading": "Funcionamiento del ciclo de ejecución por medio de una API REST",
+        "paragraphs": [
+          "El ciclo de la plataforma consta de tres pasos principales. En primer lugar, el usuario envía una solicitud a través de una API REST con los requisitos del entorno. A continuación, el sistema procesa la tarea en un ejecutor remoto dentro de un espacio aislado. Por último, el resultado se recupera en forma de solicitud de fusión.",
+          "El diseño interno combina fases deterministas y ejecución basada en modelos. Los pasos iniciales y finales clonan el repositorio, configuran la rama de trabajo, publican la solicitud de fusión y preparan los artefactos generados. En la fase intermedia opera un agente autónomo impulsado por el modelo GPT-5.6 Luna dentro del entorno aislado."
+        ]
+      },
+      {
+        "heading": "Elección del modelo y control de costos por ejecución",
+        "paragraphs": [
+          "La selección de GPT-5.6 Luna se debió a una combinación de equilibrio entre inteligencia, eficiencia y velocidad de ejecución. Para una plataforma diseñada para operar a gran escala, estas tres cualidades resultan determinantes al procesar decenas de miles de tokens por tarea.",
+          "El costo promedio de inferencia se sitúa en cuatro centavos de dólar por ejecución, un factor clave para la sostenibilidad arquitectónica del proyecto. Además, el sistema utiliza salidas estructuradas para garantizar que las respuestas de los agentes cumplan con contratos predefinidos, lo que reduce la incertidumbre en los resultados."
+        ]
+      },
+      {
+        "heading": "Impacto en la seguridad y productividad de los desarrolladores",
+        "paragraphs": [
+          "El primer caso de uso importante de la plataforma se implementó en el área de seguridad interna para escanear repositorios y corregir dependencias vulnerables. Con esta migración, la precisión de las correcciones y el número de vulnerabilidades resueltas más que se duplicaron en la plataforma de seguridad.",
+          "La ejecución asincrónica permite que los desarrolladores deleguen tareas rutinarias mientras participan en reuniones, sin necesidad de supervisar el proceso de manera continua. De este modo, el trabajo operativo deja de competir por la atención del equipo de ingeniería."
+        ]
+      },
+      {
+        "heading": "Inspiración y perspectivas de expansión para la plataforma",
+        "paragraphs": [
+          "El diseño de la plataforma interna de iFood se inspiró directamente en productos de OpenAI como la API por lotes y la API de agentes. La organización adoptó la interfaz, la organización de recursos y el modelo de ejecución asincrónica para adaptarlos a sus necesidades técnicas internas.",
+          "Tras superar las 25.000 ejecuciones completadas, el equipo planea ampliar el uso de la plataforma a nuevos casos de uso dentro de la empresa. La sostenibilidad de esta expansión continuará determinada por el análisis del costo por tarea y el valor aportado a los procesos de desarrollo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "iFood gestiona más de 15.000 repositorios de código.",
+        "evidence_id": "e-0a7ab2b75a37-0",
+        "source_url": "https://openai.com/business/customer-stories/ifood/",
+        "quote": "November 24, 2026 How iFood scales coding agents across 15,000 repositories Contact sales Company size: Enterprise Region: Latin America Industry: Technology Products: API 15,000 code repositories at iFood 25,000+ runs completed by the platform US$0.04 average inference cost per run 2x+ as many vulnerabilities fixed through the security platform Share The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, execution takes place in a remote sandbox, and the result comes back as a merge request. In the internal security platform, the number of vulnerabilities fixed more than doubled. The challenge isn’t the task—it’s the scale iFood maintains more than 15,000 code repositories. Each periodically needs specific tasks performed: validating code to ensure it meets internal standards, fixing vulnerable dependencies, or running an analysis. None of these tasks is difficult on its own. The challenge comes when those tasks multiply. ",
+        "source_start": 0,
+        "source_end": 975
+      },
+      {
+        "claim": "El costo promedio de inferencia por ejecución es de cuatro centavos de dólar.",
+        "evidence_id": "e-0a7ab2b75a37-0",
+        "source_url": "https://openai.com/business/customer-stories/ifood/",
+        "quote": "November 24, 2026 How iFood scales coding agents across 15,000 repositories Contact sales Company size: Enterprise Region: Latin America Industry: Technology Products: API 15,000 code repositories at iFood 25,000+ runs completed by the platform US$0.04 average inference cost per run 2x+ as many vulnerabilities fixed through the security platform Share The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, execution takes place in a remote sandbox, and the result comes back as a merge request. In the internal security platform, the number of vulnerabilities fixed more than doubled. The challenge isn’t the task—it’s the scale iFood maintains more than 15,000 code repositories. Each periodically needs specific tasks performed: validating code to ensure it meets internal standards, fixing vulnerable dependencies, or running an analysis. None of these tasks is difficult on its own. The challenge comes when those tasks multiply. ",
+        "source_start": 0,
+        "source_end": 975
+      },
+      {
+        "claim": "El modelo utilizado para la ejecución autónoma en el sandbox es GPT-5.6 Luna.",
+        "evidence_id": "e-0a7ab2b75a37-1970",
+        "source_url": "https://openai.com/business/customer-stories/ifood/",
+        "quote": "The cycle has three steps: the user submits a prompt and environment requirements through a REST call; the platform processes the task on a dedicated remote runner inside an isolated sandbox; and the result is retrieved later. “The platform’s entry point, its interface, is a simple REST API. Users can use this API to create the runs they need. Internally, we handle and manage the entire lifecycle and delegate execution to isolated sandboxes,” he explains. Task progress can be monitored in real time. The runner’s internal design alternates between two different types of steps—and that combination makes the overall workflow predictable. Deterministic steps bookend the workflow: cloning the repository, importing the skills the agent can use, and setting up the working branch at the start; publishing the merge request and making the generated artifacts available at the end. In between is the agentic execution itself, running GPT‑5.6 Luna inside the sandbox. ",
+        "source_start": 1970,
+        "source_end": 2938
+      },
+      {
+        "claim": "La plataforma de seguridad interna más que duplicó la precisión de sus correcciones y las vulnerabilidades resueltas.",
+        "evidence_id": "e-0a7ab2b75a37-4749",
+        "source_url": "https://openai.com/business/customer-stories/ifood/",
+        "quote": "This helps reduce uncertainty and ensures we can always get a response from the agent’s session, whether positive or negative.” —Victor Coelho, Senior Software Engineer, iFood The first major user: security The platform already powers an internal iFood security product that scans the 15,000 repositories for vulnerable dependencies and attempts to fix them. The migration had a direct impact: “With our platform, the accuracy of those changes, those fixes, more than doubled,” says Coelho. This use case illustrates the idea behind the platform: the security team didn’t need to build its own agentic runtime or become experts in agent orchestration. It needed to call an API. Asynchronous execution gives developers their time back The team emphasizes what asynchronous execution frees developers to do, rather than replacement. Because the task is delegated and runs without supervision, the developer doesn’t have to stay focused on monitoring it. ",
+        "source_start": 4749,
+        "source_end": 5701
+      },
+      {
+        "claim": "La plataforma ha completado más de 25.000 tareas consumiendo más de 27.000 millones de tokens.",
+        "evidence_id": "e-0a7ab2b75a37-6632",
+        "source_url": "https://openai.com/business/customer-stories/ifood/",
+        "quote": "It extends to the design of the interfaces, the organization of resources, and the approach to asynchronous execution with results retrieved later. “These products directly inspired how we built our solution.” —Victor Coelho, Senior Software Engineer, iFood Results at a glance The platform has completed more than 25,000 tasks, consuming more than 27 billion tokens, at an average cost of US$0.04 per run. After migrating to the Remote Agents Platform, the internal security platform more than doubled both the accuracy of its fixes and the number of vulnerabilities resolved. Coverage extends across iFood’s more than 15,000 code repositories. All runs use GPT‑5.6 Luna, chosen for its balance of intelligence, efficiency, and speed. Structured Outputs ensures that each session returns a result that follows a predefined contract, whether positive or negative. Product teams have moved from building fragmented solutions to delegating agentic execution through a REST API. ",
+        "source_start": 6632,
+        "source_end": 7608
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "92847d17e5d5663467ff9ed9",
+  "sources": [
+    {
+      "url": "https://openai.com/business/customer-stories/ifood/",
+      "title": "How iFood scales coding agents across 15,000 repositories | OpenAI",
+      "text": "November 24, 2026 How iFood scales coding agents across 15,000 repositories Contact sales Company size: Enterprise Region: Latin America Industry: Technology Products: API 15,000 code repositories at iFood 25,000+ runs completed by the platform US$0.04 average inference cost per run 2x+ as many vulnerabilities fixed through the security platform Share The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, execution takes place in a remote sandbox, and the result comes back as a merge request. In the internal security platform, the number of vulnerabilities fixed more than doubled. The challenge isn’t the task—it’s the scale iFood maintains more than 15,000 code repositories. Each periodically needs specific tasks performed: validating code to ensure it meets internal standards, fixing vulnerable dependencies, or running an analysis. None of these tasks is difficult on its own. The challenge comes when those tasks multiply. “Solving this for one repository is easy. The challenge is solving it at scale,” says Victor Coelho, Senior Software Engineer at iFood. “The Remote Agents Platform is designed to make it possible to solve this at scale across all 15,000 repositories.” Before the platform, each team tackled the problem in its own way—and they all ran into the same obstacle. “Before, we had fragmented solutions. Imagine several teams at iFood trying to solve different problems, but without this layer, this agentic runtime, available to them. In the end, those solutions always ran into the same problem.” What was missing wasn’t intelligence or a use case. It was execution infrastructure. A dedicated runtime . “Teams can focus on solving their business problems and delegate execution to our platform.” —Victor Coelho, Senior Software Engineer, iFood A coding agent in the cloud, accessible through an API The team describes the Remote Agents Platform as an API that launches a remote agentic coding task. The cycle has three steps: the user submits a prompt and environment requirements through a REST call; the platform processes the task on a dedicated remote runner inside an isolated sandbox; and the result is retrieved later. “The platform’s entry point, its interface, is a simple REST API. Users can use this API to create the runs they need. Internally, we handle and manage the entire lifecycle and delegate execution to isolated sandboxes,” he explains. Task progress can be monitored in real time. The runner’s internal design alternates between two different types of steps—and that combination makes the overall workflow predictable. Deterministic steps bookend the workflow: cloning the repository, importing the skills the agent can use, and setting up the working branch at the start; publishing the merge request and making the generated artifacts available at the end. In between is the agentic execution itself, running GPT‑5.6 Luna inside the sandbox. “It’s a combination of those two things: deterministic steps and agentic execution within the workflow.” The sandbox runs Ubuntu and includes the toolchains iFood’s ecosystem requires—Python, Java, Kotlin, C#, TypeScript, Rust, JavaScript, and Go—along with general-purpose tools. Beyond the sandbox, the agent can access Nexus, GitLab, Docker, Snyk, Kubernetes, and AWS. Why GPT‑5.6 Luna The model choice came down to three factors considered together, rather than just one. “We chose GPT‑5.6 Luna because, among models at the same checkpoint, the benchmarks showed it offered a great balance of intelligence, efficiency, and execution speed—how quickly it could complete tasks. Those three qualities together led us to choose GPT‑5.6 Luna.” That balance matters more for a platform built to scale than it would for a one-off use case. With tens of thousands of tokens being consumed, the average cost of four U.S. cents per run stops being a minor detail and becomes an architectural consideration. “Given our plans to scale the platform across many use cases at iFood, the balance of efficiency and intelligence that OpenAI’s model provides ensures we can scale sustainably.” —Victor Coelho, Senior Software Engineer, iFood How to tell whether the agent completed the task Delegating execution at scale creates a new challenge: automatically determining whether the agent did what it was supposed to do. iFood’s answer comes in the step after the session. Once execution is complete, the result is processed using OpenAI’s Structured Outputs, which requires the output to conform to a predefined contract. “We process the result using Structured Outputs, which ensures the response follows a predefined contract. From the agent’s session, we can identify the outputs within the response structure we expect. This helps reduce uncertainty and ensures we can always get a response from the agent’s session, whether positive or negative.” —Victor Coelho, Senior Software Engineer, iFood The first major user: security The platform already powers an internal iFood security product that scans the 15,000 repositories for vulnerable dependencies and attempts to fix them. The migration had a direct impact: “With our platform, the accuracy of those changes, those fixes, more than doubled,” says Coelho. This use case illustrates the idea behind the platform: the security team didn’t need to build its own agentic runtime or become experts in agent orchestration. It needed to call an API. Asynchronous execution gives developers their time back The team emphasizes what asynchronous execution frees developers to do, rather than replacement. Because the task is delegated and runs without supervision, the developer doesn’t have to stay focused on monitoring it. “While they’re in a meeting, they can launch a code fix, a performance analysis, or another task that’s a little more routine—something they can delegate without having to monitor it at that moment.” Routine work no longer competes for the team’s attention. That leaves time for problems that require judgment. “You can unlock those productivity gains without necessarily having to monitor the work as it happens.” —Victor Coelho, Senior Software Engineer, iFood Modeled on the APIs that inspired it The Remote Agents Platform was designed as an internal layer with similarities to the way OpenAI makes this type of task available to external customers. “The Remote Agents Platform drew a lot of inspiration from OpenAI’s APIs, both the Batch API and the Agents API, which is an even more recent OpenAI product. We built a platform that resembles those products, but is internal to iFood.” The inspiration went beyond the concept. It extends to the design of the interfaces, the organization of resources, and the approach to asynchronous execution with results retrieved later. “These products directly inspired how we built our solution.” —Victor Coelho, Senior Software Engineer, iFood Results at a glance The platform has completed more than 25,000 tasks, consuming more than 27 billion tokens, at an average cost of US$0.04 per run. After migrating to the Remote Agents Platform, the internal security platform more than doubled both the accuracy of its fixes and the number of vulnerabilities resolved. Coverage extends across iFood’s more than 15,000 code repositories. All runs use GPT‑5.6 Luna, chosen for its balance of intelligence, efficiency, and speed. Structured Outputs ensures that each session returns a result that follows a predefined contract, whether positive or negative. Product teams have moved from building fragmented solutions to delegating agentic execution through a REST API. Lessons for leaders The bottleneck is often the runtime, not the use case. Several teams already knew what they wanted to automate; they lacked an environment in which to run it. Combine deterministic steps with agentic execution. Cloning, publishing, and making artifacts available don’t require a model; the complex task in between does. Treat cost per run as an architectural decision. At scale, the cost per task determines what is feasible to automate. Require outputs to follow a contract. Without a structured response, there’s no way to know at scale whether the agent achieved its objective. Asynchronous execution is the real productivity gain. The value lies in not having to monitor the work, rather than completing it faster while watching over it. Tips Expose agentic capabilities through an internal API so other teams can use them without rebuilding the infrastructure. Isolate each run in its own sandbox, with your ecosystem’s toolchains already installed. Choose a model by considering intelligence, cost, and speed together, rather than a single benchmark. Use structured outputs to classify success and failure automatically. Start with an internal user with a clear pain point and high volume—at iFood, that was the security platform. Next steps The team plans to bring the platform to many more use cases across iFood, expanding the range of internal products that delegate agentic execution to it—with cost per task determining whether that expansion can be sustained. Join the new era of work More than 1 million businesses around the world are achieving meaningful results with OpenAI. Contact sales Get OpenAI for Business updates Product updates, practical guides, upcoming events, and more. Email address * By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy ⁠ . Subscribe Keep reading Cisco and OpenAI redefine enterprise engineering with Codex May 27, 2026 Rakuten fixes issues twice as fast with Codex Mar 11, 2026 How Endava builds an agentic organization with Codex May 28, 2026",
+      "published_at": null,
+      "retrieved_at": "2026-11-28T21:45:52.517056+00:00",
+      "sha256": "b27795ab4d6100695ce430c37d14f407ff33d8da3c17664c34ded1a456de5799"
+    }
+  ],
+  "image": {
+    "topic": "How iFood scales coding agents across 15,000 repositories",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/De_La_Salle_University_%E2%80%93_Dasmari%C3%B1as_%28DLSU%E2%80%93D%29_Information_and_Communications_Technology_Center_%28ICTC%29_laboratory_room_203_%28ICT203%29_%E2%80%94_fisheye_view.jpg/1280px-De_La_Salle_University_%E2%80%93_Dasmari%C3%B1as_%28DLSU%E2%80%93D%29_Information_and_Communications_Technology_Center_%28ICTC%29_laboratory_room_203_%28ICT203%29_%E2%80%94_fisheye_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:De_La_Salle_University_%E2%80%93_Dasmari%C3%B1as_(DLSU%E2%80%93D)_Information_and_Communications_Technology_Center_(ICTC)_laboratory_room_203_(ICT203)_%E2%80%94_fisheye_view.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "UndueMarmot",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Sala de informu00e1tica con mu00faltiples ordenadores de escritorio organizados en filas con mamparas divisorias y sillas de oficina, ilustrando un entorno tecnolu00f3gico y de desarrollo.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-11-28T21:46:39.692971+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2025-01-27 08:05:32",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "De La Salle University – Dasmariñas (DLSU–D) Information and Communications Technology Center (ICTC) laboratory room 203 (ICT203) — fisheye view",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "CC-Zero|De La Salle University – Dasmariñas|Self-published work|Fisheye images of the Philippines|Computer labs in the Philippines",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Room 203 (ICT203) of the Information and Communications Technology (ICTC) building at <a href=\"https://en.wikipedia.org/wiki/en:De_La_Salle_University_%E2%80%93_Dasmari%C3%B1as\" class=\"extiw\" title=\"w:en:De La Salle University – Dasmariñas\">De La Salle University – Dasmariñas</a>, consisting of a <a href=\"https://en.wikipedia.org/wiki/en:computer_lab\" class=\"extiw\" title=\"w:en:computer lab\">computer lab</a> of 30 <a href=\"https://en.wikipedia.org/wiki/en:desktop_computer\" class=\"extiw\" title=\"w:en:desktop computer\">desktop computers</a>.\n<p>These are used by students of the College of Information and Computer Studies (CICS), a <a href=\"https://en.wikipedia.org/wiki/en:faculty_(division)\" class=\"extiw\" title=\"w:en:faculty (division)\">faculty</a> comprising of two <a href=\"https://en.wikipedia.org/wiki/en:academic_degree\" class=\"extiw\" title=\"w:en:academic degree\">courses</a>: BS <a href=\"https://en.wikipedia.org/wiki/en:computer_science\" class=\"extiw\" title=\"w:en:computer science\">Computer Science</a> (with program code: <code>BCS</code>) and BS <a href=\"https://en.wikipedia.org/wiki/en:information_technology\" class=\"extiw\" title=\"w:en:information technology\">Information Technology</a> (<code>BIT</code>).\n</p>\n<i>(For a photo of this room not in <a href=\"https://en.wikipedia.org/wiki/en:fisheye_lens\" class=\"extiw\" title=\"w:en:fisheye lens\"> fisheye lens</a> view, see <a href=\"//commons.wikimedia.org/wiki/File:De_La_Salle_University_%E2%80%93_Dasmari%C3%B1as_(DLSU%E2%80%93D)_Information_and_Communications_Technology_Center_(ICTC)_laboratory_room_203_(ICT203)_%E2%80%94_normal_view.jpg\" title=\"File:De La Salle University – Dasmariñas (DLSU–D) Information and Communications Technology Center (ICTC) laboratory room 203 (ICT203) — normal view.jpg\">File:De La Salle University – Dasmariñas (DLSU–D) Information and Communications Technology Center (ICTC) laboratory room 203 (ICT203) — normal view.jpg</a>.)</i>",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2025-01-27 15:14:19",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:UndueMarmot\" title=\"User:UndueMarmot\">UndueMarmot</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Zero, Public Domain Dedication",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "b42e07a71729589f818b31dbe51fcaa63ed851f7d7428190323ef823922a6bdd"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      },
+      {
+        "claim_index": 4,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">iFood gestiona más de 15.000 repositorios de código con una plataforma interna basada en la API de agentes de OpenAI. Esta infraestructura combina pasos deterministas con ejecución autónoma para resolver tareas repetitivas a gran escala con un costo promedio de cuatro centavos de dólar por ejecución.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/De_La_Salle_University_%E2%80%93_Dasmari%C3%B1as_%28DLSU%E2%80%93D%29_Information_and_Communications_Technology_Center_%28ICTC%29_laboratory_room_203_%28ICT203%29_%E2%80%94_fisheye_view.jpg/1280px-De_La_Salle_University_%E2%80%93_Dasmari%C3%B1as_%28DLSU%E2%80%93D%29_Information_and_Communications_Technology_Center_%28ICTC%29_laboratory_room_203_%28ICT203%29_%E2%80%94_fisheye_view.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Sala de informu00e1tica con mu00faltiples ordenadores de escritorio organizados en filas con mamparas divisorias y sillas de oficina, ilustrando un entorno tecnolu00f3gico y de desarrollo.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">UndueMarmot, vía <a href=\"https://commons.wikimedia.org/wiki/File:De_La_Salle_University_%E2%80%93_Dasmari%C3%B1as_(DLSU%E2%80%93D)_Information_and_Communications_Technology_Center_(ICTC)_laboratory_room_203_(ICT203)_%E2%80%94_fisheye_view.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>La infraestructura detrás de la automatización a gran escala</h2><p>iFood mantiene más de 15.000 repositorios de código que requieren revisiones periódicas, validaciones de estándares y correcciones de dependencias vulnerables. Aunque ninguna de estas tareas es compleja de forma aislada, la dificultad surge al multiplicar el volumen en toda la organización. Para resolver este desafío, la compañía desarrolló una plataforma centralizada que traslada las tareas de ingeniería a llamadas de API.</p><p>Antes de esta solución, cada equipo interno aplicaba enfoques fragmentados que terminaban chocando contra la misma barrera: la falta de una infraestructura de ejecución dedicada. La nueva plataforma permite que los equipos se concentren en resolver sus problemas de negocio mientras delegan la ejecución en un entorno remoto y aislado.</p><h2>Funcionamiento del ciclo de ejecución por medio de una API REST</h2><p>El ciclo de la plataforma consta de tres pasos principales. En primer lugar, el usuario envía una solicitud a través de una API REST con los requisitos del entorno. A continuación, el sistema procesa la tarea en un ejecutor remoto dentro de un espacio aislado. Por último, el resultado se recupera en forma de solicitud de fusión.</p><p>El diseño interno combina fases deterministas y ejecución basada en modelos. Los pasos iniciales y finales clonan el repositorio, configuran la rama de trabajo, publican la solicitud de fusión y preparan los artefactos generados. En la fase intermedia opera un agente autónomo impulsado por el modelo GPT-5.6 Luna dentro del entorno aislado.</p><h2>Elección del modelo y control de costos por ejecución</h2><p>La selección de GPT-5.6 Luna se debió a una combinación de equilibrio entre inteligencia, eficiencia y velocidad de ejecución. Para una plataforma diseñada para operar a gran escala, estas tres cualidades resultan determinantes al procesar decenas de miles de tokens por tarea.</p><p>El costo promedio de inferencia se sitúa en cuatro centavos de dólar por ejecución, un factor clave para la sostenibilidad arquitectónica del proyecto. Además, el sistema utiliza salidas estructuradas para garantizar que las respuestas de los agentes cumplan con contratos predefinidos, lo que reduce la incertidumbre en los resultados.</p><h2>Impacto en la seguridad y productividad de los desarrolladores</h2><p>El primer caso de uso importante de la plataforma se implementó en el área de seguridad interna para escanear repositorios y corregir dependencias vulnerables. Con esta migración, la precisión de las correcciones y el número de vulnerabilidades resueltas más que se duplicaron en la plataforma de seguridad.</p><p>La ejecución asincrónica permite que los desarrolladores deleguen tareas rutinarias mientras participan en reuniones, sin necesidad de supervisar el proceso de manera continua. De este modo, el trabajo operativo deja de competir por la atención del equipo de ingeniería.</p><h2>Inspiración y perspectivas de expansión para la plataforma</h2><p>El diseño de la plataforma interna de iFood se inspiró directamente en productos de OpenAI como la API por lotes y la API de agentes. La organización adoptó la interfaz, la organización de recursos y el modelo de ejecución asincrónica para adaptarlos a sus necesidades técnicas internas.</p><p>Tras superar las 25.000 ejecuciones completadas, el equipo planea ampliar el uso de la plataforma a nuevos casos de uso dentro de la empresa. La sostenibilidad de esta expansión continuará determinada por el análisis del costo por tarea y el valor aportado a los procesos de desarrollo.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://openai.com/business/customer-stories/ifood/\">How iFood scales coding agents across 15,000 repositories | OpenAI</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-11-28.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html\">Gemini 4 Argon apunta al código y la ciberseguridad con un despliegue gradual</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li></ul></div>",
+  "news_published_at": "2026-11-24T00:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "4ab5bbb8e5e23ebfe724703563d9263afc22305e10bbb4b22e8ff6b42f324ddd"
+}

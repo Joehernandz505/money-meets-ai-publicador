@@ -1,0 +1,83 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Cómo iFood automatiza 15.000 repositorios de código con la plataforma de agentes de OpenAI",
+    "lead": "iFood gestiona más de 15.000 repositorios de código con una plataforma interna basada en la API de agentes de OpenAI. Esta infraestructura combina pasos deterministas con ejecución autónoma para resolver tareas repetitivas a gran escala con un costo promedio de cuatro centavos de dólar por ejecución.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack code repository workspace",
+    "sections": [
+      {
+        "heading": "La infraestructura detrás de la automatización a gran escala",
+        "paragraphs": [
+          "iFood mantiene más de 15.000 repositorios de código que requieren revisiones periódicas, validaciones de estándares y correcciones de dependencias vulnerables. Aunque ninguna de estas tareas es compleja de forma aislada, la dificultad surge al multiplicar el volumen en toda la organización. Para resolver este desafío, la compañía desarrolló una plataforma centralizada que traslada las tareas de ingeniería a llamadas de API.",
+          "Antes de esta solución, cada equipo interno aplicaba enfoques fragmentados que terminaban chocando contra la misma barrera: la falta de una infraestructura de ejecución dedicada. La nueva plataforma permite que los equipos se concentren en resolver sus problemas de negocio mientras delegan la ejecución en un entorno remoto y aislado."
+        ]
+      },
+      {
+        "heading": "Funcionamiento del ciclo de ejecución por medio de una API REST",
+        "paragraphs": [
+          "El ciclo de la plataforma consta de tres pasos principales. En primer lugar, el usuario envía una solicitud a través de una API REST con los requisitos del entorno. A continuación, el sistema procesa la tarea en un ejecutor remoto dentro de un espacio aislado. Por último, el resultado se recupera en forma de solicitud de fusión.",
+          "El diseño interno combina fases deterministas y ejecución basada en modelos. Los pasos iniciales y finales clonan el repositorio, configuran la rama de trabajo, publican la solicitud de fusión y preparan los artefactos generados. En la fase intermedia opera un agente autónomo impulsado por el modelo GPT-5.6 Luna dentro del entorno aislado."
+        ]
+      },
+      {
+        "heading": "Elección del modelo y control de costos por ejecución",
+        "paragraphs": [
+          "La selección de GPT-5.6 Luna se debió a una combinación de equilibrio entre inteligencia, eficiencia y velocidad de ejecución. Para una plataforma diseñada para operar a gran escala, estas tres cualidades resultan determinantes al procesar decenas de miles de tokens por tarea.",
+          "El costo promedio de inferencia se sitúa en cuatro centavos de dólar por ejecución, un factor clave para la sostenibilidad arquitectónica del proyecto. Además, el sistema utiliza salidas estructuradas para garantizar que las respuestas de los agentes cumplan con contratos predefinidos, lo que reduce la incertidumbre en los resultados."
+        ]
+      },
+      {
+        "heading": "Impacto en la seguridad y productividad de los desarrolladores",
+        "paragraphs": [
+          "El primer caso de uso importante de la plataforma se implementó en el área de seguridad interna para escanear repositorios y corregir dependencias vulnerables. Con esta migración, la precisión de las correcciones y el número de vulnerabilidades resueltas más que se duplicaron en la plataforma de seguridad.",
+          "La ejecución asincrónica permite que los desarrolladores deleguen tareas rutinarias mientras participan en reuniones, sin necesidad de supervisar el proceso de manera continua. De este modo, el trabajo operativo deja de competir por la atención del equipo de ingeniería."
+        ]
+      },
+      {
+        "heading": "Inspiración y perspectivas de expansión para la plataforma",
+        "paragraphs": [
+          "El diseño de la plataforma interna de iFood se inspiró directamente en productos de OpenAI como la API por lotes y la API de agentes. La organización adoptó la interfaz, la organización de recursos y el modelo de ejecución asincrónica para adaptarlos a sus necesidades técnicas internas.",
+          "Tras superar las 25.000 ejecuciones completadas, el equipo planea ampliar el uso de la plataforma a nuevos casos de uso dentro de la empresa. La sostenibilidad de esta expansión continuará determinada por el análisis del costo por tarea y el valor aportado a los procesos de desarrollo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "iFood gestiona más de 15.000 repositorios de código.",
+        "evidence_id": "e-0a7ab2b75a37-0"
+      },
+      {
+        "claim": "El costo promedio de inferencia por ejecución es de cuatro centavos de dólar.",
+        "evidence_id": "e-0a7ab2b75a37-0"
+      },
+      {
+        "claim": "El modelo utilizado para la ejecución autónoma en el sandbox es GPT-5.6 Luna.",
+        "evidence_id": "e-0a7ab2b75a37-1970"
+      },
+      {
+        "claim": "La plataforma de seguridad interna más que duplicó la precisión de sus correcciones y las vulnerabilidades resueltas.",
+        "evidence_id": "e-0a7ab2b75a37-4749"
+      },
+      {
+        "claim": "La plataforma ha completado más de 25.000 tareas consumiendo más de 27.000 millones de tokens.",
+        "evidence_id": "e-0a7ab2b75a37-6632"
+      }
+    ]
+  },
+  "topic": {
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "sources": [
+      "https://openai.com/business/customer-stories/ifood"
+    ],
+    "date": "2026-11-24T00:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
