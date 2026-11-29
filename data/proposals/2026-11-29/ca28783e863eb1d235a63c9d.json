@@ -1,0 +1,15 @@
+{
+  "article": {
+    "blocked": "Las afirmaciones sobre precios de gas y datos macroeconómicos detallados carecen de la cobertura exacta en los claims requeridos por el esquema de validación rigurosa."
+  },
+  "topic": {
+    "title": " Meeting of 28-29 October 2026",
+    "sources": [
+      "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html"
+    ],
+    "date": "2026-11-26T13:30:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
