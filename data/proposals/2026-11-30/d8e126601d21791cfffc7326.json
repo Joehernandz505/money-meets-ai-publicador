@@ -1,0 +1,104 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Richard Hamming: trayectoria y contribuciones",
+    "lead": "Richard Hamming fue un matemático y científico de la computación estadounidense, reconocido fundamentalmente por el desarrollo de los códigos de detección y corrección de errores que llevan su apellido dentro de la teoría de la información.",
+    "person": "Richard Hamming",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "11 de febrero de 1915"
+      },
+      {
+        "label": "Lugar",
+        "value": "Chicago, Illinois, Estados Unidos"
+      },
+      {
+        "label": "Formación",
+        "value": "Licenciatura en Matemáticas (Universidad de Chicago), Maestría (Universidad de Nebraska) y Doctorado (Universidad de Illinois en Urbana-Champaign)"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Invención de los códigos de Hamming para la detección y corrección de errores"
+      },
+      {
+        "label": "Proyectos",
+        "value": "Proyecto Manhattan y Bell Telephone Laboratories"
+      },
+      {
+        "label": "Perfil actualizado",
+        "value": "30 de noviembre de 2026"
+      }
+    ],
+    "image_query": "vintage mainframe computer",
+    "sections": [
+      {
+        "heading": "Formación académica e inicios en matemáticas",
+        "paragraphs": [
+          "Richard Wesley Hamming nació el 11 de febrero de 1915 en Chicago, Illinois. Durante su etapa escolar destacó en matemáticas y posteriormente ingresó en la Universidad de Chicago, donde obtuvo su título de licenciatura en 1937 tras especializarse en esa disciplina. Continuó su formación académica en la Universidad de Nebraska, alcanzando su maestría en 1939, y completó su doctorado en matemáticas en la Universidad de Illinois en Urbana-Champaign en 1942.",
+          "Su tesis doctoral, centrada en la teoría de valores en la frontera para ecuaciones diferenciales lineales, fue supervisada por Waldemar Trjitzinsky. Este recorrido académico sentó las bases para su posterior incursión en problemas de análisis y cálculo numérico que marcarían su desempeño profesional en grandes centros de investigación."
+        ]
+      },
+      {
+        "heading": "Participación en el Proyecto Manhattan",
+        "paragraphs": [
+          "En 1945 se incorporó al Proyecto Manhattan en Los Álamos, un esfuerzo de investigación del gobierno de Estados Unidos destinado a desarrollar armas nucleares. Su función principal consistió en operar las computadoras IBM y supervisar los cálculos numéricos necesarios para respaldar al equipo científico.",
+          "Durante esa estancia colaboró con figuras destacadas de la física teórica y experimental, como Enrico Fermi, Edward Teller, Robert Oppenheimer y Hans Bethe. La experiencia en Los Álamos influyó profundamente en su visión sobre la utilidad práctica del cálculo frente a enfoques puramente abstractos de la matemática."
+        ]
+      },
+      {
+        "heading": "Trabajo en los laboratorios Bell y teoría de códigos",
+        "paragraphs": [
+          "Al finalizar su etapa vinculada a Los Álamos, Hamming se integró en 1946 al departamento de matemáticas de los Bell Telephone Laboratories en Nueva Jersey. Allí trabajó junto a investigadores de renombre como Claude Shannon y John Tukey, formando parte de un grupo informal conocido como los Young Turks debido a su enfoque poco convencional.",
+          "En abril de 1950 publicó su artículo fundamental sobre códigos de detección y corrección de errores en el Bell System Technical Journal. Esta contribución introdujo conceptos como la distancia de Hamming y las matrices de control de paridad, herramientas esenciales para garantizar la fiabilidad en el procesamiento de datos digitales."
+        ]
+      },
+      {
+        "heading": "Docencia y renovación de la enseñanza",
+        "paragraphs": [
+          "A lo largo de su carrera compaginó la investigación industrial con la labor académica, ocupando puestos de profesor visitante y adjunto en instituciones como Stanford, Princeton y la Universidad de California en Irvine. Tras concluir su vínculo formal con Bell Labs en 1976, asumió una cátedra de ciencias de la computación en la Escuela Naval de Posgrado en Monterrey, California.",
+          "En esta última etapa centró sus esfuerzos en la escritura de textos educativos, convencido de que la enseñanza tradicional de las matemáticas se limitaba a mostrar teoremas formales sin conectar con problemas prácticos y de interés real para los estudiantes."
+        ]
+      },
+      {
+        "heading": "Reconocimientos y legado en la computación",
+        "paragraphs": [
+          "Hamming recibió múltiples galardones a lo largo de su trayectoria profesional, entre los cuales destaca el Premio Turing otorgado por la Association for Computing Machinery en 1968 por sus contribuciones a los métodos numéricos y los sistemas de codificación automática.",
+          "Asimismo, el Instituto de Ingenieros Eléctricos y Electrónicos instituyó en su honor la Medalla Richard W. Hamming, siendo él mismo el primer receptor de dicho galardón en 1988. Falleció en enero de 1998, dejando una huella duradera en la ingeniería de sistemas y el análisis numérico."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/donald-knuth-algoritmos-ensenanza-y.html"
+    ],
+    "claims": [
+      {
+        "claim": "Richard Wesley Hamming nació el 11 de febrero de 1915 en Chicago, Illinois.",
+        "evidence_id": "e-9f756fe3565f-0"
+      },
+      {
+        "claim": "Hamming se unió al Proyecto Manhattan en 1945 para encargarse de la operación de computadoras y cálculos.",
+        "evidence_id": "e-9f756fe3565f-1865"
+      },
+      {
+        "claim": "El artículo fundamental de Hamming sobre códigos de detección y corrección de errores se publicó en abril de 1950.",
+        "evidence_id": "e-9f756fe3565f-10156"
+      },
+      {
+        "claim": "En 1968 recibió el Premio Turing de la Association for Computing Machinery por su trabajo en métodos numéricos y códigos.",
+        "evidence_id": "e-9f756fe3565f-13965"
+      }
+    ]
+  },
+  "topic": {
+    "person": "Richard Hamming",
+    "title": "Richard Hamming: trayectoria y contribuciones",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming/"
+    ]
+  },
+  "category": "Biografías",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

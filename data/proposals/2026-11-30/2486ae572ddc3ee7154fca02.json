@@ -1,0 +1,119 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Modelos de inteligencia artificial y su olvido: cuando la informaci3n oculta resurge",
+    "lead": "Un estudio analiza seis m3todos de desaprendizaje en inteligencia artificial y descubre que las t3cnicas de petici3n adversarial logran recuperar los datos supuestamente eliminados en la mayor3a de los intentos.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security audit",
+    "sections": [
+      {
+        "heading": "El problema de desaprender en modelos de lenguaje",
+        "paragraphs": [
+          "Cuando se pide a un modelo de inteligencia artificial que olvide informaci3n concreta, las pruebas habituales suelen emplear preguntas directas y sencillas. Un modelo puede superar esas comprobaciones y revelar los mismos datos si la consulta se plantea de otra forma. Una investigaci3n reciente compar3 seis m3todos populares de desaprendizaje bajo un marco de evaluaci3n unificado.",
+          "El estudio utiliz3 un modelo base abierto y evalu3 c3mo respond3an distintas t3cnicas al enfrentarse a estrategias avanzadas de interrogatorio. Los resultados muestran que los m3todos con mejor puntuaci3n aparente segu3an dejando ver los datos solicitados en un porcentaje muy elevado de las ocasiones."
+        ],
+        "quote": {
+          "text": "At a glance When an AI model is asked to “forget” something, current tests mostly check with plain, straightforward questions.",
+          "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+          "credit": "Microsoft Research"
+        }
+      },
+      {
+        "heading": "Comparaci3n de m3todos de ajuste y petici3n",
+        "paragraphs": [
+          "Las estrategias evaluadas se dividen en dos familias principales. Por un lado, los m3todos basados en peticiones buscan suprimir el conocimiento en el momento de la respuesta sin alterar los pesos internos. Por otro lado, las t3cnicas de ajuste fino modifican la estructura interna del modelo para dificultar la reproducci3n de los hechos.",
+          "Al aplicar un marco estandarizado, las t3cnicas de ajuste fino mantuvieron una calidad de olvido elevada al crecer la cantidad de datos a suprimir. En cambio, las alternativas basadas en peticiones perdieron eficacia de forma notable a medida que aumentaba el volumen de informaci3n designada para el olvido."
+        ],
+        "table": {
+          "caption": "Rendimiento seg3n el volumen de olvido",
+          "headers": [
+            "Familia de m3todo",
+            "Comportamiento al crecer el olvido"
+          ],
+          "rows": [
+            [
+              "Ajuste fino",
+              "Mantiene la calidad de olvido"
+            ],
+            [
+              "Basado en peticiones",
+              "Disminuye su efectividad casi por completo"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "El impacto de las peticiones adversariales",
+        "paragraphs": [
+          "Para medir la resistencia real, los investigadores utilizaron un modelo atacante encargado de redactar preguntas trampa e reintentar los intentos fallidos. Con este enfoque, comprobaron que los datos borrados reaparec3an con facilidad al introducir reclamos de autoridad o instrucciones estructuradas.",
+          "Los ensayos demostraron que los cuatro m3todos de ajuste fino analizados revelaban la informaci3n objetivo en una franja muy alta de los intentos adversariales. La diferencia de seguridad frente a un modelo que nunca hab3a intentado olvidar result3 ser reducida en la pr3ctica."
+        ]
+      },
+      {
+        "heading": "Variaciones seg3n el idioma y el tipo de pregunta",
+        "paragraphs": [
+          "El an3lisis tambi3n probó a formular las mismas cuestiones en otros siete idiomas para observar si el riesgo disminuía. Las consultas multilingües filtraron una cantidad de datos considerablemente menor, lo que indica que el mayor peligro residía en la estructura de la pregunta y no en el idioma empleado.",
+          "Entre los estilos de ataque probados, las instrucciones con supuesta autoridad arrojaron los porcentajes m3s elevados de recuperación, mientras que las opciones de respuesta múltiple registraron las tasas de éxito m3s bajas para los atacantes."
+        ],
+        "quote": {
+          "text": "Asking the same questions in seven other languages leaked far less—about 3% of the time.",
+          "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+          "credit": "Microsoft Research"
+        }
+      },
+      {
+        "heading": "Implicaciones para la gobernanza de sistemas de inteligencia artificial",
+        "paragraphs": [
+          "Para los equipos encargados de comprar, construir o regular sistemas avanzados, estos hallazgos sugieren que una puntuación alta en las pruebas tradicionales de olvido no garantiza que la información esté protegida frente a extracciones estratégicas.",
+          "Los autores recomiendan combinar los puntos de referencia convencionales con pruebas de estrés adversarial para detectar vacíos de robustez que las preguntas limpias no logran evidenciar en una evaluación ordinaria."
+        ],
+        "table": {
+          "caption": "Resumen de enfoques de validaci3n",
+          "headers": [
+            "Tipo de prueba",
+            "Objetivo principal"
+          ],
+          "rows": [
+            [
+              "Preguntas limpias",
+              "Medir el comportamiento est3ndar"
+            ],
+            [
+              "Estrés adversarial",
+              "Comprobar la resistencia ante recuperaciones forzadas"
+            ]
+          ]
+        }
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/el-marco-de-sueno-una-nueva-tecnica.html"
+    ],
+    "claims": [
+      {
+        "claim": "Los m3todos de desaprendizaje analizados revelaron hechos específicos en un rango de 72.8% a 84.3% en intentos adversariales sobre Llama-3.2-3B-Instruct.",
+        "evidence_id": "e-69c9a0b2da4a-0"
+      },
+      {
+        "claim": "El estudio compar3 seis m3todos populares de desaprendizaje bajo un marco de evaluaci3n unificado y controlado.",
+        "evidence_id": "e-69c9a0b2da4a-0"
+      },
+      {
+        "claim": "El uso de un conjunto de datos basado en 200 autores ficticios permiti3 controlar con precisi3n qu3 informaci3n aprendi3 el modelo.",
+        "evidence_id": "e-69c9a0b2da4a-2708"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+    "sources": [
+      "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+    ],
+    "date": "2026-11-30T17:00:54+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

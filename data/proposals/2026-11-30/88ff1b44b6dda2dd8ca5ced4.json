@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Bancos centrales conectan pagos rápidos entre Europa y Asia con una prueba para 2027",
+    "lead": "El Banco Central Europeo avanza en la interconexión de su sistema de pagos con la interfaz unificada de India y explora nuevas herramientas para transacciones transfronterizas.",
+    "person": "",
+    "facts": [],
+    "image_query": "digital payment network",
+    "sections": [
+      {
+        "heading": "Interconexión de pagos y beneficios prácticos",
+        "paragraphs": [
+          "El Eurosystem trabaja para conectar su servicio TIPS con la Interfaz de Pagos Unificada de India, conocida como UPI, con una prueba piloto programada para la primera mitad de 2027. Esta integración busca que los bancos de ambas regiones tengan un vínculo directo sin intermediación de cadenas largas de corresponsales.",
+          "La eliminación de intermediarios reduce el costo por tarea y acelera las transferencias, lo que permite a las entidades financieras ofrecer un mejor servicio a sus clientes. Para complementar esta estrategia, el Banco Central Europeo también explora conexiones con redes regionales en el sudeste asiático mediante plataformas como Nexus."
+        ]
+      },
+      {
+        "heading": "Mercados tokenizados y el papel de Pontes",
+        "paragraphs": [
+          "La plataforma Pontes permite a los participantes del mercado liquidar transacciones de activos en tecnología de libro mayor distribuido utilizando dinero de banco central. La reciente emisión de un bono nativo digital por parte del Mecanismo Europeo de Estabilidad marca el paso de la fase experimental a la adopción real.",
+          "Para que los bancos comerciales aprovechen estas herramientas a gran escala, necesitan desarrollar sus propias plataformas para comercializar depósitos tokenizados. En paralelo, el Banco de Pagos Internacionales impulsa el Proyecto Agorá para facilitar operaciones transfronterizas con dinero comercial tokenizado."
+        ]
+      },
+      {
+        "heading": "Estándares y regulación en el ecosistema digital",
+        "paragraphs": [
+          "El desarrollo de un ecosistema financiero tokenizado integrado requiere tres pilares fundamentales: la infraestructura provista por el banco central, los casos de uso desarrollados por los participantes del mercado y un marco regulatorio común en Europa.",
+          "La ausencia de normas unificadas para activos digitales en los veintiún países de la zona del euro podría fragmentar el mercado a nivel legislativo, incluso si las plataformas tecnológicas operan de forma centralizada. Por ello, la armonización normativa resulta indispensable para dar impulso a la adopción."
+        ]
+      },
+      {
+        "heading": "Moneda digital y estabilidad en la financiación bancaria",
+        "paragraphs": [
+          "Ante el despliegue previsto del euro digital para 2027, las autoridades han diseñado tres salvaguardas para proteger el modelo de negocio de la banca comercial: el diseño no devengará intereses, no exigirá recargas previas obligatorias y mantendrá límites de tenencia.",
+          "Por otro lado, la expansión de las stablecoins genera debates sobre su impacto en la financiación de los bancos. La sustitución de depósitos minoristas estables por depósitos corporativos más volátiles puede encarecer el crédito y alterar las condiciones de liquidez en el sistema."
+        ]
+      },
+      {
+        "heading": "Infraestructura soberana y cooperación internacional",
+        "paragraphs": [
+          "La estrategia del Banco Central Europeo busca consolidar la autonomía de su infraestructura de pagos a nivel interno mediante el euro digital y plataformas mayoristas, al tiempo que mantiene vínculos con socios globales como Singapur, Corea del Japón y Brasil.",
+          "La meta a largo plazo es construir una red global de sistemas de pagos rápidos que reduzca barreras comerciales y disminuya las comisiones elevadas que enfrentan los usuarios al enviar remesas a sus familias."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/enviar-remesas-por-que-una-comision-de.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/la-adopcion-de-la-inteligencia.html"
+    ],
+    "claims": [
+      {
+        "claim": "El Eurosystem trabaja para vincular TIPS con el UPI de India con una prueba piloto en la primera mitad de 2027.",
+        "evidence_id": "e-4dfef20c85e7-0"
+      },
+      {
+        "claim": "El Mecanismo Europeo de Estabilidad emitió un bono digital de mil millones de euros.",
+        "evidence_id": "e-4dfef20c85e7-959"
+      },
+      {
+        "claim": "El euro digital no pagará intereses y contará con un límite en la cantidad que se puede poseer.",
+        "evidence_id": "e-4dfef20c85e7-9176"
+      }
+    ]
+  },
+  "topic": {
+    "title": " Piero Cipollone: Interview with The Asian Banker",
+    "sources": [
+      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html"
+    ],
+    "date": "2026-11-30T11:00:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
