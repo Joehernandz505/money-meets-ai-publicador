@@ -1,0 +1,103 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Richard Hamming: trayectoria y contribuciones",
+    "lead": "Richard Hamming fue un matemático y científico de la computación estadounidense, reconocido por sus aportes fundamentales en la teoría de códigos y el análisis numérico. Su trabajo en los laboratorios Bell y su participación en el Proyecto Manhattan marcaron una carrera dedicada a la innovación práctica y la enseñanza.",
+    "person": "Richard Hamming",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "11 de febrero de 1915"
+      },
+      {
+        "label": "Lugar",
+        "value": "Chicago, Illinois, Estados Unidos"
+      },
+      {
+        "label": "Formación",
+        "value": "Licenciatura en Matemáticas (Universidad de Chicago), Maestría (Universidad de Nebraska) y Doctorado (Universidad de Illinois)"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Creación de los códigos de detección y corrección de errores (códigos de Hamming)"
+      },
+      {
+        "label": "Proyectos",
+        "value": "Proyecto Manhattan, laboratorios Bell y el desarrollo de métodos numéricos"
+      },
+      {
+        "label": "Actualización",
+        "value": "1 de diciembre de 2026"
+      }
+    ],
+    "image_query": "historic computer console",
+    "sections": [
+      {
+        "heading": "Formación académica y primeros estudios",
+        "paragraphs": [
+          "Richard Wesley Hamming nació el 11 de febrero de 1915 en Chicago, Illinois. Durante su etapa escolar destacó en matemáticas. Aunque inicialmente pretendía estudiar ingeniería, la única beca disponible en la Universidad de Chicago correspondía a su departamento de matemáticas, donde obtuvo su licenciatura en 1937."
+        ]
+      },
+      {
+        "heading": "Participación en el Proyecto Manhattan",
+        "paragraphs": [
+          "En 1945 se unió al Proyecto Manhattan en Los Alamos, donde estuvo a cargo de la operación de las computadoras IBM utilizadas para cálculos científicos esenciales. Su labor en este proyecto le permitió interactuar con destacados físicos y matemáticos de la época, consolidando su enfoque hacia la computación aplicada."
+        ]
+      },
+      {
+        "heading": "Trayectoria en los laboratorios Bell",
+        "paragraphs": [
+          "A partir de 1946, Hamming se incorporó al departamento de matemáticas de los laboratorios Bell, donde trabajó junto a figuras como Claude Shannon. Durante este periodo desarrolló los códigos de detección y corrección de errores, conocidos como códigos de Hamming, tras un problema con fallos informáticos durante un fin de semana."
+        ]
+      },
+      {
+        "heading": "Docencia y aportes al cálculo",
+        "paragraphs": [
+          "Tras su retiro de los laboratorios Bell en 1976, continuó su labor académica como profesor de informática en la Escuela Naval de Posgrado en Monterey, California. Dedicó gran parte de sus últimos años a la redacción de libros de texto orientados a transformar la enseñanza de las matemáticas y la ingeniería."
+        ]
+      },
+      {
+        "heading": "Reconocimientos y legado",
+        "paragraphs": [
+          "Hamming recibió múltiples galardones a lo largo de su carrera, incluyendo el Premio Turing en 1968 por sus contribuciones a los métodos numéricos y los sistemas de codificación automática. Falleció en enero de 1998, dejando un legado perdurable en las ciencias de la computación y la teoría de la información."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/tim-berners-lee-el-creador-de-la-web.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/donald-knuth-algoritmos-ensenanza-y.html"
+    ],
+    "claims": [
+      {
+        "claim": "Richard Hamming nació el 11 de febrero de 1915 en Chicago, Illinois, Estados Unidos.",
+        "evidence_id": "e-9f756fe3565f-0"
+      },
+      {
+        "claim": "Obtuvo su doctorado en matemáticas en 1942 en la Universidad de Illinois en Urbana-Champaign.",
+        "evidence_id": "e-9f756fe3565f-0"
+      },
+      {
+        "claim": "Se incorporó al Proyecto Manhattan en 1945 para operar las computadoras en Los Alamos.",
+        "evidence_id": "e-9f756fe3565f-1865"
+      },
+      {
+        "claim": "Comenzó a trabajar en el departamento de matemáticas de los laboratorios Bell en el año 1946.",
+        "evidence_id": "e-9f756fe3565f-4724"
+      },
+      {
+        "claim": "Recibió el Premio Turing de la Asociación para Maquinaria de Computación en 1968.",
+        "evidence_id": "e-9f756fe3565f-13965"
+      }
+    ]
+  },
+  "topic": {
+    "person": "Richard Hamming",
+    "title": "Richard Hamming: trayectoria y contribuciones",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming/"
+    ]
+  },
+  "category": "Biografías",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

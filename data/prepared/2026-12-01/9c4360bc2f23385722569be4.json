@@ -1,0 +1,372 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Cómo los agentes de Google Antigravity redefinen la ingeniería de software con Gemini 4",
+    "lead": "El 30 de noviembre de 2026, Varun Mohan y su equipo en Google DeepMind presentaron nuevas funciones de agentes en Google Antigravity, incluyendo Orchestrator, /swarm y Remote Agents, diseñadas para coordinar múltiples modelos Gemini 4 en tareas de desarrollo complejas.",
+    "person": "",
+    "facts": [],
+    "image_query": "developer workstation multiple screens code",
+    "sections": [
+      {
+        "heading": "Nuevas herramientas de agentes en Google Antigravity",
+        "paragraphs": [
+          "El 30 de noviembre de 2026, Google DeepMind dio a conocer actualizaciones importantes en su plataforma de desarrollo Google Antigravity de la mano de Varun Mohan. Las adiciones principales incluyen Orchestrator, /swarm y Remote Agents, pensadas para gestionar tareas de programación de largo recorrido que involucran múltiples pasos y repositorios completos.",
+          "Estas capacidades buscan superar las limitaciones de las herramientas de asistencia anteriores, basadas tradicionalmente en autocompletados cortos de una sola interacción y ediciones aisladas dentro de un único archivo. Ahora, los ingenieros pueden delegar flujos de trabajo extensos a subagentes especializados."
+        ],
+        "quote": {
+          "text": "How agents are reshaping software engineering",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "credit": "Varun Mohan, Google DeepMind"
+        },
+        "table": {
+          "caption": "Modelos y funciones principales en Antigravity",
+          "headers": [
+            "Modelo o función",
+            "Propósito principal"
+          ],
+          "rows": [
+            [
+              "Gemini 4 Neon",
+              "Modelo base para código general y repositorios amplios."
+            ],
+            [
+              "Gemini 4 Carbon",
+              "Razonamiento pesado y verificación de arquitectura."
+            ],
+            [
+              "Gemini 4 Hydrogen",
+              "Ejecución rápida con niveles de razonamiento ajustables."
+            ],
+            [
+              "Orchestrator",
+              "Intercambio dinámico de modelos en una misma tarea."
+            ],
+            [
+              "/swarm",
+              "Coordinación de agentes en paralelo en espacios aislados."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Coordinación de modelos con Orchestrator",
+        "paragraphs": [
+          "Para abordar la complejidad cambiante de las tareas de programación, la plataforma incorpora Orchestrator, una función que evita los enrutadores estáticos tradicionales que bloquean la sesión en un solo modelo desde el inicio. En su lugar, el sistema cambia dinámicamente entre diferentes versiones según las necesidades del flujo.",
+          "Por ejemplo, un modelo avanzado como Carbon puede encargarse de trazar la arquitectura y planificar el desarrollo, mientras que un modelo más rápido como Hydrogen se encarga de escribir el código, actualizar paquetes y ejecutar pruebas, retomando el control si surge algún bloqueo inesperado."
+        ],
+        "table": {
+          "caption": "Rendimiento de Orchestrator frente a modelos individuales",
+          "headers": [
+            "Métrica de evaluación",
+            "Resultado comparativo con Carbon"
+          ],
+          "rows": [
+            [
+              "Tasa de éxito",
+              "Niveles cercanos al modelo Carbon principal."
+            ],
+            [
+              "Velocidad de ejecución",
+              "Tareas completadas un 19 % más rápido."
+            ],
+            [
+              "Consumo de cuota",
+              "Uso de recursos reducido en un 24 %."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Trabajo en paralelo con /swarm y agentes remotos",
+        "paragraphs": [
+          "Cuando una migración de código abarca docenas de archivos y supera una única sesión, la herramienta /swarm despliega un equipo de agentes paralelos en espacios de trabajo aislados. Esto evita que las modificaciones colisionen entre sí y permite la supervisión mediante una interfaz gráfica integrada con un panel de mensajes y gráficos de trayectoria.",
+          "Por otro lado, Remote Agents permite iniciar refactorizaciones o construcciones de características en máquinas virtuales en la nube. Los desarrolladores pueden alejarse de su equipo principal, seguir el progreso de manera asincrónica desde un navegador web y recibir solicitudes de extracción listas para su revisión."
+        ],
+        "quote": {
+          "text": "Antigravity’s built-in Swarm UI includes a live message board, agent roster, and interactive trajectory graph",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "credit": "Google DeepMind"
+        },
+        "table": {
+          "caption": "Entornos de ejecución de Antigravity",
+          "headers": [
+            "Interfaz o entorno",
+            "Características principales"
+          ],
+          "rows": [
+            [
+              "Aplicación de escritorio",
+              "Ejecución local y gestión de flujos."
+            ],
+            [
+              "Interfaz de comandos (CLI)",
+              "Integración directa con la terminal."
+            ],
+            [
+              "Extensiones de IDE",
+              "Trabajo directo dentro del entorno de desarrollo."
+            ],
+            [
+              "Nube virtual",
+              "Ejecución asincrónica mediante Remote Agents."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "La importancia de diseñar bases de código verificables",
+        "paragraphs": [
+          "El rendimiento y la fiabilidad de un agente de inteligencia artificial dependen directamente de los bucles de retroalimentación que ofrece el entorno de desarrollo. Si un conjunto de pruebas demora demasiado tiempo en ejecutarse o los entornos locales son inestables, los agentes no pueden corregir sus propios errores de manera eficiente.",
+          "Por este motivo, las equipes que obtienen mejores resultados con Antigravity invierten en mantener prácticas de ingeniería sólidas. Esto incluye pruebas rápidas y deterministas, señales limpias del compilador, entornos de prueba aislados y un contexto de repositorio claro que permita a los modelos anticiparse a los errores antes de abrir las diferencias de código."
+        ],
+        "table": {
+          "caption": "Requisitos para repositorios compatibles con agentes",
+          "headers": [
+            "Elemento del repositorio",
+            "Beneficio operativo"
+          ],
+          "rows": [
+            [
+              "Pruebas deterministas",
+              "Verificación rápida de resultados."
+            ],
+            [
+              "Señales de compilación",
+              "Detección temprana de fallos."
+            ],
+            [
+              "Entornos aislados",
+              "Prevención de interferencias entre procesos."
+            ],
+            [
+              "Contexto reutilizable",
+              "Mejor comprensión de las reglas del proyecto."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Aprendizaje a partir del uso interno en producción",
+        "paragraphs": [
+          "Antes de su lanzamiento externo, las capacidades de Antigravity se probaron durante semanas en migraciones complejas de múltiples paquetes e investigaciones de causas raíz a través de repositorios masivos de Google. Con más de 100 000 ingenieros utilizando estas herramientas a diario, el equipo pudo ajustar funciones como el panel de control de /swarm y los niveles de razonamiento de Hydrogen basándose en retroalimentación directa.",
+          "Para quienes se inician en el uso de herramientas guiadas por agentes, los expertos recomiendan plantear tareas ambiciosas que superen las simples consultas breves, aprovechando la capacidad de los modelos para iterar sobre componentes grandes siempre que dispongan de mecanismos claros de verificación."
+        ],
+        "table": {
+          "caption": "Prácticas recomendadas para desarrollo con agentes",
+          "headers": [
+            "Estrategia",
+            "Objetivo"
+          ],
+          "rows": [
+            [
+              "Prompts ambiciosos",
+              "Aprovechar la capacidad en componentes complejos."
+            ],
+            [
+              "Verificación explícita",
+              "Permitir que el modelo compruebe sus resultados."
+            ],
+            [
+              "Pruebas piloto internas",
+              "Validar el comportamiento en repositorios reales."
+            ]
+          ]
+        }
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 30 de noviembre de 2026, Varun Mohan y su equipo presentaron nuevas funciones en Google Antigravity como Orchestrator, /swarm y Remote Agents.",
+        "evidence_id": "e-bc948a9cf0d4-0",
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "quote": "How agents are reshaping software engineering Nov 30, 2026 | x.com Facebook LinkedIn Mail Copy link Google Antigravity lead Varun Mohan shares how he uses Antigravity, how his team coordinates multiple frontier models inside a single task, where software development is headed next, and more. Lindsay Schneider Contributor Share x.com Facebook LinkedIn Mail Copy link Your browser does not support the audio element. Listen to article [[duration]] minutes This content is generated by Google AI. Generative AI is experimental Voice Speed Voice Speed 0.75X 1X 1.5X 2X Read AI-generated summary Varun Mohan and his team are introducing new agentic features to Google Antigravity, including Orchestrator, /swarm, and Remote Agents. These tools allow you to manage complex, multi-step coding tasks across repositories by coordinating Gemini 4 models to handle planning, execution, and testing. ",
+        "source_start": 0,
+        "source_end": 890
+      },
+      {
+        "claim": "Varun Mohan lidera Google Antigravity en Google DeepMind y ha impulsado modelos como Gemini 4 Neon, Hydrogen y Carbon.",
+        "evidence_id": "e-bc948a9cf0d4-890",
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "quote": "You can visit the Google Antigravity website to start using these features for your own software engineering projects and workflows. Summaries were generated by Google AI. Generative AI is experimental. Varun Mohan has spent years building tools for developers, and now leads Google Antigravity at Google DeepMind. Over the past few weeks, his team rolled out Gemini 4 Neon , Hydrogen , and Carbon in Antigravity alongside new agentic features including Orchestrator, /swarm, and Remote Agents. Together, they give builders one place to run long-horizon coding, testing, and multi-agent workflows across the Antigravity desktop app, command-line interface (CLI), and IDE extensions. We caught up with Varun to hear how he uses Antigravity in his own work, how his team coordinates multiple frontier models inside a single task, why codebases need to be designed for agent testing and refinement, and where software development is headed next. ",
+        "source_start": 890,
+        "source_end": 1833
+      },
+      {
+        "claim": "El componente Orchestrator cambia dinámicamente entre Carbon y Hydrogen dentro de una misma tarea para equilibrar razonamiento y velocidad.",
+        "evidence_id": "e-bc948a9cf0d4-3653",
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "quote": "A lot of tools take the shortcut of putting a static “model router” in front of your prompt that guesses task difficulty on turn one and locks the whole session into a single model. That breaks down on longer tasks, because complexity shifts mid-flight as new dependencies surface. Instead, we built Orchestrator, which dynamically switches between Carbon and Hydrogen inside a single task. Carbon can map the architecture and build a plan, then hand it off to Hydrogen to write code, update packages, and run tests — stepping back in if Hydrogen hits unexpected friction. On Terminal-Bench 4.0, Orchestrator reaches near-Carbon success rates while finishing tasks 19% faster and using 24% less quota. Orchestrator in Google Antigravity dynamically switches between Carbon and Hydrogen inside a single task. ",
+        "source_start": 3653,
+        "source_end": 4461
+      },
+      {
+        "claim": "En la evaluación Terminal-Bench 4.0, Orchestrator alcanza tasas de éxito cercanas a Carbon mientras termina tareas un 19% más rápido y consume un 24% menos de cuota.",
+        "evidence_id": "e-bc948a9cf0d4-3653",
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "quote": "A lot of tools take the shortcut of putting a static “model router” in front of your prompt that guesses task difficulty on turn one and locks the whole session into a single model. That breaks down on longer tasks, because complexity shifts mid-flight as new dependencies surface. Instead, we built Orchestrator, which dynamically switches between Carbon and Hydrogen inside a single task. Carbon can map the architecture and build a plan, then hand it off to Hydrogen to write code, update packages, and run tests — stepping back in if Hydrogen hits unexpected friction. On Terminal-Bench 4.0, Orchestrator reaches near-Carbon success rates while finishing tasks 19% faster and using 24% less quota. Orchestrator in Google Antigravity dynamically switches between Carbon and Hydrogen inside a single task. ",
+        "source_start": 3653,
+        "source_end": 4461
+      },
+      {
+        "claim": "La herramienta /swarm coordina un equipo de agentes paralelos en espacios de trabajo aislados para migraciones de código complejas en docenas de archivos.",
+        "evidence_id": "e-bc948a9cf0d4-4461",
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "quote": "When a task outgrows a single session, like a migration spanning dozens of files, /swarm coordinates a team of parallel agents in isolated workspaces so edits never collide, paired with verifier agents that run tests and challenge diffs. You can assign Carbon to lead architecture and verification while faster models handle routine edits in parallel. What does it mean to design software so agents can test and refine it? This is something I spend a lot of time thinking about with my team. For decades, we designed repositories, build systems, and documentation purely around human ergonomics. Today, an agent is only as reliable as the feedback loops you give it to verify its own work. If your test suite takes 45 minutes to run or local environments are brittle, agents can’t self-correct effectively. The teams getting the most out of Antigravity invest in making their codebases verifiable. ",
+        "source_start": 4461,
+        "source_end": 5359
+      },
+      {
+        "claim": "Más de 100 000 Googlers han utilizado Antigravity y Gemini 4 en repositorios de producción a gran escala.",
+        "evidence_id": "e-bc948a9cf0d4-5359",
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "quote": "Fast, deterministic tests, clean compiler and lint signals, isolated test environments, and clear repository context like reusable skills and living specs let an agent write code, run tests, and catch regressions on its own before you ever open the diff. Good software engineering hygiene turns out to be an enormous multiplier for agents. How do real-world codebases differ from benchmarks, and how has Google’s internal use shaped Antigravity? Traditional coding benchmarks are clean, self-contained, and unambiguous: There’s usually one isolated bug and a pre-written test waiting to grade it. Real production engineering looks very different. You’re dealing with implicit contracts outside the immediate diff, cross-service dependencies, performance trade-offs at scale, and knowing when requirements are underspecified. Having more than 100,000 Googlers build with Antigravity and Gemini 4 every day across massive production repositories has been our most valuable proving ground. ",
+        "source_start": 5359,
+        "source_end": 6346
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "9c4360bc2f23385722569be4",
+  "sources": [
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "title": "How autonomous agents are reshaping software engineering",
+      "text": "How agents are reshaping software engineering Nov 30, 2026 | x.com Facebook LinkedIn Mail Copy link Google Antigravity lead Varun Mohan shares how he uses Antigravity, how his team coordinates multiple frontier models inside a single task, where software development is headed next, and more. Lindsay Schneider Contributor Share x.com Facebook LinkedIn Mail Copy link Your browser does not support the audio element. Listen to article [[duration]] minutes This content is generated by Google AI. Generative AI is experimental Voice Speed Voice Speed 0.75X 1X 1.5X 2X Read AI-generated summary Varun Mohan and his team are introducing new agentic features to Google Antigravity, including Orchestrator, /swarm, and Remote Agents. These tools allow you to manage complex, multi-step coding tasks across repositories by coordinating Gemini 4 models to handle planning, execution, and testing. You can visit the Google Antigravity website to start using these features for your own software engineering projects and workflows. Summaries were generated by Google AI. Generative AI is experimental. Varun Mohan has spent years building tools for developers, and now leads Google Antigravity at Google DeepMind. Over the past few weeks, his team rolled out Gemini 4 Neon , Hydrogen , and Carbon in Antigravity alongside new agentic features including Orchestrator, /swarm, and Remote Agents. Together, they give builders one place to run long-horizon coding, testing, and multi-agent workflows across the Antigravity desktop app, command-line interface (CLI), and IDE extensions. We caught up with Varun to hear how he uses Antigravity in his own work, how his team coordinates multiple frontier models inside a single task, why codebases need to be designed for agent testing and refinement, and where software development is headed next. How are you personally using Antigravity in your own day-to-day work right now? VM: I use Antigravity to build and monitor Antigravity. I’m very easily able to iterate on feedback and make changes directly to the codebase since we’ve also instrumented Antigravity to be able to run itself and iterate on both its own harness and product experience, which is very meta! The product has also made it much easier for me to do complicated data analysis to understand issues from our users and what’s working versus what’s not. How has day-to-day software engineering changed now that coding assistants are becoming autonomous agents? Early AI coding tools were built around single-turn autocomplete and short chat snippets. You stayed inside a single file, prompted the model, and manually stitched every step together yourself. Now, I see engineers handing off much longer, messier tasks across entire repositories with subagents taking care of a lot of the multi-step legwork. Instead of thinking line by line, you’re thinking at the task level. With Antigravity’s Plugin Marketplace, agents can pull context directly across more than 50 developer tools, cloud services, and MCP servers. And with Remote Agents running independently in cloud virtual machines, you can kick off a refactor or feature build, step away from your laptop, check progress asynchronously from a mobile or desktop browser, and come back to passed tests and a pull request ready for your review. How does Antigravity bring Gemini 4 Neon, Hydrogen, and Carbon together? The way we think about it, no single model is right for every turn of a long task. Gemini 4 Neon is our everyday workhorse across broad codebases, Carbon handles the heaviest reasoning and verification, and Hydrogen gives you fast execution with four adjustable thinking levels. A lot of tools take the shortcut of putting a static “model router” in front of your prompt that guesses task difficulty on turn one and locks the whole session into a single model. That breaks down on longer tasks, because complexity shifts mid-flight as new dependencies surface. Instead, we built Orchestrator, which dynamically switches between Carbon and Hydrogen inside a single task. Carbon can map the architecture and build a plan, then hand it off to Hydrogen to write code, update packages, and run tests — stepping back in if Hydrogen hits unexpected friction. On Terminal-Bench 4.0, Orchestrator reaches near-Carbon success rates while finishing tasks 19% faster and using 24% less quota. Orchestrator in Google Antigravity dynamically switches between Carbon and Hydrogen inside a single task. When a task outgrows a single session, like a migration spanning dozens of files, /swarm coordinates a team of parallel agents in isolated workspaces so edits never collide, paired with verifier agents that run tests and challenge diffs. You can assign Carbon to lead architecture and verification while faster models handle routine edits in parallel. What does it mean to design software so agents can test and refine it? This is something I spend a lot of time thinking about with my team. For decades, we designed repositories, build systems, and documentation purely around human ergonomics. Today, an agent is only as reliable as the feedback loops you give it to verify its own work. If your test suite takes 45 minutes to run or local environments are brittle, agents can’t self-correct effectively. The teams getting the most out of Antigravity invest in making their codebases verifiable. Fast, deterministic tests, clean compiler and lint signals, isolated test environments, and clear repository context like reusable skills and living specs let an agent write code, run tests, and catch regressions on its own before you ever open the diff. Good software engineering hygiene turns out to be an enormous multiplier for agents. How do real-world codebases differ from benchmarks, and how has Google’s internal use shaped Antigravity? Traditional coding benchmarks are clean, self-contained, and unambiguous: There’s usually one isolated bug and a pre-written test waiting to grade it. Real production engineering looks very different. You’re dealing with implicit contracts outside the immediate diff, cross-service dependencies, performance trade-offs at scale, and knowing when requirements are underspecified. Having more than 100,000 Googlers build with Antigravity and Gemini 4 every day across massive production repositories has been our most valuable proving ground. For example, five weeks of internal testing on complex multi-package migrations and cross-subsystem root-cause investigations directly shaped /swarm . Engineers made it clear they didn’t want an opaque black box, which led to our built-in Swarm UI with a live message board, agent roster, and interactive trajectory graph so you can inspect and steer any agent at any point. That same daily builder feedback drove Orchestrator’s bidirectional re-planning and Hydrogen’s granular thinking-level controls. Antigravity’s built-in Swarm UI includes a live message board, agent roster, and interactive trajectory graph so you can inspect and steer any agent at any point. Looking ahead, what are you most looking forward to in software engineering? Typing syntax line by line was never the ultimate goal of software engineering. Solving real problems and shipping useful systems is. With better tools handling repetitive boilerplate and plumbing, I love that developers get to spend more time on the creative parts of building: defining architecture, exercising product judgment, decomposing hard problems, and reviewing verified outcomes. What excites me most is shrinking the distance between an ambitious idea and reliable, production-ready software. When you pair strong models with a harness built for real engineering, developers can take on much more ambitious projects and spend their time actually designing systems instead of fighting tooling. What’s one piece of advice you’d share with a builder trying agent-first tools for the first time? Build intuition for the capabilities of the models by prompting very ambitiously. Most people try to ask the model for small things — but the power comes when you can iterate over large components while giving the model clear ways to verify its output. Rule of thumb: Try to do something you feel it would not be possible for the agent to do for you and see how far you get! Get started with Google Antigravity . Get the latest news from Google in your inbox Sign up for our newsletters with product updates, event information, special offers, and more. Done. Just one step more. Check your inbox to confirm your subscription. You can also subscribe with a different email address . Your information will be used in accordance with Google's privacy policy. You may opt out at any time. Posted in:",
+      "published_at": "2026-11-30",
+      "retrieved_at": "2026-12-01T09:28:38.300276+00:00",
+      "sha256": "387cd9d4b619a1fab5aee2827df623ca3e39bc47de5405efe4280d4e8df9a33a"
+    }
+  ],
+  "image": {
+    "topic": "How agents are reshaping software engineering",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2014_Modding_komputera_01.jpg/1280px-2014_Modding_komputera_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2014_Modding_komputera_01.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "author": "Halicki",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Interior de un ordenador modificado con componentes de alta potencia, luces LED rojas y cables fluorescentes de color verde.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-01T09:29:26.314595+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2018-11-05 12:43:39",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "2014 Modding komputera 01",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Taken with Nikon D5100|Self-published work|Featured pictures by Jacek Halicki|Images by Jacek Halicki|Featured pictures of machines|Open computer cases|Cooler Master HAF912 Plus",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "quality|featured|valued",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Computer modding, wires reacting in UV light",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2014-01-05 14:10:36",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Halicki\" class=\"mw-redirect\" title=\"User:Halicki\">Halicki</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution 3.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/3.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "26e5ca6b6e1f91fa8bcfac590b61f9fcb71b0dc4da18e7978b2aa1ac3fe81cbc"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      },
+      {
+        "claim_index": 4,
+        "supported": true
+      },
+      {
+        "claim_index": 5,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 30 de noviembre de 2026, Varun Mohan y su equipo en Google DeepMind presentaron nuevas funciones de agentes en Google Antigravity, incluyendo Orchestrator, /swarm y Remote Agents, diseñadas para coordinar múltiples modelos Gemini 4 en tareas de desarrollo complejas.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2014_Modding_komputera_01.jpg/1280px-2014_Modding_komputera_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Interior de un ordenador modificado con componentes de alta potencia, luces LED rojas y cables fluorescentes de color verde.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Halicki, vía <a href=\"https://commons.wikimedia.org/wiki/File:2014_Modding_komputera_01.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Nuevas herramientas de agentes en Google Antigravity</h2><p>El 30 de noviembre de 2026, Google DeepMind dio a conocer actualizaciones importantes en su plataforma de desarrollo Google Antigravity de la mano de Varun Mohan. Las adiciones principales incluyen Orchestrator, /swarm y Remote Agents, pensadas para gestionar tareas de programación de largo recorrido que involucran múltiples pasos y repositorios completos.</p><p>Estas capacidades buscan superar las limitaciones de las herramientas de asistencia anteriores, basadas tradicionalmente en autocompletados cortos de una sola interacción y ediciones aisladas dentro de un único archivo. Ahora, los ingenieros pueden delegar flujos de trabajo extensos a subagentes especializados.</p><blockquote style=\"border-left:4px solid #c8f750;padding:16px 22px;margin:28px 0;background:#edf1e8\"><p>How agents are reshaping software engineering</p><footer><a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/\">Varun Mohan, Google DeepMind</a></footer></blockquote><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Modelos y funciones principales en Antigravity</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Modelo o función</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Propósito principal</th></tr></thead><tbody><tr><td style=\"padding:12px\">Gemini 4 Neon</td><td style=\"padding:12px\">Modelo base para código general y repositorios amplios.</td></tr><tr><td style=\"padding:12px\">Gemini 4 Carbon</td><td style=\"padding:12px\">Razonamiento pesado y verificación de arquitectura.</td></tr><tr><td style=\"padding:12px\">Gemini 4 Hydrogen</td><td style=\"padding:12px\">Ejecución rápida con niveles de razonamiento ajustables.</td></tr><tr><td style=\"padding:12px\">Orchestrator</td><td style=\"padding:12px\">Intercambio dinámico de modelos en una misma tarea.</td></tr><tr><td style=\"padding:12px\">/swarm</td><td style=\"padding:12px\">Coordinación de agentes en paralelo en espacios aislados.</td></tr></tbody></table></div><h2>Coordinación de modelos con Orchestrator</h2><p>Para abordar la complejidad cambiante de las tareas de programación, la plataforma incorpora Orchestrator, una función que evita los enrutadores estáticos tradicionales que bloquean la sesión en un solo modelo desde el inicio. En su lugar, el sistema cambia dinámicamente entre diferentes versiones según las necesidades del flujo.</p><p>Por ejemplo, un modelo avanzado como Carbon puede encargarse de trazar la arquitectura y planificar el desarrollo, mientras que un modelo más rápido como Hydrogen se encarga de escribir el código, actualizar paquetes y ejecutar pruebas, retomando el control si surge algún bloqueo inesperado.</p><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Rendimiento de Orchestrator frente a modelos individuales</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Métrica de evaluación</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Resultado comparativo con Carbon</th></tr></thead><tbody><tr><td style=\"padding:12px\">Tasa de éxito</td><td style=\"padding:12px\">Niveles cercanos al modelo Carbon principal.</td></tr><tr><td style=\"padding:12px\">Velocidad de ejecución</td><td style=\"padding:12px\">Tareas completadas un 19 % más rápido.</td></tr><tr><td style=\"padding:12px\">Consumo de cuota</td><td style=\"padding:12px\">Uso de recursos reducido en un 24 %.</td></tr></tbody></table></div><h2>Trabajo en paralelo con /swarm y agentes remotos</h2><p>Cuando una migración de código abarca docenas de archivos y supera una única sesión, la herramienta /swarm despliega un equipo de agentes paralelos en espacios de trabajo aislados. Esto evita que las modificaciones colisionen entre sí y permite la supervisión mediante una interfaz gráfica integrada con un panel de mensajes y gráficos de trayectoria.</p><p>Por otro lado, Remote Agents permite iniciar refactorizaciones o construcciones de características en máquinas virtuales en la nube. Los desarrolladores pueden alejarse de su equipo principal, seguir el progreso de manera asincrónica desde un navegador web y recibir solicitudes de extracción listas para su revisión.</p><blockquote style=\"border-left:4px solid #c8f750;padding:16px 22px;margin:28px 0;background:#edf1e8\"><p>Antigravity’s built-in Swarm UI includes a live message board, agent roster, and interactive trajectory graph</p><footer><a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/\">Google DeepMind</a></footer></blockquote><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Entornos de ejecución de Antigravity</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Interfaz o entorno</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Características principales</th></tr></thead><tbody><tr><td style=\"padding:12px\">Aplicación de escritorio</td><td style=\"padding:12px\">Ejecución local y gestión de flujos.</td></tr><tr><td style=\"padding:12px\">Interfaz de comandos (CLI)</td><td style=\"padding:12px\">Integración directa con la terminal.</td></tr><tr><td style=\"padding:12px\">Extensiones de IDE</td><td style=\"padding:12px\">Trabajo directo dentro del entorno de desarrollo.</td></tr><tr><td style=\"padding:12px\">Nube virtual</td><td style=\"padding:12px\">Ejecución asincrónica mediante Remote Agents.</td></tr></tbody></table></div><h2>La importancia de diseñar bases de código verificables</h2><p>El rendimiento y la fiabilidad de un agente de inteligencia artificial dependen directamente de los bucles de retroalimentación que ofrece el entorno de desarrollo. Si un conjunto de pruebas demora demasiado tiempo en ejecutarse o los entornos locales son inestables, los agentes no pueden corregir sus propios errores de manera eficiente.</p><p>Por este motivo, las equipes que obtienen mejores resultados con Antigravity invierten en mantener prácticas de ingeniería sólidas. Esto incluye pruebas rápidas y deterministas, señales limpias del compilador, entornos de prueba aislados y un contexto de repositorio claro que permita a los modelos anticiparse a los errores antes de abrir las diferencias de código.</p><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Requisitos para repositorios compatibles con agentes</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Elemento del repositorio</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Beneficio operativo</th></tr></thead><tbody><tr><td style=\"padding:12px\">Pruebas deterministas</td><td style=\"padding:12px\">Verificación rápida de resultados.</td></tr><tr><td style=\"padding:12px\">Señales de compilación</td><td style=\"padding:12px\">Detección temprana de fallos.</td></tr><tr><td style=\"padding:12px\">Entornos aislados</td><td style=\"padding:12px\">Prevención de interferencias entre procesos.</td></tr><tr><td style=\"padding:12px\">Contexto reutilizable</td><td style=\"padding:12px\">Mejor comprensión de las reglas del proyecto.</td></tr></tbody></table></div><h2>Aprendizaje a partir del uso interno en producción</h2><p>Antes de su lanzamiento externo, las capacidades de Antigravity se probaron durante semanas en migraciones complejas de múltiples paquetes e investigaciones de causas raíz a través de repositorios masivos de Google. Con más de 100 000 ingenieros utilizando estas herramientas a diario, el equipo pudo ajustar funciones como el panel de control de /swarm y los niveles de razonamiento de Hydrogen basándose en retroalimentación directa.</p><p>Para quienes se inician en el uso de herramientas guiadas por agentes, los expertos recomiendan plantear tareas ambiciosas que superen las simples consultas breves, aprovechando la capacidad de los modelos para iterar sobre componentes grandes siempre que dispongan de mecanismos claros de verificación.</p><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Prácticas recomendadas para desarrollo con agentes</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Estrategia</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Objetivo</th></tr></thead><tbody><tr><td style=\"padding:12px\">Prompts ambiciosos</td><td style=\"padding:12px\">Aprovechar la capacidad en componentes complejos.</td></tr><tr><td style=\"padding:12px\">Verificación explícita</td><td style=\"padding:12px\">Permitir que el modelo compruebe sus resultados.</td></tr><tr><td style=\"padding:12px\">Pruebas piloto internas</td><td style=\"padding:12px\">Validar el comportamiento en repositorios reales.</td></tr></tbody></table></div><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/\">How autonomous agents are reshaping software engineering</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-01.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html\">Costo por tarea: cómo elegir modelos Gemini y niveles de razonamiento</a></li></ul></div>",
+  "news_published_at": "2026-11-30T17:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "03238a551796f00c920be32d8c91c1c23e17e89c3ddd7bd7fff820f0d8206d0a"
+}

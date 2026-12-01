@@ -1,0 +1,79 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Piero Cipollone y el euro digital: plazos y retos en la entrevista con The Banker",
+    "lead": "El Banco Central Europeo apunta a 2029 para el lanzamiento del euro digital, sujeto a la aprobación legislativa. En una entrevista concedida a The Banker, el miembro del comité ejecutivo Piero Cipollone detalla el calendario, los planes de pruebas y el uso de inteligencia artificial.",
+    "person": "",
+    "facts": [],
+    "image_query": "digital currency payment screen server",
+    "sections": [
+      {
+        "heading": "El calendario del euro digital y la legislación",
+        "paragraphs": [
+          "El Banco Central Europeo mantiene la previsión de lanzar el euro digital en 2029, siempre que la legislación correspondiente esté aprobada antes de finalizar 2026. La normativa europea definirá aspectos clave como el número máximo de cuentas que una persona podrá poseer.",
+          "Sin un marco legal a tiempo, el cronograma previsto por la institución monetaria deberá ajustarse para responder a los requisitos definidos por los legisladores de la eurozona."
+        ]
+      },
+      {
+        "heading": "Hitos de las pruebas piloto",
+        "paragraphs": [
+          "Como parte de los preparativos internos, el plan contempla iniciar una prueba piloto con familiares y amigos en septiembre de 2027. En esta fase participarán unos 40.000 empleados del Eurosistema para verificar el comportamiento del sistema en situaciones reales.",
+          "Las pruebas incluirán pagos persona a persona, transacciones en comercios físicos, sitios de comercio electrónico, aplicaciones móviles y soluciones sin conexión a internet durante aproximadamente un año."
+        ]
+      },
+      {
+        "heading": "Obligaciones para los comercios",
+        "paragraphs": [
+          "El euro digital funcionará como moneda de curso legal, lo que obligará a todos los comercios de Europa a aceptarlo desde el momento de su lanzamiento, desde grandes cadenas hasta pequeños establecimientos.",
+          "Ante las solicitudes del sector minorista que reclaman más tiempo de adaptación, los legisladores evalúan un enfoque escalonado que permita a los comercios sumarse de forma progresiva sin comprometer la operatividad inicial."
+        ]
+      },
+      {
+        "heading": "Tokenización de activos y el proyecto Pontes",
+        "paragraphs": [
+          "La iniciativa Pontes del Eurosistema facilitó recientemente la emisión de un bono nativo digital de mil millones de euros por parte del Mecanismo Europeo de Estabilidad, liquidado en dinero de banco central.",
+          "Esta operación demuestra que la tecnología de registro distribuido puede utilizarse a gran escala, abriendo la puerta a que otros emisores internacionales e instituciones públicas consideren operaciones similares."
+        ]
+      },
+      {
+        "heading": "Inteligencia artificial y llamadas a la innovación",
+        "paragraphs": [
+          "El Banco Central Europeo emplea herramientas de inteligencia artificial para analizar datos de política monetaria, proteger sistemas internos y optimizar los servicios vinculados al euro digital.",
+          "Asimismo, en septiembre se abrió una convocatoria de expresiones de interés dirigida a organizaciones privadas y universidades, recibiendo respuesta de 130 entidades interesadas en explorar aplicaciones como la detección de fraude y pagos condicionales automatizados."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/la-adopcion-de-la-inteligencia.html"
+    ],
+    "claims": [
+      {
+        "claim": "El Banco Central Europeo prevé lanzar el euro digital en 2029 si la legislación está lista a finales de 2026.",
+        "evidence_id": "e-40fcf3449cb8-0"
+      },
+      {
+        "claim": "El Eurosystem iniciará una prueba piloto con 40.000 empleados en septiembre de 2027.",
+        "evidence_id": "e-40fcf3449cb8-997"
+      },
+      {
+        "claim": "El Mecanismo Europeo de Estabilidad emitió un bono digital de mil millones de euros liquidado mediante la iniciativa Pontes.",
+        "evidence_id": "e-40fcf3449cb8-3773"
+      },
+      {
+        "claim": "Un total de 130 bancos, fintechs y universidades respondieron a la convocatoria de interés para explorar usos de la inteligencia artificial.",
+        "evidence_id": "e-40fcf3449cb8-7621"
+      }
+    ]
+  },
+  "topic": {
+    "title": " Piero Cipollone: Interview with The Banker",
+    "sources": [
+      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+    ],
+    "date": "2026-12-01T09:00:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
