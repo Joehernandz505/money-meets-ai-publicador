@@ -27,7 +27,8 @@
     "2026-11-28": 24,
     "2026-11-29": 24,
     "2026-11-30": 24,
-    "2026-12-01": 24
+    "2026-12-01": 24,
+    "2026-12-02": 24
   },
   "records": [
     {
@@ -1168,6 +1169,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-01T09:29:26.314595+00:00",
         "sha256": "26e5ca6b6e1f91fa8bcfac590b61f9fcb71b0dc4da18e7978b2aa1ac3fe81cbc"
+      }
+    },
+    {
+      "id": "7825107118585596717",
+      "key": "ed8089000aff032505c3effc",
+      "day": "2026-12-02",
+      "category": "IA",
+      "news_published_at": "2026-12-01T16:58:29+00:00",
+      "content_sha256": "f6934f1484e1dcd7f5cb8b4c6aef71b0db22f04d9a462e9efb0fabff95930188",
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "retrieved_at": "2026-12-02T12:31:38.062785+00:00",
+          "sha256": "9916363c63b3500ec7616bc1a1f508fae924039897c5a4f1be1ee5149b39824f"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/When_the_model_finally_works.jpg/1280px-When_the_model_finally_works.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:When_the_model_finally_works.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Diegopanzeri",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-02T12:32:26.498984+00:00",
+        "sha256": "dec0c301d48be45aa47295e34284c56994cdfa79ec7de0592d8e30df0d5c698e"
+      }
+    },
+    {
+      "id": "763341929066208028",
+      "key": "a5b20f5c49c2faf2ed9fb25e",
+      "day": "2026-12-02",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-02T01:19:00+00:00",
+      "content_sha256": "fd84daf4a6a45f9c53e2c7f342a90d4434495d5cf8956401e6602583cff41272",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+          "retrieved_at": "2026-12-02T12:33:23.810719+00:00",
+          "sha256": "c2fda10a6bf1262d0eb5949690fa115b061fc601215d16a81a1617da401b5f2d"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Continental_AG_tire_factory_Mittellandkanal_Stoecken_Hannover_Germany_02.jpg/1280px-Continental_AG_tire_factory_Mittellandkanal_Stoecken_Hannover_Germany_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Continental_AG_tire_factory_Mittellandkanal_Stoecken_Hannover_Germany_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Christian A. Schröder ( ChristianSchd )",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-02T12:34:01.491541+00:00",
+        "sha256": "540e03dbfaf677c5e46b93872bf6fa5429b89ae29af0a212ac3b295d3c32a4a6"
       }
     }
   ]

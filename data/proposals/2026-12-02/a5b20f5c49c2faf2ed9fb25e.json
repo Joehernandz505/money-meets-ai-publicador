@@ -1,0 +1,111 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NVIDIA y la IA fisica: infraestructura para la fabricacion en Estados Unidos",
+    "lead": "El directivo de NVIDIA Rev Lebaredian detallo el 1 de diciembre de 2026 en Washington, D.C., como el impulso de la superinteligencia impulsa la creacion de una nueva infraestructura fisica y de fabricacion en Estados Unidos.",
+    "person": "",
+    "facts": [],
+    "image_query": "factory assembly line robots",
+    "sections": [
+      {
+        "heading": "Una nueva fase de la infraestructura fisica",
+        "paragraphs": [
+          "El 1 de diciembre de 2026, durante el evento GTC en Washington, D.C., Rev Lebaredian, vicepresidente de simulacion de IA fisica en NVIDIA, senalo que el proximo gran avance tecnologico sera el paso del ambito digital al fisico. Segun explico, para sostener la superinteligencia a gran escala es indispensable construir una infraestructura material que genere crecimiento y empleo en distintos sectores.",
+          "Los datos expuestos indican que se han invertido mas de 600 mil millones de dolares en infraestructura de superinteligencia en Estados Unidos durante el ultimo ano, lo que representa una cuarta parte del crecimiento del PIB estadounidense en 2025 y respalda la creacion de 5,5 millones de nuevos empleos en el pais."
+        ]
+      },
+      {
+        "heading": "Los tres tipos de fabricas que impulsan el ecosistema",
+        "paragraphs": [
+          "El despliegue industrial se apoya en tres tipos de instalaciones que operan de forma coordinada dentro de Estados Unidos. En primer lugar se encuentran las fundiciones de semiconductores, encargadas de una produccion avanzada de chips que antes se realizaba mayoritariamente en el extranjero y que ahora cuenta con instalaciones activas en Arizona.",
+          "Un segundo grupo se dedica a fabricar componentes y ensamblarlos junto con los semiconductores para dar forma a los sistemas informaticos. Finalmente, el tercer tipo abarca las fabricas orientadas al diseno, la operacion y el control de la automatizacion y los robots en el interior de estos procesos productivos, generando unas 300.000 nuevas plazas de trabajo manufacturero."
+        ]
+      },
+      {
+        "heading": "Integrando humanos y maquinas en el entorno industrial",
+        "paragraphs": [
+          "Hasta ahora, las ganancias en productividad generadas por la computacion se habian concentrado sobre todo en tareas de oficina y conocimiento. La aplicacion de la inteligencia artificial fisica busca trasladar esos beneficios a sectores industriales valorados en unos 100 billones de dolares.",
+          "Esta estrategia pretende dar respuesta a la escasez de personal en el mercado laboral estadounidense, caracterizado por 3,8 millones de puestos de fabricacion sin cubrir y 300.000 empleos vacantes en la construccion. El uso conjunto de operarios humanos y maquinas aspira a optimizar el rendimiento y atender tareas complejas en almacenes y lineas de montaje."
+        ]
+      },
+      {
+        "heading": "Tecnologias de NVIDIA para la robotica y la simulacion",
+        "paragraphs": [
+          "NVIDIA ha desarrollado durante mas de dos decadas una plataforma tecnologica que incluye librerias abiertas como CUDA-X, Omniverse e Isaac, ademas de modelos abiertos como Nemotron, Cosmos y GR00T. Su arquitectura de computacion abarca sistemas destinados a entrenar la inteligencia de los robots, simular entornos virtuales de prueba y ejecutar los procesos en el propio dispositivo.",
+          "Entre los avances presentados figuran el modelo GR00T 2, que alcanza un 95 % de exito en una tarea tras cinco demostraciones, el modelo de navegacion Alpamayo 2 Edge, el chip robotico IGX Thor certificado por TÜV Rheinland y el humanoide de investigacion Agile ONE SN desarrollado junto con Agile Robots para su llegada a principios de 2027."
+        ]
+      },
+      {
+        "heading": "Comparativa de componentes de infraestructura",
+        "paragraphs": [
+          "Una comparacion util para entender este modelo productivo es la division de tareas entre diferentes herramientas de un taller mecanico: cada eslabon cumple una funcion especializada pero requiere del resto para completar el producto final."
+        ],
+        "table": {
+          "caption": "Estructura de fabricacion descrita por NVIDIA.",
+          "headers": [
+            "Tipo de fabrica",
+            "Funcion principal"
+          ],
+          "rows": [
+            [
+              "Semiconductores",
+              "Fabricacion de chips avanzados en ubicaciones como Arizona."
+            ],
+            [
+              "Ensamblaje",
+              "Integracion de componentes y chips en sistemas informaticos."
+            ],
+            [
+              "Automatizacion",
+              "Diseno y operacion de robots dentro del proceso industrial."
+            ]
+          ]
+        }
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Rev Lebaredian announced new open models for humanoid robots and navigation during GTC Washington, D.C., on Tuesday.",
+        "evidence_id": "e-54768d14a12e-0"
+      },
+      {
+        "claim": "More than $600 billion has been invested in U.S. SI infrastructure over the past year.",
+        "evidence_id": "e-54768d14a12e-0"
+      },
+      {
+        "claim": "The investment in SI infrastructure accounted for 25% of U.S. GDP growth in 2025 and supports 5.5 million new American jobs.",
+        "evidence_id": "e-54768d14a12e-0"
+      },
+      {
+        "claim": "The buildout of these factories is creating 300,000 manufacturing jobs.",
+        "evidence_id": "e-54768d14a12e-986"
+      },
+      {
+        "claim": "Pairing humans and machines also helps address a pressing shortage, he said: 3.8 million unfilled manufacturing jobs and 300,000 open construction jobs.",
+        "evidence_id": "e-54768d14a12e-1942"
+      },
+      {
+        "claim": "The NVIDIA IGX Thor robot chip is now safety certified by TÜV Rheinland.",
+        "evidence_id": "e-54768d14a12e-2685"
+      },
+      {
+        "claim": "The Agile ONE SN research humanoid, built with Agile Robots, will arrive in early 2027.",
+        "evidence_id": "e-54768d14a12e-2685"
+      }
+    ]
+  },
+  "topic": {
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "sources": [
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+    ],
+    "date": "2026-12-02T01:19:00+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

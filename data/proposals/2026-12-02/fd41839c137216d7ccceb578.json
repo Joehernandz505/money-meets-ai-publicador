@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "El Banco Central Europeo publica su primer informe de progreso sobre el euro digital",
+    "lead": "El Banco Central Europeo ha presentado los avances de la fase actual del euro digital, detallando la preparación de la prueba piloto prevista para 2027 y la actualización de su normativa provisional.",
+    "person": "",
+    "facts": [],
+    "image_query": "digital currency server infrastructure",
+    "sections": [
+      {
+        "heading": "Progreso y preparativos para el euro digital",
+        "paragraphs": [
+          "El Banco Central Europeo publicó el 2 de diciembre de 2026 el primer informe de progreso sobre la fase actual del proyecto del euro digital, iniciada en noviembre de 2025. Durante este período se han desarrollado cimientos técnicos clave y se han sentado las bases para el pilotaje de la moneda.",
+          "El proyecto busca dotar a la zona del euro de una infraestructura común y accesible para pagos digitales, apoyando tanto la innovación como la estabilidad financiera en la región."
+        ]
+      },
+      {
+        "heading": "Detalles del programa piloto previsto",
+        "paragraphs": [
+          "El organismo europeo ha avanzado en los preparativos de un programa piloto que comenzará en el segundo semestre de 2027. Esta prueba involucrará a personal del Eurosistema como usuarios finales, el propio Banco Central Europeo y 19 bancos centrales nacionales.",
+          "Asimismo, la prueba contará con la colaboración de 36 proveedores de servicios de pago y comercios minoristas de canales físicos y digitales, utilizando una versión beta que operará de forma funcional y técnica muy similar al diseño legislativo previsto."
+        ]
+      },
+      {
+        "heading": "Actualización del marco normativo y técnico",
+        "paragraphs": [
+          "En paralelo al trabajo técnico, el Consejo de la Unión Europea y el Parlamento Europeo han avanzado en las negociaciones trilaterales de su marco legislativo. El Banco Central Europeo completó una versión actualizada de su normativa provisional tras una extensa consulta en el grupo de desarrollo, recibiendo más de 4.000 comentarios del mercado.",
+          "Estas normas buscan garantizar un uso sencillo y consistente en toda la zona del euro, respaldadas por acuerdos sobre estándares abiertos y una propuesta de aplicación accesible."
+        ]
+      },
+      {
+        "heading": "Infraestructura de red y colaboración con el mercado",
+        "paragraphs": [
+          "El desarrollo técnico incluye la creación de una plataforma de servicios común para la emisión y distribución del dinero digital. Se han seleccionado proveedores de redes de conectividad y firmado acuerdos con organizaciones europeas de estandarización.",
+          "El compromiso con los diferentes sectores económicos se ha intensificado, reflejándose en un incremento del diálogo con consumidores, comercios y autoridades públicas durante 2026."
+        ]
+      },
+      {
+        "heading": "Perspectivas de la digitalización monetaria",
+        "paragraphs": [
+          "La implementación de una moneda digital pública pretende servir como base común para la innovación en los pagos europeos, ofreciendo una alternativa respaldada por el banco central.",
+          "Para profundizar en cómo estas tecnologías y los sistemas financieros interactúan a nivel macroeconómico, resulta útil revisar los datos sobre depósitos y dinero disponible que publica periódicamente el Banco Central Europeo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/depositos-plazo-y-dinero-disponible-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html"
+    ],
+    "claims": [
+      {
+        "claim": "El Banco Central Europeo publicó el primer informe de progreso del euro digital el 2 de diciembre de 2026.",
+        "evidence_id": "e-c42d0b97b87b-0"
+      },
+      {
+        "claim": "La prueba piloto del euro digital comenzará en el segundo semestre de 2027.",
+        "evidence_id": "e-c42d0b97b87b-679"
+      },
+      {
+        "claim": "La versión actualizada del Interim Rulebook incorporó la evaluación de más de 4.000 comentarios del mercado.",
+        "evidence_id": "e-c42d0b97b87b-1676"
+      }
+    ]
+  },
+  "topic": {
+    "title": " ECB publishes new digital euro progress report ",
+    "sources": [
+      "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+    ],
+    "date": "2026-12-02T10:00:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

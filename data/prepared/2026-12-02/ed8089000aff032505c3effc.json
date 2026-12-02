@@ -1,0 +1,210 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Verificacion de literatura cientifica con Google Antigravity",
+    "lead": "Google DeepMind presento nuevas funciones en su banco de trabajo Antigravity orientadas a curar conjuntos de datos cientificos y verificar citas bibliograficas con mayor precision.",
+    "person": "",
+    "facts": [],
+    "image_query": "research laboratory computer screen",
+    "sections": [
+      {
+        "heading": "Nuevas herramientas para la literatura cientifica",
+        "paragraphs": [
+          "El 1 de diciembre de 2026, DeepMind anuncio la incorporacion de dos herramientas dentro del plugin Scientific Literature en su banco de trabajo Antigravity: Dataset Curator y Citation Checker. Estas funciones estan disenadas para ayudar a los investigadores a procesar grandes volumenes de documentos academicos y reducir el tiempo dedicado a tareas manuales repetitivas.",
+          "La literatura cientifica acumulada es fundamental antes de disenar ensayos o modelos de aprendizaje automatico, pero la revision manual de millones de articulos anuales representa un cuello de botella importante debido a que las mediciones clave suelen encontrarse dispersas en tablas, figuras y archivos complementarios."
+        ]
+      },
+      {
+        "heading": "Curacion de datos y trazabilidad con Dataset Curator",
+        "paragraphs": [
+          "Dataset Curator extrae y combina datos cuantitativos y cualitativos de archivos PDF, figuras y materiales complementarios en formato Excel o XML. El sistema permite a los cientificos y agentes disenar esquemas JSON personalizados para capturar valores normalizados junto con sus coordenadas exactas de origen, facilitando la verificacion posterior.",
+          "Durante las pruebas comparativas con doce conjuntos de datos expertos formados por 1,036 articulos, el modelo Gemini 4 Carbon alcanzo una precision global F1 de 0.65 con un costo promedio de aproximadamente 1.05 dolares por documento, mientras que el modelo Neon obtuvo un rendimiento similar de 0.63 F1 por cerca de 0.38 dolares por documento."
+        ],
+        "quote": {
+          "text": "Dataset Curator: Extracts and combines both quantitative and qualitative data",
+          "source_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "credit": "DeepMind Blog"
+        }
+      },
+      {
+        "heading": "Auditoria de bibliografias con Citation Checker",
+        "paragraphs": [
+          "El componente Citation Checker audita articulos cientificos mediante la verificacion de entradas bibliograficas frente a bases de datos autorizadas como CrossRef y OpenAlex, comprobando ademas si el texto citado respalda logicamente cada afirmacion realizada en el documento principal.",
+          "En las evaluaciones sobre la existencia de referencias utilizando 17 articulos con 969 entradas totales, la herramienta logro una precision del 90.2 por ciento y una recuperacion del 70.1 por ciento. Asimismo, la verificacion de afirmaciones atribuidas alcanzo una precision del 95.1 por ciento en el modelo Carbon."
+        ]
+      },
+      {
+        "heading": "Recuperacion eficiente de documentos abiertos",
+        "paragraphs": [
+          "Para complementar la busqueda de informacion, la funcion Paper Finder emplea un flujo basado en scripts que consulta repositorios abiertos utilizando diversos identificadores como DOIs, PMIDs o arXiv IDs. El sistema respeta los limites de velocidad mediante credenciales opcionales y evita consumir recursos innecesarios en contenidos restringidos.",
+          "Cuando una publicacion se encuentra detras de un muro de pago, el agente notifica al usuario en lugar de intentar accesos no autorizados, integrandose directamente en los flujos de trabajo de curacion y revision bibliografica."
+        ]
+      },
+      {
+        "heading": "Disponibilidad y colaboracion en Antigravity",
+        "paragraphs": [
+          "Las capacidades de Dataset Curator, Citation Checker y Paper Finder ya se encuentran disponibles en Google Antigravity. Los usuarios pueden descargar la aplicacion e instalar el plugin correspondiente desde el mercado de personalizaciones o acceder mediante cuentas empresariales con credenciales de Google Cloud.",
+          "Esta evolucion en las herramientas de asistencia busca mantener a los investigadores conectados con la evidencia primaria mediante visores interactivos, complementando su criterio experto sin pretender reemplazarlo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/gemini-notebook-como-investigar-con-tus.html"
+    ],
+    "claims": [
+      {
+        "claim": "DeepMind presento nuevas funciones de literatura cientifica en Antigravity el 1 de diciembre de 2026.",
+        "evidence_id": "e-642f48baf720-0",
+        "source_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "quote": "December 1, 2026 Science Accurate scientific data curation and citation verification with Google Antigravity Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl Explore Science on Google Antigravity Share To help researchers spend less time combing through documents and more time advancing scientific discovery, we are introducing new Scientific Literature customizations in Antigravity , our agentic science workbench. Scientific literature is humanity’s cumulative record of knowledge and discovery. Before designing a wet-lab assay, training a new machine learning model, or testing a clinical hypothesis, researchers turn to the literature to check new ideas against the existing peer-reviewed evidence. Yet with millions of papers published each year, working with literature has become a time-consuming task that can present a major bottleneck in the scientific discovery process. Critical measurements can be buried in prose, figures, and supplementary spreadsheets. ",
+        "source_start": 0,
+        "source_end": 994
+      },
+      {
+        "claim": "Gemini 4 Carbon en Google Antigravity alcanza una precision de 0.65 F1 a un costo promedio de 1.05 dolares por articulo.",
+        "evidence_id": "e-642f48baf720-5649",
+        "source_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "quote": "Multi-paper batch curation accuracy (mean F1) across 12 expert-curated scientific benchmarks (1,036 papers) spanning the natural, physical, and social sciences (see whitepaper for details). Gemini 4 Carbon on Google Antigravity achieves high overall accuracy (0.65 F1) at an average cost of ~$1.05 per paper with Neon performing nearly as well for a fraction of the cost (0.63 F1, ~$0.38 per paper). API costs reflect standard public list prices as of Dec 1, 2026 (including prompt caching and thinking tokens, excluding harness pricing for Google Antigravity, Claude Code or OpenAI Codex-see whitepaper for details). We saw that multi-paper curation accuracy has improved massively with the most recent Gemini 4 models. Carbon maximizes accuracy (0.65 F1, ~$1.05 per paper) while Neon provides excellent and economical performance (0.63 F1, ~$0.38 per paper) . ",
+        "source_start": 5649,
+        "source_end": 6511
+      },
+      {
+        "claim": "El modulo Citation Checker evalua referencias bibliograficas frente a bases de datos como CrossRef y OpenAlex.",
+        "evidence_id": "e-642f48baf720-9988",
+        "source_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "quote": "The workflow: Two-tier auditing for existence and entailment Suppose an author or reviewer wants to audit a paper manuscript containing 60 references and over 100 in-text claims during the submission or publication stages. The agent uses the underlying Citation Checker skill to extract every bibliography entry and in-text claim, and run a two-tier audit: Reference Existence Check: Compares each bibliographical reference against the closest matching results in CrossRef, OpenAlex, and standard Web Search to flag potential inconsistencies which may need to be fixed. Claim Entailment Check: Fetches available open-access full texts for matched references and tests whether the cited paper supports the claims that are attributed to it. Interactive auditing in the Citation Check Viewer The Citation Check Viewer allows users to visualize the results of both the Reference Existence and Claim Attribution checks in an interactive viewer, building on top of the context of their original PDF. ",
+        "source_start": 9988,
+        "source_end": 10982
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "ed8089000aff032505c3effc",
+  "sources": [
+    {
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "title": "Google Antigravity: Agentic Scientific Literature Workflows — Google DeepMind",
+      "text": "December 1, 2026 Science Accurate scientific data curation and citation verification with Google Antigravity Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl Explore Science on Google Antigravity Share To help researchers spend less time combing through documents and more time advancing scientific discovery, we are introducing new Scientific Literature customizations in Antigravity , our agentic science workbench. Scientific literature is humanity’s cumulative record of knowledge and discovery. Before designing a wet-lab assay, training a new machine learning model, or testing a clinical hypothesis, researchers turn to the literature to check new ideas against the existing peer-reviewed evidence. Yet with millions of papers published each year, working with literature has become a time-consuming task that can present a major bottleneck in the scientific discovery process. Critical measurements can be buried in prose, figures, and supplementary spreadsheets. Verifying every reference and claim against primary sources is tedious. Even retrieving complete papers to extract measurements and verify claims can be slow and brittle when performed at scale. Our two new Literature customizations are now available as part of the Scientific Literature plugin, a suite of skills and visualizers for interacting with papers and preprints. The new customizations are built around strict provenance and traceability and aim to support scientists by enhancing human-agent collaboration: Dataset Curator: Extracts and combines both quantitative and qualitative data across PDFs, figures, and supplementary materials. It condenses weeks of manual spreadsheet curation into hours, while linking extracted data points directly to their sources in the papers for easy provenance tracking. Citation Checker: Audits scientific papers by verifying bibliography entries against authoritative databases and checking whether the cited work's text logically supports each in-text claim. It helps authors, reviewers, and readers catch potentially hallucinated references and ungrounded attributions. To support both of these and other literature-based journeys on Antigravity, we are also improving agentic capabilities to retrieve open-access PDFs, XMLs, figures, and supplements across open repositories with the Paper Finder skill. This programmatic retrieval cascade consistently and efficiently retrieves the context scientists need, while respecting rate limits. Dataset Curator: Turning unstructured papers into verifiable datasets Valuable data is trapped across text, figures, and supplements Training and evaluating ML models, conducting meta-analyses, and updating biological databases all require structured data from hundreds of studies. Yet key measurements, from viral neutralization titers to crop nutrient profiles, are scattered across text, figures, PDF tables, and multi-tab Excel supplements, often using inconsistent units and terminology. Manual curation takes hundreds of expert hours, while out-of-the-box LLMs and ad-hoc scripts make silent schema assumptions on open-ended prompts, stop after reading only an abstract, fail to reach for supplementary files (such as .xlsx or .cif archives) or secondary workbook tabs, and drop rows when PDF tables span page breaks. With the latest models and customizations in Antigravity, dataset curation with Gemini is more accurate, scalable and trustworthy than ever before. The workflow: Parallel extraction with provenance verification To illustrate how this works in practice, imagine researchers analyzing carbon sequestration patterns across forest plantations using published field studies. (What the agent does): First, the scientist and agent jointly design and refine the target JSON schema, agreeing on the exact measurements, units, experimental conditions, and ontology mappings to capture. The orchestrator fetches full texts and supplements, either open access online or user uploaded. Parallel subagents are then dispatched across batches of papers. Each subagent extracts both the normalized value and its exact verbatim string, page, and table/figure or spreadsheet cell coordinates for provenance verification. Automatic verification in the Curated Dataset Viewer The Curated Dataset Viewer brings this collaboration into one interactive workspace: scientists can inspect the curated dataset as rows stream in, track the live stage of curation, and review further details about the papers used-before refining via chat or exporting to CSV or Excel (.xlsx). Provenance verification is central to agent-scientist collaboration when validating the quality of extracted data. Built-in verification deterministically checks that every curated item matches its assigned source text or figure. The viewer helps users validate the quality of extracted data by clicking any cell to jump straight to its highlighted bounding box in the source paper, allowing for precise confirmation and understanding of the context surrounding the data. Clicking any extracted cell in the Curated Dataset Viewer opens the exact page with a bounding box surrounding the data in the source paper. Performance metrics To rigorously evaluate agentic systems in reproducing expert-curated datasets without LLM auto-raters, we benchmarked models and agent harnesses across 12 manually curated benchmarks (1,036 papers) from the natural, physical, and social sciences. Each benchmark programmatically scores precision, recall, and F1 on quantitative and categorical ground-truth fields—such as enzyme kinetic constants, crystal dimensions, exoplanet masses, and economic elasticities. Multi-paper batch curation accuracy (mean F1) across 12 expert-curated scientific benchmarks (1,036 papers) spanning the natural, physical, and social sciences (see whitepaper for details). Gemini 4 Carbon on Google Antigravity achieves high overall accuracy (0.65 F1) at an average cost of ~$1.05 per paper with Neon performing nearly as well for a fraction of the cost (0.63 F1, ~$0.38 per paper). API costs reflect standard public list prices as of Dec 1, 2026 (including prompt caching and thinking tokens, excluding harness pricing for Google Antigravity, Claude Code or OpenAI Codex-see whitepaper for details). We saw that multi-paper curation accuracy has improved massively with the most recent Gemini 4 models. Carbon maximizes accuracy (0.65 F1, ~$1.05 per paper) while Neon provides excellent and economical performance (0.63 F1, ~$0.38 per paper) . Both models more thoroughly parse full texts and supplements, while filtering non-target records and addressing earlier models' frequent omissions of .cif or .xlsx files. Qualitatively, we have also seen strong results in real-world scientific workflows. Slide 1 of 5 “In 2021, we published RefPlantNLR, a database of 481 experimentally validated plant immune receptors that took a year to compile by hand. With Dataset Curator, I added 410 receptors in less than a week, fitting the work around travel and meetings: 254 from five years of new papers and 156 from patent filings. That’s an 85% expansion, bringing the total to 891 and extending coverage to previously unrepresented plant orders. It gives us a much richer resource for understanding and engineering plant immunity.” Sophien Kamoun Professor, The Sainsbury Laboratory “We’ve been using Dataset Curator to expand our existing FoodSeq reference database (3,688 records / 3,618 species) with foods documented to be eaten by humans across peer-reviewed literature and institutional sources. Soon it was scanning a thousand papers without issue—extracting 18,574 records across 354 sources and adding 7,663 new species, bringing our combined database to 22,262 verified records across 11,281 unique biological species. I loved the Curated Dataset Viewer tool! It made it extremely easy to verify entries in the database and check the provenance of each entry.” Sarah Brown Ph.D., Postdoctoral Associate, Edible Atlas at Duke University “I could simply describe what I wanted, such as the paper, the figure and the fields, and get back a structured dataset. For a crop like bambara groundnut, where the data is scattered across papers and old project reports, that is exactly the kind of help we need.” Sean Mayes Professor, University of Nottingham “We are currently building SharkipediaBenchmark, an automated dual-reader scientific literature extraction benchmark evaluating frontier models on extracting structured shark and ray life-history parameters (age, growth, maturity, and reproduction) from ~250 peer-reviewed PDFs. In our pilot evaluations on 26 development papers (with a view to eventually ingesting the full corpus of 10K papers once we get the extraction process working reliably), Gemini 4 Argon achieved 0.944 recall on primary trait records.” Nick Dulvy Professor, Simon Fraser University “Curating robust and open infectious disease datasets is the backbone for understanding biological processes and opens the possibility for designing therapeutic interventions. Antigravity provably supercharges this work.” Bernardo Gutierrez Postdoctoral Associate, University of Oxford Read about our comprehensive methodology, benchmark suite, and comparative genomics case study in our whitepaper . Citation Checker: Automated bibliography and claim verification Catching citation errors and ungrounded claims Scientific credibility relies on accurate citations. Yet as publication volume grows and generative AI enters writing workflows, authors, peer reviewers, and readers face two increasing risks: bibliographic hallucinations (non-existent or mismatched references) and ungrounded claim attributions (citing a real paper that does not logically support the stated claim). Manually cross-checking dozens of references and hunting for supporting passages across cited PDFs can take many hours. We can reliably condense these hours of review into minutes with our Citation Checker skill in Antigravity. The workflow: Two-tier auditing for existence and entailment Suppose an author or reviewer wants to audit a paper manuscript containing 60 references and over 100 in-text claims during the submission or publication stages. The agent uses the underlying Citation Checker skill to extract every bibliography entry and in-text claim, and run a two-tier audit: Reference Existence Check: Compares each bibliographical reference against the closest matching results in CrossRef, OpenAlex, and standard Web Search to flag potential inconsistencies which may need to be fixed. Claim Entailment Check: Fetches available open-access full texts for matched references and tests whether the cited paper supports the claims that are attributed to it. Interactive auditing in the Citation Check Viewer The Citation Check Viewer allows users to visualize the results of both the Reference Existence and Claim Attribution checks in an interactive viewer, building on top of the context of their original PDF. Your browser does not support the video tag. The Citation Check Viewer highlights claims and references on the manuscript PDF and surfaces verbatim evidence to support the classification. Reference Existence : The goal of the check is to alert users to problematic references ( Major inconsistency ) or those with minor discrepancies in attributes such as journal, version, etc. ( Minor inconsistency ). Users may filter references in each category and investigate any inconsistencies found. If users observe a true discrepancy in their original paper, they can use the correctly formatted reference directly. Claim Entailment : The Citation Check Viewer shows claims associated with their references, alongside the context supporting the claim in the cited reference full text. The system invites users to further review ‘Inconclusive’ claims where no conclusive supporting evidence could be found by the agent. Reference full texts can be retrieved if available as open-access online or uploaded directly by the user. Human-agent collaboration is key to effective use of the audit. Verifying whether a nuanced claim is genuinely supported by a cited reference is often a fuzzy task that requires domain judgment. There are often many different versions of a published work with slight variations in each one. Rather than replacing human judgment, our goal is to help researchers work alongside the agent to make these checks for themselves. Performance metrics To evaluate reference existence checks, we sampled 17 papers (8 problematic flagged by GPTZero and 9 published ICLR 2026 controls) containing 969 total references (74 problematic + 895 valid). Using Gemini 4 Argon, our Citation Checker achieves 90.2% (± 0.7%) precision and 70.1% (± 1.8%) recall . The claim entailment check is broken into two primitives: Attributed Claim Identification: Distilling the verbatim claims into verifiable attributed claims with context. Gemini 4 Carbon performance on this task was 74.1% precision and 90.8% recall, and 89.1% groundedness in the citing paper. Attributed Claim Verification: Determining whether each stated attributed claim is relevant or logically supported by the matched source material. Gemini 4 Carbon performance on this task was 95.1% precision and 76.2% recall, with 86.0% accuracy, reaching saturation with respect to inter-rater agreement. We have already seen researchers find value in our Citation Checker skill. Slide 1 of 4 “I put Citation Checker to the test as an author, thesis examiner, and course instructor—and it caught both ungrounded claims and subtle reference errors easy to miss by hand. On my own manuscript draft, checking full-text PDFs pinpointed 2 of 14 references with weak claims. Auditing a 49-reference MSc thesis I had graded manually flagged an unpublished submission and four inconsistencies that escaped my evaluation. It even scaled effortlessly to verifying citations across 33 student projects.” Cumhur Erkut Dr. Sc. (Tech), Associate Professor, Aalborg University Copenhagen “Antigravity’s Citation Checker is a major step up from opaque terminal-based agents at assisting with verifying references. It enables me to systematically catch inconsistencies and habitual co-citations where only one of the cited papers supports a claim. I especially like the Citations Viewer, which lets me inspect claims in a PDF directly alongside the relevant passage in the cited source.” Melih Barsbey Postdoctoral Research Associate, Imperial College London “It’s a super useful tool that helps me describe my work more clearly, distinguish my contributions from previous work, and identify ambiguities or unintentional oversights, such as overlooking relevant literature. Overall, it has helped me improve the clarity and quality of my work, and I would certainly continue using it.” Çağatay Yıldız Postdoctoral Researcher, University of Tübingen “My PhD work in cancer involves evaluating 39 clinical trials in WHO ICTRP and ClinicalTrials.gov to support prospective in silico neoantigen discovery for small cell lung cancer in East Africa. Citation Checker helped me analyze and accurately verify 69 references and 129 scientific claims in my paper in minutes, an undertaking that would otherwise take days manually. I have no doubt this will allow me to commit more time to the actual science, resulting in higher-quality results.” Eva Akurut PhD Student, African Center of Excellence in Bioinformatics and Data-Intensive Sciences, Makerere University Further details and evaluations of individual components are described in our accompanying whitepaper . Efficient, responsible literature retrieval Retrieving open-access full texts, figures, and supplements across varied identifiers (DOIs, PMIDs, PMCIDs, arXiv IDs, titles) requires responsible rate limiting to respect web infrastructure and prevent token waste from unguided AI browsing. The new Paper Finder skill employs a script-based pipeline that calls agents only when necessary, minimizing token usage. On initial setup, Paper Finder configures optional polite-pool credentials (e.g., OpenAlex API keys or Unpaywall/NCBI emails) to manage rate limits and identification. If a requested publication only exists behind a paywall or login screen, the agent is instructed to notify the user and not attempt to access this content. Available for general agent use in Antigravity, it also integrates into dataset curation and citation checking workflows. Advancing trustworthy, literature-grounded science Dataset Curator and Citation Checker bring rigorous literature workflows to Google Antigravity — pairing automated extraction, auditing, and retrieval with interactive viewers that keep scientists connected to primary evidence. This release is just the beginning: we are continuing to work on scaling literature-based workflows, expanding responsible access to open scientific corpora, and deepening interactive collaboration between scientists and agents. The Dataset Curator, Citation Checker, and Paper Finder skills are available on Google Antigravity today. Download the Antigravity App and install the Scientific Literature Plugin from the Science Shelf in the Customizations Marketplace to start using these skills. You can also get started with Dataset Curator and Citation Checker as an Enterprise user on Antigravity, by choosing “Use Business Account” and logging into the app with your Google Cloud credentials. If you’d like to explore other literature-related workflows in Antigravity, check out Document Review in Teamwork , first announced in Teamwork: When AI Becomes a Research Partner . Built on Antigravity’s multi-agent orchestration framework, Document Review breaks uploaded PDF or LaTeX manuscripts into logical sections, dispatches parallel agents to critique each section from multiple angles, and spot-checks reported issues directly against the source pages before synthesizing a prioritized review report. Document Review is an Antigravity implementation of Google Deep Review , Google’s broader agentic AI system for technical document verification that has delivered feedback on more than 16,000 manuscripts across flagship computer science and machine learning conferences. Explore Science on Google Antigravity Acknowledgments We thank the team members and contributors across Dataset Curator, Citation Checker, Impact Accelerator, and Google Antigravity for Science: Kathryn Tunyasuvunakool, Karl Kremling, Silu Tang, Elias Hariz, Elisa Wong, Mouad Naciri, Ashley Mosuro, Victoria Johnston, Becky Evangelakos, Nigel Leung, Abi Ramanan, Sailesh Pati, Charlie Taylor, Taylor Applebaum, Josh Abramson, Doug Fritz, Filip Radlinski, Sam Blackwell, James King, Jack Mason, Agata Laydon, Roz Onions, Anna Trostanetski, Richard Green, Artem Sobolev, Ottavia Bertolli, Joshua Pan, Massimiliano Ciaramita, Zoi Tsangalidou, Sukhdeep Singh, Ngân Vũ, Uchechi Okereke, Rebecca Bland, Alex Wilkins, Chris Kwaku-Abdullahi, Rajesh Jayaram, Santiago Balseiro, Vincent Cohen-Addad, Drew Tyler, Yunhan Xu, Sebastian Nowozin, and Pushmeet Kohli, as well as our research collaborators at the Pandemic Sciences Institute, The Sainsbury Laboratory, Crops For the Future (and Sean Mayes at University of Nottingham), and Duke University. Bibliography Paper in view in Curated Dataset Viewer example: “ Thinning Effects on Biomass and Carbon Stock for Young Taiwania Plantations ” by Jiunn-Cheng Lin, Chih-Ming Chiu, Yu-Jen Lin, and Wan-Yu Liu, Scientific Reports 8, 3070 (2018) ( PMC5814411 ), © The Author(s) 2018, licensed under CC BY 4.0 . Paper in view in Citation Check Viewer example: “ Google DeepMind Science Skills for Antigravity: Towards efficient and reliable scientific workflows. ” Taylor Applebaum, et al. Google DeepMind, May 2026.",
+      "published_at": "2026-12-01T17:00:00+00:00",
+      "retrieved_at": "2026-12-02T12:31:38.062785+00:00",
+      "sha256": "9916363c63b3500ec7616bc1a1f508fae924039897c5a4f1be1ee5149b39824f"
+    }
+  ],
+  "image": {
+    "topic": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/When_the_model_finally_works.jpg/1280px-When_the_model_finally_works.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:When_the_model_finally_works.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Diegopanzeri",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Fotografía en blanco y negro de un investigador en su oficina celebrando frente a pantallas de ordenador con datos científicos y un mapa mundial en la pared, ilustrando la curación de datos y verificación de citas con Google Antigravity.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-02T12:32:26.498984+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2023-12-20 15:06:07",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "When the model finally works",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Marine biologists|Biologists from Italy|Data modeling|Computer scientists from Italy|Marine research laboratories and stations|Self-published work|Images from Wiki Science Competition 2023 in Italy|Uploaded via Campaign:wsc-it|Images of people in science from Wiki Science Competition 2023",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "When the model finally works, I'm sitting in my little office, winter is just around the corner.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2023-12-20",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "Diegopanzeri",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "dec0c301d48be45aa47295e34284c56994cdfa79ec7de0592d8e30df0d5c698e"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">Google DeepMind presento nuevas funciones en su banco de trabajo Antigravity orientadas a curar conjuntos de datos cientificos y verificar citas bibliograficas con mayor precision.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/When_the_model_finally_works.jpg/1280px-When_the_model_finally_works.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Fotografía en blanco y negro de un investigador en su oficina celebrando frente a pantallas de ordenador con datos científicos y un mapa mundial en la pared, ilustrando la curación de datos y verificación de citas con Google Antigravity.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Diegopanzeri, vía <a href=\"https://commons.wikimedia.org/wiki/File:When_the_model_finally_works.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Nuevas herramientas para la literatura cientifica</h2><p>El 1 de diciembre de 2026, DeepMind anuncio la incorporacion de dos herramientas dentro del plugin Scientific Literature en su banco de trabajo Antigravity: Dataset Curator y Citation Checker. Estas funciones estan disenadas para ayudar a los investigadores a procesar grandes volumenes de documentos academicos y reducir el tiempo dedicado a tareas manuales repetitivas.</p><p>La literatura cientifica acumulada es fundamental antes de disenar ensayos o modelos de aprendizaje automatico, pero la revision manual de millones de articulos anuales representa un cuello de botella importante debido a que las mediciones clave suelen encontrarse dispersas en tablas, figuras y archivos complementarios.</p><h2>Curacion de datos y trazabilidad con Dataset Curator</h2><p>Dataset Curator extrae y combina datos cuantitativos y cualitativos de archivos PDF, figuras y materiales complementarios en formato Excel o XML. El sistema permite a los cientificos y agentes disenar esquemas JSON personalizados para capturar valores normalizados junto con sus coordenadas exactas de origen, facilitando la verificacion posterior.</p><p>Durante las pruebas comparativas con doce conjuntos de datos expertos formados por 1,036 articulos, el modelo Gemini 4 Carbon alcanzo una precision global F1 de 0.65 con un costo promedio de aproximadamente 1.05 dolares por documento, mientras que el modelo Neon obtuvo un rendimiento similar de 0.63 F1 por cerca de 0.38 dolares por documento.</p><blockquote style=\"border-left:4px solid #c8f750;padding:16px 22px;margin:28px 0;background:#edf1e8\"><p>Dataset Curator: Extracts and combines both quantitative and qualitative data</p><footer><a href=\"https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/\">DeepMind Blog</a></footer></blockquote><h2>Auditoria de bibliografias con Citation Checker</h2><p>El componente Citation Checker audita articulos cientificos mediante la verificacion de entradas bibliograficas frente a bases de datos autorizadas como CrossRef y OpenAlex, comprobando ademas si el texto citado respalda logicamente cada afirmacion realizada en el documento principal.</p><p>En las evaluaciones sobre la existencia de referencias utilizando 17 articulos con 969 entradas totales, la herramienta logro una precision del 90.2 por ciento y una recuperacion del 70.1 por ciento. Asimismo, la verificacion de afirmaciones atribuidas alcanzo una precision del 95.1 por ciento en el modelo Carbon.</p><h2>Recuperacion eficiente de documentos abiertos</h2><p>Para complementar la busqueda de informacion, la funcion Paper Finder emplea un flujo basado en scripts que consulta repositorios abiertos utilizando diversos identificadores como DOIs, PMIDs o arXiv IDs. El sistema respeta los limites de velocidad mediante credenciales opcionales y evita consumir recursos innecesarios en contenidos restringidos.</p><p>Cuando una publicacion se encuentra detras de un muro de pago, el agente notifica al usuario en lugar de intentar accesos no autorizados, integrandose directamente en los flujos de trabajo de curacion y revision bibliografica.</p><h2>Disponibilidad y colaboracion en Antigravity</h2><p>Las capacidades de Dataset Curator, Citation Checker y Paper Finder ya se encuentran disponibles en Google Antigravity. Los usuarios pueden descargar la aplicacion e instalar el plugin correspondiente desde el mercado de personalizaciones o acceder mediante cuentas empresariales con credenciales de Google Cloud.</p><p>Esta evolucion en las herramientas de asistencia busca mantener a los investigadores conectados con la evidencia primaria mediante visores interactivos, complementando su criterio experto sin pretender reemplazarlo.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/\">Google Antigravity: Agentic Scientific Literature Workflows — Google DeepMind</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-02.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html\">La IA entra en la investigación médica: qué puede aportar y qué debe demostrar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/gemini-notebook-como-investigar-con-tus.html\">Gemini Notebook: cómo investigar con tus fuentes sin perder el criterio</a></li></ul></div>",
+  "news_published_at": "2026-12-01T16:58:29+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "dc2122d8d654ca3f06f6b07161effdbaa0a09866b2e3e6df02b643e3661b94f4"
+}

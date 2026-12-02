@@ -1,0 +1,286 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NVIDIA y la IA fisica: infraestructura para la fabricacion en Estados Unidos",
+    "lead": "El directivo de NVIDIA Rev Lebaredian detallo el 1 de diciembre de 2026 en Washington, D.C., como el impulso de la superinteligencia impulsa la creacion de una nueva infraestructura fisica y de fabricacion en Estados Unidos.",
+    "person": "",
+    "facts": [],
+    "image_query": "factory assembly line robots",
+    "sections": [
+      {
+        "heading": "Una nueva fase de la infraestructura fisica",
+        "paragraphs": [
+          "El 1 de diciembre de 2026, durante el evento GTC en Washington, D.C., Rev Lebaredian, vicepresidente de simulacion de IA fisica en NVIDIA, senalo que el proximo gran avance tecnologico sera el paso del ambito digital al fisico. Segun explico, para sostener la superinteligencia a gran escala es indispensable construir una infraestructura material que genere crecimiento y empleo en distintos sectores.",
+          "Los datos expuestos indican que se han invertido mas de 600 mil millones de dolares en infraestructura de superinteligencia en Estados Unidos durante el ultimo ano, lo que representa una cuarta parte del crecimiento del PIB estadounidense en 2025 y respalda la creacion de 5,5 millones de nuevos empleos en el pais."
+        ]
+      },
+      {
+        "heading": "Los tres tipos de fabricas que impulsan el ecosistema",
+        "paragraphs": [
+          "El despliegue industrial se apoya en tres tipos de instalaciones que operan de forma coordinada dentro de Estados Unidos. En primer lugar se encuentran las fundiciones de semiconductores, encargadas de una produccion avanzada de chips que antes se realizaba mayoritariamente en el extranjero y que ahora cuenta con instalaciones activas en Arizona.",
+          "Un segundo grupo se dedica a fabricar componentes y ensamblarlos junto con los semiconductores para dar forma a los sistemas informaticos. Finalmente, el tercer tipo abarca las fabricas orientadas al diseno, la operacion y el control de la automatizacion y los robots en el interior de estos procesos productivos, generando unas 300.000 nuevas plazas de trabajo manufacturero."
+        ]
+      },
+      {
+        "heading": "Integrando humanos y maquinas en el entorno industrial",
+        "paragraphs": [
+          "Hasta ahora, las ganancias en productividad generadas por la computacion se habian concentrado sobre todo en tareas de oficina y conocimiento. La aplicacion de la inteligencia artificial fisica busca trasladar esos beneficios a sectores industriales valorados en unos 100 billones de dolares.",
+          "Esta estrategia pretende dar respuesta a la escasez de personal en el mercado laboral estadounidense, caracterizado por 3,8 millones de puestos de fabricacion sin cubrir y 300.000 empleos vacantes en la construccion. El uso conjunto de operarios humanos y maquinas aspira a optimizar el rendimiento y atender tareas complejas en almacenes y lineas de montaje."
+        ]
+      },
+      {
+        "heading": "Tecnologias de NVIDIA para la robotica y la simulacion",
+        "paragraphs": [
+          "NVIDIA ha desarrollado durante mas de dos decadas una plataforma tecnologica que incluye librerias abiertas como CUDA-X, Omniverse e Isaac, ademas de modelos abiertos como Nemotron, Cosmos y GR00T. Su arquitectura de computacion abarca sistemas destinados a entrenar la inteligencia de los robots, simular entornos virtuales de prueba y ejecutar los procesos en el propio dispositivo.",
+          "Entre los avances presentados figuran el modelo GR00T 2, que alcanza un 95 % de exito en una tarea tras cinco demostraciones, el modelo de navegacion Alpamayo 2 Edge, el chip robotico IGX Thor certificado por TÜV Rheinland y el humanoide de investigacion Agile ONE SN desarrollado junto con Agile Robots para su llegada a principios de 2027."
+        ]
+      },
+      {
+        "heading": "Comparativa de componentes de infraestructura",
+        "paragraphs": [
+          "Una comparacion util para entender este modelo productivo es la division de tareas entre diferentes herramientas de un taller mecanico: cada eslabon cumple una funcion especializada pero requiere del resto para completar el producto final."
+        ],
+        "table": {
+          "caption": "Estructura de fabricacion descrita por NVIDIA.",
+          "headers": [
+            "Tipo de fabrica",
+            "Funcion principal"
+          ],
+          "rows": [
+            [
+              "Semiconductores",
+              "Fabricacion de chips avanzados en ubicaciones como Arizona."
+            ],
+            [
+              "Ensamblaje",
+              "Integracion de componentes y chips en sistemas informaticos."
+            ],
+            [
+              "Automatizacion",
+              "Diseno y operacion de robots dentro del proceso industrial."
+            ]
+          ]
+        }
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Rev Lebaredian announced new open models for humanoid robots and navigation during GTC Washington, D.C., on Tuesday.",
+        "evidence_id": "e-54768d14a12e-0",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "quote": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually build physical things inside the physical world to power it,” Lebaredian said. Super intelligence (SI) runs on energy, and producing it at scale requires a massive infrastructure buildout , one that creates jobs and opens up growth across industries, he explained. Read All NVIDIA GTC Washington, D.C., Announcements More than $600 billion has been invested in U.S. SI infrastructure over the past year, accounting for 25% of U.S. GDP growth in 2025, and the buildout supports 5.5 million new American jobs. This also expands what can be built, he said, as SI moves from knowledge work to the factory floor and helps reimagine industries. ",
+        "source_start": 0,
+        "source_end": 986
+      },
+      {
+        "claim": "More than $600 billion has been invested in U.S. SI infrastructure over the past year.",
+        "evidence_id": "e-54768d14a12e-0",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "quote": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually build physical things inside the physical world to power it,” Lebaredian said. Super intelligence (SI) runs on energy, and producing it at scale requires a massive infrastructure buildout , one that creates jobs and opens up growth across industries, he explained. Read All NVIDIA GTC Washington, D.C., Announcements More than $600 billion has been invested in U.S. SI infrastructure over the past year, accounting for 25% of U.S. GDP growth in 2025, and the buildout supports 5.5 million new American jobs. This also expands what can be built, he said, as SI moves from knowledge work to the factory floor and helps reimagine industries. ",
+        "source_start": 0,
+        "source_end": 986
+      },
+      {
+        "claim": "The investment in SI infrastructure accounted for 25% of U.S. GDP growth in 2025 and supports 5.5 million new American jobs.",
+        "evidence_id": "e-54768d14a12e-0",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "quote": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually build physical things inside the physical world to power it,” Lebaredian said. Super intelligence (SI) runs on energy, and producing it at scale requires a massive infrastructure buildout , one that creates jobs and opens up growth across industries, he explained. Read All NVIDIA GTC Washington, D.C., Announcements More than $600 billion has been invested in U.S. SI infrastructure over the past year, accounting for 25% of U.S. GDP growth in 2025, and the buildout supports 5.5 million new American jobs. This also expands what can be built, he said, as SI moves from knowledge work to the factory floor and helps reimagine industries. ",
+        "source_start": 0,
+        "source_end": 986
+      },
+      {
+        "claim": "The buildout of these factories is creating 300,000 manufacturing jobs.",
+        "evidence_id": "e-54768d14a12e-986",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "quote": "“This one is probably the most profound technology ever introduced to humankind, and we’re just starting to understand all of the new capabilities and all the new ways in which we can use it,” Lebaredian said. A New Wave of US Manufacturing Lebaredian said three kinds of factories work together to build the infrastructure that runs SI, and all three are being built in the U.S. The first is the semiconductor fab. Chip production has largely been abroad, but some of NVIDIA’s most advanced chips are now made in Arizona. The second makes components and assembles them, along with the chips, into systems that power the infrastructure. The third is the factories that help design and operate the other two — and run the automation and robots inside them. Lebaredian said the buildout of these factories is creating 300,000 manufacturing jobs. “This is creating jobs and prosperity, and it’s a flywheel that’s going to create more and more,” he explained. ",
+        "source_start": 986,
+        "source_end": 1942
+      },
+      {
+        "claim": "Pairing humans and machines also helps address a pressing shortage, he said: 3.8 million unfilled manufacturing jobs and 300,000 open construction jobs.",
+        "evidence_id": "e-54768d14a12e-1942",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "quote": "Bringing Computing’s Gains to the Factory Floor But these factories can’t be built the old way, Lebaredian said. “The future is all about using the humans that we have, along with machines, in the most efficient manner,” he said. Until now, computing’s productivity gains have gone mostly to knowledge workers, Lebaredian said. Robots could carry those gains into physical industries worth about $100 trillion. Pairing humans and machines also helps address a pressing shortage, he said: 3.8 million unfilled manufacturing jobs and 300,000 open construction jobs. Robots are already moving containers in warehouses, helping build cars and handling appliances in U.S. factories. And agentic assistants are guiding operators of heavy equipment. ",
+        "source_start": 1942,
+        "source_end": 2685
+      },
+      {
+        "claim": "The NVIDIA IGX Thor robot chip is now safety certified by TÜV Rheinland.",
+        "evidence_id": "e-54768d14a12e-2685",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "quote": "The NVIDIA Technologies Making It Possible NVIDIA has spent more than 20 years building the stack for physical AI, Lebaredian said: open libraries including NVIDIA CUDA-X, Omniverse and Isaac, open models including Nemotron, Cosmos and GR00T, and open data. The stack also includes three kinds of computers built on one architecture: one to train a robot’s intelligence, one to simulate virtual worlds that test it before deployment and one inside the robot to run it. Supporting this, NVIDIA GR00T 2 is an open model that reaches a 95% success rate on a task after five demonstrations, and Alpamayo 2 Edge model is a navigation model for robots and vehicles. The NVIDIA IGX Thor robot chip is now safety certified by TÜV Rheinland, and the Agile ONE SN research humanoid, built with Agile Robots, will arrive in early 2027. “We are pioneering how to build this kind of infrastructure. We’re ahead of the rest of the world on this, and we’re going to keep that going,” Lebaredian said. ",
+        "source_start": 2685,
+        "source_end": 3671
+      },
+      {
+        "claim": "The Agile ONE SN research humanoid, built with Agile Robots, will arrive in early 2027.",
+        "evidence_id": "e-54768d14a12e-2685",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "quote": "The NVIDIA Technologies Making It Possible NVIDIA has spent more than 20 years building the stack for physical AI, Lebaredian said: open libraries including NVIDIA CUDA-X, Omniverse and Isaac, open models including Nemotron, Cosmos and GR00T, and open data. The stack also includes three kinds of computers built on one architecture: one to train a robot’s intelligence, one to simulate virtual worlds that test it before deployment and one inside the robot to run it. Supporting this, NVIDIA GR00T 2 is an open model that reaches a 95% success rate on a task after five demonstrations, and Alpamayo 2 Edge model is a navigation model for robots and vehicles. The NVIDIA IGX Thor robot chip is now safety certified by TÜV Rheinland, and the Agile ONE SN research humanoid, built with Agile Robots, will arrive in early 2027. “We are pioneering how to build this kind of infrastructure. We’re ahead of the rest of the world on this, and we’re going to keep that going,” Lebaredian said. ",
+        "source_start": 2685,
+        "source_end": 3671
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "a5b20f5c49c2faf2ed9fb25e",
+  "sources": [
+    {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines | NVIDIA Blog",
+      "text": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually build physical things inside the physical world to power it,” Lebaredian said. Super intelligence (SI) runs on energy, and producing it at scale requires a massive infrastructure buildout , one that creates jobs and opens up growth across industries, he explained. Read All NVIDIA GTC Washington, D.C., Announcements More than $600 billion has been invested in U.S. SI infrastructure over the past year, accounting for 25% of U.S. GDP growth in 2025, and the buildout supports 5.5 million new American jobs. This also expands what can be built, he said, as SI moves from knowledge work to the factory floor and helps reimagine industries. “This one is probably the most profound technology ever introduced to humankind, and we’re just starting to understand all of the new capabilities and all the new ways in which we can use it,” Lebaredian said. A New Wave of US Manufacturing Lebaredian said three kinds of factories work together to build the infrastructure that runs SI, and all three are being built in the U.S. The first is the semiconductor fab. Chip production has largely been abroad, but some of NVIDIA’s most advanced chips are now made in Arizona. The second makes components and assembles them, along with the chips, into systems that power the infrastructure. The third is the factories that help design and operate the other two — and run the automation and robots inside them. Lebaredian said the buildout of these factories is creating 300,000 manufacturing jobs. “This is creating jobs and prosperity, and it’s a flywheel that’s going to create more and more,” he explained. Bringing Computing’s Gains to the Factory Floor But these factories can’t be built the old way, Lebaredian said. “The future is all about using the humans that we have, along with machines, in the most efficient manner,” he said. Until now, computing’s productivity gains have gone mostly to knowledge workers, Lebaredian said. Robots could carry those gains into physical industries worth about $100 trillion. Pairing humans and machines also helps address a pressing shortage, he said: 3.8 million unfilled manufacturing jobs and 300,000 open construction jobs. Robots are already moving containers in warehouses, helping build cars and handling appliances in U.S. factories. And agentic assistants are guiding operators of heavy equipment. The NVIDIA Technologies Making It Possible NVIDIA has spent more than 20 years building the stack for physical AI, Lebaredian said: open libraries including NVIDIA CUDA-X, Omniverse and Isaac, open models including Nemotron, Cosmos and GR00T, and open data. The stack also includes three kinds of computers built on one architecture: one to train a robot’s intelligence, one to simulate virtual worlds that test it before deployment and one inside the robot to run it. Supporting this, NVIDIA GR00T 2 is an open model that reaches a 95% success rate on a task after five demonstrations, and Alpamayo 2 Edge model is a navigation model for robots and vehicles. The NVIDIA IGX Thor robot chip is now safety certified by TÜV Rheinland, and the Agile ONE SN research humanoid, built with Agile Robots, will arrive in early 2027. “We are pioneering how to build this kind of infrastructure. We’re ahead of the rest of the world on this, and we’re going to keep that going,” Lebaredian said. Watch the livestreamed NVIDIA GTC Washington, D.C., spotlight sessions from NVIDIA leaders and explore sessions . Read All NVIDIA GTC Washington, D.C., Announcements The Best of GTC Berlin Deep dive on tech advances. Watch On Demand Recent News AI NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’ December 1, 2026 AI NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents December 1, 2026 AI Infrastructure NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit December 1, 2026 AI Infrastructure NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI December 1, 2026 View All Recent News Categories: AI AI Infrastructure Tags: AI Factory Cosmos CUDA-X Energy NVIDIA Isaac Sim Omniverse Physical AI Robotics Related News AI Infrastructure NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines Dec 1, 2026 AI NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’ Dec 1, 2026 AI NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents Dec 1, 2026 AI Infrastructure NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit Dec 1, 2026",
+      "published_at": "2026-12-02T01:19:00+00:00",
+      "retrieved_at": "2026-12-02T12:33:23.810719+00:00",
+      "sha256": "c2fda10a6bf1262d0eb5949690fa115b061fc601215d16a81a1617da401b5f2d"
+    }
+  ],
+  "image": {
+    "topic": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Continental_AG_tire_factory_Mittellandkanal_Stoecken_Hannover_Germany_02.jpg/1280px-Continental_AG_tire_factory_Mittellandkanal_Stoecken_Hannover_Germany_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Continental_AG_tire_factory_Mittellandkanal_Stoecken_Hannover_Germany_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Christian A. Schröder ( ChristianSchd )",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Fotografía exterior de una gran fábrica de ladrillo situada junto a un canal de agua en el atardecer, con luces encendidas y reflejándose en la superficie del agua.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-02T12:34:01.491541+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2015-06-05 09:03:23",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Continental AG tire factory Mittellandkanal Stoecken Hannover Germany 02",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Water reflections of buildings in Germany|Water reflections of lights in Germany|Germany photographs taken on 2015-06-04|Taken with Canon EOS 6D|Continental AG|Nordhafen (Hafen, Hannover)|Featured pictures of buildings in Germany|Self-published work|Mittellandkanal in Hannover|2015 in Hannover|Featured pictures of Hannover|Factories photographed in 2015|Files with coordinates missing SDC location of creation (52° N, 9° E)|Buildings during blue hour in Lower Saxony|Blue hour in Hannover|Taken with Zeiss Planar T* 1.4 50 ZE",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "featured",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "GPSLatitude": {
+        "value": "52.420540",
+        "source": "commons-desc-page"
+      },
+      "GPSLongitude": {
+        "value": "9.634750",
+        "source": "commons-desc-page"
+      },
+      "GPSMapDatum": {
+        "value": "WGS-84",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Tire factory of Continental AG located at Mittelland Canal in Stoecken quarter of Hannover, Germany.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2015-06-04 22:09:33",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "Christian A. Schröder (<a href=\"//commons.wikimedia.org/wiki/User:ChristianSchd\" title=\"User:ChristianSchd\">ChristianSchd</a>)",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "540e03dbfaf677c5e46b93872bf6fa5429b89ae29af0a212ac3b295d3c32a4a6"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      },
+      {
+        "claim_index": 4,
+        "supported": true
+      },
+      {
+        "claim_index": 5,
+        "supported": true
+      },
+      {
+        "claim_index": 6,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">El directivo de NVIDIA Rev Lebaredian detallo el 1 de diciembre de 2026 en Washington, D.C., como el impulso de la superinteligencia impulsa la creacion de una nueva infraestructura fisica y de fabricacion en Estados Unidos.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Continental_AG_tire_factory_Mittellandkanal_Stoecken_Hannover_Germany_02.jpg/1280px-Continental_AG_tire_factory_Mittellandkanal_Stoecken_Hannover_Germany_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Fotografía exterior de una gran fábrica de ladrillo situada junto a un canal de agua en el atardecer, con luces encendidas y reflejándose en la superficie del agua.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Christian A. Schröder ( ChristianSchd ), vía <a href=\"https://commons.wikimedia.org/wiki/File:Continental_AG_tire_factory_Mittellandkanal_Stoecken_Hannover_Germany_02.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Una nueva fase de la infraestructura fisica</h2><p>El 1 de diciembre de 2026, durante el evento GTC en Washington, D.C., Rev Lebaredian, vicepresidente de simulacion de IA fisica en NVIDIA, senalo que el proximo gran avance tecnologico sera el paso del ambito digital al fisico. Segun explico, para sostener la superinteligencia a gran escala es indispensable construir una infraestructura material que genere crecimiento y empleo en distintos sectores.</p><p>Los datos expuestos indican que se han invertido mas de 600 mil millones de dolares en infraestructura de superinteligencia en Estados Unidos durante el ultimo ano, lo que representa una cuarta parte del crecimiento del PIB estadounidense en 2025 y respalda la creacion de 5,5 millones de nuevos empleos en el pais.</p><h2>Los tres tipos de fabricas que impulsan el ecosistema</h2><p>El despliegue industrial se apoya en tres tipos de instalaciones que operan de forma coordinada dentro de Estados Unidos. En primer lugar se encuentran las fundiciones de semiconductores, encargadas de una produccion avanzada de chips que antes se realizaba mayoritariamente en el extranjero y que ahora cuenta con instalaciones activas en Arizona.</p><p>Un segundo grupo se dedica a fabricar componentes y ensamblarlos junto con los semiconductores para dar forma a los sistemas informaticos. Finalmente, el tercer tipo abarca las fabricas orientadas al diseno, la operacion y el control de la automatizacion y los robots en el interior de estos procesos productivos, generando unas 300.000 nuevas plazas de trabajo manufacturero.</p><h2>Integrando humanos y maquinas en el entorno industrial</h2><p>Hasta ahora, las ganancias en productividad generadas por la computacion se habian concentrado sobre todo en tareas de oficina y conocimiento. La aplicacion de la inteligencia artificial fisica busca trasladar esos beneficios a sectores industriales valorados en unos 100 billones de dolares.</p><p>Esta estrategia pretende dar respuesta a la escasez de personal en el mercado laboral estadounidense, caracterizado por 3,8 millones de puestos de fabricacion sin cubrir y 300.000 empleos vacantes en la construccion. El uso conjunto de operarios humanos y maquinas aspira a optimizar el rendimiento y atender tareas complejas en almacenes y lineas de montaje.</p><h2>Tecnologias de NVIDIA para la robotica y la simulacion</h2><p>NVIDIA ha desarrollado durante mas de dos decadas una plataforma tecnologica que incluye librerias abiertas como CUDA-X, Omniverse e Isaac, ademas de modelos abiertos como Nemotron, Cosmos y GR00T. Su arquitectura de computacion abarca sistemas destinados a entrenar la inteligencia de los robots, simular entornos virtuales de prueba y ejecutar los procesos en el propio dispositivo.</p><p>Entre los avances presentados figuran el modelo GR00T 2, que alcanza un 95 % de exito en una tarea tras cinco demostraciones, el modelo de navegacion Alpamayo 2 Edge, el chip robotico IGX Thor certificado por TÜV Rheinland y el humanoide de investigacion Agile ONE SN desarrollado junto con Agile Robots para su llegada a principios de 2027.</p><h2>Comparativa de componentes de infraestructura</h2><p>Una comparacion util para entender este modelo productivo es la division de tareas entre diferentes herramientas de un taller mecanico: cada eslabon cumple una funcion especializada pero requiere del resto para completar el producto final.</p><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Estructura de fabricacion descrita por NVIDIA.</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Tipo de fabrica</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Funcion principal</th></tr></thead><tbody><tr><td style=\"padding:12px\">Semiconductores</td><td style=\"padding:12px\">Fabricacion de chips avanzados en ubicaciones como Arizona.</td></tr><tr><td style=\"padding:12px\">Ensamblaje</td><td style=\"padding:12px\">Integracion de componentes y chips en sistemas informaticos.</td></tr><tr><td style=\"padding:12px\">Automatizacion</td><td style=\"padding:12px\">Diseno y operacion de robots dentro del proceso industrial.</td></tr></tbody></table></div><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/\">NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines | NVIDIA Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-02.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html\">Los centros de datos podrían consumir 950 TWh en 2030: la IA también necesita enchufes</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html\">Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G</a></li></ul></div>",
+  "news_published_at": "2026-12-02T01:19:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "dc9ebbcadefc52a78750f56fcbf09c2c1d4ab7436c2eab372133439365dead5d",
+  "validation_sha256": "6fc1c5c7d8319ea1ca783d407f969d31767a3552ddc794e23a4c2c884607fb1f"
+}

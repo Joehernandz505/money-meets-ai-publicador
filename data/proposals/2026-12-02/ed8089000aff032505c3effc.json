@@ -1,0 +1,80 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Verificacion de literatura cientifica con Google Antigravity",
+    "lead": "Google DeepMind presento nuevas funciones en su banco de trabajo Antigravity orientadas a curar conjuntos de datos cientificos y verificar citas bibliograficas con mayor precision.",
+    "person": "",
+    "facts": [],
+    "image_query": "research laboratory computer screen",
+    "sections": [
+      {
+        "heading": "Nuevas herramientas para la literatura cientifica",
+        "paragraphs": [
+          "El 1 de diciembre de 2026, DeepMind anuncio la incorporacion de dos herramientas dentro del plugin Scientific Literature en su banco de trabajo Antigravity: Dataset Curator y Citation Checker. Estas funciones estan disenadas para ayudar a los investigadores a procesar grandes volumenes de documentos academicos y reducir el tiempo dedicado a tareas manuales repetitivas.",
+          "La literatura cientifica acumulada es fundamental antes de disenar ensayos o modelos de aprendizaje automatico, pero la revision manual de millones de articulos anuales representa un cuello de botella importante debido a que las mediciones clave suelen encontrarse dispersas en tablas, figuras y archivos complementarios."
+        ]
+      },
+      {
+        "heading": "Curacion de datos y trazabilidad con Dataset Curator",
+        "paragraphs": [
+          "Dataset Curator extrae y combina datos cuantitativos y cualitativos de archivos PDF, figuras y materiales complementarios en formato Excel o XML. El sistema permite a los cientificos y agentes disenar esquemas JSON personalizados para capturar valores normalizados junto con sus coordenadas exactas de origen, facilitando la verificacion posterior.",
+          "Durante las pruebas comparativas con doce conjuntos de datos expertos formados por 1,036 articulos, el modelo Gemini 4 Carbon alcanzo una precision global F1 de 0.65 con un costo promedio de aproximadamente 1.05 dolares por documento, mientras que el modelo Neon obtuvo un rendimiento similar de 0.63 F1 por cerca de 0.38 dolares por documento."
+        ],
+        "quote": {
+          "text": "Dataset Curator: Extracts and combines both quantitative and qualitative data",
+          "source_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "credit": "DeepMind Blog"
+        }
+      },
+      {
+        "heading": "Auditoria de bibliografias con Citation Checker",
+        "paragraphs": [
+          "El componente Citation Checker audita articulos cientificos mediante la verificacion de entradas bibliograficas frente a bases de datos autorizadas como CrossRef y OpenAlex, comprobando ademas si el texto citado respalda logicamente cada afirmacion realizada en el documento principal.",
+          "En las evaluaciones sobre la existencia de referencias utilizando 17 articulos con 969 entradas totales, la herramienta logro una precision del 90.2 por ciento y una recuperacion del 70.1 por ciento. Asimismo, la verificacion de afirmaciones atribuidas alcanzo una precision del 95.1 por ciento en el modelo Carbon."
+        ]
+      },
+      {
+        "heading": "Recuperacion eficiente de documentos abiertos",
+        "paragraphs": [
+          "Para complementar la busqueda de informacion, la funcion Paper Finder emplea un flujo basado en scripts que consulta repositorios abiertos utilizando diversos identificadores como DOIs, PMIDs o arXiv IDs. El sistema respeta los limites de velocidad mediante credenciales opcionales y evita consumir recursos innecesarios en contenidos restringidos.",
+          "Cuando una publicacion se encuentra detras de un muro de pago, el agente notifica al usuario en lugar de intentar accesos no autorizados, integrandose directamente en los flujos de trabajo de curacion y revision bibliografica."
+        ]
+      },
+      {
+        "heading": "Disponibilidad y colaboracion en Antigravity",
+        "paragraphs": [
+          "Las capacidades de Dataset Curator, Citation Checker y Paper Finder ya se encuentran disponibles en Google Antigravity. Los usuarios pueden descargar la aplicacion e instalar el plugin correspondiente desde el mercado de personalizaciones o acceder mediante cuentas empresariales con credenciales de Google Cloud.",
+          "Esta evolucion en las herramientas de asistencia busca mantener a los investigadores conectados con la evidencia primaria mediante visores interactivos, complementando su criterio experto sin pretender reemplazarlo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/gemini-notebook-como-investigar-con-tus.html"
+    ],
+    "claims": [
+      {
+        "claim": "DeepMind presento nuevas funciones de literatura cientifica en Antigravity el 1 de diciembre de 2026.",
+        "evidence_id": "e-642f48baf720-0"
+      },
+      {
+        "claim": "Gemini 4 Carbon en Google Antigravity alcanza una precision de 0.65 F1 a un costo promedio de 1.05 dolares por articulo.",
+        "evidence_id": "e-642f48baf720-5649"
+      },
+      {
+        "claim": "El modulo Citation Checker evalua referencias bibliograficas frente a bases de datos como CrossRef y OpenAlex.",
+        "evidence_id": "e-642f48baf720-9988"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "sources": [
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    ],
+    "date": "2026-12-01T16:58:29+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
