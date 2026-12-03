@@ -1,0 +1,79 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "OpenAI y Salesforce amplían su alianza para integrar flujos de trabajo en ChatGPT y bots",
+    "lead": "El 2 de diciembre de 2026, OpenAI y Salesforce anunciaron la ampliación de su asociación para incorporar flujos de trabajo de ventas, marketing y operaciones de ingresos directamente en ChatGPT y en dots, los agentes proactivos de OpenAI.",
+    "person": "",
+    "facts": [],
+    "image_query": "artificial intelligence workflow enterprise software",
+    "sections": [
+      {
+        "heading": "Novedad y fecha de la alianza",
+        "paragraphs": [
+          "El 2 de diciembre de 2026, OpenAI y Salesforce hicieron oficial la ampliación de su colaboración estratégica para conectar herramientas de gestión con la interfaz de ChatGPT y los agentes denominados dots. Esta integración busca permitir que los equipos de trabajo operen con información de clientes sin necesidad de cambiar de aplicación o alterar los procesos que ya utilizan en su día a día."
+        ],
+        "quote": {
+          "text": "Teams can work with Salesforce in ChatGPT and dots",
+          "source_url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+          "credit": "OpenAI"
+        }
+      },
+      {
+        "heading": "Nuevos flujos de trabajo y agentes proactivos",
+        "paragraphs": [
+          "La actualización incorpora un complemento mejorado de Salesforce que actualmente se encuentra en fase beta. Este sistema añade flujos específicos de nubes de marketing y operaciones de ingresos, complementando las funciones ya existentes para equipos de ventas. Los usuarios pueden conversar por voz para revisar datos de cuentas y delegar tareas continuas en los agentes denominados dots, diseñados para realizar seguimientos entre conversaciones en plataformas como ChatGPT o Slack."
+        ]
+      },
+      {
+        "heading": "Aplicación en diferentes áreas de negocio",
+        "paragraphs": [
+          "En el ámbito comercial, las herramientas permiten revisar riesgos en el pipeline, preparar reuniones y redactar seguimientos mediante la información de Sales Cloud. Por su parte, los departamentos de marketing pueden emplear datos para estructurar campañas orientadas, mientras que las operaciones de ingresos utilizan los registros de productos y precios para presupuestos y procesos de aprobación."
+        ]
+      },
+      {
+        "heading": "Acceso y controles de administración",
+        "paragraphs": [
+          "Los administradores de espacios de trabajo en ChatGPT y Enterprise tienen la capacidad de habilitar el complemento de Salesforce desde la consola de administración. De este modo, las organizaciones pueden extender las capacidades de inteligencia artificial a sus procesos manteniendo el control sobre permisos, reglas de negocio y aprobaciones vinculadas a sus sistemas previos."
+        ]
+      },
+      {
+        "heading": "Integraciones adicionales con Tableau y Slack",
+        "paragraphs": [
+          "La colaboración también contempla el uso de complementos independientes como Tableau para el análisis seguro de datos compartidos y la generación de visualizaciones. Asimismo, se prevé la incorporación gradual de modelos en Slack y otras plataformas orientadas al entorno empresarial y gubernamental mediante servicios de infraestructura externos."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI y Salesforce anunciaron la ampliación de su asociación el 2 de diciembre de 2026.",
+        "evidence_id": "e-7a0f3f6dad72-0"
+      },
+      {
+        "claim": "El complemento mejorado de Salesforce permite trabajar con información de clientes mediante voz en ChatGPT y delegar tareas en dots.",
+        "evidence_id": "e-7a0f3f6dad72-0"
+      },
+      {
+        "claim": "Salesforce hará que ChatGPT Enterprise y Codex estén disponibles para todos sus desarrolladores y trabajadores del conocimiento.",
+        "evidence_id": "e-7a0f3f6dad72-0"
+      },
+      {
+        "claim": "La integración de Sales Cloud ayuda a revisar riesgos en el pipeline, preparar reuniones y redactar seguimientos.",
+        "evidence_id": "e-7a0f3f6dad72-1763"
+      }
+    ]
+  },
+  "topic": {
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "sources": [
+      "https://openai.com/index/expanding-our-salesforce-partnership"
+    ],
+    "date": "2026-12-02T01:05:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
