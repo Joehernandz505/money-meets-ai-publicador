@@ -29,7 +29,8 @@
     "2026-11-30": 24,
     "2026-12-01": 24,
     "2026-12-02": 24,
-    "2026-12-03": 24
+    "2026-12-03": 24,
+    "2026-12-04": 24
   },
   "records": [
     {
@@ -1245,6 +1246,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-03T16:42:05.640198+00:00",
         "sha256": "26f255353bed83969693d61e0160ee94f4857cdf81865c6267ec4f1ac3285e2a"
+      }
+    },
+    {
+      "id": "513650667536978031",
+      "key": "571855cce772818f6a3a8beb",
+      "day": "2026-12-04",
+      "category": "IA",
+      "news_published_at": "2026-12-04T16:00:00+00:00",
+      "content_sha256": "736d99cd0c306e2611a67c4e429d05d0e79e1e71bbe0b2c730011d8619a613d5",
+      "sources": [
+        {
+          "url": "https://openai.com/index/expanding-ai-access-california-government/",
+          "retrieved_at": "2026-12-04T22:05:07.910886+00:00",
+          "sha256": "be67716eb9a631dff4550e043ff8849a39af810881178e78c71a904257210639"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Desk-laptop-working-technology_%2824299511976%29.jpg/1280px-Desk-laptop-working-technology_%2824299511976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Desk-laptop-working-technology_(24299511976).jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "www.Pixel.la Free Stock Photos",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-04T22:05:42.818098+00:00",
+        "sha256": "bc0d7bf2fc275db4b59adf15c562a00533c9c9064025be8cb1f56d759f9587ec"
+      }
+    },
+    {
+      "id": "7015400352823939202",
+      "key": "23e3419b2661b9fe7685e3b3",
+      "day": "2026-12-04",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-03T14:00:00+00:00",
+      "content_sha256": "001031cedca6d858ad4a3eadde2d49ccc946678707272826ea7c1ec455f7ac17",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "retrieved_at": "2026-12-04T22:07:43.636165+00:00",
+          "sha256": "7c21c180fad3e483887f93f90be52381af117cf0bebf905468f76d92ab2dad97"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Schadenfreude.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Schadenfreude.png",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "ChatGPT",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-04T22:08:34.436343+00:00",
+        "sha256": "a986f6c3c52ba65dcabdd856414b1fe6c65b97d4432aa7091302b2e5bb48c3f6"
       }
     }
   ]

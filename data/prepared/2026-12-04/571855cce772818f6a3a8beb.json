@@ -1,0 +1,200 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "California facilita el acceso a la inteligencia artificial para sus empleados públicos",
+    "lead": "Un acuerdo entre OpenAI y el estado de California permite que los empleados de agencias estatales y locales utilicen herramientas de inteligencia artificial para reducir tareas administrativas y acelerar servicios.",
+    "person": "",
+    "facts": [],
+    "image_query": "laptop desk",
+    "sections": [
+      {
+        "heading": "Un acuerdo para agilizar la administración pública",
+        "paragraphs": [
+          "El 4 de diciembre de 2026, OpenAI anunció una colaboración con el estado de California para ofrecer herramientas de inteligencia artificial a la plantilla de empleados públicos estatales y locales. El propósito del acuerdo es disminuir el tiempo dedicado a gestiones burocráticas y destinar más recursos a la atención directa de los casi cuarenta millones de habitantes de la región."
+        ]
+      },
+      {
+        "heading": "Condiciones y gratuidad del servicio",
+        "paragraphs": [
+          "El marco de colaboración establece que las agencias gubernamentales elegibles de California pueden emplear ChatGPT Enterprise sin abonar cuotas mensuales por usuario, además de obtener un descuento del cincuenta por ciento en el uso, sin exigencia de un volumen mínimo de plazas o compromisos previos de gasto."
+        ]
+      },
+      {
+        "heading": "Ejemplos prácticos y experiencias previas",
+        "paragraphs": [
+          "Aunque la iniciativa se formaliza ahora en California, otras regiones ya han aplicado soluciones similares con resultados documentados. En Minnesota, por ejemplo, los especialistas en lingüística emplean ChatGPT para redactar borradores de traducciones que posteriormente revisan de forma manual, lo que reduce a menos de cuarenta y ocho horas un proceso que antes requería semanas."
+        ]
+      },
+      {
+        "heading": "Flexibilidad para los gobiernos locales",
+        "paragraphs": [
+          "La estructura del programa está diseñada para adaptarse a diferentes escalas administrativas, desde condados rurales hasta grandes agencias estatales. Cada entidad puede identificar sus prioridades locales y determinar de qué manera aplicar la tecnología para resolver las demandas específicas de sus comunidades."
+        ]
+      },
+      {
+        "heading": "Procedimiento de acceso e información",
+        "paragraphs": [
+          "Las instituciones públicas interesadas en participar pueden consultar las pautas de contratación a través del listado oficial de OpenAI para California. Para iniciar los trámites es necesario solicitar una cotización y completar la documentación requerida, así como asistir a las sesiones informativas programadas para el personal administrativo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 4 de diciembre de 2026, OpenAI anunció una alianza con el Estado de California.",
+        "evidence_id": "e-9e8a25883fe6-0",
+        "source_url": "https://openai.com/index/expanding-ai-access-california-government/",
+        "quote": "December 4, 2026 Global Affairs Expanding AI access for California’s public servants A new statewide agreement makes OpenAI’s technology available to state and local government employees to support their work on behalf of Californians. Share Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home. California is where OpenAI was founded and where we’re headquartered today. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California. ",
+        "source_start": 0,
+        "source_end": 873
+      },
+      {
+        "claim": "En Minnesota, los lingüistas utilizan ChatGPT para redactar borradores de traducciones.",
+        "evidence_id": "e-9e8a25883fe6-873",
+        "source_url": "https://openai.com/index/expanding-ai-access-california-government/",
+        "quote": "For Californians, this could mean faster processing of government applications, easier access to information about public programs, and more responsive government services. For public servants, it means having tools to help review complex documents, manage budgets, and reduce time spent on routine administrative work. Public servants in other states are already showing what this kind of access could mean for Californians. In Minnesota , linguists use ChatGPT to draft translations that they review themselves. Work that once took weeks can now be done in under 48 hours, so that residents can get important information sooner in a language they understand. In North Carolina ⁠ (opens in a new window) , the state treasurer’s staff used ChatGPT to find businesses that might be holding money owed to residents. Under this new agreement, California’s state and local agencies can start with the needs of their own communities. ",
+        "source_start": 873,
+        "source_end": 1802
+      },
+      {
+        "claim": "Las agencias elegibles pueden usar ChatGPT Enterprise sin cuota de plataforma mensual por usuario.",
+        "evidence_id": "e-9e8a25883fe6-1802",
+        "source_url": "https://openai.com/index/expanding-ai-access-california-government/",
+        "quote": "“ California has long been at the forefront of American innovation, and its public servants should have access to the same powerful technology that is transforming industries across the state. By making advanced AI more accessible and affordable, we can help California deliver better, more efficient services, make taxpayer dollars go further, and improve the everyday lives of its residents. ” —Felipe Millon, Head of Federal Civilian and State and Local Government We believe public servants should have access to the very best technology and have a role in shaping how AI is used to meet the needs of the communities they serve. This partnership builds on our broader efforts to expand access to AI across federal, state, local, and tribal governments through the OneGov 2.0 initiative. Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment. ",
+        "source_start": 1802,
+        "source_end": 2802
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "571855cce772818f6a3a8beb",
+  "sources": [
+    {
+      "url": "https://openai.com/index/expanding-ai-access-california-government/",
+      "title": "Expanding AI access for California’s public servants | OpenAI",
+      "text": "December 4, 2026 Global Affairs Expanding AI access for California’s public servants A new statewide agreement makes OpenAI’s technology available to state and local government employees to support their work on behalf of Californians. Share Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home. California is where OpenAI was founded and where we’re headquartered today. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California. For Californians, this could mean faster processing of government applications, easier access to information about public programs, and more responsive government services. For public servants, it means having tools to help review complex documents, manage budgets, and reduce time spent on routine administrative work. Public servants in other states are already showing what this kind of access could mean for Californians. In Minnesota , linguists use ChatGPT to draft translations that they review themselves. Work that once took weeks can now be done in under 48 hours, so that residents can get important information sooner in a language they understand. In North Carolina ⁠ (opens in a new window) , the state treasurer’s staff used ChatGPT to find businesses that might be holding money owed to residents. Under this new agreement, California’s state and local agencies can start with the needs of their own communities. “ California has long been at the forefront of American innovation, and its public servants should have access to the same powerful technology that is transforming industries across the state. By making advanced AI more accessible and affordable, we can help California deliver better, more efficient services, make taxpayer dollars go further, and improve the everyday lives of its residents. ” —Felipe Millon, Head of Federal Civilian and State and Local Government We believe public servants should have access to the very best technology and have a role in shaping how AI is used to meet the needs of the communities they serve. This partnership builds on our broader efforts to expand access to AI across federal, state, local, and tribal governments through the OneGov 2.0 initiative. Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment. That flexibility gives a rural county, a small city, or a state agency room to start with a local priority and decide what works for the people it serves. California state and local government agencies interested in learning more can access the statewide agreement and purchasing instructions through California’s OpenAI listing ⁠ (opens in a new window) . To get started, request a quote from sites-contract@openai.com ⁠ and submit Form 20A. Agencies can also register for an informational webinar ⁠ (opens in a new window) on December 10th. Global Affairs 2026 Author OpenAI Keep reading View all Expanding AI access across every level of US government Global Affairs Sep 10, 2026 New usage analytics and updated spend controls for enterprises Product Jun 18, 2026 How enterprises put AI to work Company Aug 12, 2026",
+      "published_at": null,
+      "retrieved_at": "2026-12-04T22:05:07.910886+00:00",
+      "sha256": "be67716eb9a631dff4550e043ff8849a39af810881178e78c71a904257210639"
+    }
+  ],
+  "image": {
+    "topic": "Expanding AI access for California’s public servants",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Desk-laptop-working-technology_%2824299511976%29.jpg/1280px-Desk-laptop-working-technology_%2824299511976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Desk-laptop-working-technology_(24299511976).jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "www.Pixel.la Free Stock Photos",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Una computadora portátil abierta sobre una mesa de madera con una estantería llena de libros al fondo",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-04T22:05:42.818098+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2016-09-16 05:31:48",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Desk-laptop-working-technology (24299511976)",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "CC-Zero|Flickr images reviewed by FlickreviewR|2010s laptops",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "desk-laptop-working-technology",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2014-10-06 10:08",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/137643065@N06/24299511976/\">desk-laptop-working-technology</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/137643065@N06\">www.Pixel.la Free Stock Photos</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Zero, Public Domain Dedication",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "bc0d7bf2fc275db4b59adf15c562a00533c9c9064025be8cb1f56d759f9587ec"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">Un acuerdo entre OpenAI y el estado de California permite que los empleados de agencias estatales y locales utilicen herramientas de inteligencia artificial para reducir tareas administrativas y acelerar servicios.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Desk-laptop-working-technology_%2824299511976%29.jpg/1280px-Desk-laptop-working-technology_%2824299511976%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Una computadora portátil abierta sobre una mesa de madera con una estantería llena de libros al fondo\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">www.Pixel.la Free Stock Photos, vía <a href=\"https://commons.wikimedia.org/wiki/File:Desk-laptop-working-technology_(24299511976).jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Un acuerdo para agilizar la administración pública</h2><p>El 4 de diciembre de 2026, OpenAI anunció una colaboración con el estado de California para ofrecer herramientas de inteligencia artificial a la plantilla de empleados públicos estatales y locales. El propósito del acuerdo es disminuir el tiempo dedicado a gestiones burocráticas y destinar más recursos a la atención directa de los casi cuarenta millones de habitantes de la región.</p><h2>Condiciones y gratuidad del servicio</h2><p>El marco de colaboración establece que las agencias gubernamentales elegibles de California pueden emplear ChatGPT Enterprise sin abonar cuotas mensuales por usuario, además de obtener un descuento del cincuenta por ciento en el uso, sin exigencia de un volumen mínimo de plazas o compromisos previos de gasto.</p><h2>Ejemplos prácticos y experiencias previas</h2><p>Aunque la iniciativa se formaliza ahora en California, otras regiones ya han aplicado soluciones similares con resultados documentados. En Minnesota, por ejemplo, los especialistas en lingüística emplean ChatGPT para redactar borradores de traducciones que posteriormente revisan de forma manual, lo que reduce a menos de cuarenta y ocho horas un proceso que antes requería semanas.</p><h2>Flexibilidad para los gobiernos locales</h2><p>La estructura del programa está diseñada para adaptarse a diferentes escalas administrativas, desde condados rurales hasta grandes agencias estatales. Cada entidad puede identificar sus prioridades locales y determinar de qué manera aplicar la tecnología para resolver las demandas específicas de sus comunidades.</p><h2>Procedimiento de acceso e información</h2><p>Las instituciones públicas interesadas en participar pueden consultar las pautas de contratación a través del listado oficial de OpenAI para California. Para iniciar los trámites es necesario solicitar una cotización y completar la documentación requerida, así como asistir a las sesiones informativas programadas para el personal administrativo.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://openai.com/index/expanding-ai-access-california-government/\">Expanding AI access for California’s public servants | OpenAI</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-04.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html\">La IA en la empresa: el salto difícil ocurre después de abrir el chatbot</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html\">OpenAI llega a Google Cloud: qué cambia para las empresas y qué sigue pendiente</a></li></ul></div>",
+  "news_published_at": "2026-12-04T16:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "decfda7f782b0af7925218edc54449b58afec3929eaeaee0b69dd37505a6a9b3"
+}

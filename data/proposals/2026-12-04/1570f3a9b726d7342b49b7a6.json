@@ -1,0 +1,96 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NVIDIA: Las redes de alta velocidad que conectan los servidores en una sola supercomputadora",
+    "lead": "Durante una sesión en GTC Washington, D.C., NVIDIA detalló cómo sus cinco redes conectan procesadores y servidores para formar una única unidad de cálculo, impulsando la eficiencia en centros de datos con nuevas tecnologías como la óptica coempaquetada.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack network cables",
+    "sections": [
+      {
+        "heading": "La red como tejido conectivo de una supercomputadora",
+        "paragraphs": [
+          "Cuando se analizan los componentes de una fábrica de superinteligencia —desde servidores equipados con unidades centrales y gráficas hasta procesadores especializados y conmutadores—, el objetivo es lograr que funcionen como un solo sistema. El 3 de diciembre de 2026, los portavoces de NVIDIA explicaron que la red es la encargada de transformar una colección independiente de servidores en una supercomputadora unificada.",
+          "Para lograrlo, la compañía ha desarrollado un conjunto de redes con funciones específicas diseñadas de manera conjunta. La tecnología de enlace interno conecta procesadores gráficos en una sola unidad y se planea ampliar significativamente su capacidad, mientras que los sistemas de interconexión externos agrupan miles de estas unidades en clústeres complejos."
+        ]
+      },
+      {
+        "heading": "Ampliación de topologías y gestión de distancia",
+        "paragraphs": [
+          "El desarrollo de infraestructura abarca diferentes escalas para cubrir desde la conexión entre centros de datos distantes hasta el reemplazo de redes frontales tradicionales para asegurar el tráfico entre agentes y modelos de inteligencia artificial.",
+          "Como parte de esta evolución, la compañía explora enfoques topológicos avanzados de múltiples planos que mejoran la escala al tiempo que reducen la cantidad de conmutadores necesarios en la infraestructura de red."
+        ]
+      },
+      {
+        "heading": "Eficiencia térmica y uso de óptica coempaquetada",
+        "paragraphs": [
+          "El consumo eléctrico de los sistemas ópticos representa un desafío importante a medida que las redes crecen, llegando a suponer una parte relevante de la energía total de cómputo. Para abordar este problema, NVIDIA implementa soluciones de óptica coempaquetada que integran el motor óptico en el mismo encapsulado que el conmutador.",
+          "Pruebas recientes realizadas en instalaciones de socios demuestran que esta tecnología reduce la temperatura operativa de los módulos ópticos de manera notable frente a las opciones enchufables tradicionales, manteniendo estables las tasas de error y el rendimiento general de transferencia."
+        ]
+      },
+      {
+        "heading": "Impacto económico y reducción de restricciones",
+        "paragraphs": [
+          "La optimización del consumo energético mediante componentes avanzados se traduce en beneficios económicos directos para la gestión de centros de datos, ya que la energía ahorrada puede redirigirse a alimentar más unidades de procesamiento gráfico.",
+          "Los proveedores de infraestructura señalan que estas mejoras aportan incrementos significativos en la fiabilidad del servicio, reduciendo las interrupciones imprevistas y facilitando la resolución de incidencias técnicas en entornos de gran escala."
+        ],
+        "table": {
+          "caption": "Comparativa de tecnologías de redes en centros de datos",
+          "headers": [
+            "Componente",
+            "Función principal"
+          ],
+          "rows": [
+            [
+              "Enlace interno",
+              "Conecta unidades de procesamiento gráfico individuales"
+            ],
+            [
+              "Enlace externo",
+              "Agrupa múltiples unidades en clústeres a gran escala"
+            ],
+            [
+              "Óptica coempaquetada",
+              "Reduce el consumo energético y la temperatura en conmutadores"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Perspectivas para la infraestructura de inteligencia artificial",
+        "paragraphs": [
+          "El crecimiento sostenido de los centros de datos requiere superar de manera constante las limitaciones físicas relacionadas con el suministro de energía y la estabilidad del hardware. Cualquier avance que optimice estos factores, aunque sea de forma moderada, resulta decisivo para la viabilidad de los proyectos tecnológicos futuros.",
+          "El seguimiento de estas innovaciones permite comprender que el desarrollo de la inteligencia artificial depende tanto de los algoritmos de software como de la ingeniería física de las redes que sustentan su funcionamiento."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "NVIDIA detalló sus redes durante un evento en Washington, D.C., el 3 de diciembre de 2026.",
+        "evidence_id": "e-a9b17daa4ffc-0"
+      },
+      {
+        "claim": "La red de enlace interno conecta procesadores gráficos utilizando tecnología NVLink.",
+        "evidence_id": "e-a9b17daa4ffc-0"
+      },
+      {
+        "claim": "La óptica coempaquetada reduce la temperatura operativa en los módulos evaluados.",
+        "evidence_id": "e-a9b17daa4ffc-1927"
+      }
+    ]
+  },
+  "topic": {
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "sources": [
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+    ],
+    "date": "2026-12-03T23:53:06+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

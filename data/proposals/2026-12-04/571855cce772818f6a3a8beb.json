@@ -1,0 +1,70 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "California facilita el acceso a la inteligencia artificial para sus empleados públicos",
+    "lead": "Un acuerdo entre OpenAI y el estado de California permite que los empleados de agencias estatales y locales utilicen herramientas de inteligencia artificial para reducir tareas administrativas y acelerar servicios.",
+    "person": "",
+    "facts": [],
+    "image_query": "laptop desk",
+    "sections": [
+      {
+        "heading": "Un acuerdo para agilizar la administración pública",
+        "paragraphs": [
+          "El 4 de diciembre de 2026, OpenAI anunció una colaboración con el estado de California para ofrecer herramientas de inteligencia artificial a la plantilla de empleados públicos estatales y locales. El propósito del acuerdo es disminuir el tiempo dedicado a gestiones burocráticas y destinar más recursos a la atención directa de los casi cuarenta millones de habitantes de la región."
+        ]
+      },
+      {
+        "heading": "Condiciones y gratuidad del servicio",
+        "paragraphs": [
+          "El marco de colaboración establece que las agencias gubernamentales elegibles de California pueden emplear ChatGPT Enterprise sin abonar cuotas mensuales por usuario, además de obtener un descuento del cincuenta por ciento en el uso, sin exigencia de un volumen mínimo de plazas o compromisos previos de gasto."
+        ]
+      },
+      {
+        "heading": "Ejemplos prácticos y experiencias previas",
+        "paragraphs": [
+          "Aunque la iniciativa se formaliza ahora en California, otras regiones ya han aplicado soluciones similares con resultados documentados. En Minnesota, por ejemplo, los especialistas en lingüística emplean ChatGPT para redactar borradores de traducciones que posteriormente revisan de forma manual, lo que reduce a menos de cuarenta y ocho horas un proceso que antes requería semanas."
+        ]
+      },
+      {
+        "heading": "Flexibilidad para los gobiernos locales",
+        "paragraphs": [
+          "La estructura del programa está diseñada para adaptarse a diferentes escalas administrativas, desde condados rurales hasta grandes agencias estatales. Cada entidad puede identificar sus prioridades locales y determinar de qué manera aplicar la tecnología para resolver las demandas específicas de sus comunidades."
+        ]
+      },
+      {
+        "heading": "Procedimiento de acceso e información",
+        "paragraphs": [
+          "Las instituciones públicas interesadas en participar pueden consultar las pautas de contratación a través del listado oficial de OpenAI para California. Para iniciar los trámites es necesario solicitar una cotización y completar la documentación requerida, así como asistir a las sesiones informativas programadas para el personal administrativo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 4 de diciembre de 2026, OpenAI anunció una alianza con el Estado de California.",
+        "evidence_id": "e-9e8a25883fe6-0"
+      },
+      {
+        "claim": "En Minnesota, los lingüistas utilizan ChatGPT para redactar borradores de traducciones.",
+        "evidence_id": "e-9e8a25883fe6-873"
+      },
+      {
+        "claim": "Las agencias elegibles pueden usar ChatGPT Enterprise sin cuota de plataforma mensual por usuario.",
+        "evidence_id": "e-9e8a25883fe6-1802"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Expanding AI access for California’s public servants",
+    "sources": [
+      "https://openai.com/index/expanding-ai-access-california-government"
+    ],
+    "date": "2026-12-04T16:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
