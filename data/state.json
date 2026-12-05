@@ -30,7 +30,8 @@
     "2026-12-01": 24,
     "2026-12-02": 24,
     "2026-12-03": 24,
-    "2026-12-04": 24
+    "2026-12-04": 24,
+    "2026-12-05": 24
   },
   "records": [
     {
@@ -1296,6 +1297,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-04T22:08:34.436343+00:00",
         "sha256": "a986f6c3c52ba65dcabdd856414b1fe6c65b97d4432aa7091302b2e5bb48c3f6"
+      }
+    },
+    {
+      "id": "1753763749739830911",
+      "key": "b6846dc6372f14619867f6f9",
+      "day": "2026-12-05",
+      "category": "IA",
+      "news_published_at": "2026-12-04T16:05:12+00:00",
+      "content_sha256": "4ec68f497fff2028789f069d95e1653e369198fc0587e3c103abddd704037237",
+      "sources": [
+        {
+          "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+          "retrieved_at": "2026-12-05T21:56:36.248111+00:00",
+          "sha256": "aa9491a80616f4ab1521b347fbe866432241dc68eda878325a9ce412c440b7fa"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/COMPUTER_LABS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:COMPUTER_LABS.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Mailane vanesa",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-05T21:58:05.688657+00:00",
+        "sha256": "4c7b3fb793046fad6417606e2bbeaa2b7e08d0e674f580398f7ae871dead30d4"
+      }
+    },
+    {
+      "id": "9182460834317073528",
+      "key": "8bb2f859c6cee6764939ee9a",
+      "day": "2026-12-05",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-03T18:00:00+00:00",
+      "content_sha256": "84f150565b02399c9e566eaeaf724b592541e60ed9439f7fce0d36df7c77ad81",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "retrieved_at": "2026-12-05T21:59:30.340071+00:00",
+          "sha256": "6cd78c062d42ab2329e74ecb2b2ea08860b132f2c0328fb50bd5d4016b026fd0"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Laptop_picture.jpg/1280px-Laptop_picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Laptop_picture.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Solutionservice21",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-05T22:00:03.914308+00:00",
+        "sha256": "52d50e10e2fc92aa301e6154f3118d325db3e94843abe5f5d16792a6506126c6"
       }
     }
   ]

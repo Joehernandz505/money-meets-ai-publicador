@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Ajuste de compromiso: entrenar modelos de razonamiento sin rastros anotados",
+    "lead": "Google Cloud presentó el 4 de diciembre de 2026 una nueva familia de funciones de pérdida denominadas JQ, diseñadas para entrenar modelos de razonamiento a partir de pares de entrada y salida sin necesidad de explicaciones paso a paso anotadas.",
+    "person": "",
+    "facts": [],
+    "image_query": "neural network graph server",
+    "sections": [
+      {
+        "heading": "Qué presentó Google Cloud",
+        "paragraphs": [
+          "El 4 de diciembre de 2026, Chu-Cheng Lin y Eugene Ie detallaron una técnica orientada a superar las limitaciones del entrenamiento tradicional en dos fases para modelos de razonamiento. La propuesta introduce un parámetro escalar denominado compromiso, abreviado como q, que oscila entre 0 y 1.",
+          "Este parámetro unifica el aprendizaje por refuerzo y la estimación de densidad en un continuo matemático. De este modo, permite ajustar los modelos directamente desde pares de preguntas y respuestas sin depender de rastros de razonamiento previos."
+        ]
+      },
+      {
+        "heading": "Cómo funciona el parámetro de compromiso",
+        "paragraphs": [
+          "La pérdida JQ se construye utilizando el logaritmo q de Tsallis. Cuando q se sitúa en 0, el objetivo equivale al aprendizaje por refuerzo a partir de recompensas verificables. En el extremo opuesto, con q igual a 1, la función se comporta como la estimación de la probabilidad marginal logarítmica.",
+          "El parámetro q actúa como un amplificador de gradiente por ejemplo, elevando la probabilidad de éxito a la potencia negativa de q. Esto otorga mayor peso a aquellas preguntas que el modelo aún no acierta, proporcionando el impulso necesario para superar la fase de inicio en frío."
+        ]
+      },
+      {
+        "heading": "El algoritmo GARL y la superación del inicio en frío",
+        "paragraphs": [
+          "Mediante esta parametrización surge GARL, un algoritmo que entrena modelos de razonamiento en una sola etapa a partir de pares de datos simples. En las pruebas realizadas con modelos como Qwen 3 y Gemma 4, los investigadores comprobaron que un valor intermedio, concretamente q = 0,75, permite escapar del inicio en frío sin requerir indicaciones específicas.",
+          "Bajo este enfoque, los modelos evaluados en puntos de referencia como FinQA, HotPotQA y MuSiQue superaron el rendimiento de esquemas previos basados en aprendizaje por refuerzo con recompensas modificadas."
+        ]
+      },
+      {
+        "heading": "Resistencia frente a etiquetas ruidosas",
+        "paragraphs": [
+          "Un hallazgo relevante del estudio es la relación entre la velocidad para escapar del inicio en frío y la vulnerabilidad frente al ruido en los datos. Los valores altos de compromiso, como q = 1, aceleran el aprendizaje pero memorizan los errores de etiquetado con facilidad.",
+          "En cambio, al situar el compromiso en q = 0,75, el modelo conserva la capacidad de escapar del inicio en frío mientras limita significativamente el impacto del ruido en las etiquetas, reduciendo la caída en las métricas de precisión a un máximo del tres por ciento en las pruebas realizadas."
+        ]
+      },
+      {
+        "heading": "Implicaciones más allá del lenguaje natural",
+        "paragraphs": [
+          "Aunque la investigación evaluó inicialmente tareas de preguntas y respuestas en texto, el enfoque está diseñado para aplicarse en dominios complejos donde la anotación manual de pasos lógicos resulta extremadamente difícil o inviable.",
+          "Entre estos campos se encuentran la robótica, el control multimodal y las ciencias exactas, donde los rastros de razonamiento corresponden a acciones físicas, pulsaciones en interfaces o secuencias de reacciones químicas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Cloud introdujo una familia de funciones de pérdida JQ para modelos de razonamiento el 4 de diciembre de 2026.",
+        "evidence_id": "e-6b0e79513d39-0"
+      },
+      {
+        "claim": "El parámetro de compromiso q es un valor escalar situado entre 0 y 1.",
+        "evidence_id": "e-6b0e79513d39-2521"
+      },
+      {
+        "claim": "Con un compromiso de q = 0,75, la caída relativa en la precisión ante un 20% de ruido en las etiquetas fue de como máximo el 3%.",
+        "evidence_id": "e-6b0e79513d39-9975"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Commitment tuning: Training reasoning models without annotated rationales",
+    "sources": [
+      "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+    ],
+    "date": "2026-12-04T16:05:12+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

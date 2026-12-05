@@ -1,0 +1,205 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Ajuste de compromiso: entrenar modelos de razonamiento sin rastros anotados",
+    "lead": "Google Cloud presentó el 4 de diciembre de 2026 una nueva familia de funciones de pérdida denominadas JQ, diseñadas para entrenar modelos de razonamiento a partir de pares de entrada y salida sin necesidad de explicaciones paso a paso anotadas.",
+    "person": "",
+    "facts": [],
+    "image_query": "neural network graph server",
+    "sections": [
+      {
+        "heading": "Qué presentó Google Cloud",
+        "paragraphs": [
+          "El 4 de diciembre de 2026, Chu-Cheng Lin y Eugene Ie detallaron una técnica orientada a superar las limitaciones del entrenamiento tradicional en dos fases para modelos de razonamiento. La propuesta introduce un parámetro escalar denominado compromiso, abreviado como q, que oscila entre 0 y 1.",
+          "Este parámetro unifica el aprendizaje por refuerzo y la estimación de densidad en un continuo matemático. De este modo, permite ajustar los modelos directamente desde pares de preguntas y respuestas sin depender de rastros de razonamiento previos."
+        ]
+      },
+      {
+        "heading": "Cómo funciona el parámetro de compromiso",
+        "paragraphs": [
+          "La pérdida JQ se construye utilizando el logaritmo q de Tsallis. Cuando q se sitúa en 0, el objetivo equivale al aprendizaje por refuerzo a partir de recompensas verificables. En el extremo opuesto, con q igual a 1, la función se comporta como la estimación de la probabilidad marginal logarítmica.",
+          "El parámetro q actúa como un amplificador de gradiente por ejemplo, elevando la probabilidad de éxito a la potencia negativa de q. Esto otorga mayor peso a aquellas preguntas que el modelo aún no acierta, proporcionando el impulso necesario para superar la fase de inicio en frío."
+        ]
+      },
+      {
+        "heading": "El algoritmo GARL y la superación del inicio en frío",
+        "paragraphs": [
+          "Mediante esta parametrización surge GARL, un algoritmo que entrena modelos de razonamiento en una sola etapa a partir de pares de datos simples. En las pruebas realizadas con modelos como Qwen 3 y Gemma 4, los investigadores comprobaron que un valor intermedio, concretamente q = 0,75, permite escapar del inicio en frío sin requerir indicaciones específicas.",
+          "Bajo este enfoque, los modelos evaluados en puntos de referencia como FinQA, HotPotQA y MuSiQue superaron el rendimiento de esquemas previos basados en aprendizaje por refuerzo con recompensas modificadas."
+        ]
+      },
+      {
+        "heading": "Resistencia frente a etiquetas ruidosas",
+        "paragraphs": [
+          "Un hallazgo relevante del estudio es la relación entre la velocidad para escapar del inicio en frío y la vulnerabilidad frente al ruido en los datos. Los valores altos de compromiso, como q = 1, aceleran el aprendizaje pero memorizan los errores de etiquetado con facilidad.",
+          "En cambio, al situar el compromiso en q = 0,75, el modelo conserva la capacidad de escapar del inicio en frío mientras limita significativamente el impacto del ruido en las etiquetas, reduciendo la caída en las métricas de precisión a un máximo del tres por ciento en las pruebas realizadas."
+        ]
+      },
+      {
+        "heading": "Implicaciones más allá del lenguaje natural",
+        "paragraphs": [
+          "Aunque la investigación evaluó inicialmente tareas de preguntas y respuestas en texto, el enfoque está diseñado para aplicarse en dominios complejos donde la anotación manual de pasos lógicos resulta extremadamente difícil o inviable.",
+          "Entre estos campos se encuentran la robótica, el control multimodal y las ciencias exactas, donde los rastros de razonamiento corresponden a acciones físicas, pulsaciones en interfaces o secuencias de reacciones químicas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Cloud introdujo una familia de funciones de pérdida JQ para modelos de razonamiento el 4 de diciembre de 2026.",
+        "evidence_id": "e-6b0e79513d39-0",
+        "source_url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "quote": "Commitment tuning: Training reasoning models without annotated rationales December 4, 2026 Chu-Cheng Lin, Software Engineer, and Eugene Ie, Senior Engineering Director, Google Cloud We introduce a family of post-training losses J Q , a family of post-training losses for reasoning models whose single commitment parameter interpolates between reinforcement learning and maximum likelihood, the objective behind supervised fine-tuning. By dynamically amplifying training signals on difficult examples, commitment tuning enables models to escape cold start and learn complex reasoning from input-output pairs alone, without annotated rationales, and maintains resistance to noisy labels. Quick links Paper Share Copy link × The standard recipe for post-training a reasoning model has two stages. ",
+        "source_start": 0,
+        "source_end": 794
+      },
+      {
+        "claim": "El parámetro de compromiso q es un valor escalar situado entre 0 y 1.",
+        "evidence_id": "e-6b0e79513d39-2521",
+        "source_url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "quote": "In this work we propose JQlosses, built on the Tsallis q-logarithm, to unify SFT and RLVR as two endpoints of a spectrum. The loss family is indexed by the commitment q , a scalar parameter between 0 and 1. At q = 0 : The loss is RLVR. Under exact-match supervision, the model's success probability equals its expected accuracy, so maximizing it is reinforcement learning on a verifiable reward. At q = 1 : The objective is the log-likelihood of the correct answer with the reasoning trace marginalized out as a latent variable. SFT on annotated rationales maximizes a lower bound on this objective, with the trace fixed to the annotation instead of left free. The J Q loss family is a continuum between an exploitation loss (q = 0, RLVR) and a density-estimation loss (q = 1, log marginal likelihood), the two ends of the axis. Commitment q sets a per-example gradient amplification, the success probability raised to the power −q. ",
+        "source_start": 2521,
+        "source_end": 3454
+      },
+      {
+        "claim": "Con un compromiso de q = 0,75, la caída relativa en la precisión ante un 20% de ruido en las etiquetas fue de como máximo el 3%.",
+        "evidence_id": "e-6b0e79513d39-9975",
+        "source_url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "quote": "We trained Qwen 3 0.6B from cold start at q = 1 and q = 0.75 , the two settings that escape cold start at this scale, and compared each with the same setting trained on clean data. Lower commitment resists label noise. We trained Qwen 3 0.6B on FinQA with cold-start GARL (no task prompt) at commitment q = 1 (log marginal likelihood) or q = 0.75, on clean labels (solid) or with 20% of training answers replaced by answers to other questions (hatched). Percentages give the relative drop under noise: 12–29% at q = 1, at most 3% at q = 0.75. Error bars: ±1 s.d. over 3 seeds; all other bars are single runs. High commitment degraded markedly, while slightly lower commitment barely moved: At q = 1 , pass@1 fell by 29% relative (21.9 → 15.6), pass@16 by 12%, and majority vote by 19%. At q = 0.75 , the same corruption cost at most 3% relative on any metric. ",
+        "source_start": 9975,
+        "source_end": 10835
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "b6846dc6372f14619867f6f9",
+  "sources": [
+    {
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "text": "Commitment tuning: Training reasoning models without annotated rationales December 4, 2026 Chu-Cheng Lin, Software Engineer, and Eugene Ie, Senior Engineering Director, Google Cloud We introduce a family of post-training losses J Q , a family of post-training losses for reasoning models whose single commitment parameter interpolates between reinforcement learning and maximum likelihood, the objective behind supervised fine-tuning. By dynamically amplifying training signals on difficult examples, commitment tuning enables models to escape cold start and learn complex reasoning from input-output pairs alone, without annotated rationales, and maintains resistance to noisy labels. Quick links Paper Share Copy link × The standard recipe for post-training a reasoning model has two stages. First, a bootstrapping stage — usually supervised fine-tuning (SFT) on annotated reasoning traces, sometimes distillation or careful prompting — teaches the model to reason step-by-step in the required format. Then reinforcement learning from verifiable rewards (RLVR) improves the model's accuracy on the task. Although this two-stage recipe is widely used and effective, it leaves several fundamental questions open: Why does RLVR stall without an SFT warmup? What does SFT contribute that RL cannot? Why should these two stages run in this order, rather than the reverse? The recipe also has a precondition: clean reasoning traces have to exist. Where none can be elicited, bootstrapping has nothing to fit, and RLVR alone stalls if the model almost never succeeds at first. When the traces or answers are noisy, SFT fits the noise. Both problems grow as post-training moves beyond text, and into robotics, cross-modal control, and science, where the reasoning trace is often not natural language and is hard to annotate, such as the waypoints a robot plans before it moves, the clicks an agent makes in an app, or the sequence of bond changes behind a chemical reaction. In our research , we answer all three questions with a single parameter that we call commitment , and show that setting it high enough during commitment tuning enables a model to learn to reason from question-answer pairs alone. Our experiments cover text question-answering, but the approach is designed to work for even the more challenging domains described above. A loss family indexed by commitment In machine learning, the Tsallis q-logarithm has previously been used to replace the natural logarithm in cross entropy for robust classification . In this work we propose JQlosses, built on the Tsallis q-logarithm, to unify SFT and RLVR as two endpoints of a spectrum. The loss family is indexed by the commitment q , a scalar parameter between 0 and 1. At q = 0 : The loss is RLVR. Under exact-match supervision, the model's success probability equals its expected accuracy, so maximizing it is reinforcement learning on a verifiable reward. At q = 1 : The objective is the log-likelihood of the correct answer with the reasoning trace marginalized out as a latent variable. SFT on annotated rationales maximizes a lower bound on this objective, with the trace fixed to the annotation instead of left free. The J Q loss family is a continuum between an exploitation loss (q = 0, RLVR) and a density-estimation loss (q = 1, log marginal likelihood), the two ends of the axis. Commitment q sets a per-example gradient amplification, the success probability raised to the power −q. High q escapes cold start fast but also memorizes noise; low q filters noise but cannot escape cold start. Every point along the axis shares the same gradient direction. What the commitment parameter q changes is a single, per-instance scaling factor. This factor amplifies each training example's gradient inversely with the model's current success probability, upweighting the target answers that the model currently deems unlikely. A global learning rate cannot reproduce this because it moves every example's step together, while this factor is per-example. For example, on a complex financial reasoning query from FinQA that the model has never answered correctly, its probability of producing the right numerical answer is near zero, so an ordinary gradient step barely moves it. At high commitment, the per-instance factor scales that example's gradient up sharply. It pulls hardest on the questions that the model is currently failing, providing the traction needed to start solving them. Commitment is the training-time counterpart of inference temperature. At sampling time, inference temperature sets how sharply the model commits to its own distribution. During training, commitment sets how strongly each training update is pulled toward supervisory signals the model does not yet produce, including signals that contradict its current predictions. High commitment makes that pull strong, driving fast escape from cold start; low commitment makes it weak, making training robust to noisy supervision. Why SFT comes before RL Viewing the pipeline through the commitment continuum clarifies why standard workflows require that SFT precede RL. The two ends of the axis differ in how long it takes to escape a cold start—the regime where the model almost never produces a correct answer—and in what each end pays for the speed. High commitment escapes fast. The escape time grows only logarithmically as the initial success probability falls toward zero, but the loss fits the training signal exactly, errors included. Low commitment is noise-robust because its bounded loss filters corrupted supervision. However, its escape time grows at least as the inverse of the initial success probability, so a cold model barely moves. This asymmetry explains the standard recipe. SFT at high commitment lifts the model out of cold start. RLVR at low commitment comes second because its robustness to noisy reward is useful only once the model is already off the ground. Run in the reverse order, the model barely escapes cold start at q = 0 , and then becomes exposed to noise memorization at q = 1 . Training in one stage, without rationales Once the pipeline is a single axis, the abrupt high-to-low jump is not the only viable path. A single intermediate setting keeps enough amplification to escape cold start while remaining noise-robust. It needs no annotated rationales, because the per-instance amplification does the cold-start work that SFT used to do. The resulting algorithm, GARL (Gradient-Amplified RL), trains a reasoning model in a single stage from input-output pairs alone. GARL samples reasoning traces from the model and amplifies the RL gradient on them by the per-example factor described above. At q = 1 , this amounts to SFT on the model's own sampled traces, each weighted by how likely it is to lead to the correct answer. For an example the model almost never solves, say with success probability 10⁻⁹ (in the range we measured for Qwen 3 0.6B without task prompts), q = 1 amplifies its gradient a billion-fold relative to RL. As commitment decreases from 1 to 0, GARL moves from SFT toward RL; at q = 0 it reduces to the VeriFree algorithm. Commitment as gradient amplification: ratio of each loss's gradient relative to RL (REINFORCE, q = 0) as a function of example success probability. On log-log axes, curves are straight lines of slope −q, a weighting preserved under adaptive optimizers like Adam. At cold start for unprompted Qwen 3 0.6B, initial success probability is ≤ 10⁻⁸ across benchmark questions. In that regime (10⁻⁹, dots), q = 0.75 amplifies the gradient ~5.6 million-fold and q = 1 by one billion-fold. Predicted phase transition Trained cold—question-answer pairs only, no prompts, no rationales — plain RLVR with Group Relative Policy Optimization ( GRPO ) never gets off the ground on any of our three models, recording zero accuracy on FinQA , HotPotQA , and MuSiQue . On Qwen 3 0.6B, GARL at q ≤ 0.5 shares this fate, while q = 0.75 and above escapes on all three benchmarks. On Qwen 3 8B the threshold rises to q = 0.85 , and on Gemma 4 E4B it is q = 0.5 on FinQA and HotPotQA and q = 0.75 on MuSiQue. The empirical observations align with our theoretical predictions: escape time grows rapidly as commitment shrinks, so for any fixed training budget there is a critical q below which training never escapes, giving a sharp threshold rather than a gradual falloff. We measure accuracy on held-out test questions in three ways: pass@1 : how often a single sample is correct pass@16: how often at least one of 16 samples is correct majority vote @16 : how often the most common answer among 16 samples is correct, as shown in the following figure Cold-start phase transition. Test accuracy by majority vote over 16 samples for GARL trained without task prompts, as a function of commitment q. Below a model-specific threshold (vertical lines), GARL never escapes cold start and scores zero, as does GRPO trained without prompts. At its best q, GARL beats GRPO trained with prompts and the reshaped reward (horizontal dashed lines) on every model and benchmark. Qwen 3 0.6B results average up to three seeds; the rest are single runs. Predicted noise robustness The escape-time asymmetry has a mirror image. Low commitment escapes cold-start slowly precisely because its bounded loss refuses to chase low-probability targets. This same refusal should make it ignore corrupted supervision, since a mislabeled example is, to the model, just another low-probability target that the bounded loss declines to commit to. High commitment, which escapes fast by pulling hard on whatever it is told, should memorize that corruption as readily as it learns genuine signals. The theory thus predicts a robustness ordering opposite to the escape ordering: the end that escapes fastest is the most fragile to noise. We tested this on FinQA by corrupting the supervision directly: for 20% of training examples, we replaced the answer with the answer to a different training question. We trained Qwen 3 0.6B from cold start at q = 1 and q = 0.75 , the two settings that escape cold start at this scale, and compared each with the same setting trained on clean data. Lower commitment resists label noise. We trained Qwen 3 0.6B on FinQA with cold-start GARL (no task prompt) at commitment q = 1 (log marginal likelihood) or q = 0.75, on clean labels (solid) or with 20% of training answers replaced by answers to other questions (hatched). Percentages give the relative drop under noise: 12–29% at q = 1, at most 3% at q = 0.75. Error bars: ±1 s.d. over 3 seeds; all other bars are single runs. High commitment degraded markedly, while slightly lower commitment barely moved: At q = 1 , pass@1 fell by 29% relative (21.9 → 15.6), pass@16 by 12%, and majority vote by 19%. At q = 0.75 , the same corruption cost at most 3% relative on any metric. Together with the phase transition, this brackets the commitment axis from both ends: q = 1 escapes cold start but fits noise, and q ≤ 0.5 cannot escape at all at this scale. In between, q = 0.75 gets both: it escapes cold start, and 20% label noise barely affects it. Cold-start GARL is competitive with prompted, reward-shaped GRPO GARL does not need the standard remedies for cold start that rely on prior knowledge of the task, such as prompting and reward shaping . Even against GRPO with both, GARL compares favorably: with q chosen on validation data, it scores higher on majority vote @16 and pass@16 for every model and benchmark we tried, although GRPO trains directly on the reward we evaluate with. Its majority-vote lead is +1.5 to +2.0 points on Qwen 3 0.6B, +3.7 to +6.9 on Qwen 3 8B, and +2.8 to +29.7 on Gemma 4 E4B, and its pass@16 lead is larger (+3.6 to +43.6). Looking ahead: Beyond natural language reasoning The experiments here are on text question-answering, on Qwen 3 at 0.6B and 8B, and Gemma 4 E4B. The approach is aimed at the domains described at the start of this post, where annotated rationales are hard or impossible to collect. In those settings the bootstrapping stage has nothing to fit, and a single-stage loss that escapes cold start from input-output pairs alone offers a path the standard pipeline does not. Acknowledgements We thank Jun Qin, Jieru Mei, Ming Zhang, and Arya McCarthy for their valuable feedback on the research. Labels: General Science Machine Intelligence Natural Language Processing Quick links Paper Share Copy link × Other posts of interest December 3, 2026 Introducing MedGemma 2: Our most capable open model for health AI developers Generative AI · Health & Bioscience · Machine Intelligence November 25, 2026 Verifiable Social Reasoning for LLM Assistants Generative AI · Human-Computer Interaction and Visualization · Machine Intelligence · Natural Language Processing November 20, 2026 How Google Duplex evolved to also call businesses for you in Gemini Generative AI · Machine Intelligence · Natural Language Processing · Speech Processing × ❮ ❯ Cold-start phase transition. Test accuracy by majority vote over 16 samples for GARL trained without task prompts, as a function of commitment q. Below a model-specific threshold (vertical lines), GARL never escapes cold start and scores zero, as does GRPO trained without prompts. At its best q, GARL beats GRPO trained with prompts and the reshaped reward (horizontal dashed lines) on every model and benchmark. Qwen 3 0.6B results average up to three seeds; the rest are single runs. Commitment as gradient amplification: ratio of each loss's gradient relative to RL (REINFORCE, q = 0) as a function of example success probability. On log-log axes, curves are straight lines of slope −q, a weighting preserved under adaptive optimizers like Adam. At cold start for unprompted Qwen 3 0.6B, initial success probability is ≤ 10⁻⁸ across benchmark questions. In that regime (10⁻⁹, dots), q = 0.75 amplifies the gradient ~5.6 million-fold and q = 1 by one billion-fold. The J Q loss family is a continuum between an exploitation loss (q = 0, RLVR) and a density-estimation loss (q = 1, log marginal likelihood), the two ends of the axis. Commitment q sets a per-example gradient amplification, the success probability raised to the power −q. High q escapes cold start fast but also memorizes noise; low q filters noise but cannot escape cold start. Lower commitment resists label noise. We trained Qwen 3 0.6B on FinQA with cold-start GARL (no task prompt) at commitment q = 1 (log marginal likelihood) or q = 0.75, on clean labels (solid) or with 20% of training answers replaced by answers to other questions (hatched). Percentages give the relative drop under noise: 12–29% at q = 1, at most 3% at q = 0.75. Error bars: ±1 s.d. over 3 seeds; all other bars are single runs.",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T21:56:36.248111+00:00",
+      "sha256": "aa9491a80616f4ab1521b347fbe866432241dc68eda878325a9ce412c440b7fa"
+    }
+  ],
+  "image": {
+    "topic": "Commitment tuning: Training reasoning models without annotated rationales",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/COMPUTER_LABS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:COMPUTER_LABS.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Mailane vanesa",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Estudiantes trabajando frente a ordenadores en un laboratorio informático, ilustrando el entrenamiento de modelos de razonamiento.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-05T21:58:05.688657+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2025-05-07 07:54:41",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "COMPUTER LABS",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "CC-Zero|Computer labs|Self-published work|Men using computers",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "STUDENTS USING COMPUTERS",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2025-04-10",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mailane_vanesa&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mailane vanesa (page does not exist)\">Mailane vanesa</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Zero, Public Domain Dedication",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "4c7b3fb793046fad6417606e2bbeaa2b7e08d0e674f580398f7ae871dead30d4"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">Google Cloud presentó el 4 de diciembre de 2026 una nueva familia de funciones de pérdida denominadas JQ, diseñadas para entrenar modelos de razonamiento a partir de pares de entrada y salida sin necesidad de explicaciones paso a paso anotadas.</p><figure style=\"margin:30px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/6/68/COMPUTER_LABS.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"Estudiantes trabajando frente a ordenadores en un laboratorio informático, ilustrando el entrenamiento de modelos de razonamiento.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Mailane vanesa, vía <a href=\"https://commons.wikimedia.org/wiki/File:COMPUTER_LABS.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Qué presentó Google Cloud</h2><p>El 4 de diciembre de 2026, Chu-Cheng Lin y Eugene Ie detallaron una técnica orientada a superar las limitaciones del entrenamiento tradicional en dos fases para modelos de razonamiento. La propuesta introduce un parámetro escalar denominado compromiso, abreviado como q, que oscila entre 0 y 1.</p><p>Este parámetro unifica el aprendizaje por refuerzo y la estimación de densidad en un continuo matemático. De este modo, permite ajustar los modelos directamente desde pares de preguntas y respuestas sin depender de rastros de razonamiento previos.</p><h2>Cómo funciona el parámetro de compromiso</h2><p>La pérdida JQ se construye utilizando el logaritmo q de Tsallis. Cuando q se sitúa en 0, el objetivo equivale al aprendizaje por refuerzo a partir de recompensas verificables. En el extremo opuesto, con q igual a 1, la función se comporta como la estimación de la probabilidad marginal logarítmica.</p><p>El parámetro q actúa como un amplificador de gradiente por ejemplo, elevando la probabilidad de éxito a la potencia negativa de q. Esto otorga mayor peso a aquellas preguntas que el modelo aún no acierta, proporcionando el impulso necesario para superar la fase de inicio en frío.</p><h2>El algoritmo GARL y la superación del inicio en frío</h2><p>Mediante esta parametrización surge GARL, un algoritmo que entrena modelos de razonamiento en una sola etapa a partir de pares de datos simples. En las pruebas realizadas con modelos como Qwen 3 y Gemma 4, los investigadores comprobaron que un valor intermedio, concretamente q = 0,75, permite escapar del inicio en frío sin requerir indicaciones específicas.</p><p>Bajo este enfoque, los modelos evaluados en puntos de referencia como FinQA, HotPotQA y MuSiQue superaron el rendimiento de esquemas previos basados en aprendizaje por refuerzo con recompensas modificadas.</p><h2>Resistencia frente a etiquetas ruidosas</h2><p>Un hallazgo relevante del estudio es la relación entre la velocidad para escapar del inicio en frío y la vulnerabilidad frente al ruido en los datos. Los valores altos de compromiso, como q = 1, aceleran el aprendizaje pero memorizan los errores de etiquetado con facilidad.</p><p>En cambio, al situar el compromiso en q = 0,75, el modelo conserva la capacidad de escapar del inicio en frío mientras limita significativamente el impacto del ruido en las etiquetas, reduciendo la caída en las métricas de precisión a un máximo del tres por ciento en las pruebas realizadas.</p><h2>Implicaciones más allá del lenguaje natural</h2><p>Aunque la investigación evaluó inicialmente tareas de preguntas y respuestas en texto, el enfoque está diseñado para aplicarse en dominios complejos donde la anotación manual de pasos lógicos resulta extremadamente difícil o inviable.</p><p>Entre estos campos se encuentran la robótica, el control multimodal y las ciencias exactas, donde los rastros de razonamiento corresponden a acciones físicas, pulsaciones en interfaces o secuencias de reacciones químicas.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/\">Commitment tuning: Training reasoning models without annotated rationales</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-05.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html\">La IA entra en la investigación médica: qué puede aportar y qué debe demostrar</a></li></ul></div>",
+  "news_published_at": "2026-12-04T16:05:12+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "10049bf9af93102b84085380aa2a0c0dc20e1f435e7f9cfe900d96b5e7f3b575"
+}

@@ -1,0 +1,116 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NVIDIA conecta granjas de servidores en un superordenador con nuevas redes",
+    "lead": "Durante una intervención en Washington, el vicepresidente de redes de NVIDIA, Gilad Shainer, explicó cómo las tecnologías de interconexión transforman colecciones de servidores en un único sistema informático.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack network cables",
+    "sections": [
+      {
+        "heading": "La red como tejido de conectividad",
+        "paragraphs": [
+          "Cuando se analizan los componentes de una fábrica de superinteligencia, que incluyen servidores, procesadores y conmutadores, la red actúa como el elemento fundamental que los agrupa. El objetivo principal es convertir una colección de servidores independientes en un único sistema de computación coordinado.",
+          "Para lograr este propósito, NVIDIA ha desarrollado cinco tipos de redes orientadas a funciones específicas dentro de la arquitectura. Entre ellas destacan los enlaces de ampliación interna que conectan unidades gráficas y los sistemas de escala externa que agrupan miles de componentes."
+        ],
+        "quote": {
+          "text": "This is one computer",
+          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+          "credit": "Gilad Shainer, NVIDIA"
+        },
+        "table": {
+          "caption": "Resumen de redes en la infraestructura",
+          "headers": [
+            "Tipo de red",
+            "Función principal"
+          ],
+          "rows": [
+            [
+              "Escala interna",
+              "Conectar procesadores gráficos en una sola unidad"
+            ],
+            [
+              "Escala externa",
+              "Agrupar unidades en clústeres masivos"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Ampliación de topologías y gestión de distancias",
+        "paragraphs": [
+          "El desarrollo de la infraestructura de centros de datos requiere abordar la comunicación a diferentes escalas. Las tecnologías de interconexión abarcan desde la vinculación local hasta la conexión entre centros de datos distantes mediante sistemas específicos.",
+          "Asimismo, la compañía explora nuevas aproximaciones en la topología de redes para mejorar la eficiencia y reducir el número de conmutadores necesarios en las instalaciones de gran tamaño, anticipando futuras innovaciones en el sector."
+        ],
+        "quote": {
+          "text": "We’ll figure if the sixth is going to come somewhere in the future",
+          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+          "credit": "Gilad Shainer, NVIDIA"
+        }
+      },
+      {
+        "heading": "Eficiencia energética y ópticas integradas",
+        "paragraphs": [
+          "El consumo eléctrico representa un desafío significativo a medida que las redes de centros de datos aumentan su capacidad. Las redes ópticas convencionales pueden demandar una parte considerable de la energía total de los equipos.",
+          "Una analogía editorial ayuda a comprender el reto: intentar refrigerar un sistema densamente poblado es comparable a mantener la temperatura en una sala llena de motores en funcionamiento constante sin ventilación adecuada; sin medidas de diseño específicas, el calor acumulado limita el rendimiento operativo."
+        ],
+        "quote": {
+          "text": "Optics are a big power draw as these networks grow",
+          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+          "credit": "Gilad Shainer, NVIDIA"
+        }
+      },
+      {
+        "heading": "Resultados prácticos en instalaciones reales",
+        "paragraphs": [
+          "La implementación de tecnologías avanzadas de óptica empaquetada junto al procesador ha sido evaluada en entornos operativos reales. En una visita reciente a las instalaciones de Lambda, se compararon sistemas mixtos con más de diez mil procesadores gráficos avanzados.",
+          "Las mediciones demostraron reducciones notables en la latencia y diferencias térmicas favorables respecto a los módulos tradicionales, manteniendo estables las tasas de error y el rendimiento general del sistema."
+        ],
+        "quote": {
+          "text": "Latency fell 10%",
+          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+          "credit": "Fiachra Groarke, Lambda"
+        }
+      },
+      {
+        "heading": "Impacto económico y perspectivas futuras",
+        "paragraphs": [
+          "Las mejoras en la eficiencia energética se traducen directamente en beneficios operativos y financieros para los operadores de centros de datos. La optimización del consumo eléctrico permite destinar más recursos energéticos al funcionamiento de los procesadores gráficos.",
+          "De cara al futuro, la estrategia de los proveedores se centra en superar las limitaciones tradicionales de espacio, energía y fiabilidad, asegurando que las instalaciones puedan escalar de forma sostenible conforme crecen las demandas de procesamiento de inteligencia artificial."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Gilad Shainer es el vicepresidente senior de redes en NVIDIA.",
+        "evidence_id": "e-a9b17daa4ffc-0"
+      },
+      {
+        "claim": "La tecnología NVIDIA NVLink conecta actualmente 72 GPU en una sola unidad con planes de superar las 1000.",
+        "evidence_id": "e-a9b17daa4ffc-0"
+      },
+      {
+        "claim": "Las redes ópticas utilizan cerca del 10% de la energía de cómputo actual.",
+        "evidence_id": "e-a9b17daa4ffc-975"
+      },
+      {
+        "claim": "La prueba en la infraestructura de Lambda mostró una reducción del 10% en la latencia al escalar a un pod de 16 racks.",
+        "evidence_id": "e-a9b17daa4ffc-1927"
+      }
+    ]
+  },
+  "topic": {
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "sources": [
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+    ],
+    "date": "2026-12-03T23:53:06+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

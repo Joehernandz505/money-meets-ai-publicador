@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Gemini API permite actualizar instrucciones y herramientas a mitad de conversacion",
+    "lead": "El 3 de diciembre de 2026, Google anuncio una nueva funcion en la API de Gemini que permite modificar instrucciones de sistema y herramientas en plena sesion sin perder la memoria cache previa.",
+    "person": "",
+    "facts": [],
+    "image_query": "computer code screen",
+    "sections": [
+      {
+        "heading": "La novedad del anuncio y su fecha original",
+        "paragraphs": [
+          "El 3 de diciembre de 2026, Google presento una actualizacion para la API de Gemini que introduce instrucciones de sistema y cambios de herramientas durante una conversacion activa a traves de la Interactions API. Hasta el momento, modificar las reglas o el conjunto de funciones disponibles obligaba a invalidar el almacenamiento en cache del modelo, lo que incrementaba el costo y la latencia al reprocesar todo el historial.",
+          "Con esta funcion, los desarrolladores pueden enviar un paso de entrada de sistema en cualquier turno de la sesion. Esto permite que los agentes virtuales adapten su comportamiento sobre la marcha ante nuevas reglas o restricciones operativas sin perder la eficiencia obtenida en los turnos anteriores gracias al almacenamiento en cache."
+        ]
+      },
+      {
+        "heading": "Como funciona la actualizacion tecnica",
+        "paragraphs": [
+          "El mecanismo se implementa pasando el identificador del turno anterior y colocando un paso de entrada de sistema directamente antes de la entrada del usuario en el vector de datos. Las reglas introducidas de esta manera se aplican junto con las instrucciones principales existentes y conservan la misma autoridad.",
+          "En caso de conflictos entre directrices anteriores y recientes, el modelo prioriza siempre la instruccion mas reciente. Asimismo, la funcion permite anadir o quitar herramientas especificas mediante parametros dedicados en cada turno, manteniendo fija la lista principal de funciones para no romper la cache del prefijo."
+        ]
+      },
+      {
+        "heading": "Casos de uso verificables para desarrolladores",
+        "paragraphs": [
+          "La capacidad de actualizar el contexto a mitad de sesion facilita la gestion de restricciones dependientes de la conversacion, como limites de gasto o politicas de espacio de trabajo que se descubren de forma progresiva. Tambien permite reforzar reglas de tono o formato en conversaciones largas de multiples turnos.",
+          "Otro escenario util incluye cambios operativos en vivo, como desactivar una herramienta de reembolso y actualizar la guia del asistente si un sistema secundario deja de funcionar temporalmente, para despues restaurarla una vez que el servicio se recupera."
+        ]
+      },
+      {
+        "heading": "Disponibilidad y condiciones de acceso",
+        "paragraphs": [
+          "Las instrucciones de sistema a mitad de conversacion estan disponibles en vista previa publica en todos los modelos Gemini 4 dentro de la Interactions API a traves del punto de conexion v1beta. El proveedor ha indicado que el soporte para la plataforma Gemini Enterprise Agent estara disponible proximamente.",
+          "En cuanto a los costos operativos, Google especifica que esta funcion no conlleva una tarifa independiente y que los tokens utilizados se facturan segun las tarifas estandar de entrada para el modelo correspondiente, manteniendo la elegibilidad de cache para los turnos anteriores."
+        ]
+      },
+      {
+        "heading": "Limitaciones y consideraciones de seguridad",
+        "paragraphs": [
+          "A pesar de las ventajas en optimizacion, la documentacion tecnica subraya que los controles de instruccion sirven para orientar el comportamiento del modelo, pero las aplicaciones deben seguir autorizando cada llamada a funciones en el backend antes de ejecutarla.",
+          "Ademas, se recomienda mantener el contenido no confiable de usuarios externos fuera de las entradas de sistema para evitar manipulaciones indeseadas en la ejecucion de tareas automatizadas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 3 de diciembre de 2026, Google anuncio la disponibilidad en vista previa de instrucciones de sistema y cambios de herramientas a mitad de conversacion en la API de Gemini a traves de la Interactions API.",
+        "evidence_id": "e-16a32245ea3b-0"
+      },
+      {
+        "claim": "Hasta esta actualizacion, modificar las instrucciones o cambiar herramientas invalidaba la memoria cache y obligaba al modelo a reprocesar todo el historial de la conversacion.",
+        "evidence_id": "e-16a32245ea3b-957"
+      },
+      {
+        "claim": "Las instrucciones introducidas a mitad de sesion no conllevan una tarifa adicional y los tokens correspondientes se facturan a las tasas de entrada estandar del modelo.",
+        "evidence_id": "e-16a32245ea3b-8047"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "sources": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    ],
+    "date": "2026-12-03T18:00:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

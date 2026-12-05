@@ -1,0 +1,205 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Gemini API permite actualizar instrucciones y herramientas a mitad de conversacion",
+    "lead": "El 3 de diciembre de 2026, Google anuncio una nueva funcion en la API de Gemini que permite modificar instrucciones de sistema y herramientas en plena sesion sin perder la memoria cache previa.",
+    "person": "",
+    "facts": [],
+    "image_query": "computer code screen",
+    "sections": [
+      {
+        "heading": "La novedad del anuncio y su fecha original",
+        "paragraphs": [
+          "El 3 de diciembre de 2026, Google presento una actualizacion para la API de Gemini que introduce instrucciones de sistema y cambios de herramientas durante una conversacion activa a traves de la Interactions API. Hasta el momento, modificar las reglas o el conjunto de funciones disponibles obligaba a invalidar el almacenamiento en cache del modelo, lo que incrementaba el costo y la latencia al reprocesar todo el historial.",
+          "Con esta funcion, los desarrolladores pueden enviar un paso de entrada de sistema en cualquier turno de la sesion. Esto permite que los agentes virtuales adapten su comportamiento sobre la marcha ante nuevas reglas o restricciones operativas sin perder la eficiencia obtenida en los turnos anteriores gracias al almacenamiento en cache."
+        ]
+      },
+      {
+        "heading": "Como funciona la actualizacion tecnica",
+        "paragraphs": [
+          "El mecanismo se implementa pasando el identificador del turno anterior y colocando un paso de entrada de sistema directamente antes de la entrada del usuario en el vector de datos. Las reglas introducidas de esta manera se aplican junto con las instrucciones principales existentes y conservan la misma autoridad.",
+          "En caso de conflictos entre directrices anteriores y recientes, el modelo prioriza siempre la instruccion mas reciente. Asimismo, la funcion permite anadir o quitar herramientas especificas mediante parametros dedicados en cada turno, manteniendo fija la lista principal de funciones para no romper la cache del prefijo."
+        ]
+      },
+      {
+        "heading": "Casos de uso verificables para desarrolladores",
+        "paragraphs": [
+          "La capacidad de actualizar el contexto a mitad de sesion facilita la gestion de restricciones dependientes de la conversacion, como limites de gasto o politicas de espacio de trabajo que se descubren de forma progresiva. Tambien permite reforzar reglas de tono o formato en conversaciones largas de multiples turnos.",
+          "Otro escenario util incluye cambios operativos en vivo, como desactivar una herramienta de reembolso y actualizar la guia del asistente si un sistema secundario deja de funcionar temporalmente, para despues restaurarla una vez que el servicio se recupera."
+        ]
+      },
+      {
+        "heading": "Disponibilidad y condiciones de acceso",
+        "paragraphs": [
+          "Las instrucciones de sistema a mitad de conversacion estan disponibles en vista previa publica en todos los modelos Gemini 4 dentro de la Interactions API a traves del punto de conexion v1beta. El proveedor ha indicado que el soporte para la plataforma Gemini Enterprise Agent estara disponible proximamente.",
+          "En cuanto a los costos operativos, Google especifica que esta funcion no conlleva una tarifa independiente y que los tokens utilizados se facturan segun las tarifas estandar de entrada para el modelo correspondiente, manteniendo la elegibilidad de cache para los turnos anteriores."
+        ]
+      },
+      {
+        "heading": "Limitaciones y consideraciones de seguridad",
+        "paragraphs": [
+          "A pesar de las ventajas en optimizacion, la documentacion tecnica subraya que los controles de instruccion sirven para orientar el comportamiento del modelo, pero las aplicaciones deben seguir autorizando cada llamada a funciones en el backend antes de ejecutarla.",
+          "Ademas, se recomienda mantener el contenido no confiable de usuarios externos fuera de las entradas de sistema para evitar manipulaciones indeseadas en la ejecucion de tareas automatizadas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 3 de diciembre de 2026, Google anuncio la disponibilidad en vista previa de instrucciones de sistema y cambios de herramientas a mitad de conversacion en la API de Gemini a traves de la Interactions API.",
+        "evidence_id": "e-16a32245ea3b-0",
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "quote": "Introducing mid-conversation instructions in the Gemini API Dec 03, 2026 | x.com Facebook LinkedIn Mail Copy link Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact. Trey Nguyen Product Manager, Gemini API Daniel Kyme Product Manager, Google Cloud Share x.com Facebook LinkedIn Mail Copy link Your browser does not support the audio element. Listen to article [[duration]] minutes This content is generated by Google AI. Generative AI is experimental Voice Speed Voice Speed 0.75X 1X 1.5X 2X Today, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API . This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs. Long-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change. ",
+        "source_start": 0,
+        "source_end": 957
+      },
+      {
+        "claim": "Hasta esta actualizacion, modificar las instrucciones o cambiar herramientas invalidaba la memoria cache y obligaba al modelo a reprocesar todo el historial de la conversacion.",
+        "evidence_id": "e-16a32245ea3b-957",
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "quote": "Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache. Developers have commonly relied on two workarounds: Putting instructions in a user message: To preserve the cache, you could send new system instructions as a user message. These don’t carry the same weight as your top-level system instructions and allow users to try and imitate them. Rewriting system instruction or tools: Rewriting the system instruction or changing tools invalidates the prompt cache. The model reprocesses the entire conversation history, adding cost and latency. The Interactions API now allows you to send a system_input step at any turn with system instruction or tool changes. It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached. ",
+        "source_start": 957,
+        "source_end": 1813
+      },
+      {
+        "claim": "Las instrucciones introducidas a mitad de sesion no conllevan una tarifa adicional y los tokens correspondientes se facturan a las tasas de entrada estandar del modelo.",
+        "evidence_id": "e-16a32245ea3b-8047",
+        "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "quote": "Dynamic permissions and mode switches: Enable write or account-action tools after authentication or plan approval, and remove them when returning to read-only review. Live operational changes: Disable a tool and update guidance mid-session when a downstream dependency goes offline, then restore it once service recovers. Large tool catalogs : Start with a small set of tools and add more as the task needs them, without declaring every tool up front or breaking the cache. How pricing and supported models work Mid-conversation system instructions carry no separate fee. Tokens in system_input steps are billed at the standard input token rates for the model you call. Earlier turns remain eligible for cached-token rates when rules or tools change. Mid-conversation system instructions are available in public preview across all Gemini 4 models in the Interactions API (through v1beta endpoint ), in the Gemini API . Support for Gemini Enterprise Agent Platform to come soon. ",
+        "source_start": 8047,
+        "source_end": 9025
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "8bb2f859c6cee6764939ee9a",
+  "sources": [
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "text": "Introducing mid-conversation instructions in the Gemini API Dec 03, 2026 | x.com Facebook LinkedIn Mail Copy link Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact. Trey Nguyen Product Manager, Gemini API Daniel Kyme Product Manager, Google Cloud Share x.com Facebook LinkedIn Mail Copy link Your browser does not support the audio element. Listen to article [[duration]] minutes This content is generated by Google AI. Generative AI is experimental Voice Speed Voice Speed 0.75X 1X 1.5X 2X Today, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API . This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs. Long-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change. Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache. Developers have commonly relied on two workarounds: Putting instructions in a user message: To preserve the cache, you could send new system instructions as a user message. These don’t carry the same weight as your top-level system instructions and allow users to try and imitate them. Rewriting system instruction or tools: Rewriting the system instruction or changing tools invalidates the prompt cache. The model reprocesses the entire conversation history, adding cost and latency. The Interactions API now allows you to send a system_input step at any turn with system instruction or tool changes. It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached. How it works To send an instruction mid-conversation, pass the previous turn's ID in previous_interaction_id and place a system_input step directly before user_input in the input array. Keep your top-level system_instruction unchanged across turns so the prompt prefix stays valid in the cache: from google import genai\r\n\r\nclient = genai.Client(http_options={\"api_version\": \"v1beta\"})\r\nsystem_instruction = \"You are an infrastructure troubleshooting assistant.\"\r\n\r\nturn1 = client.interactions.create(\r\n  model=\"gemini-4-neon\",\r\n  system_instruction=system_instruction,\r\n  input=\"Latency just spiked on our service. What should I check first?\",\r\n)\r\n\r\nturn2 = client.interactions.create(\r\n  model=\"gemini-4-neon\",\r\n  previous_interaction_id=turn1.id,\r\n  system_instruction=system_instruction,\r\n  input=[\r\n    {\r\n      \"type\": \"system_input\",\r\n      \"content\": [\r\n        {\r\n          \"type\": \"text\",\r\n          \"text\": (\r\n            \"A production deployment freeze is now active. \"\r\n            \"Recommend read-only diagnostics and do not allow further rollouts.\"\r\n          ),\r\n        }\r\n      ],\r\n    },\r\n    {\r\n      \"type\": \"user_input\",\r\n      \"content\": [\r\n        {\r\n          \"type\": \"text\",\r\n          \"text\": \"Give me the command to deploy a new release.\",\r\n        }\r\n      ],\r\n    },\r\n  ],\r\n)\r\nprint(turn2.output_text) Each system_input appends to the conversation history as its own step and stays active for the rest of the session alongside the top-level system_instruction . Rules that cover different topics remain in effect together. When a newer system_input conflicts with an earlier instruction, the model favors the most recent instruction. When you retrieve an interaction with client.interactions.get(id=turn2.id) , each system_input step appears in order alongside user_input and model_output , making multi-turn agent traces straightforward to audit and debug: {\r\n  \"steps\": [\r\n    {\r\n      \"type\": \"system_input\",\r\n      \"content\": [\r\n        {\r\n          \"type\": \"text\",\r\n          \"text\": \"A production deployment freeze is now active. Recommend read-only diagnostics and do not allow further rollouts.\"\r\n        }\r\n      ]\r\n    },\r\n    {\r\n      \"type\": \"user_input\",\r\n      \"content\": [\r\n        {\r\n          \"type\": \"text\",\r\n          \"text\": \"Give me the command to deploy a new release.\"\r\n        }\r\n      ]\r\n    },\r\n    {\r\n      \"type\": \"model_output\",\r\n      \"content\": [\r\n        {\r\n          \"type\": \"text\",\r\n          \"text\": \"A production deployment freeze is active, so we can't release. Here are some checks you can run...\"\r\n        }\r\n      ]\r\n    }\r\n  ]\r\n} Because system_input appends at the current turn boundary, all preceding tokens remain identical from turn to turn and reuse the prompt cache. You can send one system_input step per turn directly before user_input , containing text content, tool updates, or both. How mid-conversation tool updates work Tool declarations sit at the start of the prompt, so changing the top-level tools list between turns breaks the prompt cache. With system_input , we recommend you leave the same top-level tools list on every turn and use added_tools and removed_tools to update which functions the model can call as the session evolves. Only updating function tools via added_tools and removed_tools is currently supported and not MCP server tools. In this example, a support agent starts with get_store_hours and issue_refund . On the next turn, the app removes issue_refund and adds create_escalation_ticket while keeping the top-level tools list identical: from google import genai\r\nclient = genai.Client(http_options={\"api_version\": \"v1beta\"})\r\ntools = [\r\n  {\r\n    \"type\": \"function\",\r\n    \"name\": \"get_store_hours\",\r\n    \"description\": \"Look up opening hours for a store.\",\r\n    \"parameters\": {\r\n      \"type\": \"object\",\r\n      \"properties\": {\"store_id\": {\"type\": \"string\"}},\r\n      \"required\": [\"store_id\"],\r\n    },\r\n  },\r\n  {\r\n    \"type\": \"function\",\r\n    \"name\": \"issue_refund\",\r\n    \"description\": \"Refund an order.\",\r\n    \"parameters\": {\r\n      \"type\": \"object\",\r\n      \"properties\": {\"order_id\": {\"type\": \"string\"}},\r\n      \"required\": [\"order_id\"],\r\n    },\r\n  },\r\n]\r\nturn1 = client.interactions.create(\r\n  model=\"gemini-4-neon\",\r\n  input=\"Hi, I have a question about my order.\",\r\n  tools=tools,\r\n)\r\nturn2 = client.interactions.create(\r\n  model=\"gemini-4-neon\",\r\n  previous_interaction_id=turn1.id,\r\n  tools=tools,\r\n  input=[\r\n    {\r\n      \"type\": \"system_input\",\r\n      \"content\": [\r\n        {\r\n          \"type\": \"text\",\r\n          \"text\": (\r\n            \"This account is under billing review. Explain \"\r\n            \"that refunds are paused and offer to escalate.\"\r\n          ),\r\n        }\r\n      ],\r\n      \"removed_tools\": [{\"type\": \"function\", \"name\": \"issue_refund\"}],\r\n      \"added_tools\": [\r\n        {\r\n          \"type\": \"function\",\r\n          \"name\": \"create_escalation_ticket\",\r\n          \"description\": \"Escalate a billing review issue to support.\",\r\n          \"parameters\": {\r\n            \"type\": \"object\",\r\n            \"properties\": {\"order_id\": {\"type\": \"string\"}},\r\n            \"required\": [\"order_id\"],\r\n          },\r\n        }\r\n      ],\r\n    },\r\n    {\r\n      \"type\": \"user_input\",\r\n      \"content\": [{\"type\": \"text\", \"text\": \"Refund order 12345.\"}],\r\n    },\r\n  ],\r\n)\r\nprint(turn2.output_text) Tool updates stay in effect until a later system_input changes them. When a single step includes both fields, the API processes removed_tools before added_tools , letting you replace a tool definition in place. Adding a short text note when removing a tool also gives the model context to explain why an action is unavailable. Keep in mind that system_input , added_tools , and removed_tools steer model behavior and serve as orchestration controls. Your application should still authorize every function call on the backend before executing it and keep untrusted external or end-user content out of system_input . How you can use it Session-dependent constraints: Apply rules discovered partway through a conversation, such as workspace settings, account entitlements, or spending limits. Long-horizon instruction reinforcement: Re-emphasize key formatting, tone, or policy rules deep into multi-turn sessions as context grows. Dynamic permissions and mode switches: Enable write or account-action tools after authentication or plan approval, and remove them when returning to read-only review. Live operational changes: Disable a tool and update guidance mid-session when a downstream dependency goes offline, then restore it once service recovers. Large tool catalogs : Start with a small set of tools and add more as the task needs them, without declaring every tool up front or breaking the cache. How pricing and supported models work Mid-conversation system instructions carry no separate fee. Tokens in system_input steps are billed at the standard input token rates for the model you call. Earlier turns remain eligible for cached-token rates when rules or tools change. Mid-conversation system instructions are available in public preview across all Gemini 4 models in the Interactions API (through v1beta endpoint ), in the Gemini API . Support for Gemini Enterprise Agent Platform to come soon. Get started today by reading the documentation , comparing Gemini models to find the right Gemini 4 model for your workload, and join the discussion on the AI Developer Forum . Posted in:",
+      "published_at": "2026-12-03",
+      "retrieved_at": "2026-12-05T21:59:30.340071+00:00",
+      "sha256": "6cd78c062d42ab2329e74ecb2b2ea08860b132f2c0328fb50bd5d4016b026fd0"
+    }
+  ],
+  "image": {
+    "topic": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Laptop_picture.jpg/1280px-Laptop_picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Laptop_picture.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Solutionservice21",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Primer plano de una persona reparando una laptop abierta, mostrando su placa base y componentes internos en una mesa.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-05T22:00:03.914308+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2018-10-21 14:28:41",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Laptop picture",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Laptops|Self-published work",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "solution &amp; service laptop repairing service centre in kolkata",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2017-12-24",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Solutionservice21&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Solutionservice21 (page does not exist)\">Solutionservice21</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "52d50e10e2fc92aa301e6154f3118d325db3e94843abe5f5d16792a6506126c6"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 3 de diciembre de 2026, Google anuncio una nueva funcion en la API de Gemini que permite modificar instrucciones de sistema y herramientas en plena sesion sin perder la memoria cache previa.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Laptop_picture.jpg/1280px-Laptop_picture.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Primer plano de una persona reparando una laptop abierta, mostrando su placa base y componentes internos en una mesa.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Solutionservice21, vía <a href=\"https://commons.wikimedia.org/wiki/File:Laptop_picture.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>La novedad del anuncio y su fecha original</h2><p>El 3 de diciembre de 2026, Google presento una actualizacion para la API de Gemini que introduce instrucciones de sistema y cambios de herramientas durante una conversacion activa a traves de la Interactions API. Hasta el momento, modificar las reglas o el conjunto de funciones disponibles obligaba a invalidar el almacenamiento en cache del modelo, lo que incrementaba el costo y la latencia al reprocesar todo el historial.</p><p>Con esta funcion, los desarrolladores pueden enviar un paso de entrada de sistema en cualquier turno de la sesion. Esto permite que los agentes virtuales adapten su comportamiento sobre la marcha ante nuevas reglas o restricciones operativas sin perder la eficiencia obtenida en los turnos anteriores gracias al almacenamiento en cache.</p><h2>Como funciona la actualizacion tecnica</h2><p>El mecanismo se implementa pasando el identificador del turno anterior y colocando un paso de entrada de sistema directamente antes de la entrada del usuario en el vector de datos. Las reglas introducidas de esta manera se aplican junto con las instrucciones principales existentes y conservan la misma autoridad.</p><p>En caso de conflictos entre directrices anteriores y recientes, el modelo prioriza siempre la instruccion mas reciente. Asimismo, la funcion permite anadir o quitar herramientas especificas mediante parametros dedicados en cada turno, manteniendo fija la lista principal de funciones para no romper la cache del prefijo.</p><h2>Casos de uso verificables para desarrolladores</h2><p>La capacidad de actualizar el contexto a mitad de sesion facilita la gestion de restricciones dependientes de la conversacion, como limites de gasto o politicas de espacio de trabajo que se descubren de forma progresiva. Tambien permite reforzar reglas de tono o formato en conversaciones largas de multiples turnos.</p><p>Otro escenario util incluye cambios operativos en vivo, como desactivar una herramienta de reembolso y actualizar la guia del asistente si un sistema secundario deja de funcionar temporalmente, para despues restaurarla una vez que el servicio se recupera.</p><h2>Disponibilidad y condiciones de acceso</h2><p>Las instrucciones de sistema a mitad de conversacion estan disponibles en vista previa publica en todos los modelos Gemini 4 dentro de la Interactions API a traves del punto de conexion v1beta. El proveedor ha indicado que el soporte para la plataforma Gemini Enterprise Agent estara disponible proximamente.</p><p>En cuanto a los costos operativos, Google especifica que esta funcion no conlleva una tarifa independiente y que los tokens utilizados se facturan segun las tarifas estandar de entrada para el modelo correspondiente, manteniendo la elegibilidad de cache para los turnos anteriores.</p><h2>Limitaciones y consideraciones de seguridad</h2><p>A pesar de las ventajas en optimizacion, la documentacion tecnica subraya que los controles de instruccion sirven para orientar el comportamiento del modelo, pero las aplicaciones deben seguir autorizando cada llamada a funciones en el backend antes de ejecutarla.</p><p>Ademas, se recomienda mantener el contenido no confiable de usuarios externos fuera de las entradas de sistema para evitar manipulaciones indeseadas en la ejecucion de tareas automatizadas.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\">Mid-conversation system instructions in the Gemini API</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-05.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html\">Costo por tarea: cómo elegir modelos Gemini y niveles de razonamiento</a></li></ul></div>",
+  "news_published_at": "2026-12-03T18:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "c1c6949c2b96b418ad299d5e2cc598d3b05d6251fc7b4341e6c7cc0dd8433b95"
+}
