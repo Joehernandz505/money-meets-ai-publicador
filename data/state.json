@@ -31,7 +31,8 @@
     "2026-12-02": 24,
     "2026-12-03": 24,
     "2026-12-04": 24,
-    "2026-12-05": 24
+    "2026-12-05": 24,
+    "2026-12-06": 24
   },
   "records": [
     {
@@ -1347,6 +1348,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-05T22:00:03.914308+00:00",
         "sha256": "52d50e10e2fc92aa301e6154f3118d325db3e94843abe5f5d16792a6506126c6"
+      }
+    },
+    {
+      "id": "1813757325176983936",
+      "key": "4c8c7692308a89a28479a937",
+      "day": "2026-12-06",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-04T00:00:00+00:00",
+      "content_sha256": "ad75fa3ad78e8bc0c8208af9eee1a133fea06e80fc52e8bc04396d46f52d958e",
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+          "retrieved_at": "2026-12-06T21:57:21.011737+00:00",
+          "sha256": "072f33ba8c02a335c369cf53dca58d759db3b8a819cf041d39006f29c6fc0601"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/HIVE_Computing_at_FDA_%281686%29_%2814468127038%29.jpg/1280px-HIVE_Computing_at_FDA_%281686%29_%2814468127038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HIVE_Computing_at_FDA_(1686)_(14468127038).jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "The U.S. Food and Drug Administration",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-06T21:57:52.470369+00:00",
+        "sha256": "4a4ec00f91d8d2741f2f8e1b45ca5c1f3f9d8caf3ea092064663f413249defac"
+      }
+    },
+    {
+      "id": "2811976183286356439",
+      "key": "564172e9daed8e27c7c317da",
+      "day": "2026-12-06",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-03T23:53:06+00:00",
+      "content_sha256": "9909c46d7ebb94ff8a3cc5041afc181279f4150efaa2d9c8e5f32a3128298ed3",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+          "retrieved_at": "2026-12-06T21:58:12.421056+00:00",
+          "sha256": "13cabdaab5398374aa3bfe53232253e3dd75f2affa339d82d7cd8ab38f2584ea"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Time_server_Elproma-front_panel.jpg/1280px-Time_server_Elproma-front_panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Time_server_Elproma-front_panel.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "Widom at Polish Wikipedia",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-06T21:58:58.076297+00:00",
+        "sha256": "65d8712e69995c1efce498e2593e10e54ed4d95b21f89b6ece2857007265df40"
       }
     }
   ]

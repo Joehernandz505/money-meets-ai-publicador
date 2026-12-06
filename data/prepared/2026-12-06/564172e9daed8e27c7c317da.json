@@ -1,0 +1,222 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NVIDIA detalla su estrategia de redes para unificar servidores en centros de datos con optica co-empaquetada",
+    "lead": "Durante una sesion en el evento GTC en Washington, D.C., Gilad Shainer de NVIDIA expuso como la empresa conecta multiples servidores en una sola unidad de computo mediante el desarrollo de cinco tecnologias de red y el uso de optica co-empaquetada.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack network cables",
+    "sections": [
+      {
+        "heading": "La red como tejido conectivo entre servidores",
+        "paragraphs": [
+          "El 3 de diciembre de 2026, Gilad Shainer, vicepresidente senior de networking en NVIDIA, explico que la compania visualiza la infraestructura de una fabrica de superinteligencia como una sola unidad de computo. Segun su descripcion, la red actua como el tejido conectivo que transforma una coleccion independiente de servidores en un unico superordenador.",
+          "Para lograr esta integracion, NVIDIA ha desarrollado cinco tecnologias de red disenadas de forma conjunta. Entre ellas destacan los enlaces de escalado interno que interconectan unidades de procesamiento grafico, y el sistema de escalado externo basado en Ethernet Spectrum-X e InfiniBand para agrupar miles de unidades."
+        ]
+      },
+      {
+        "heading": "Nuevas capas de conectividad y gestion de energia",
+        "paragraphs": [
+          "La estrategia de redes de la empresa abarca arquitecturas adicionales para conectar centros de datos distantes, integrar niveles de almacenamiento para inferencia y asegurar el trafico entre agentes y modelos. Asimismo, la empresa explora enfoques topologicos de Multi-plano para optimizar la escala y reducir el numero de conmutadores fisicos necesarios.",
+          "Uno de los principales retos en el crecimiento de estas infraestructuras es el consumo energetico. Actualmente, las redes opticas tradicionales pueden demandar cerca del diez por ciento de la potencia total de computo, lo que motiva la adopcion de optica co-empaquetada para integrar el motor optico directamente junto al chip del conmutador."
+        ]
+      },
+      {
+        "heading": "Resultados practicos en centros de datos reales",
+        "paragraphs": [
+          "Durante la sesion, Shainer abordo la implementacion de estas tecnologias junto a representantes de Lambda, destacando un centro de datos equipado con mas de diez mil unidades graficas NVIDIA Blackwell Ultra. La comparacion entre modulos enchufables y optica co-empaquetada mostro reducciones significativas en la latencia y en la temperatura operativa.",
+          "Una analogia editorial permite comprender mejor este avance: imaginar una gran autopista donde los peajes tradicionales generan retenciones; sustituir los puntos de acceso por sistemas integrados mas directos ayuda a que el flujo de transito avance sin obstaculizar la capacidad principal de transporte."
+        ],
+        "table": {
+          "caption": "Comparativa tecnica observada en la implementacion de optica co-empaquetada.",
+          "headers": [
+            "Metrica evaluada",
+            "Resultado observado"
+          ],
+          "rows": [
+            [
+              "Reduccion de latencia",
+              "Caida del 10 % en un pod de 16 racks"
+            ],
+            [
+              "Temperatura de operacion",
+              "15 grados Celsius mas frio que modulos enchufables"
+            ],
+            [
+              "Tasa de errores y rendimiento",
+              "Se mantuvieron estables durante las pruebas"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Eficiencia energetica y retorno economico",
+        "paragraphs": [
+          "Las mejoras en la eficiencia de los componentes no solo representan una ventaja tecnica, sino tambien un impacto financiero directo. Segun las estimaciones compartidas en el evento, el ahorro energetico derivado de la conversion a optica co-empaquetada permite liberar potencia para ejecutar mas unidades de procesamiento, incrementando el valor operativo de cada conmutador a lo largo de varios anos.",
+          "Para los operadores de infraestructura, resolver las restricciones de energia y confiabilidad resulta prioritario al escalar sistemas complejos. Cualquier reduccion porcentual en el consumo de estas variables se traduce en una operacion mas estable y con menor frecuencia de interrupciones imprevistas."
+        ]
+      },
+      {
+        "heading": "Proximos pasos en la evolucion de la infraestructura",
+        "paragraphs": [
+          "El desarrollo de la infraestructura de inteligencia artificial continua avanzando con la planificacion de nuevas demostraciones tecnologicas previstas para conferencias especializadas en fibra optica. La evolucion conjunta del hardware de procesamiento y las redes de alta velocidad seguira marcando el ritmo de diseno en los centros de datos modernos.",
+          "Para el ecosistema tecnologico, seguir estos avances permite dimensionar el esfuerzo fisico que hay por detras de los servicios digitales avanzados. Lejos de ser una cuestion meramente de software, la capacidad de computo global depende estrictamente de como se conectan y alimentan fisicamente estos equipos."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Gilad Shainer es vicepresidente senior de networking en NVIDIA.",
+        "evidence_id": "e-a9b17daa4ffc-0",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+        "quote": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.” The network is the connective tissue that turns those components from a server farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed five networks to make it happen. Read All NVIDIA GTC Washington, D.C., News The networks each have a specific role but are designed together, Shainer continued. Scale-up links GPUs into a single unit using NVIDIA NVLink interconnect technology and currently connects 72 GPUs, with plans to grow to more than 1,000. Scale-out connects many of those units into a cluster of hundreds of thousands of GPUs using NVIDIA Spectrum-X Ethernet and InfiniBand networking. ",
+        "source_start": 0,
+        "source_end": 975
+      },
+      {
+        "claim": "NVIDIA ha desarrollado cinco redes para conectar componentes de computo en una sola unidad.",
+        "evidence_id": "e-a9b17daa4ffc-0",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+        "quote": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.” The network is the connective tissue that turns those components from a server farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed five networks to make it happen. Read All NVIDIA GTC Washington, D.C., News The networks each have a specific role but are designed together, Shainer continued. Scale-up links GPUs into a single unit using NVIDIA NVLink interconnect technology and currently connects 72 GPUs, with plans to grow to more than 1,000. Scale-out connects many of those units into a cluster of hundreds of thousands of GPUs using NVIDIA Spectrum-X Ethernet and InfiniBand networking. ",
+        "source_start": 0,
+        "source_end": 975
+      },
+      {
+        "claim": "La optica co-empaquetada logro que los componentes operaran 15 grados Celsius mas frios que los modulos enchufables.",
+        "evidence_id": "e-a9b17daa4ffc-1927",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+        "quote": "Shainer turned to Fiachra Groarke, Lambda’s vice president of cloud and AI networking, to discuss what introducing co-packaged optics looks like at an SI factory. Shainer had seen Lambda’s factory himself. “In my life, I visited many data centers,” he said. “This data center I visited, I think, was the most beautiful of them all.” What made Lambda’s data center stand out to Shainer was that it’s one of the first large-scale factories running co-packaged optics. With more than 10,000 NVIDIA Blackwell Ultra GPUs split between pluggable and co-packaged optics, the two could be compared side by side. The comparison produced “really nice results,” Groarke said. Latency fell 10% as the test scaled to a full 16-rack pod, and the optics ran 15 degrees Celsius cooler than pluggable modules, while throughput and error rates held steady. ",
+        "source_start": 1927,
+        "source_end": 2766
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "564172e9daed8e27c7c317da",
+  "sources": [
+    {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’ | NVIDIA Blog",
+      "text": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.” The network is the connective tissue that turns those components from a server farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed five networks to make it happen. Read All NVIDIA GTC Washington, D.C., News The networks each have a specific role but are designed together, Shainer continued. Scale-up links GPUs into a single unit using NVIDIA NVLink interconnect technology and currently connects 72 GPUs, with plans to grow to more than 1,000. Scale-out connects many of those units into a cluster of hundreds of thousands of GPUs using NVIDIA Spectrum-X Ethernet and InfiniBand networking. Scale-across, with NVIDIA Spectrum-XGS , links distant data centers so they can run a single workload. Context scale offers a new storage tier for inference data, built on NVIDIA BlueField DPUs . Scale-in replaces the traditional front-end network and secure traffic among agents, models and storage. NVIDIA may not be done adding networks. “We’ll figure out if the sixth is going to come somewhere in the future,” he said. In the meantime, NVIDIA is advancing network topology, Shainer said, with a multi-plane approach that improves scale while reducing the number of switches. The company also plans to demonstrate a new optical module at the Optical Fiber Communication conference in March. Optics are a big power draw as these networks grow, Shainer explained. Optical networks use nearly 10% of compute power today, but NVIDIA has an approach to reduce it: co-packaged optics, which put the optical engine in the same package as the switch chip. Shainer turned to Fiachra Groarke, Lambda’s vice president of cloud and AI networking, to discuss what introducing co-packaged optics looks like at an SI factory. Shainer had seen Lambda’s factory himself. “In my life, I visited many data centers,” he said. “This data center I visited, I think, was the most beautiful of them all.” What made Lambda’s data center stand out to Shainer was that it’s one of the first large-scale factories running co-packaged optics. With more than 10,000 NVIDIA Blackwell Ultra GPUs split between pluggable and co-packaged optics, the two could be compared side by side. The comparison produced “really nice results,” Groarke said. Latency fell 10% as the test scaled to a full 16-rack pod, and the optics ran 15 degrees Celsius cooler than pluggable modules, while throughput and error rates held steady. Shainer noted the efficiencies pay off in revenue: Each switch converted to co-packaged optics is worth about $100,000 over three years because the saved power can run more GPUs. But, the improvements don’t only bring in more revenue, Groarke added. They also mean “real reliability gains” for customers, with fewer interruptions and quicker repairs. Consequently, Groarke said, the plan for the future is to “double down” on the technology. “It really just helps us scale around two constraints that come up every time: power and reliability,” he said. “Anything we can do to make those better for customers — even if it’s one or 10% — is worthwhile.” Read All NVIDIA GTC Washington, D.C., News The Best of GTC Berlin Deep dive on tech advances. Watch On Demand Recent News Corporate Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid December 3, 2026 AI Infrastructure NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline December 3, 2026 AI NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench December 3, 2026 Corporate Sustainability Every Watt Counts: NVIDIA Advances Energy Efficiency and Reduces Emissions Intensity December 3, 2026 View All Recent News Categories: AI Infrastructure Tags: AI Factory GPU GPU Computing GTC 2026 NVIDIA Blackwell Related News AI At Climate Week NYC, NVIDIA Details AI’s Key Role in Energy Efficiency Sep 23, 2025 Corporate Sustainability Wildfire Prevention: AI Startups Support Prescribed Burns, Early Alerts May 8, 2025 AI Infrastructure AI at COP29: Balancing Innovation and Sustainability Nov 19, 2024 Gaming From Seed to Stream: ‘Farming Simulator 25’ Sprouts on GeForce NOW Nov 14, 2024",
+      "published_at": "2026-12-03T23:53:06+00:00",
+      "retrieved_at": "2026-12-06T21:58:12.421056+00:00",
+      "sha256": "13cabdaab5398374aa3bfe53232253e3dd75f2affa339d82d7cd8ab38f2584ea"
+    }
+  ],
+  "image": {
+    "topic": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Time_server_Elproma-front_panel.jpg/1280px-Time_server_Elproma-front_panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Time_server_Elproma-front_panel.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "author": "Widom at Polish Wikipedia",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Servidor de red montado en rack sobre una superficie clara",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-06T21:58:58.076297+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2010-03-07 09:18:17",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Time server Elproma-front panel",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Internet protocols|Time|Clocks|PD-user",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Przykładowy wygląd serwera czasu którego czas jest synchronizowany do GPS, DCF77. Serwer ma wbudowany oscylator OCXO podtrzymujący czas.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "1 March 2010 (original upload date)",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//pl.wikipedia.org\" href=\"https://pl.wikipedia.org\">pl.wikipedia</a></span> to Commons by <a href=\"//commons.wikimedia.org/wiki/User:Pjahr\" class=\"mw-redirect\" title=\"User:Pjahr\">Pjahr</a> using <a href=\"https://iw.toolforge.org/commonshelper/\" class=\"extiw\" title=\"toollabs:commonshelper/\">CommonsHelper</a>.</bdi>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"https://en.wikipedia.org/wiki/pl:User:Widom\" class=\"extiw\" title=\"w:pl:User:Widom\">Widom</a> at <a href=\"https://en.wikipedia.org/wiki/pl:\" class=\"extiw\" title=\"w:pl:\">Polish Wikipedia</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "65d8712e69995c1efce498e2593e10e54ed4d95b21f89b6ece2857007265df40"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">Durante una sesion en el evento GTC en Washington, D.C., Gilad Shainer de NVIDIA expuso como la empresa conecta multiples servidores en una sola unidad de computo mediante el desarrollo de cinco tecnologias de red y el uso de optica co-empaquetada.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Time_server_Elproma-front_panel.jpg/1280px-Time_server_Elproma-front_panel.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Servidor de red montado en rack sobre una superficie clara\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Widom at Polish Wikipedia, vía <a href=\"https://commons.wikimedia.org/wiki/File:Time_server_Elproma-front_panel.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>La red como tejido conectivo entre servidores</h2><p>El 3 de diciembre de 2026, Gilad Shainer, vicepresidente senior de networking en NVIDIA, explico que la compania visualiza la infraestructura de una fabrica de superinteligencia como una sola unidad de computo. Segun su descripcion, la red actua como el tejido conectivo que transforma una coleccion independiente de servidores en un unico superordenador.</p><p>Para lograr esta integracion, NVIDIA ha desarrollado cinco tecnologias de red disenadas de forma conjunta. Entre ellas destacan los enlaces de escalado interno que interconectan unidades de procesamiento grafico, y el sistema de escalado externo basado en Ethernet Spectrum-X e InfiniBand para agrupar miles de unidades.</p><h2>Nuevas capas de conectividad y gestion de energia</h2><p>La estrategia de redes de la empresa abarca arquitecturas adicionales para conectar centros de datos distantes, integrar niveles de almacenamiento para inferencia y asegurar el trafico entre agentes y modelos. Asimismo, la empresa explora enfoques topologicos de Multi-plano para optimizar la escala y reducir el numero de conmutadores fisicos necesarios.</p><p>Uno de los principales retos en el crecimiento de estas infraestructuras es el consumo energetico. Actualmente, las redes opticas tradicionales pueden demandar cerca del diez por ciento de la potencia total de computo, lo que motiva la adopcion de optica co-empaquetada para integrar el motor optico directamente junto al chip del conmutador.</p><h2>Resultados practicos en centros de datos reales</h2><p>Durante la sesion, Shainer abordo la implementacion de estas tecnologias junto a representantes de Lambda, destacando un centro de datos equipado con mas de diez mil unidades graficas NVIDIA Blackwell Ultra. La comparacion entre modulos enchufables y optica co-empaquetada mostro reducciones significativas en la latencia y en la temperatura operativa.</p><p>Una analogia editorial permite comprender mejor este avance: imaginar una gran autopista donde los peajes tradicionales generan retenciones; sustituir los puntos de acceso por sistemas integrados mas directos ayuda a que el flujo de transito avance sin obstaculizar la capacidad principal de transporte.</p><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Comparativa tecnica observada en la implementacion de optica co-empaquetada.</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Metrica evaluada</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Resultado observado</th></tr></thead><tbody><tr><td style=\"padding:12px\">Reduccion de latencia</td><td style=\"padding:12px\">Caida del 10 % en un pod de 16 racks</td></tr><tr><td style=\"padding:12px\">Temperatura de operacion</td><td style=\"padding:12px\">15 grados Celsius mas frio que modulos enchufables</td></tr><tr><td style=\"padding:12px\">Tasa de errores y rendimiento</td><td style=\"padding:12px\">Se mantuvieron estables durante las pruebas</td></tr></tbody></table></div><h2>Eficiencia energetica y retorno economico</h2><p>Las mejoras en la eficiencia de los componentes no solo representan una ventaja tecnica, sino tambien un impacto financiero directo. Segun las estimaciones compartidas en el evento, el ahorro energetico derivado de la conversion a optica co-empaquetada permite liberar potencia para ejecutar mas unidades de procesamiento, incrementando el valor operativo de cada conmutador a lo largo de varios anos.</p><p>Para los operadores de infraestructura, resolver las restricciones de energia y confiabilidad resulta prioritario al escalar sistemas complejos. Cualquier reduccion porcentual en el consumo de estas variables se traduce en una operacion mas estable y con menor frecuencia de interrupciones imprevistas.</p><h2>Proximos pasos en la evolucion de la infraestructura</h2><p>El desarrollo de la infraestructura de inteligencia artificial continua avanzando con la planificacion de nuevas demostraciones tecnologicas previstas para conferencias especializadas en fibra optica. La evolucion conjunta del hardware de procesamiento y las redes de alta velocidad seguira marcando el ritmo de diseno en los centros de datos modernos.</p><p>Para el ecosistema tecnologico, seguir estos avances permite dimensionar el esfuerzo fisico que hay por detras de los servicios digitales avanzados. Lejos de ser una cuestion meramente de software, la capacidad de computo global depende estrictamente de como se conectan y alimentan fisicamente estos equipos.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/\">NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’ | NVIDIA Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-06.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html\">Los centros de datos podrían consumir 950 TWh en 2030: la IA también necesita enchufes</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html\">Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G</a></li></ul></div>",
+  "news_published_at": "2026-12-03T23:53:06+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "dc9ebbcadefc52a78750f56fcbf09c2c1d4ab7436c2eab372133439365dead5d",
+  "validation_sha256": "15cabbf0761668de092978609bba6181627f863d01f54df024038b9d72585c38"
+}

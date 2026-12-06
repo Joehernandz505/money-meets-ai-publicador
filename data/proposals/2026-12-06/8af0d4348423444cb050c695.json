@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Google anuncia MedGemma 2, un modelo abierto para desarrolladores de IA en salud",
+    "lead": "Google Research ha lanzado MedGemma 2, un modelo de inteligencia artificial de código abierto diseñado para desarrolladores en el sector salud. Con capacidades nativas de llamada a herramientas y anclaje de fuentes, el sistema se presenta en dos tamaños adaptados tanto para servidores hospitalarios como para dispositivos periféricos.",
+    "person": "",
+    "facts": [],
+    "image_query": "medical server rack and laptop",
+    "sections": [
+      {
+        "heading": "Disponibilidad y características técnicas de MedGemma 2",
+        "paragraphs": [
+          "El 3 de diciembre de 2026, Google Research anunció la disponibilidad general de MedGemma 2, un modelo abierto desarrollado sobre la base de Gemma 4 para la creación de aplicaciones sanitarias. El sistema incorpora capacidades avanzadas de llamada a herramientas nativas y anclaje, superando las funciones simples de preguntas y respuestas de versiones anteriores para facilitar flujos de trabajo clínicos más complejos.",
+          "El modelo se ofrece en dos variantes principales según las necesidades de infraestructura. Por un lado, el modelo de mezcla de expertos de 26 mil millones de parámetros (26B MoE), que activa cuatro mil millones de parámetros por token y está orientado a servidores locales y entornos de nube privada. Por otro lado, la versión E4B, un modelo de cuatro mil millones de parámetros optimizado para dispositivos móviles y estaciones de trabajo fuera de línea."
+        ]
+      },
+      {
+        "heading": "Rendimiento en flujos de trabajo clínicos y agentes de salud",
+        "paragraphs": [
+          "Para evaluar su eficacia en entornos reales, Google probó MedGemma 2 en diversas tareas de uso de herramientas y razonamiento estructurado. El sistema puede generar consultas SQL y FHIR para recuperar y procesar historiales médicos longitudinales de pacientes a partir de registros electrónicos de salud.",
+          "En pruebas comparativas frente a Gemma 4, MedGemma 2 demostró mejoras notables en precisión y puntuaciones F1 en benchmarks especializados como MedAgentBench y AgentEHR. Asimismo, en la generación de código Python para evaluar cálculos y fórmulas clínicas mediante MedCalc-Bench-Verified, el modelo aumentó significativamente su precisión en comparación con la generación anterior."
+        ]
+      },
+      {
+        "heading": "Infraestructura flexible para entornos hospitalarios y dispositivos",
+        "paragraphs": [
+          "La naturaleza abierta de MedGemma permite a los desarrolladores adaptar el software directamente en su propia infraestructura local, garantizando la privacidad de los datos de los pacientes. Las opciones de despliegue abarcan desde servidores hospitalarios y nubes privadas hasta estaciones de trabajo locales y dispositivos móviles mediante herramientas y marcos de trabajo habituales.",
+          "El modelo de 26B MoE requiere de precisión de 16 bits y un procesador gráfico dedicado como una unidad NVIDIA A100 u H100 para operar con alta velocidad. En contraste, la versión E4B puede ejecutarse en tarjetas gráficas de menor capacidad, portátiles Mac con memoria unificada o teléfonos móviles mediante compilaciones de precisión mixta soportadas en diversos ecosistemas de desarrollo."
+        ]
+      },
+      {
+        "heading": "Recursos de desarrollo y consideraciones normativas",
+        "paragraphs": [
+          "Junto con el lanzamiento del modelo, Google ha puesto a disposición de la comunidad una serie de guías de codificación y recursos educativos, como el recetario HAI-DEF Cookbook, para facilitar la integración de MedGemma 2 en proyectos sanitarios. Los desarrolladores también pueden acceder a tarjetas de modelos y foros de debate para colaborar en la creación de herramientas seguras.",
+          "La compañía subraya que los modelos de la familia HAI-DEF están concebidos como un punto de partida para agilizar el desarrollo y requieren siempre la validación y adaptación por parte de expertos humanos. Las respuestas generadas no pretenden orientar de manera directa diagnósticos clínicos, decisiones de tratamiento ni prácticas médicas sin la supervisión y verificación profesional correspondiente."
+        ]
+      },
+      {
+        "heading": "Integración en plataformas corporativas y ecosistemas abiertos",
+        "paragraphs": [
+          "Los clientes de Google Cloud pueden localizar MedGemma 2 dentro del Model Garden en la plataforma Gemini, lo que facilita su evaluación, ajuste fino y validación en entornos virtuales privados antes de llevarlos a producción. Esta integración busca agilizar el despliegue de puntos de conexión en línea y tareas por lotes de forma escalable.",
+          "Además del soporte oficial para Hugging Face Transformers y vLLM, la arquitectura del modelo se integra con marcos populares como Ollama, Unsloth, llama.cpp y MLX. Esto otorga a los equipos técnicos una mayor flexibilidad para elegir el entorno de ejecución que mejor se adapte a sus requisitos de seguridad y rendimiento."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/la-adopcion-de-la-inteligencia.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Research anuncio el lanzamiento de MedGemma 2 el 3 de diciembre de 2026.",
+        "evidence_id": "e-d2b7c7b603fd-0"
+      },
+      {
+        "claim": "MedGemma 2 se ofrece en dos tamaños: un modelo de mezcla de expertos de 26 mil millones de parámetros y un modelo efectivo de cuatro mil millones de parámetros.",
+        "evidence_id": "e-d2b7c7b603fd-1718"
+      },
+      {
+        "claim": "MedGemma 2 mejora la precision relativa en tareas de calculo clinico sobre Gemma 4 en un 10 por ciento para el modelo de 26B MoE y en un 56 por ciento para el modelo E4B.",
+        "evidence_id": "e-d2b7c7b603fd-3569"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+    "sources": [
+      "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    ],
+    "date": "2026-12-03T17:11:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

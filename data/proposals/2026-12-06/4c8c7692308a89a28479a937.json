@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Sierra completa tres meses de trabajo en dos días usando Codex de OpenAI",
+    "lead": "El 4 de diciembre de 2026, la startup Sierra dio a conocer cómo aceleró el desarrollo y escalado de su plataforma interna de inteligencia artificial mediante el uso de Codex.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack development environment",
+    "sections": [
+      {
+        "heading": "Qué ocurrió y cuándo se anunció",
+        "paragraphs": [
+          "El 4 de diciembre de 2026, la startup tecnológica Sierra informó que completó tres meses de trabajo en apenas dos días apoyándose en Codex, una herramienta de OpenAI. La compañía diseña agentes de inteligencia artificial orientados a mejorar la atención al cliente y el crecimiento de empresas como DIRECTV y Rocket Mortgage.",
+          "Para aplicar la misma tecnología en sus procesos internos, la organización desarrolló una plataforma llamada Pinecone destinada a transformar las tareas cotidianas de sus propios empleados en áreas como recursos humanos, finanzas y desarrollo."
+        ]
+      },
+      {
+        "heading": "Usos verificables en el desarrollo interno",
+        "paragraphs": [
+          "El equipo de ingeniería de Sierra utilizó Codex tanto para construir Pinecone desde las fases iniciales como para gestionar las solicitudes dentro de la misma plataforma. Entre las funciones incorporadas figuran la generación de notas de reuniones, la preparación de agendas, el soporte en revisiones de código y el manejo de mensajes en Slack.",
+          "Allen Chen, ingeniero del equipo de aceleración de IA de Sierra, señaló que su organización evitó dedicar recursos a construir desde cero componentes que ya se encontraban optimizados en el ecosistema de herramientas disponibles."
+        ]
+      },
+      {
+        "heading": "Reducción de plazos y despliegue del agente en la nube",
+        "paragraphs": [
+          "La compañía mapeó la infraestructura necesaria en un par de días y logró poner en marcha un agente en la nube de extremo a extremo en una sola semana utilizando el servidor de aplicaciones de Codex para gestionar herramientas y conexiones.",
+          "El uso de esta arquitectura permitió a los ingenieros centrarse en características específicas de Sierra, tales como mecanismos para mantener separados los datos internos y de los clientes, además de herramientas personalizadas para evaluar el rendimiento de los agentes."
+        ]
+      },
+      {
+        "heading": "Actualización de controles de acceso y resultados operativos",
+        "paragraphs": [
+          "A los tres meses de su lanzamiento interno, más del 90 por ciento del personal de Sierra utilizaba la plataforma Pinecone en su jornada diaria. Con el crecimiento de la adopción surgieron nuevas necesidades de fiabilidad y permisos.",
+          "La implementación del control de acceso basado en roles requirió definir 80 permisos y realizar modificaciones profundas en el código. Allen Chen estimó que esta tarea habría requerido al menos un trimestre sin la asistencia de Codex, pero con su ayuda completó la revisión en dos días generando más de cien solicitudes de extracción y cincuenta mil líneas de código."
+        ]
+      },
+      {
+        "heading": "Verificación y perspectiva general",
+        "paragraphs": [
+          "Durante el proceso de actualización, el sistema de orquestación de Codex verificó cada solicitud de extracción utilizando herramientas de navegador en el entorno de desarrollo de la empresa, devolviendo informes detallados con matrices de pruebas.",
+          "La experiencia documentada por la startup muestra cómo la automatización mediante agentes puede transformar la carga operativa en ciclos cortos de desarrollo, aunque su efectividad depende de la integración adecuada con los flujos de trabajo de cada organización."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 4 de diciembre de 2026, la startup Sierra dio a conocer que completó tres meses de trabajo en dos días utilizando Codex.",
+        "evidence_id": "e-ee54e39103cd-0"
+      },
+      {
+        "claim": "Tres meses después del lanzamiento interno de Pinecone, más del 90 por ciento de la plantilla de Sierra la utilizaba.",
+        "evidence_id": "e-ee54e39103cd-989"
+      },
+      {
+        "claim": "La construcción del control de acceso basado en roles se completó en dos días con Codex, abarcando 80 permisos y más de 50 000 líneas de código.",
+        "evidence_id": "e-ee54e39103cd-3930"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "sources": [
+      "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    ],
+    "date": "2026-12-04T00:00:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

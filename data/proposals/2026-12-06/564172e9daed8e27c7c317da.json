@@ -1,0 +1,96 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NVIDIA detalla su estrategia de redes para unificar servidores en centros de datos con optica co-empaquetada",
+    "lead": "Durante una sesion en el evento GTC en Washington, D.C., Gilad Shainer de NVIDIA expuso como la empresa conecta multiples servidores en una sola unidad de computo mediante el desarrollo de cinco tecnologias de red y el uso de optica co-empaquetada.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack network cables",
+    "sections": [
+      {
+        "heading": "La red como tejido conectivo entre servidores",
+        "paragraphs": [
+          "El 3 de diciembre de 2026, Gilad Shainer, vicepresidente senior de networking en NVIDIA, explico que la compania visualiza la infraestructura de una fabrica de superinteligencia como una sola unidad de computo. Segun su descripcion, la red actua como el tejido conectivo que transforma una coleccion independiente de servidores en un unico superordenador.",
+          "Para lograr esta integracion, NVIDIA ha desarrollado cinco tecnologias de red disenadas de forma conjunta. Entre ellas destacan los enlaces de escalado interno que interconectan unidades de procesamiento grafico, y el sistema de escalado externo basado en Ethernet Spectrum-X e InfiniBand para agrupar miles de unidades."
+        ]
+      },
+      {
+        "heading": "Nuevas capas de conectividad y gestion de energia",
+        "paragraphs": [
+          "La estrategia de redes de la empresa abarca arquitecturas adicionales para conectar centros de datos distantes, integrar niveles de almacenamiento para inferencia y asegurar el trafico entre agentes y modelos. Asimismo, la empresa explora enfoques topologicos de Multi-plano para optimizar la escala y reducir el numero de conmutadores fisicos necesarios.",
+          "Uno de los principales retos en el crecimiento de estas infraestructuras es el consumo energetico. Actualmente, las redes opticas tradicionales pueden demandar cerca del diez por ciento de la potencia total de computo, lo que motiva la adopcion de optica co-empaquetada para integrar el motor optico directamente junto al chip del conmutador."
+        ]
+      },
+      {
+        "heading": "Resultados practicos en centros de datos reales",
+        "paragraphs": [
+          "Durante la sesion, Shainer abordo la implementacion de estas tecnologias junto a representantes de Lambda, destacando un centro de datos equipado con mas de diez mil unidades graficas NVIDIA Blackwell Ultra. La comparacion entre modulos enchufables y optica co-empaquetada mostro reducciones significativas en la latencia y en la temperatura operativa.",
+          "Una analogia editorial permite comprender mejor este avance: imaginar una gran autopista donde los peajes tradicionales generan retenciones; sustituir los puntos de acceso por sistemas integrados mas directos ayuda a que el flujo de transito avance sin obstaculizar la capacidad principal de transporte."
+        ],
+        "table": {
+          "caption": "Comparativa tecnica observada en la implementacion de optica co-empaquetada.",
+          "headers": [
+            "Metrica evaluada",
+            "Resultado observado"
+          ],
+          "rows": [
+            [
+              "Reduccion de latencia",
+              "Caida del 10 % en un pod de 16 racks"
+            ],
+            [
+              "Temperatura de operacion",
+              "15 grados Celsius mas frio que modulos enchufables"
+            ],
+            [
+              "Tasa de errores y rendimiento",
+              "Se mantuvieron estables durante las pruebas"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Eficiencia energetica y retorno economico",
+        "paragraphs": [
+          "Las mejoras en la eficiencia de los componentes no solo representan una ventaja tecnica, sino tambien un impacto financiero directo. Segun las estimaciones compartidas en el evento, el ahorro energetico derivado de la conversion a optica co-empaquetada permite liberar potencia para ejecutar mas unidades de procesamiento, incrementando el valor operativo de cada conmutador a lo largo de varios anos.",
+          "Para los operadores de infraestructura, resolver las restricciones de energia y confiabilidad resulta prioritario al escalar sistemas complejos. Cualquier reduccion porcentual en el consumo de estas variables se traduce en una operacion mas estable y con menor frecuencia de interrupciones imprevistas."
+        ]
+      },
+      {
+        "heading": "Proximos pasos en la evolucion de la infraestructura",
+        "paragraphs": [
+          "El desarrollo de la infraestructura de inteligencia artificial continua avanzando con la planificacion de nuevas demostraciones tecnologicas previstas para conferencias especializadas en fibra optica. La evolucion conjunta del hardware de procesamiento y las redes de alta velocidad seguira marcando el ritmo de diseno en los centros de datos modernos.",
+          "Para el ecosistema tecnologico, seguir estos avances permite dimensionar el esfuerzo fisico que hay por detras de los servicios digitales avanzados. Lejos de ser una cuestion meramente de software, la capacidad de computo global depende estrictamente de como se conectan y alimentan fisicamente estos equipos."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Gilad Shainer es vicepresidente senior de networking en NVIDIA.",
+        "evidence_id": "e-a9b17daa4ffc-0"
+      },
+      {
+        "claim": "NVIDIA ha desarrollado cinco redes para conectar componentes de computo en una sola unidad.",
+        "evidence_id": "e-a9b17daa4ffc-0"
+      },
+      {
+        "claim": "La optica co-empaquetada logro que los componentes operaran 15 grados Celsius mas frios que los modulos enchufables.",
+        "evidence_id": "e-a9b17daa4ffc-1927"
+      }
+    ]
+  },
+  "topic": {
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "sources": [
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+    ],
+    "date": "2026-12-03T23:53:06+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

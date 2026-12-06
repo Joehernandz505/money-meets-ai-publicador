@@ -1,0 +1,113 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Dorothy Vaughan: trayectoria y contribuciones a la NASA",
+    "lead": "Dorothy Vaughan fue una matemática y supervisora clave en la NACA y la NASA, pionera en el uso de computación electrónica y programación en FORTRAN.",
+    "person": "Dorothy Vaughan",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "20 de septiembre de 1910"
+      },
+      {
+        "label": "Lugar",
+        "value": "Kansas City, Missouri, Estados Unidos"
+      },
+      {
+        "label": "Formación",
+        "value": "B.A. en Matemáticas, Universidad Wilberforce, 1929"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Primera supervisora afroamericana de la NACA y experta en FORTRAN"
+      },
+      {
+        "label": "Proyectos",
+        "value": "West Area Computing Unit, Analysis and Computation Division, Programa del Cohete Explorador"
+      },
+      {
+        "label": "Actualización",
+        "value": "25 de mayo de 2017"
+      }
+    ],
+    "image_query": "historic mechanical calculator desk",
+    "sections": [
+      {
+        "heading": "Formación y primeros años",
+        "paragraphs": [
+          "Dorothy J. Vaughan nació el 20 de septiembre de 1910 en Kansas City, Misuri, y su familia se trasladó a Morgantown, Virginia Occidental, durante su infancia. Tras obtener una beca completa, se graduó a los 19 años con una licenciatura en artes en matemáticas de la Universidad Wilberforce, una institución históricamente negra ubicada en Wilberforce, Ohio.",
+          "Antes de unirse a la investigación aeronáutica, trabajó como profesora de matemáticas en la Escuela Secundaria Robert Russa Moton en Farmville, Virginia. En 1932 contrajo matrimonio con Howard Vaughan, Jr., y la pareja tuvo seis hijos."
+        ]
+      },
+      {
+        "heading": "Ingreso a la NACA y el grupo West Computing",
+        "paragraphs": [
+          "En diciembre de 1943, en el contexto de la Segunda Guerra Mundial, Vaughan se incorporó como informática al Laboratorio Aeronáutico Memorial Langley de la NACA. Fue asignada al grupo West Area Computing, una unidad segregada compuesta por mujeres afroamericanas que realizaban cálculos matemáticos para los ingenieros aeronáuticos utilizando reglas de cálculo y calculadoras mecánicas.",
+          "Las leyes Jim Crow exigían instalaciones separadas en esa época. En 1949, tras el liderazgo inicial de jefes de sección blancos, Vaughan fue ascendida para dirigir el grupo West Area Computers, convirtiéndose en la primera supervisora negra de la NACA y en una de las pocas mujeres en puestos de mando."
+        ]
+      },
+      {
+        "heading": "Defensa de las informáticas y colaboración técnica",
+        "paragraphs": [
+          "Como supervisora, Vaughan defendió activamente los derechos laborales y las promociones o aumentos salariales de su equipo y de otras informáticas que lo merecían, independientemente de su origen racial. Los ingenieros valoraban sus recomendaciones para asignar a las profesionales más competentes en tareas complejas.",
+          "Asimismo, colaboró con las informáticas Vera Huckel y Sara Bullock en la compilación de un manual de métodos algebraicos destinado a las máquinas de calcular mecánicas empleadas en el laboratorio, facilitando la estandarización de los procesos de cálculo."
+        ]
+      },
+      {
+        "heading": "Transición a la NASA y programación en FORTRAN",
+        "paragraphs": [
+          "En 1958, la NACA se transformó en la NASA y se abolieron las instalaciones segregadas. Vaughan se integró en la nueva División de Análisis y Computación (ACD), un grupo integrado por personas de diversos géneros y razas enfocado en la computación electrónica.",
+          "Dentro de la Rama de Técnicas Numéricas, se especializó como programadora en FORTRAN y colaboró en el Programa del Cohete Explorador (Scout Launch Vehicle Program), aplicando las nuevas tecnologías digitales a la investigación aeroespacial."
+        ]
+      },
+      {
+        "heading": "Jubilación y legado histórico",
+        "paragraphs": [
+          "Vaughan se jubiló de la NASA en 1971 tras una trayectoria de 28 años que abarcó desde la Segunda Guerra Mundial hasta los inicios de la era espacial. Falleció el 10 de noviembre de 2008 en Hampton, Virginia, a la edad de 98 años.",
+          "Su legado perdura en la carrera de notables profesionales formadas en West Computing, como Mary Jackson, Katherine Johnson y Christine Darden, consolidando una base fundamental para la diversificación y el éxito del personal técnico de la agencia."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/katherine-johnson-las-matematicas.html"
+    ],
+    "claims": [
+      {
+        "claim": "Dorothy Vaughan nació el 20 de septiembre de 1910 en Kansas City, Misuri.",
+        "evidence_id": "e-4d1a495fb0b6-0"
+      },
+      {
+        "claim": "Se graduó con una licenciatura en artes en matemáticas de la Universidad Wilberforce en 1929.",
+        "evidence_id": "e-4d1a495fb0b6-0"
+      },
+      {
+        "claim": "Fue contratada por la NACA en diciembre de 1943.",
+        "evidence_id": "e-4d1a495fb0b6-0"
+      },
+      {
+        "claim": "En 1949 fue ascendida para dirigir el grupo West Area Computers, convirtiéndose en la primera supervisora negra de la NACA.",
+        "evidence_id": "e-4d1a495fb0b6-984"
+      },
+      {
+        "claim": "Se jubiló de la NASA en 1971.",
+        "evidence_id": "e-4d1a495fb0b6-2814"
+      },
+      {
+        "claim": "Falleció el 10 de noviembre de 2008.",
+        "evidence_id": "e-4d1a495fb0b6-0"
+      }
+    ]
+  },
+  "topic": {
+    "person": "Dorothy Vaughan",
+    "title": "Dorothy Vaughan: trayectoria y contribuciones a la NASA",
+    "sources": [
+      "https://www.nasa.gov/people/dorothy-vaughan/",
+      "https://www.nasa.gov/centers-and-facilities/langley/dorothy-j-vaughan/"
+    ]
+  },
+  "category": "Biografías",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

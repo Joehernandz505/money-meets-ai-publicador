@@ -1,0 +1,201 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Sierra completa tres meses de trabajo en dos días usando Codex de OpenAI",
+    "lead": "El 4 de diciembre de 2026, la startup Sierra dio a conocer cómo aceleró el desarrollo y escalado de su plataforma interna de inteligencia artificial mediante el uso de Codex.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack development environment",
+    "sections": [
+      {
+        "heading": "Qué ocurrió y cuándo se anunció",
+        "paragraphs": [
+          "El 4 de diciembre de 2026, la startup tecnológica Sierra informó que completó tres meses de trabajo en apenas dos días apoyándose en Codex, una herramienta de OpenAI. La compañía diseña agentes de inteligencia artificial orientados a mejorar la atención al cliente y el crecimiento de empresas como DIRECTV y Rocket Mortgage.",
+          "Para aplicar la misma tecnología en sus procesos internos, la organización desarrolló una plataforma llamada Pinecone destinada a transformar las tareas cotidianas de sus propios empleados en áreas como recursos humanos, finanzas y desarrollo."
+        ]
+      },
+      {
+        "heading": "Usos verificables en el desarrollo interno",
+        "paragraphs": [
+          "El equipo de ingeniería de Sierra utilizó Codex tanto para construir Pinecone desde las fases iniciales como para gestionar las solicitudes dentro de la misma plataforma. Entre las funciones incorporadas figuran la generación de notas de reuniones, la preparación de agendas, el soporte en revisiones de código y el manejo de mensajes en Slack.",
+          "Allen Chen, ingeniero del equipo de aceleración de IA de Sierra, señaló que su organización evitó dedicar recursos a construir desde cero componentes que ya se encontraban optimizados en el ecosistema de herramientas disponibles."
+        ]
+      },
+      {
+        "heading": "Reducción de plazos y despliegue del agente en la nube",
+        "paragraphs": [
+          "La compañía mapeó la infraestructura necesaria en un par de días y logró poner en marcha un agente en la nube de extremo a extremo en una sola semana utilizando el servidor de aplicaciones de Codex para gestionar herramientas y conexiones.",
+          "El uso de esta arquitectura permitió a los ingenieros centrarse en características específicas de Sierra, tales como mecanismos para mantener separados los datos internos y de los clientes, además de herramientas personalizadas para evaluar el rendimiento de los agentes."
+        ]
+      },
+      {
+        "heading": "Actualización de controles de acceso y resultados operativos",
+        "paragraphs": [
+          "A los tres meses de su lanzamiento interno, más del 90 por ciento del personal de Sierra utilizaba la plataforma Pinecone en su jornada diaria. Con el crecimiento de la adopción surgieron nuevas necesidades de fiabilidad y permisos.",
+          "La implementación del control de acceso basado en roles requirió definir 80 permisos y realizar modificaciones profundas en el código. Allen Chen estimó que esta tarea habría requerido al menos un trimestre sin la asistencia de Codex, pero con su ayuda completó la revisión en dos días generando más de cien solicitudes de extracción y cincuenta mil líneas de código."
+        ]
+      },
+      {
+        "heading": "Verificación y perspectiva general",
+        "paragraphs": [
+          "Durante el proceso de actualización, el sistema de orquestación de Codex verificó cada solicitud de extracción utilizando herramientas de navegador en el entorno de desarrollo de la empresa, devolviendo informes detallados con matrices de pruebas.",
+          "La experiencia documentada por la startup muestra cómo la automatización mediante agentes puede transformar la carga operativa en ciclos cortos de desarrollo, aunque su efectividad depende de la integración adecuada con los flujos de trabajo de cada organización."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 4 de diciembre de 2026, la startup Sierra dio a conocer que completó tres meses de trabajo en dos días utilizando Codex.",
+        "evidence_id": "e-ee54e39103cd-0",
+        "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+        "quote": "December 4, 2026 Startup Sierra completes 3 months of work in 2 days with Codex Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more. Start building with OpenAI Company size: Startup Industry: Technology Products: Codex Results 1 week To get an end-to-end cloud agent running with Codex Results 90% Of the team using Pinecone within 3 months of launch Results 2 days To build role-based access control vs. an estimated 3 months without Codex Share Sierra ⁠ (opens in a new window) builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses. To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work. Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex ⁠ both to build Pinecone and to handle employees’ tasks within it. ",
+        "source_start": 0,
+        "source_end": 989
+      },
+      {
+        "claim": "Tres meses después del lanzamiento interno de Pinecone, más del 90 por ciento de la plantilla de Sierra la utilizaba.",
+        "evidence_id": "e-ee54e39103cd-989",
+        "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+        "quote": "Three months after Pinecone’s internal launch, more than 90% of Sierra was using it. “Codex has been there the whole way for us.” — Allen Chen, Engineer, AI Acceleration, Sierra Getting a cloud agent running in a week with Codex Sierra knew how much work goes into building an agent harness, the software around a model that manages how it uses tools and carries out tasks, because the company had spent its early years developing one for its customers. Allen says building an agent harness can take entire teams months. His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features. Those included ways to keep internal and customer data separate and custom tools for testing and evaluating agents. The team connected Pinecone to Codex’s agent harness through the Codex app server. Pinecone relies on the app server to manage tools, MCP connections and skills, start and stop threads, create side threads, and steer work in progress. ",
+        "source_start": 989,
+        "source_end": 1984
+      },
+      {
+        "claim": "La construcción del control de acceso basado en roles se completó en dos días con Codex, abarcando 80 permisos y más de 50 000 líneas de código.",
+        "evidence_id": "e-ee54e39103cd-3930",
+        "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+        "quote": "Allen then asked the Codex orchestrator to verify each pull request using browser tools in Sierra’s development environment. It returned a report with a testing matrix showing the scenarios it had checked. Allen directed the workflow through planning, implementation, and verification. The two-day overhaul covered 80 permissions, major code changes, access-request and administration tools, testing, and rollout across Sierra. “With Codex, I was able to output over a hundred pull requests and 50,000 lines of code and have it agentically verified with browser use all within just two days.” — Allen Chen, Engineer, AI Acceleration, Sierra Codex helped Sierra get Pinecone running quickly, and then helped Allen deliver the changes it needed as adoption grew. “Pinecone and Codex have completely transformed the way that everybody at Sierra works,” Allen says. ",
+        "source_start": 3930,
+        "source_end": 4792
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "4c8c7692308a89a28479a937",
+  "sources": [
+    {
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+      "title": "Sierra completes 3 months of work in 2 days with Codex | OpenAI",
+      "text": "December 4, 2026 Startup Sierra completes 3 months of work in 2 days with Codex Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more. Start building with OpenAI Company size: Startup Industry: Technology Products: Codex Results 1 week To get an end-to-end cloud agent running with Codex Results 90% Of the team using Pinecone within 3 months of launch Results 2 days To build role-based access control vs. an estimated 3 months without Codex Share Sierra ⁠ (opens in a new window) builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses. To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work. Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex ⁠ both to build Pinecone and to handle employees’ tasks within it. Three months after Pinecone’s internal launch, more than 90% of Sierra was using it. “Codex has been there the whole way for us.” — Allen Chen, Engineer, AI Acceleration, Sierra Getting a cloud agent running in a week with Codex Sierra knew how much work goes into building an agent harness, the software around a model that manages how it uses tools and carries out tasks, because the company had spent its early years developing one for its customers. Allen says building an agent harness can take entire teams months. His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features. Those included ways to keep internal and customer data separate and custom tools for testing and evaluating agents. The team connected Pinecone to Codex’s agent harness through the Codex app server. Pinecone relies on the app server to manage tools, MCP connections and skills, start and stop threads, create side threads, and steer work in progress. “We knew that we didn’t want to invest most of our resources in building something that already existed in open source that Codex had already optimized and made available as a great product for us.” — Allen Chen, Engineer, AI Acceleration, Sierra The team mapped out much of the sandbox infrastructure and product in a couple of days. Using the Codex app server, it had an end-to-end cloud agent running in just one week. The team then used Pinecone to accelerate further development. Bringing agents into everyday work at Sierra Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages. As adoption grew, requests for features and reliability improvements followed. Pinecone was becoming essential to daily operations, and its permissions needed to keep pace. “Our whole company now depends on it,” Allen says. Shipping a major platform upgrade in two days Building role-based access control for Pinecone was essential but would require major changes throughout the platform. Allen needed to define roles and permissions, apply them at each relevant point, give employees a way to request access, and let administrators manage users. He estimates that this work would have taken at least a quarter without Codex. Refactoring the entire product and manually checking that nothing had been missed could itself have taken weeks, before accounting for the code changes. But with Codex, Allen says he completed the role-based access-control overhaul in two days. Pinecone and Codex helped him draw architecture diagrams and lay out the hundreds of steps. Once he approved the plan, Codex delegated work to sub-agents that produced the pull requests in parallel. Allen then asked the Codex orchestrator to verify each pull request using browser tools in Sierra’s development environment. It returned a report with a testing matrix showing the scenarios it had checked. Allen directed the workflow through planning, implementation, and verification. The two-day overhaul covered 80 permissions, major code changes, access-request and administration tools, testing, and rollout across Sierra. “With Codex, I was able to output over a hundred pull requests and 50,000 lines of code and have it agentically verified with browser use all within just two days.” — Allen Chen, Engineer, AI Acceleration, Sierra Codex helped Sierra get Pinecone running quickly, and then helped Allen deliver the changes it needed as adoption grew. “Pinecone and Codex have completely transformed the way that everybody at Sierra works,” Allen says. “So it’s hard to imagine what work used to be like before agents.” OpenAI <3 startups Join the community Start building (opens in a new window) Get OpenAI for Business updates Product updates, practical guides, upcoming events, and more. Email address * By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy ⁠ . Subscribe Keep reading View all How Braintrust turns customer requests into code with Codex May 29, 2026 Gondola doubles revenue as its team builds more with Codex Nov 12, 2026 How engineers at Nextdoor use Codex to build without limits Jun 9, 2026",
+      "published_at": null,
+      "retrieved_at": "2026-12-06T21:57:21.011737+00:00",
+      "sha256": "072f33ba8c02a335c369cf53dca58d759db3b8a819cf041d39006f29c6fc0601"
+    }
+  ],
+  "image": {
+    "topic": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/HIVE_Computing_at_FDA_%281686%29_%2814468127038%29.jpg/1280px-HIVE_Computing_at_FDA_%281686%29_%2814468127038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:HIVE_Computing_at_FDA_(1686)_(14468127038).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "author": "The U.S. Food and Drug Administration",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Dos personas frente a pantallas de servidores informáticos en una sala de servidores",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-06T21:57:52.470369+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2016-09-09 07:37:34",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "HIVE Computing at FDA (1686) (14468127038)",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "High-performance Integrated Virtual Environment (HIVE)|PD US FDA|Flickr images reviewed by FlickreviewR|Images from the United States Food and Drug Administration",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "<p>To help FDA understand the significance of data in regulatory submissions that include Next Generation Sequencing (NGS), the agency is supporting the development of a powerful computing technology called High-Performance Integrated Virtual Environment (HIVE).\n</p><p>Shown: Vahan Simonyan, HIVE lead scientist (left) discussing the system's portal interface with Alin Voskanian (right) in front of the primary storage rack in the miniHIVE server room at FDA headquarters. \n</p><p>To learn more about HIVE read this <a rel=\"nofollow\" class=\"external text\" href=\"http://blogs.fda.gov/fdavoice/index.php/2014/07/developing-new-tools-to-support-regulatory-use-of-next-gen-sequencing-data/\">FDA Voice blog</a>.\n</p><p>These photos are free of all copyright restrictions and available for use and redistribution without permission. Credit to the U.S. Food and Drug Administration is appreciated but not required.\n</p><p>Privacy and use information: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/fdaphotos/\">www.flickr.com/people/fdaphotos/</a>\n</p>\nFDA photo by Michael J. Ermarth",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2014-07-11 12:32",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/fdaphotos/14468127038/\">HIVE Computing at FDA (1686)</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/39736050@N02\">The U.S. Food and Drug Administration</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "4a4ec00f91d8d2741f2f8e1b45ca5c1f3f9d8caf3ea092064663f413249defac"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 4 de diciembre de 2026, la startup Sierra dio a conocer cómo aceleró el desarrollo y escalado de su plataforma interna de inteligencia artificial mediante el uso de Codex.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/HIVE_Computing_at_FDA_%281686%29_%2814468127038%29.jpg/1280px-HIVE_Computing_at_FDA_%281686%29_%2814468127038%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Dos personas frente a pantallas de servidores informáticos en una sala de servidores\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">The U.S. Food and Drug Administration, vía <a href=\"https://commons.wikimedia.org/wiki/File:HIVE_Computing_at_FDA_(1686)_(14468127038).jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Qué ocurrió y cuándo se anunció</h2><p>El 4 de diciembre de 2026, la startup tecnológica Sierra informó que completó tres meses de trabajo en apenas dos días apoyándose en Codex, una herramienta de OpenAI. La compañía diseña agentes de inteligencia artificial orientados a mejorar la atención al cliente y el crecimiento de empresas como DIRECTV y Rocket Mortgage.</p><p>Para aplicar la misma tecnología en sus procesos internos, la organización desarrolló una plataforma llamada Pinecone destinada a transformar las tareas cotidianas de sus propios empleados en áreas como recursos humanos, finanzas y desarrollo.</p><h2>Usos verificables en el desarrollo interno</h2><p>El equipo de ingeniería de Sierra utilizó Codex tanto para construir Pinecone desde las fases iniciales como para gestionar las solicitudes dentro de la misma plataforma. Entre las funciones incorporadas figuran la generación de notas de reuniones, la preparación de agendas, el soporte en revisiones de código y el manejo de mensajes en Slack.</p><p>Allen Chen, ingeniero del equipo de aceleración de IA de Sierra, señaló que su organización evitó dedicar recursos a construir desde cero componentes que ya se encontraban optimizados en el ecosistema de herramientas disponibles.</p><h2>Reducción de plazos y despliegue del agente en la nube</h2><p>La compañía mapeó la infraestructura necesaria en un par de días y logró poner en marcha un agente en la nube de extremo a extremo en una sola semana utilizando el servidor de aplicaciones de Codex para gestionar herramientas y conexiones.</p><p>El uso de esta arquitectura permitió a los ingenieros centrarse en características específicas de Sierra, tales como mecanismos para mantener separados los datos internos y de los clientes, además de herramientas personalizadas para evaluar el rendimiento de los agentes.</p><h2>Actualización de controles de acceso y resultados operativos</h2><p>A los tres meses de su lanzamiento interno, más del 90 por ciento del personal de Sierra utilizaba la plataforma Pinecone en su jornada diaria. Con el crecimiento de la adopción surgieron nuevas necesidades de fiabilidad y permisos.</p><p>La implementación del control de acceso basado en roles requirió definir 80 permisos y realizar modificaciones profundas en el código. Allen Chen estimó que esta tarea habría requerido al menos un trimestre sin la asistencia de Codex, pero con su ayuda completó la revisión en dos días generando más de cien solicitudes de extracción y cincuenta mil líneas de código.</p><h2>Verificación y perspectiva general</h2><p>Durante el proceso de actualización, el sistema de orquestación de Codex verificó cada solicitud de extracción utilizando herramientas de navegador en el entorno de desarrollo de la empresa, devolviendo informes detallados con matrices de pruebas.</p><p>La experiencia documentada por la startup muestra cómo la automatización mediante agentes puede transformar la carga operativa en ciclos cortos de desarrollo, aunque su efectividad depende de la integración adecuada con los flujos de trabajo de cada organización.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://openai.com/business/customer-stories/sierra-internal-ai-codex/\">Sierra completes 3 months of work in 2 days with Codex | OpenAI</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-06.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html\">La IA en la empresa: el salto difícil ocurre después de abrir el chatbot</a></li></ul></div>",
+  "news_published_at": "2026-12-04T00:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "ca49cf67b1d093f3e194f59bb2f080ed805362a68409e91dc4685bf08079e8e6"
+}
