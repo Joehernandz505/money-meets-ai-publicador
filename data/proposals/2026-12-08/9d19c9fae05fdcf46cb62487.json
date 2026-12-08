@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Curso gratuito de evaluación de inteligencia artificial por Google y Kaggle",
+    "lead": "Google y Kaggle anuncian la creación del curso intensivo de cinco días sobre evaluación de inteligencia artificial, programado del 25 al 29 de enero de 2027, con el objetivo de proporcionar herramientas prácticas para ingenieros y desarrolladores.",
+    "person": "",
+    "facts": [],
+    "image_query": "online learning platform screen",
+    "sections": [
+      {
+        "heading": "Un nuevo curso intensivo para medir el rendimiento",
+        "paragraphs": [
+          "El 7 de diciembre de 2026, Google anunció la colaboración con Kaggle para lanzar un curso intensivo de cinco días centrado en la evaluación de inteligencia artificial. La formación gratuita se llevará a cabo del 25 al 29 de enero de 2027 y la inscripción ya se encuentra disponible para desarrolladores e ingenieros interesados en mejorar sus metodologías de prueba.",
+          "El contenido fue diseñado por investigadores y especialistas técnicos con el propósito de ayudar a las comunidades de desarrollo a construir pruebas rigurosas y repetibles. Esto permite analizar de forma estructurada el comportamiento de los agentes de inteligencia artificial sin importar el modelo, framework o pila tecnológica que se emplee."
+        ]
+      },
+      {
+        "heading": "Contenidos prácticos y recursos diarios",
+        "paragraphs": [
+          "Durante cada uno de los cinco días que dura el programa, los participantes tienen acceso a diversos materiales complementarios diseñados para profundizar en la materia. Entre los recursos incluidos figuran documentos de investigación, podcasts temáticos, laboratorios de código, estudios de caso y transmisiones en directo conducidas por los propios ingenieros de los equipos organizadores.",
+          "Esta variedad de soportes busca que los creadores de herramientas tecnológicas puedan medir el rendimiento real de sus aplicaciones antes de que lleguen a los usuarios finales. Así se facilita la detección anticipada de errores y fallos de funcionamiento en entornos de producción."
+        ]
+      },
+      {
+        "heading": "Pasar de las pruebas informales a la evaluación estructurada",
+        "paragraphs": [
+          "Uno de los principales incentivos del curso radica en responder a una de las preguntas más habituales tras desplegar un asistente virtual: ¿funciona realmente como se esperaba? La iniciativa está orientada especialmente a profesionales que ya han puesto en marcha soluciones automatizadas y desean trascender las valoraciones superficiales.",
+          "Al finalizar el programa de cinco días, los asistentes habrán adquirido las bases necesarias para implementar sistemas de evaluación propios que midan las métricas adecuadas para cada caso de uso específico."
+        ]
+      },
+      {
+        "heading": "Neutralidad de plataforma y antecedentes de participación",
+        "paragraphs": [
+          "El diseño del curso mantiene un enfoque abierto y neutral respecto a las plataformas y modelos utilizados. Los conocimientos impartidos pueden aplicarse de manera transversal, independientemente de la infraestructura tecnológica que cada equipo mantenga en sus proyectos.",
+          "Esta iniciativa se suma a otros esfuerzos formativos previos organizados de forma conjunta, los cuales han logrado sumar a más de dos millones de personas interesadas en ampliar sus capacidades técnicas en el ámbito de la inteligencia artificial."
+        ]
+      },
+      {
+        "heading": "Cómo participar en el programa de enero de 2027",
+        "paragraphs": [
+          "Las inscripciones para el curso intensivo de evaluación ya están abiertas en el sitio web oficial habilitado por los organizadores. La participación no tiene costo económico y está dirigida a cualquier creador o ingeniero interesado en perfeccionar sus competencias de validación técnica.",
+          "El registro previo permite recibir las actualizaciones y acceder a las guías diarias de estudio y a los laboratorios prácticos desde el primer día de las sesiones programadas para el inicio de 2027."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/gemini-notebook-como-investigar-con-tus.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google y Kaggle lanzan un curso intensivo de cinco días sobre evaluación de inteligencia artificial del 25 al 29 de enero de 2027.",
+        "evidence_id": "e-4dc10fdcf767-0"
+      },
+      {
+        "claim": "El curso gratuito ofrece recursos diarios que incluyen un documento de investigación, un podcast, un codelab, un caso de estudio y una transmisión en directo.",
+        "evidence_id": "e-4dc10fdcf767-996"
+      },
+      {
+        "claim": "Más de 2 millones de personas han participado en los cursos de cinco días anteriores organizados por Google y Kaggle.",
+        "evidence_id": "e-4dc10fdcf767-1956"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "sources": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    ],
+    "date": "2026-12-07T18:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
