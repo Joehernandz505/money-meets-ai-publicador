@@ -32,7 +32,8 @@
     "2026-12-03": 24,
     "2026-12-04": 24,
     "2026-12-05": 24,
-    "2026-12-06": 24
+    "2026-12-06": 24,
+    "2026-12-07": 14
   },
   "records": [
     {
@@ -1398,6 +1399,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-06T21:58:58.076297+00:00",
         "sha256": "65d8712e69995c1efce498e2593e10e54ed4d95b21f89b6ece2857007265df40"
+      }
+    },
+    {
+      "id": "2011302648379701351",
+      "key": "8375d325c9ae5d24d67acedc",
+      "day": "2026-12-07",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-07T23:05:46+00:00",
+      "content_sha256": "499839420a2c685877c1379939c676eb202c16ca363ac8b4ae3aead9216ef3f3",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+          "retrieved_at": "2026-12-08T03:34:23.349162+00:00",
+          "sha256": "440eec4cada84b796a90ebaae9585b3e8bf1118fff26c0dfd6c2684b4dc3bce8"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/HP_1820-0250.jpg/1280px-HP_1820-0250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HP_1820-0250.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Mister rf",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-08T03:35:12.760856+00:00",
+        "sha256": "953903f3ea60d2762d9fcc34d287d917ba11442921e7942d0c62320e43283adc"
+      }
+    },
+    {
+      "id": "4840668768590369256",
+      "key": "f07526a3a74b949f1a24970e",
+      "day": "2026-12-07",
+      "category": "Economía",
+      "news_published_at": "2026-12-04T21:30:00+00:00",
+      "content_sha256": "fda2531d462e906fdf2d33a1f573b0a05143a00633df855692cbf42be802fc4f",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+          "retrieved_at": "2026-12-08T03:36:45.705700+00:00",
+          "sha256": "4fc0e0a4a0f2bec6f49102a5e56b5b5d036b46392582e7e385f7a694948d5fcc"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Federal_Reserve_Bank%2C_Richmond%2C_Virginia.jpg/1280px-Federal_Reserve_Bank%2C_Richmond%2C_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank,_Richmond,_Virginia.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Ben Schumin",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-08T03:37:32.424866+00:00",
+        "sha256": "d8e6e81a669f7f006755b4e27022820cd2ec72640174133eb10303162426a411"
       }
     }
   ]

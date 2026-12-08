@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "La Reserva Federal aprueba la fusión de First Bancorp y First Carolina Bancshares",
+    "lead": "El Consejo de la Reserva Federal anunció la aprobación de la solicitud de First Bancorp para fusionarse con First Carolina Bancshares y adquirir indirectamente Carolina Bank & Trust.",
+    "person": "",
+    "facts": [],
+    "image_query": "bank building street",
+    "sections": [
+      {
+        "heading": "Aprobación de la fusión bancaria",
+        "paragraphs": [
+          "El Consejo de la Reserva Federal de Estados Unidos comunicó formalmente el viernes 4 de diciembre de 2026 su decisión de autorizar la operación solicitada por First Bancorp.",
+          "La entidad tiene su sede en Southern Pines, Carolina del Norte, y la transacción involucra a First Carolina Bancshares Corporation, localizada en Florence, Carolina del Sur."
+        ]
+      },
+      {
+        "heading": "Adquisición indirecta de Carolina Bank & Trust",
+        "paragraphs": [
+          "Como parte de la estructura aprobada, First Bancorp incorporará indirectamente a Carolina Bank & Trust, una institución financiera que opera en Lamar, Carolina del Sur.",
+          "La medida contempla también que First Bank proceda a fusionarse directamente con Carolina Bank & Trust y asuma la operación de sus sucursales en las ubicaciones existentes."
+        ]
+      },
+      {
+        "heading": "Alcance de las operaciones bancarias",
+        "paragraphs": [
+          "Las fusiones entre entidades financieras requieren revisiones regulatorias exhaustivas para garantizar la estabilidad del sistema y el cumplimiento de las normativas vigentes en Estados Unidos.",
+          "Con esta autorización, el grupo resultante consolida su presencia regional en Carolina del Norte y Carolina del Sur mediante la integración operativa de las oficinas de atención al público."
+        ]
+      },
+      {
+        "heading": "Canales de contacto y seguimiento institucional",
+        "paragraphs": [
+          "Las decisiones adoptadas por el Consejo de Gobernadores se publican de forma oficial en los registros institucionales y en los boletines de órdenes y resoluciones del organismo.",
+          "Para consultas de medios de comunicación y solicitudes de acceso a la documentación completa en formato PDF, la institución habilitó canales específicos de atención informativa."
+        ]
+      },
+      {
+        "heading": "Contexto regulatorio de la Reserva Federal",
+        "paragraphs": [
+          "El proceso de evaluación de solicitudes de fusiones bancarias forma parte de las funciones de supervisión que ejerce la Reserva Federal sobre las instituciones depositarias.",
+          "La divulgación oficial se realizó a las 4:30 p.m. del viernes correspondiente, estableciendo los términos formales de la aprobación y los pasos siguientes para la consolidación."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/la-reserva-federal-termina-una-accion.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/el-fmi-preve-un-crecimiento-mundial-del.html"
+    ],
+    "claims": [
+      {
+        "claim": "El Consejo de la Reserva Federal aprobó la solicitud de First Bancorp el viernes 4 de diciembre de 2026.",
+        "evidence_id": "e-95273c5c69f8-1232"
+      },
+      {
+        "claim": "First Bancorp tiene su sede en Southern Pines, Carolina del Norte.",
+        "evidence_id": "e-95273c5c69f8-1232"
+      },
+      {
+        "claim": "La operación incluye la fusión con First Carolina Bancshares Corporation, de Florence, Carolina del Sur.",
+        "evidence_id": "e-95273c5c69f8-1232"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Federal Reserve Board announces approval of application by First Bancorp",
+    "sources": [
+      "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+    ],
+    "date": "2026-12-04T21:30:00+00:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
