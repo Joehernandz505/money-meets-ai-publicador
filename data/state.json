@@ -33,7 +33,8 @@
     "2026-12-04": 24,
     "2026-12-05": 24,
     "2026-12-06": 24,
-    "2026-12-07": 24
+    "2026-12-07": 24,
+    "2026-12-08": 24
   },
   "records": [
     {
@@ -1449,6 +1450,81 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-08T03:37:32.424866+00:00",
         "sha256": "d8e6e81a669f7f006755b4e27022820cd2ec72640174133eb10303162426a411"
+      }
+    },
+    {
+      "id": "3933624618922290085",
+      "key": "9d19c9fae05fdcf46cb62487",
+      "day": "2026-12-08",
+      "category": "IA",
+      "news_published_at": "2026-12-08T22:34:04+00:00",
+      "content_sha256": "470c81b7a30e06989716abb5fe359a8553ca5d41e10bbe0e994905fd5fdce00e",
+      "sources": [
+        {
+          "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+          "retrieved_at": "2026-12-09T00:42:14.908651+00:00",
+          "sha256": "f1481603856ec3b46cd60ef62c352e2ec98d9fa096598dc0b4dd4a5b540319fb"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Wilkin_River_close_to_its_confluence_with_Makarora_River%2C_Otago%2C_New_Zealand.jpg/1280px-Wilkin_River_close_to_its_confluence_with_Makarora_River%2C_Otago%2C_New_Zealand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wilkin_River_close_to_its_confluence_with_Makarora_River,_Otago,_New_Zealand.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Michal Klajban",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-09T00:42:50.226416+00:00",
+        "sha256": "c4706b15839369e14c7dede790e6ff8e357a653295eb998f2c8069bbb2f95125"
+      }
+    },
+    {
+      "id": "3591909618633917921",
+      "key": "e2daf329431532f7794c6954",
+      "day": "2026-12-08",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-08T08:00:00+00:00",
+      "content_sha256": "7f3875c1f29d5019c58bc8d9e384f3b05293c146ad7c1a84a623a5109debb1a2",
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
+          "retrieved_at": "2026-12-09T00:43:16.723990+00:00",
+          "sha256": "07dc0be3b4ebe1d1ee061e7f9d88cfc1042ae97bbfdc9d3db97fc03ff94204a8"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Laptop-2411303_960_720.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Laptop-2411303_960_720.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Mediamodifier",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-09T00:44:03.999414+00:00",
+        "sha256": "1085e078a770cf73b4179447261da52133bdabbb57e52b88fcda14411ecd82d4"
+      }
+    },
+    {
+      "id": "9140599505199673557",
+      "key": "4ffb96d62170fcfc55ebdb79",
+      "day": "2026-12-08",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-08T16:12:03+00:00",
+      "content_sha256": "7461446fa0d77eaad8a70964a30d7da6a6353bdf3c9cefff63d6768d5b9d7a0e",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+          "retrieved_at": "2026-12-09T00:44:21.507254+00:00",
+          "sha256": "8eebfda25c5b37ce5143a33f4575768183d1f3cf8d6545340c7fb29c72579f82"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/SN7493N.jpg/1280px-SN7493N.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:SN7493N.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Mister rf",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-09T00:45:09.050525+00:00",
+        "sha256": "78217d139e43deced00fe154c03c011d57da6f2bc7526cd36e247e4b890a6c83"
       }
     }
   ]

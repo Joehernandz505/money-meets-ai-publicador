@@ -1,0 +1,79 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Perplexity integra Codex y Daybreak para optimizar su plataforma de búsqueda con IA",
+    "lead": "El 8 de diciembre de 2026, OpenAI informó que Perplexity utiliza sus modelos y herramientas de desarrollo para construir y asegurar su plataforma de agentes de conocimiento.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack code editor",
+    "sections": [
+      {
+        "heading": "Una plataforma centrada en tareas complejas",
+        "paragraphs": [
+          "El 8 de diciembre de 2026, la plataforma de trabajo Perplexity detalló cómo emplea tecnología de OpenAI para desarrollar su agente orientado a la productividad. Según explicó Nate Kupp, vicepresidente de ingeniería para infraestructura y empresa, el objetivo de la plataforma es ayudar a los usuarios a completar labores complejas de larga duración.",
+          "Para lograrlo, el sistema coordina distintos modelos adaptados a las exigencias de cada actividad, permitiendo abarcar procesos que van desde la creación de documentos hasta la redacción y revisión de código de software."
+        ]
+      },
+      {
+        "heading": "Modelos avanzados y control de costos",
+        "paragraphs": [
+          "La infraestructura da acceso a versiones recientes de inteligencia artificial para mantener un rendimiento elevado en tareas técnicas. La empresa busca constantemente equilibrar un alto nivel de exigencia con la reducción de costos operativos en flujos de trabajo especializados.",
+          "Esto resulta especialmente útil en sectores como finanzas y derecho, donde la precisión y la velocidad en el procesamiento de información extensa son determinantes para los equipos profesionales."
+        ]
+      },
+      {
+        "heading": "Desarrollo de software asistido por agentes",
+        "paragraphs": [
+          "El equipo de ingeniería de Perplexity utiliza herramientas de desarrollo automatizado para todas las fases de creación de software. Esto incluye desde la escritura de código y pruebas hasta el análisis de las implicaciones de seguridad en cada solicitud de incorporación.",
+          "Los ingenieros ejecutan estos procesos en entornos remotos, lo que permite desencadenar tareas de programación desde dispositivos móviles o plataformas de comunicación directa sin necesidad de estar frente a un equipo tradicional."
+        ]
+      },
+      {
+        "heading": "Seguridad y análisis de sistemas interconectados",
+        "paragraphs": [
+          "Para reforzar la protección de su infraestructura y productos, la compañía ha probado plataformas de ciberseguridad especializadas en la revisión de código y sistemas. Estas herramientas permiten conectar indicios dispersos en diferentes componentes tecnológicos.",
+          "A menudo, una vulnerabilidad no es evidente en un único subsistema, por lo que examinar múltiples capas de forma conjunta ayuda a identificar riesgos ocultos antes de que afecten a la plataforma general."
+        ]
+      },
+      {
+        "heading": "Perspectivas sobre la automatización del conocimiento",
+        "paragraphs": [
+          "La colaboración entre empresas tecnológicas refleja una tendencia más amplia hacia la delegación de ciclos de desarrollo completos en agentes inteligentes. Mientras las herramientas de programación autónoma asumen más responsabilidades técnicas, la supervisión humana sigue siendo indispensable para validar los resultados.",
+          "El avance de estas plataformas redefine la manera en que los ingenieros y profesionales interactúan con los sistemas computacionales, transformando consultas puntuales en flujos de trabajo continuos y coordinados."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "Perplexity utiliza modelos de OpenAI y herramientas de desarrollo como Codex y Daybreak.",
+        "evidence_id": "e-ee152ef92426-0"
+      },
+      {
+        "claim": "La plataforma está diseñada para ayudar a los usuarios a completar tareas complejas de larga duración.",
+        "evidence_id": "e-ee152ef92426-887"
+      },
+      {
+        "claim": "El equipo de ingeniería emplea Codex para la escritura, revisión de código y pruebas de software.",
+        "evidence_id": "e-ee152ef92426-1857"
+      },
+      {
+        "claim": "Daybreak ayuda al equipo de seguridad a conectar indicios entre múltiples sistemas para detectar riesgos.",
+        "evidence_id": "e-ee152ef92426-2755"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "sources": [
+      "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    ],
+    "date": "2026-12-08T08:00:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

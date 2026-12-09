@@ -1,0 +1,96 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "La oportunidad de la inteligencia artificial para el área del euro y el Banco Central Europeo",
+    "lead": "El Banco Central Europeo analiza cómo la adopción de la inteligencia artificial transforma la productividad y la economía del área del euro, mientras el organismo integra herramientas tecnológicas en su propia gestión interna.",
+    "person": "",
+    "facts": [],
+    "image_query": "eu central bank server room",
+    "sections": [
+      {
+        "heading": "De la especulación a la adopción real",
+        "paragraphs": [
+          "El debate en torno a la inteligencia artificial ha dejado atrás las dudas sobre si la tecnología aportaría beneficios medibles. En una intervención realizada el 4 de diciembre de 2026, el vicepresidente del Banco Central Europeo, Boris Vujčić, señaló durante la Cumbre Internacional Adopt AI en París que el foco actual se centra en demostrar cómo las empresas y las instituciones reorganizan sus operaciones para capturar ganancias de productividad.",
+          "Este cambio de enfoque traslada la atención hacia cuestiones estructurales sobre quién controla los modelos y la infraestructura informática, cómo se despliega la tecnología en el tejido empresarial y de qué manera esos cambios a nivel de empresa se traducen en resultados macroeconómicos."
+        ]
+      },
+      {
+        "heading": "Dependencia tecnológica e infraestructura en Europa",
+        "paragraphs": [
+          "Europa mantiene una fuerte dependencia de tecnologías desarrolladas fuera de sus fronteras. Los modelos de frontera se diseñan principalmente en Estados Unidos y China, mientras que las empresas europeas dependen de un reducido grupo de proveedores de servicios de inteligencia artificial generativa ajenos a la región.",
+          "Como consecuencia de esta situación, los pagos del área del euro a los propietarios de propiedad intelectual estadounidense se han duplicado desde 2020. Asimismo, Estados Unidos concentra alrededor del 75 % de la capacidad mundial de computación de alto rendimiento para IA, frente al 15 % de China y menos del 5 % de Europa."
+        ],
+        "table": {
+          "caption": "Capacidad mundial de computación de alto rendimiento para inteligencia artificial.",
+          "headers": [
+            "Región",
+            "Participación estimada"
+          ],
+          "rows": [
+            [
+              "Estados Unidos",
+              "Aproximadamente 75%"
+            ],
+            [
+              "China",
+              "Aproximadamente 15%"
+            ],
+            [
+              "Europa",
+              "Menos del 5%"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Impacto en la productividad y en la economía del área del euro",
+        "paragraphs": [
+          "Las estimaciones del personal técnico del Banco Central Europeo indican que una adopción rápida y generalizada de la inteligencia artificial podría sumar entre 0,3 y 0,4 puntos porcentuales anuales al crecimiento de la productividad en el área del euro durante la próxima década.",
+          "La inversión digital en la región ha mostrado una expansión sostenida, elevando la inversión en este sector hasta el 3,3 % del producto interno bruto en el primer semestre de 2026. Además, casi nueve de cada diez bancos significativos de la eurozona emplean inteligencia artificial generativa, y más de la mitad de los trabajadores de la región utilizan estas herramientas en sus empleos cotidianos."
+        ]
+      },
+      {
+        "heading": "El despliegue interno de inteligencia artificial en el Banco Central Europeo",
+        "paragraphs": [
+          "El Banco Central Europeo aplica esta transformación en sus propias actividades operativas y analíticas. Desde la puesta en marcha de un plan de acción institucional en junio de 2024, el entorno seguro para grandes modelos de lenguaje cuenta con 4 700 usuarios activos que han superado los 1,7 millones de solicitudes procesadas.",
+          "Las aplicaciones abarcan desde asistentes internos y herramientas de aprendizaje automático para supervisar riesgos de inflación hasta plataformas de documentos que permiten a los supervisores bancarios y juristas analizar grandes volúmenes de información bajo estrictos estándares de validación humana."
+        ]
+      },
+      {
+        "heading": "Retos financieros y estabilidad monetaria",
+        "paragraphs": [
+          "El auge de la infraestructura tecnológica genera importantes necesidades de capital que presionan al alza los tipos de interés tanto en Estados Unidos como en el área del euro. Además, las valoraciones elevadas en los mercados bursátiles estadounidenses exponen a los hogares europeos a riesgos globales.",
+          "Los bancos centrales consideran estos factores al calibrar su postura de política monetaria, en un contexto donde también inciden las tensiones energéticas y la revisión de precios por parte de las empresas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/la-adopcion-de-la-inteligencia.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html"
+    ],
+    "claims": [
+      {
+        "claim": "Los pagos del área del euro a propietarios de propiedad intelectual en Estados Unidos se han duplicado desde 2020.",
+        "evidence_id": "e-a0c0c3fccbf4-1868"
+      },
+      {
+        "claim": "Las estimaciones del BCE indican que una adopción rápida de la IA podría añadir entre 0,3 y 0,4 puntos porcentuales al año al crecimiento de la productividad.",
+        "evidence_id": "e-a0c0c3fccbf4-3699"
+      },
+      {
+        "claim": "El entorno seguro de grandes modelos de lenguaje del BCE cuenta con 4700 usuarios activos.",
+        "evidence_id": "e-a0c0c3fccbf4-7458"
+      }
+    ]
+  },
+  "topic": {
+    "title": " Boris Vujčić: The AI opportunity for the euro area and the ECB ",
+    "sources": [
+      "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
+    ],
+    "date": "2026-12-04T09:15:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

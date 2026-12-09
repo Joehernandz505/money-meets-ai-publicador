@@ -1,0 +1,292 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Modelos globales y ríos locales: la prueba de pronóstico de crecidas de Google con la OMM",
+    "lead": "Google y la Organización Meteorológica Mundial evaluaron modelos de aprendizaje automático para predecir inundaciones en cuatro países, demostrando que los datos históricos locales mejoran los pronósticos fluviales globales.",
+    "person": "",
+    "facts": [],
+    "image_query": "river flood gauge station telemetry",
+    "sections": [
+      {
+        "heading": "Modelos globales y cuencas locales",
+        "paragraphs": [
+          "El 8 de diciembre de 2026, Google Research publicó los resultados de una colaboración de tres años con la Organización Meteorológica Mundial (OMM) y agencias hidrológicas nacionales. La atmósfera es un sistema continuo donde una tormenta en el Atlántico puede influir en las lluvias de Europa días después, por lo que la predicción meteorológica numérica emplea modelos globales que capturan datos de todo el planeta.",
+          "Los ríos, en cambio, responden a dinámicas locales y desconectadas entre regiones. Tradicionalmente, el pronóstico de crecidas se realiza a nivel local mediante redes de estaciones de medición eHISTORICOS registros extensos. Sin embargo, un informe de la OMM de 2026 señala que aproximadamente el 30% de los países todavía carece de sistemas de alerta temprana multiamenaza de cara al objetivo de la ONU para 2027.",
+          "Para abordar estas brechas, Google ha desarrollado modelos de aprendizaje automático para la predicción de crecidas dentro de la colección Google Earth AI. Una red neuronal entrenada en miles de cuencas puede aprender patrones generales de lluvia y escorrentía, generando pronósticos incluso en tramos de ríos sin registros históricos de caudal."
+        ]
+      },
+      {
+        "heading": "La prueba piloto con cuatro agencias nacionales",
+        "paragraphs": [
+          "Iniciada tras la Asamblea Hidrológica de la OMM en mayo de 2023, la prueba piloto evaluó pronósticos globales de aprendizaje automático en entornos operativos reales. La OMM actuó como facilitadora seleccionando cuatro agencias nacionales con configuraciones e hidrologías muy diversas, manteniendo a dichas instituciones como fuentes autorizadas de avisos de crecidas en sus respectivos países.",
+          "En Chequia, el Instituto Hidrometeorológico Checo analizó redes de cabecera con embalses gestionados en las cuencas del Elba, Vltava, Morava y Oder. En Uruguay, la Dirección Nacional de Aguas examinó redes pluviales dentro del sistema Delft-FEWS en busca de predicciones complementarias y estimaciones de incertidumbre. En Vietnam, la Administración Meteorológica e Hidrológica probó el modelo en ríos monzónicos bajo la regulación de grandes presas hidroeléctricas. En Nigeria, la Agencia de Servicios Hidrológicos evaluó grandes tramos transfronterizos en las cuencas del Níger y Sokoto.",
+          "Para entrenar la red neuronal LSTM, se utilizó una red global de aproximadamente 15.000 estaciones de aforo públicas en todo el mundo, combinando datos meteorológicos globales con información geográfica y geofísica de las cuencas."
+        ],
+        "quote": {
+          "text": "allowed us to conduct our own analyses",
+          "source_url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+          "credit": "CHMI"
+        }
+      },
+      {
+        "heading": "El valor de incorporar datos históricos locales",
+        "paragraphs": [
+          "Al sumar los registros históricos de caudal de 279 estaciones aportadas por los socios nacionales al conjunto de entrenamiento global, mejoró la habilidad de predicción en todas las estaciones evaluadas. Dos métricas estándar de hidrología midieron esta precisión: la eficiencia Kling-Gupta aumentó de 0,57 a 0,73, mientras que la eficiencia Nash-Sutcliffe subió de 0,51 a 0,64.",
+          "Cuando se omitieron datos específicos suministrados por los socios para comprobar el rendimiento en tramos no aforados de la misma red fluvial, el modelo logró recuperar entre el 72% y el 89% de la brecha de habilidad predictiva. La información hidrológica viaja a lo largo de redes conectadas, por lo que entrenar con registros parciales de un sistema aporta valor a todo el conjunto fluvial.",
+          "No obstante, los modelos locales tradicionales siguen mostrando ventajas específicas en escenarios de asimilación en tiempo real. En Chequia, el modelo operativo local con asimilación de caudal superó al sistema de Google en los días iniciales, reflejando la importancia de conocer las maniobras actuales en embalses."
+        ]
+      },
+      {
+        "heading": "Aprendizajes prácticos y requisitos operativos",
+        "paragraphs": [
+          "El desarrollo de la prueba evidenció que la estandarización de datos es un requisito indispensable. Conciliar formatos de archivos inconsistentes, metadatos y coordenadas procedentes de distintos socios requirió más tiempo que el modelado propiamente dicho, lo que apunta a la necesidad de adoptar marcos como el Sistema de Observación Hidrológica de la OMM.",
+          "Asimismo, la adopción a largo plazo demostró que la formación técnica en herramientas de ciencia de datos y Python resulta esencial para que los equipos de previsión puedan mantener y personalizar los modelos de forma autónoma en su propia infraestructura."
+        ]
+      },
+      {
+        "heading": "Conclusiones y siguientes pasos",
+        "paragraphs": [
+          "Como resultado directo de la colaboración, Google implementó diversas mejoras en su ecosistema técnico. La compañía abrió el código de su marco de modelado hidrológico en GitHub bajo licencia Apache 2.0 y actualizó la plataforma Flood Hub para entrenar con el conjunto de datos abierto Caravan.",
+          "Además, plataformas operativas como Delft-FEWS de Deltares ya permiten la importación directa de los pronósticos de Google Flood Hub. Las lecciones de este ejercicio han servido también para dar forma al estudio de seguimiento de la OMM sobre predicción de crecidas fluviales globales, ampliando el alcance a siete centros de modelización y catorce agencias nacionales."
+        ],
+        "table": {
+          "caption": "Resumen de métricas y socios de la prueba piloto de la OMM",
+          "headers": [
+            "País",
+            "Organismo asociado",
+            "Cuencas y sistemas evaluados"
+          ],
+          "rows": [
+            [
+              "Chequia",
+              "CHMI",
+              "Elba, Vltava, Morava y Oder"
+            ],
+            [
+              "Uruguay",
+              "DINAGUA",
+              "Redes pluviales en Delft-FEWS"
+            ],
+            [
+              "Vietnam",
+              "VMHA",
+              "Ríos monzónicos con regulación de presas"
+            ],
+            [
+              "Nigeria",
+              "NIHSA",
+              "Cuencas del Níger y Sokoto"
+            ]
+          ]
+        }
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/weathernext-3-la-ia-busca-pronosticos.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nist-abre-un-banco-de-pruebas-para.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google y la Organización Meteorológica Mundial evaluaron modelos de aprendizaje automático para pronóstico de inundaciones junto a agencias nacionales.",
+        "evidence_id": "e-64fddf6b531a-0",
+        "source_url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+        "quote": "Global models, local rivers: our flood forecasting pilot with the WMO December 8, 2026 Grey Nearing, Research Scientist, Google Research, and Stephanie Rees, EMEA Lead for Climate, Weather and Crisis Partnerships We partnered with the World Meteorological Organization and national flood agencies in Czechia, Nigeria, Uruguay, and Viet Nam to evaluate global machine learning flood forecasts alongside operational national systems. Quick links Report Share Copy link × The atmosphere knows no borders; an Atlantic storm today can shape rainfall across Europe days later. This interconnectedness is why numerical weather prediction relies on global models that capture atmospheric data across the entire planet. Rivers are different. A watershed in Czechia has no hydrological connection to one in Uruguay or Nigeria, so operational flood forecasting has historically been done locally. ",
+        "source_start": 0,
+        "source_end": 886
+      },
+      {
+        "claim": "Aproximadamente el 30 por ciento de los países carece de sistemas de alerta temprana multiamenaza según el informe de la OMM de 2026.",
+        "evidence_id": "e-64fddf6b531a-886",
+        "source_url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+        "quote": "That local approach works where countries have dense gauge networks, long historical records, and dedicated teams to maintain watershed models. Even there, global machine learning methods can inform or complement national modeling, while in many other regions, major coverage gaps remain. According to the 2026 WMO Global Status report , roughly 30% of countries still lack multi-hazard early warning systems ahead of the UN's 2027 Early Warnings for All target . As part of our decade-long crisis resilience efforts , Google has developed machine learning models for flood forecasting that can help address these gaps and provide forecasts globally. These models are part of the Google Earth AI collection. One neural network trained across thousands of watersheds can learn general rainfall-runoff patterns and forecast ungauged watersheds — sections of rivers without historical streamflow records. ",
+        "source_start": 886,
+        "source_end": 1788
+      },
+      {
+        "claim": "La prueba piloto se inició durante la Asamblea Hidrológica de la OMM celebrada en mayo de 2023.",
+        "evidence_id": "e-64fddf6b531a-1788",
+        "source_url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+        "quote": "We previously showed in Nature that this approach yields skillful forecasts up to a week in advance. We make these river forecasts available on Google’s Flood Hub site for 150 countries, covering 2 billion people for the most significant and impactful riverine flood events. The early warnings can help communities and the governments and organizations we partner with better prepare and respond. Evaluating a model on historical benchmarks, however, is different from using it in operational forecasting. Over the past three years, we’ve partnered with the World Meteorological Organization (WMO) and national agencies in Czechia, Nigeria, Uruguay, and Viet Nam to evaluate global machine learning forecasts in operational settings. The pilot was initiated during the May 2023 WMO Hydrological Assembly following discussions between WMO leadership and Yossi Matias, VP & GM of Google Research. ",
+        "source_start": 1788,
+        "source_end": 2683
+      },
+      {
+        "claim": "Los cuatro socios participantes en el estudio piloto fueron Chequia, Uruguay, Vietnam y Nigeria.",
+        "evidence_id": "e-64fddf6b531a-2683",
+        "source_url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+        "quote": "Detailed in the WMO/Google Flood Forecasting Pilot Study Report , the pilot helped us understand and strengthen the connection between Google’s flood forecasts and National Meteorological and Hydrological Services (NMHSs). Four national forecasting partners The WMO coordinated the pilot as a facilitator: it selected four participating agencies, in line with the WMO–HMEI Code of Ethics Guiding Public–Private Engagement. National agencies remain the authoritative source of flood warnings in their countries. The NMHSs selected by the WMO have different river systems and operational setups. Together, the partners shared historical streamflow records from 279 river gauges: Czechia, Czech Hydrometeorological Institute (CHMI): Headwater river networks across the Elbe, Vltava, Morava, and Oder basins with managed reservoirs and fast-responding tributaries, where forecasters need both multi-day river predictions and hourly flash-flood forecasts in small basins. ",
+        "source_start": 2683,
+        "source_end": 3650
+      },
+      {
+        "claim": "La eficiencia Kling-Gupta aumentó de 0,57 a 0,73 al integrar registros históricos locales de los socios.",
+        "evidence_id": "e-64fddf6b531a-5437",
+        "source_url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+        "quote": "Circles and numeric labels indicate median KGE, thick bars span the interquartile range (25th to 75th percentile), and thin whiskers span the 10th to 90th percentile (left arrows in Nigeria indicate lower tails extending below -0.95). Blue rows show four Google machine learning configurations; orange rows show a traditional process-based global model before and after local bias correction. Local gauges improve forecasts on connected rivers Adding national historical streamflow records to the global training set improved median forecast skill across all partner gauges measured by two standard hydrology metrics that score how closely forecasted river flows match observations (where 1.0 is a perfect match): Kling-Gupta Efficiency (KGE) increased from 0.57 to 0.73, and Nash-Sutcliffe Efficiency (NSE), from 0.51 to 0.64. ",
+        "source_start": 5437,
+        "source_end": 6265
+      },
+      {
+        "claim": "Google abrió el código de su marco hidrológico en GitHub bajo la licencia Apache 2.0.",
+        "evidence_id": "e-64fddf6b531a-9732",
+        "source_url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+        "quote": "and comparisons between simulated and forecasted flows with our models,\" and NIHSA said the pilot \"exposed our minds to what is possible in hydrology.\" NIHSA stressed that Python and data-science skills are essential so whole forecasting teams can use and maintain these tools, and DINAGUA asked for more practical, hands-on training. Conclusions and next steps Partner feedback from these four countries has already guided several updates to our models, open-source software, and partnerships: Open-sourcing our hydrology framework: Agencies wanted models they could inspect and run locally. We open-sourced our hydrology modeling framework on GitHub under Apache 2.0 so NMHSs and researchers can train and customize models on their own infrastructure. ",
+        "source_start": 9732,
+        "source_end": 10486
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "9d19c9fae05fdcf46cb62487",
+  "sources": [
+    {
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "text": "Global models, local rivers: our flood forecasting pilot with the WMO December 8, 2026 Grey Nearing, Research Scientist, Google Research, and Stephanie Rees, EMEA Lead for Climate, Weather and Crisis Partnerships We partnered with the World Meteorological Organization and national flood agencies in Czechia, Nigeria, Uruguay, and Viet Nam to evaluate global machine learning flood forecasts alongside operational national systems. Quick links Report Share Copy link × The atmosphere knows no borders; an Atlantic storm today can shape rainfall across Europe days later. This interconnectedness is why numerical weather prediction relies on global models that capture atmospheric data across the entire planet. Rivers are different. A watershed in Czechia has no hydrological connection to one in Uruguay or Nigeria, so operational flood forecasting has historically been done locally. That local approach works where countries have dense gauge networks, long historical records, and dedicated teams to maintain watershed models. Even there, global machine learning methods can inform or complement national modeling, while in many other regions, major coverage gaps remain. According to the 2026 WMO Global Status report , roughly 30% of countries still lack multi-hazard early warning systems ahead of the UN's 2027 Early Warnings for All target . As part of our decade-long crisis resilience efforts , Google has developed machine learning models for flood forecasting that can help address these gaps and provide forecasts globally. These models are part of the Google Earth AI collection. One neural network trained across thousands of watersheds can learn general rainfall-runoff patterns and forecast ungauged watersheds — sections of rivers without historical streamflow records. We previously showed in Nature that this approach yields skillful forecasts up to a week in advance. We make these river forecasts available on Google’s Flood Hub site for 150 countries, covering 2 billion people for the most significant and impactful riverine flood events. The early warnings can help communities and the governments and organizations we partner with better prepare and respond. Evaluating a model on historical benchmarks, however, is different from using it in operational forecasting. Over the past three years, we’ve partnered with the World Meteorological Organization (WMO) and national agencies in Czechia, Nigeria, Uruguay, and Viet Nam to evaluate global machine learning forecasts in operational settings. The pilot was initiated during the May 2023 WMO Hydrological Assembly following discussions between WMO leadership and Yossi Matias, VP & GM of Google Research. Detailed in the WMO/Google Flood Forecasting Pilot Study Report , the pilot helped us understand and strengthen the connection between Google’s flood forecasts and National Meteorological and Hydrological Services (NMHSs). Four national forecasting partners The WMO coordinated the pilot as a facilitator: it selected four participating agencies, in line with the WMO–HMEI Code of Ethics Guiding Public–Private Engagement. National agencies remain the authoritative source of flood warnings in their countries. The NMHSs selected by the WMO have different river systems and operational setups. Together, the partners shared historical streamflow records from 279 river gauges: Czechia, Czech Hydrometeorological Institute (CHMI): Headwater river networks across the Elbe, Vltava, Morava, and Oder basins with managed reservoirs and fast-responding tributaries, where forecasters need both multi-day river predictions and hourly flash-flood forecasts in small basins. Uruguay, National Water Directorate (DINAGUA): Rain-fed river networks monitored within Delft-FEWS, where forecasters were looking for reliable supplementary predictions and explicit estimates of forecast uncertainty. Viet Nam, Meteorological and Hydrological Administration (VMHA): Steep monsoonal rivers, including stations directly downstream of major hydropower dams (Hoa Binh, Son La, Ban Chat, and Huoi Quang), testing how a natural-runoff model handles heavy regulation. Nigeria, Hydrological Services Agency (NIHSA): Large transboundary reaches and tributaries in the Niger and Sokoto basins (including a station directly below Kainji Dam), testing global forecasts where historical records are sparse. Global network of roughly 15,000 public river gauges used to train the global machine learning model (top, slate-blue dots) alongside the four WMO operational pilot regions (a to d, bottom). Regional maps show each partner's evaluated river gauges (burgundy circles), upstream drainage basins (shaded teal), and river networks (HydroRIVERS; scale bars differ across panels, with an inset showing the 229 km² Hương headwater basin in c). Our model is a Long Short-Term Memory (LSTM) neural network trained on roughly 15,000 public watersheds worldwide (2 km² to over 4 million km²), combining global weather data with geographical and geophysical catchment data to predict river flow. We tested the model on held-out years and river reaches, comparing forecasts made with and without streamflow data from the national partners to measure the value of local observations. 0-day Kling-Gupta Efficiency (KGE) skill distributions across partner gauges for CHMI, DINAGUA, VMHA, and NIHSA (higher is better; 1.0 is a perfect match to observed streamflow; the dashed line marks 0.0). Circles and numeric labels indicate median KGE, thick bars span the interquartile range (25th to 75th percentile), and thin whiskers span the 10th to 90th percentile (left arrows in Nigeria indicate lower tails extending below -0.95). Blue rows show four Google machine learning configurations; orange rows show a traditional process-based global model before and after local bias correction. Local gauges improve forecasts on connected rivers Adding national historical streamflow records to the global training set improved median forecast skill across all partner gauges measured by two standard hydrology metrics that score how closely forecasted river flows match observations (where 1.0 is a perfect match): Kling-Gupta Efficiency (KGE) increased from 0.57 to 0.73, and Nash-Sutcliffe Efficiency (NSE), from 0.51 to 0.64. When we withheld data from certain locations supplied by national partners and trained with data from streamflow gauges at points along the same river networks, the model recovered 72% (KGE) to 89% (NSE) of the prediction skill gap between gauged and ungauged watersheds. Information travels along connected river networks. With machine learning river forecast models, training on historical records from a subset of stations improved forecast accuracy at unmonitored reaches on the same river system, so each national gauge adds value well beyond its own location. Paired per-gauge skill change in KGE (left) and Nash-Sutcliffe Efficiency (NSE, right) when adding national streamflow records across benchmarked partner gauges. Each row shows the smoothed density distribution (top), interquartile range and 10th to 90th percentile whiskers with a white-centered median marker and numeric median badge (middle), and individual river gauges (bottom dots). Blue rows measure change relative to Google's purely ungauged model; the orange row measures local bias correction of the traditional global model relative to its raw output. Where a local operational model performed better In Czechia, CHMI's local operational model outperformed Google's gauged model at lead times of 0–1 days, similar or slightly better up to day 6, and at day 7 the two were comparable. This reflects the advantage of local flood forecasting models, which are run by national agencies to assimilate real-time streamflow data and planned reservoir releases. They are therefore better informed about local on-the-ground current conditions. In this pilot, we evaluated combining local and global historical records for training rather than real-time assimilation, which we have since built into our open-source model . Median KGE across forecast lead times from day 0 (nowcast) to day 7 at Czech operational forecast gauges, with shaded bands showing the interquartile range (25th to 75th percentile) for the two primary models. CHMI's local operational model with real-time river assimilation (teal) leads clearly at days 0 and 1, from day 2 the two models perform similarly, and at day 7 their skill is comparable to Google’s gauged model without real-time assimilation. Dashed and dotted curves show Google's ungauged, connected-river, and separate-basin runs. In this pilot, global machine learning forecasts proved particularly valuable in unmonitored basins while showing how they complement local gauges, local models, and local forecasters. Working alongside national forecasting efforts, they can help expand coverage where local data is sparse and offer an independent, large-scale view. Practical requirements for operational use Evaluating forecast accuracy was only part of the pilot. Working with the four partner agencies highlighted some practical insights for operational use: Data standardization is necessary. Reconciling inconsistent file formats, metadata, gauge coordinates, and sub-basin polygons against global hydrography maps from different partners took longer than modeling itself. Using these models across more countries may require standardizing data exchange through frameworks like the WMO Hydrological Observing System (WHOS) and the WMO Unified Data Policy . Training and local support matter for long-term adoption. Working directly with shared data and code was useful for both sides. CHMI noted that the materials \"allowed us to conduct our own analyses... and comparisons between simulated and forecasted flows with our models,\" and NIHSA said the pilot \"exposed our minds to what is possible in hydrology.\" NIHSA stressed that Python and data-science skills are essential so whole forecasting teams can use and maintain these tools, and DINAGUA asked for more practical, hands-on training. Conclusions and next steps Partner feedback from these four countries has already guided several updates to our models, open-source software, and partnerships: Open-sourcing our hydrology framework: Agencies wanted models they could inspect and run locally. We open-sourced our hydrology modeling framework on GitHub under Apache 2.0 so NMHSs and researchers can train and customize models on their own infrastructure. Integrating with operational forecasting platforms: Building on CHMI's pilot prototype, Deltares now supports direct import of Google Flood Hub forecasts into Delft-FEWS (2026.02+), allowing forecasters to view global predictions alongside local gauge data, with an open-source model adapter in development. DINAGUA has also started incorporating Google forecasts into its Delft-FEWS operational workflow, and a Weathernews Inc. partnership is delivering Google's flood and typhoon forecasts to VMHA. Expanding open training data: We updated Flood Hub to train on the open Caravan dataset, and a direct outcome of the pilot was Google working with CHMI to contribute national streamflow data to Caravan through CAMELS-CZ. This contribution expands the open global hydrological data ecosystem we have long supported. Globally, these lessons helped shape WMO's follow-on Pilot Study of Global Riverine Flood Prediction Products (GRFPP) , expanding from one model and four countries to seven modeling centers and 14 national agencies. We are also working with our partners on the remaining technical limitations, including real-time streamflow data assimilation that agencies can run with live local gauges, river-network models that account for managed dams and reservoirs, and dedicated flash flood forecasting . Global machine learning models can deliver skillful flood forecasts even in unmonitored watersheds, and partnering with national hydrological agencies can turn those predictions into stronger, more actionable early warnings. Combining global models trained on worldwide data with local observations, operational platforms, and local expertise offers a practical path toward broader flood warning coverage. Acknowledgements This pilot was a joint effort across WMO, four national agencies, and Google Research. We are grateful to Prof. Celeste Saulo, Anthony Rea, Hwirin Kim, Bernard Minoungou, Nakul Prasad, Michael Schwab, and the WMO Hydrology team; to our partner leads and teams at CHMI (Jan Daňhelka, Jakub Krejčí), DINAGUA (Jose Valles), VMHA (Hoang Van Dai), and NIHSA (Emmanuel David Tuna); to WMO technical reviewers Yuri Simonov, Celine Cattoen-Gilbert, William Scharffenberg, and Narendra Tuteja; and to our Google colleagues including Gila Loike, Deborah Cohen, Yuval Carny, Agustin Pesciallo, Asher Metzger, Frederik Kratzert, Martin Gauch, Shmulik Fronman, Reuven Sayag, Juliet Rothenberg, Avinatan Hassidim, and the broader Google Flood Forecasting team. Special thanks to Yossi Matias for his leadership in helping initiate and champion this collaboration from the outset. Labels: Climate & Sustainability Earth AI Machine Intelligence Open Source Models & Datasets Quick links Report Share Copy link × Other posts of interest December 4, 2026 Commitment tuning: Training reasoning models without annotated rationales General Science · Machine Intelligence · Natural Language Processing December 3, 2026 Introducing MedGemma 2: Our most capable open model for health AI developers Generative AI · Health & Bioscience · Machine Intelligence November 30, 2026 Bringing climate risk into focus with GenFocal Climate & Sustainability · Generative AI × ❮ ❯ Median KGE across forecast lead times from day 0 (nowcast) to day 7 at Czech operational forecast gauges, with shaded bands showing the interquartile range (25th to 75th percentile) for the two primary models. CHMI's local operational model with real-time river assimilation (teal) leads clearly at days 0 and 1, from day 2 the two models perform similarly, and at day 7 their skill is comparable to Google’s gauged model without real-time assimilation. Dashed and dotted curves show Google's ungauged, connected-river, and separate-basin runs. 0-day Kling-Gupta Efficiency (KGE) skill distributions across partner gauges for CHMI, DINAGUA, VMHA, and NIHSA (higher is better; 1.0 is a perfect match to observed streamflow; the dashed line marks 0.0). Circles and numeric labels indicate median KGE, thick bars span the interquartile range (25th to 75th percentile), and thin whiskers span the 10th to 90th percentile (left arrows in Nigeria indicate lower tails extending below -0.95). Blue rows show four Google machine learning configurations; orange rows show a traditional process-based global model before and after local bias correction. Global network of roughly 15,000 public river gauges used to train the global machine learning model (top, slate-blue dots) alongside the four WMO operational pilot regions (a to d, bottom). Regional maps show each partner's evaluated river gauges (burgundy circles), upstream drainage basins (shaded teal), and river networks (HydroRIVERS; scale bars differ across panels, with an inset showing the 229 km² Hương headwater basin in c). Paired per-gauge skill change in KGE (left) and Nash-Sutcliffe Efficiency (NSE, right) when adding national streamflow records across benchmarked partner gauges. Each row shows the smoothed density distribution (top), interquartile range and 10th to 90th percentile whiskers with a white-centered median marker and numeric median badge (middle), and individual river gauges (bottom dots). Blue rows measure change relative to Google's purely ungauged model; the orange row measures local bias correction of the traditional global model relative to its raw output.",
+      "published_at": null,
+      "retrieved_at": "2026-12-09T00:42:14.908651+00:00",
+      "sha256": "f1481603856ec3b46cd60ef62c352e2ec98d9fa096598dc0b4dd4a5b540319fb"
+    }
+  ],
+  "image": {
+    "topic": "Global models, local rivers: our flood forecasting pilot with the WMO",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Wilkin_River_close_to_its_confluence_with_Makarora_River%2C_Otago%2C_New_Zealand.jpg/1280px-Wilkin_River_close_to_its_confluence_with_Makarora_River%2C_Otago%2C_New_Zealand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wilkin_River_close_to_its_confluence_with_Makarora_River,_Otago,_New_Zealand.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Michal Klajban",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Paisaje natural con un río fluyendo a través de un valle rodeado de montañas y vegetación.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-09T00:42:50.226416+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2019-05-09 20:55:47",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Wilkin River close to its confluence with Makarora River, Otago, New Zealand",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Featured pictures of New Zealand|Makarora River|Wilkin River|McKerrow Range|Self-published work|Supported by Wikimedia Deutschland|Featured pictures by User:Podzemnik|Images by User:Podzemnik|Blue sky in New Zealand|Files with coordinates missing SDC location of creation|Featured pictures of New Zealand by User:Podzemnik|Images of New Zealand by User:Podzemnik|Panoramas by User:Podzemnik|New Zealand photographs taken on 2019-04-03|Clouds and blue sky in New Zealand|Panoramas of mountains in New Zealand|Images by User:Podzemnik (supported by Wikimedia Germany)|Gravel bars in New Zealand|Featured panoramas by User:Podzemnik|Quality panoramas by User:Podzemnik",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "quality|featured|potd",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "GPSLatitude": {
+        "value": "-44.267039",
+        "source": "commons-desc-page"
+      },
+      "GPSLongitude": {
+        "value": "169.168667",
+        "source": "commons-desc-page"
+      },
+      "GPSMapDatum": {
+        "value": "WGS-84",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "<a href=\"https://en.wikipedia.org/wiki/Wilkin_River\" class=\"extiw\" title=\"w:Wilkin River\">Wilkin River</a> close to its confluence with <a href=\"https://en.wikipedia.org/wiki/Makarora_River\" class=\"extiw\" title=\"w:Makarora River\">Makarora River</a>, Otago, New Zealand.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2019-04-03",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Podzemnik\" title=\"User:Podzemnik\">Michal Klajban</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "c4706b15839369e14c7dede790e6ff8e357a653295eb998f2c8069bbb2f95125"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      },
+      {
+        "claim_index": 4,
+        "supported": true
+      },
+      {
+        "claim_index": 5,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">Google y la Organización Meteorológica Mundial evaluaron modelos de aprendizaje automático para predecir inundaciones en cuatro países, demostrando que los datos históricos locales mejoran los pronósticos fluviales globales.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Wilkin_River_close_to_its_confluence_with_Makarora_River%2C_Otago%2C_New_Zealand.jpg/1280px-Wilkin_River_close_to_its_confluence_with_Makarora_River%2C_Otago%2C_New_Zealand.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Paisaje natural con un río fluyendo a través de un valle rodeado de montañas y vegetación.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Michal Klajban, vía <a href=\"https://commons.wikimedia.org/wiki/File:Wilkin_River_close_to_its_confluence_with_Makarora_River,_Otago,_New_Zealand.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Modelos globales y cuencas locales</h2><p>El 8 de diciembre de 2026, Google Research publicó los resultados de una colaboración de tres años con la Organización Meteorológica Mundial (OMM) y agencias hidrológicas nacionales. La atmósfera es un sistema continuo donde una tormenta en el Atlántico puede influir en las lluvias de Europa días después, por lo que la predicción meteorológica numérica emplea modelos globales que capturan datos de todo el planeta.</p><p>Los ríos, en cambio, responden a dinámicas locales y desconectadas entre regiones. Tradicionalmente, el pronóstico de crecidas se realiza a nivel local mediante redes de estaciones de medición eHISTORICOS registros extensos. Sin embargo, un informe de la OMM de 2026 señala que aproximadamente el 30% de los países todavía carece de sistemas de alerta temprana multiamenaza de cara al objetivo de la ONU para 2027.</p><p>Para abordar estas brechas, Google ha desarrollado modelos de aprendizaje automático para la predicción de crecidas dentro de la colección Google Earth AI. Una red neuronal entrenada en miles de cuencas puede aprender patrones generales de lluvia y escorrentía, generando pronósticos incluso en tramos de ríos sin registros históricos de caudal.</p><h2>La prueba piloto con cuatro agencias nacionales</h2><p>Iniciada tras la Asamblea Hidrológica de la OMM en mayo de 2023, la prueba piloto evaluó pronósticos globales de aprendizaje automático en entornos operativos reales. La OMM actuó como facilitadora seleccionando cuatro agencias nacionales con configuraciones e hidrologías muy diversas, manteniendo a dichas instituciones como fuentes autorizadas de avisos de crecidas en sus respectivos países.</p><p>En Chequia, el Instituto Hidrometeorológico Checo analizó redes de cabecera con embalses gestionados en las cuencas del Elba, Vltava, Morava y Oder. En Uruguay, la Dirección Nacional de Aguas examinó redes pluviales dentro del sistema Delft-FEWS en busca de predicciones complementarias y estimaciones de incertidumbre. En Vietnam, la Administración Meteorológica e Hidrológica probó el modelo en ríos monzónicos bajo la regulación de grandes presas hidroeléctricas. En Nigeria, la Agencia de Servicios Hidrológicos evaluó grandes tramos transfronterizos en las cuencas del Níger y Sokoto.</p><p>Para entrenar la red neuronal LSTM, se utilizó una red global de aproximadamente 15.000 estaciones de aforo públicas en todo el mundo, combinando datos meteorológicos globales con información geográfica y geofísica de las cuencas.</p><blockquote style=\"border-left:4px solid #c8f750;padding:16px 22px;margin:28px 0;background:#edf1e8\"><p>allowed us to conduct our own analyses</p><footer><a href=\"https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/\">CHMI</a></footer></blockquote><h2>El valor de incorporar datos históricos locales</h2><p>Al sumar los registros históricos de caudal de 279 estaciones aportadas por los socios nacionales al conjunto de entrenamiento global, mejoró la habilidad de predicción en todas las estaciones evaluadas. Dos métricas estándar de hidrología midieron esta precisión: la eficiencia Kling-Gupta aumentó de 0,57 a 0,73, mientras que la eficiencia Nash-Sutcliffe subió de 0,51 a 0,64.</p><p>Cuando se omitieron datos específicos suministrados por los socios para comprobar el rendimiento en tramos no aforados de la misma red fluvial, el modelo logró recuperar entre el 72% y el 89% de la brecha de habilidad predictiva. La información hidrológica viaja a lo largo de redes conectadas, por lo que entrenar con registros parciales de un sistema aporta valor a todo el conjunto fluvial.</p><p>No obstante, los modelos locales tradicionales siguen mostrando ventajas específicas en escenarios de asimilación en tiempo real. En Chequia, el modelo operativo local con asimilación de caudal superó al sistema de Google en los días iniciales, reflejando la importancia de conocer las maniobras actuales en embalses.</p><h2>Aprendizajes prácticos y requisitos operativos</h2><p>El desarrollo de la prueba evidenció que la estandarización de datos es un requisito indispensable. Conciliar formatos de archivos inconsistentes, metadatos y coordenadas procedentes de distintos socios requirió más tiempo que el modelado propiamente dicho, lo que apunta a la necesidad de adoptar marcos como el Sistema de Observación Hidrológica de la OMM.</p><p>Asimismo, la adopción a largo plazo demostró que la formación técnica en herramientas de ciencia de datos y Python resulta esencial para que los equipos de previsión puedan mantener y personalizar los modelos de forma autónoma en su propia infraestructura.</p><h2>Conclusiones y siguientes pasos</h2><p>Como resultado directo de la colaboración, Google implementó diversas mejoras en su ecosistema técnico. La compañía abrió el código de su marco de modelado hidrológico en GitHub bajo licencia Apache 2.0 y actualizó la plataforma Flood Hub para entrenar con el conjunto de datos abierto Caravan.</p><p>Además, plataformas operativas como Delft-FEWS de Deltares ya permiten la importación directa de los pronósticos de Google Flood Hub. Las lecciones de este ejercicio han servido también para dar forma al estudio de seguimiento de la OMM sobre predicción de crecidas fluviales globales, ampliando el alcance a siete centros de modelización y catorce agencias nacionales.</p><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Resumen de métricas y socios de la prueba piloto de la OMM</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">País</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Organismo asociado</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Cuencas y sistemas evaluados</th></tr></thead><tbody><tr><td style=\"padding:12px\">Chequia</td><td style=\"padding:12px\">CHMI</td><td style=\"padding:12px\">Elba, Vltava, Morava y Oder</td></tr><tr><td style=\"padding:12px\">Uruguay</td><td style=\"padding:12px\">DINAGUA</td><td style=\"padding:12px\">Redes pluviales en Delft-FEWS</td></tr><tr><td style=\"padding:12px\">Vietnam</td><td style=\"padding:12px\">VMHA</td><td style=\"padding:12px\">Ríos monzónicos con regulación de presas</td></tr><tr><td style=\"padding:12px\">Nigeria</td><td style=\"padding:12px\">NIHSA</td><td style=\"padding:12px\">Cuencas del Níger y Sokoto</td></tr></tbody></table></div><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/\">Global models, local rivers: our flood forecasting pilot with the WMO</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-08.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/weathernext-3-la-ia-busca-pronosticos.html\">WeatherNext 3: la IA busca pronósticos más detallados, pero la lluvia sigue teniendo incertidumbre</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/nist-abre-un-banco-de-pruebas-para.html\">NIST abre un banco de pruebas para entrenar IA sin reunir todos los datos en un solo lugar</a></li></ul></div>",
+  "news_published_at": "2026-12-08T22:34:04+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "da4275d033dfd0c6dc3178b1ebaad600ef5c69ba9dfce99e26138e52df67bb54"
+}

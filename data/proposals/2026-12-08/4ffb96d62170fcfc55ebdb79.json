@@ -1,0 +1,74 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Perplexity Computer integra la computación acelerada de NVIDIA para potenciar agentes de IA",
+    "lead": "Perplexity expande sus agentes de inteligencia artificial hacia las máquinas locales y la infraestructura en la nube mediante el uso de la plataforma de computación acelerada y los modelos abiertos de NVIDIA, impulsando la productividad empresarial.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack and workstation",
+    "sections": [
+      {
+        "heading": "Expansión de agentes desde la nube hasta los dispositivos locales",
+        "paragraphs": [
+          "El 8 de diciembre de 2026, Perplexity anunció la extensión de sus agentes de inteligencia artificial desde la nube hacia las máquinas locales de los usuarios con Perplexity Computer. Esta plataforma opera mediante la computación acelerada de NVIDIA y el uso de modelos abiertos de la familia Nemotron, permitiendo conectar el conocimiento interno de las organizaciones con investigaciones externas para optimizar operaciones y estrategias."
+        ]
+      },
+      {
+        "heading": "Inyección de velocidad e infraestructura de inferencia",
+        "paragraphs": [
+          "Para gestionar la orquestación y ejecución de modelos a gran escala con baja latencia, Perplexity optimiza su motor de búsqueda central, su índice web en vivo y su API Platform con tecnologías de NVIDIA como Dynamo, FlashInfer y núcleos personalizados CuTeDSL. Estas herramientas proporcionan la capacidad de rendimiento por token y la eficiencia de costos necesarias para enrutar consultas empresariales complejas simultáneamente a través de varios modelos."
+        ]
+      },
+      {
+        "heading": "Modelos abiertos y ejecución segura con OpenShell",
+        "paragraphs": [
+          "Los modelos abiertos Nemotron, incluyendo versiones como Nemotron 3.5 Super VL, Nemotron 3 Ultra y Nemotron 3.5 Bolt, se integran en las capacidades de búsqueda y orquestación local de Perplexity. Asimismo, la plataforma incorpora el tiempo de ejecución seguro OpenShell en sistemas Windows para aplicar aislamiento en entornos isolados y garantizar la gobernanza de políticas de acceso al sistema de archivos y la red."
+        ]
+      },
+      {
+        "heading": "Aplicación práctica en flujos de trabajo corporativos",
+        "paragraphs": [
+          "Tras una fase de prueba interna que acumuló más de dos millones de sesiones con un promedio de quince acciones por agente, equipos de operaciones de campo, planificación comercial de GeForce, ingeniería de vehículos autónomos y tecnología de la información comenzaron a utilizar Perplexity Computer para automatizar tareas complejas. Las aplicaciones abarcan desde la reducción del tiempo en informes estratégicos hasta la automatización de comprobaciones de cumplimiento normativo."
+        ]
+      },
+      {
+        "heading": "Opciones de despliegue y herramientas de desarrollo",
+        "paragraphs": [
+          "La plataforma se adapta a distintas necesidades empresariales permitiendo ejecuciones locales mediante dispositivos especializados como Portable Computer en equipos DGX Spark y RTX Spark. Cada capa tecnológica cumple una función específica que va desde la generación de respuestas en la nube hasta el control estricto de los permisos de acceso y el procesamiento privado de código en el propio dispositivo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Perplexity anunció Perplexity Computer para llevar agentes desde la nube a máquinas locales usando computación acelerada de NVIDIA el 8 de diciembre de 2026.",
+        "evidence_id": "e-1c7f87ecc2cd-0"
+      },
+      {
+        "claim": "Perplexity utiliza tecnologías como NVIDIA Dynamo, FlashInfer y núcleos CuTeDSL para optimizar su motor de búsqueda y la plataforma API en la nube.",
+        "evidence_id": "e-1c7f87ecc2cd-984"
+      },
+      {
+        "claim": "Los modelos abiertos Nemotron integrados incluyen Nemotron 3.5 Super VL y Nemotron 3 Ultra para proporcionar razonamiento avanzado e inferencia eficiente.",
+        "evidence_id": "e-1c7f87ecc2cd-1970"
+      },
+      {
+        "claim": "Las pruebas piloto internas de Perplexity Computer superaron dos millones de sesiones con un promedio de quince acciones de agentes por sesión.",
+        "evidence_id": "e-1c7f87ecc2cd-2940"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "sources": [
+      "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+    ],
+    "date": "2026-12-08T16:12:03+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

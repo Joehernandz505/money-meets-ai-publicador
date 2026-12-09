@@ -1,0 +1,217 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Perplexity integra Codex y Daybreak para optimizar su plataforma de búsqueda con IA",
+    "lead": "El 8 de diciembre de 2026, OpenAI informó que Perplexity utiliza sus modelos y herramientas de desarrollo para construir y asegurar su plataforma de agentes de conocimiento.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack code editor",
+    "sections": [
+      {
+        "heading": "Una plataforma centrada en tareas complejas",
+        "paragraphs": [
+          "El 8 de diciembre de 2026, la plataforma de trabajo Perplexity detalló cómo emplea tecnología de OpenAI para desarrollar su agente orientado a la productividad. Según explicó Nate Kupp, vicepresidente de ingeniería para infraestructura y empresa, el objetivo de la plataforma es ayudar a los usuarios a completar labores complejas de larga duración.",
+          "Para lograrlo, el sistema coordina distintos modelos adaptados a las exigencias de cada actividad, permitiendo abarcar procesos que van desde la creación de documentos hasta la redacción y revisión de código de software."
+        ]
+      },
+      {
+        "heading": "Modelos avanzados y control de costos",
+        "paragraphs": [
+          "La infraestructura da acceso a versiones recientes de inteligencia artificial para mantener un rendimiento elevado en tareas técnicas. La empresa busca constantemente equilibrar un alto nivel de exigencia con la reducción de costos operativos en flujos de trabajo especializados.",
+          "Esto resulta especialmente útil en sectores como finanzas y derecho, donde la precisión y la velocidad en el procesamiento de información extensa son determinantes para los equipos profesionales."
+        ]
+      },
+      {
+        "heading": "Desarrollo de software asistido por agentes",
+        "paragraphs": [
+          "El equipo de ingeniería de Perplexity utiliza herramientas de desarrollo automatizado para todas las fases de creación de software. Esto incluye desde la escritura de código y pruebas hasta el análisis de las implicaciones de seguridad en cada solicitud de incorporación.",
+          "Los ingenieros ejecutan estos procesos en entornos remotos, lo que permite desencadenar tareas de programación desde dispositivos móviles o plataformas de comunicación directa sin necesidad de estar frente a un equipo tradicional."
+        ]
+      },
+      {
+        "heading": "Seguridad y análisis de sistemas interconectados",
+        "paragraphs": [
+          "Para reforzar la protección de su infraestructura y productos, la compañía ha probado plataformas de ciberseguridad especializadas en la revisión de código y sistemas. Estas herramientas permiten conectar indicios dispersos en diferentes componentes tecnológicos.",
+          "A menudo, una vulnerabilidad no es evidente en un único subsistema, por lo que examinar múltiples capas de forma conjunta ayuda a identificar riesgos ocultos antes de que afecten a la plataforma general."
+        ]
+      },
+      {
+        "heading": "Perspectivas sobre la automatización del conocimiento",
+        "paragraphs": [
+          "La colaboración entre empresas tecnológicas refleja una tendencia más amplia hacia la delegación de ciclos de desarrollo completos en agentes inteligentes. Mientras las herramientas de programación autónoma asumen más responsabilidades técnicas, la supervisión humana sigue siendo indispensable para validar los resultados.",
+          "El avance de estas plataformas redefine la manera en que los ingenieros y profesionales interactúan con los sistemas computacionales, transformando consultas puntuales en flujos de trabajo continuos y coordinados."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "Perplexity utiliza modelos de OpenAI y herramientas de desarrollo como Codex y Daybreak.",
+        "evidence_id": "e-ee152ef92426-0",
+        "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
+        "quote": "December 8, 2026 Startup Perplexity builds and secures AI search with Codex and Daybreak Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. Start building with OpenAI Company size: Startup Region: North America Industry: Technology Products: API, Codex Share Perplexity ⁠ (opens in a new window) is a work agent that aims to help users “get to done,” says Nate Kupp, Perplexity’s VP of Engineering for Enterprise and Infrastructure. To support that mission, he’s helping build Perplexity’s agentic platform for knowledge work: Computer. Computer coordinates models, including GPT‑6 Astra ⁠ and GPT‑6 Sol ⁠ , to help users complete tasks from writing software to creating documents. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems. ",
+        "source_start": 0,
+        "source_end": 887
+      },
+      {
+        "claim": "La plataforma está diseñada para ayudar a los usuarios a completar tareas complejas de larga duración.",
+        "evidence_id": "e-ee152ef92426-887",
+        "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
+        "quote": "“We’ve been very excited about the performance of GPT-6 Sol and GPT-6 Astra, especially on coding and software tasks.” —Nate Kupp, VP of Engineering for Enterprise and Infrastructure, Perplexity Completing long-horizon tasks with GPT‑6 “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task. Perplexity strives to give users access to the newest model capabilities, and Nate welcomes the launch of GPT‑6.1 Sol. “We’re always trying to push the frontier of performance and quality and lower costs,” he says. Ultrafast mode offers another way for Perplexity to improve the user experience, particularly in finance, legal, and other workflows where Nate says performance is especially important. ",
+        "source_start": 887,
+        "source_end": 1857
+      },
+      {
+        "claim": "El equipo de ingeniería emplea Codex para la escritura, revisión de código y pruebas de software.",
+        "evidence_id": "e-ee152ef92426-1857",
+        "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
+        "quote": "Handing more of the software development lifecycle to Codex Perplexity’s engineering team uses Codex ⁠ and OpenAI models like GPT‑6 Astra for all software development, including writing code and tests, reviewing code, and examining the security implications of a pull request, according to Nate. He adds that the team can increasingly “take the entire end-to-end software engineering lifecycle and hand more and more of it to coding agents.” Engineers primarily run Codex across a fleet of remote development instances. “Engineers are producing code just from their phones on the go and even directly from Slack, triggering work and then having Codex go and spit out pull requests,” says Nate. Strengthening platform security with Cyber and Daybreak Perplexity has been testing Cyber models and the Daybreak ⁠ cybersecurity platform in extensive security reviews of its product and infrastructure. ",
+        "source_start": 1857,
+        "source_end": 2755
+      },
+      {
+        "claim": "Daybreak ayuda al equipo de seguridad a conectar indicios entre múltiples sistemas para detectar riesgos.",
+        "evidence_id": "e-ee152ef92426-2755",
+        "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
+        "quote": "“Cyber and Daybreak have been a huge value to our security team.” —Nate Kupp, VP of Engineering for Enterprise and Infrastructure, Perplexity Daybreak helps the security team “connect the dots across many systems,” says Nate. An individual system may not appear to have a security issue on its own, but looking at several systems together can reveal something the team needs to address. From completing complex tasks to building and reviewing the platform behind them, Perplexity’s work with OpenAI technology supports its goal of helping users ‘get to done.’ OpenAI <3 startups Join the community Start building (opens in a new window) Get OpenAI for Business updates Product updates, practical guides, upcoming events, and more. Email address * By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy ⁠ . ",
+        "source_start": 2755,
+        "source_end": 3620
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "e2daf329431532f7794c6954",
+  "sources": [
+    {
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak | OpenAI",
+      "text": "December 8, 2026 Startup Perplexity builds and secures AI search with Codex and Daybreak Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. Start building with OpenAI Company size: Startup Region: North America Industry: Technology Products: API, Codex Share Perplexity ⁠ (opens in a new window) is a work agent that aims to help users “get to done,” says Nate Kupp, Perplexity’s VP of Engineering for Enterprise and Infrastructure. To support that mission, he’s helping build Perplexity’s agentic platform for knowledge work: Computer. Computer coordinates models, including GPT‑6 Astra ⁠ and GPT‑6 Sol ⁠ , to help users complete tasks from writing software to creating documents. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems. “We’ve been very excited about the performance of GPT-6 Sol and GPT-6 Astra, especially on coding and software tasks.” —Nate Kupp, VP of Engineering for Enterprise and Infrastructure, Perplexity Completing long-horizon tasks with GPT‑6 “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task. Perplexity strives to give users access to the newest model capabilities, and Nate welcomes the launch of GPT‑6.1 Sol. “We’re always trying to push the frontier of performance and quality and lower costs,” he says. Ultrafast mode offers another way for Perplexity to improve the user experience, particularly in finance, legal, and other workflows where Nate says performance is especially important. Handing more of the software development lifecycle to Codex Perplexity’s engineering team uses Codex ⁠ and OpenAI models like GPT‑6 Astra for all software development, including writing code and tests, reviewing code, and examining the security implications of a pull request, according to Nate. He adds that the team can increasingly “take the entire end-to-end software engineering lifecycle and hand more and more of it to coding agents.” Engineers primarily run Codex across a fleet of remote development instances. “Engineers are producing code just from their phones on the go and even directly from Slack, triggering work and then having Codex go and spit out pull requests,” says Nate. Strengthening platform security with Cyber and Daybreak Perplexity has been testing Cyber models and the Daybreak ⁠ cybersecurity platform in extensive security reviews of its product and infrastructure. “Cyber and Daybreak have been a huge value to our security team.” —Nate Kupp, VP of Engineering for Enterprise and Infrastructure, Perplexity Daybreak helps the security team “connect the dots across many systems,” says Nate. An individual system may not appear to have a security issue on its own, but looking at several systems together can reveal something the team needs to address. From completing complex tasks to building and reviewing the platform behind them, Perplexity’s work with OpenAI technology supports its goal of helping users ‘get to done.’ OpenAI <3 startups Join the community Start building (opens in a new window) Get OpenAI for Business updates Product updates, practical guides, upcoming events, and more. Email address * By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our Privacy Policy ⁠ . Subscribe Keep reading View all Sierra completes 3 months of work in 2 days with Codex Startup Dec 4, 2026 Momentic builds software tests that adapt as products change Startup Dec 2, 2026 Netomi unlocks the agentic web for the enterprise Startup Nov 30, 2026",
+      "published_at": null,
+      "retrieved_at": "2026-12-09T00:43:16.723990+00:00",
+      "sha256": "07dc0be3b4ebe1d1ee061e7f9d88cfc1042ae97bbfdc9d3db97fc03ff94204a8"
+    }
+  ],
+  "image": {
+    "topic": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Laptop-2411303_960_720.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Laptop-2411303_960_720.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Mediamodifier",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Ilustración de una laptop sobre una mesa de madera con pantallas flotantes que muestran gráficos y una mujer interactuando con ellos, representando tecnología y búsqueda de inteligencia artificial.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-09T00:44:03.999414+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2018-10-27 09:52:44",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Laptop-2411303 960 720",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Laptops|CC-Zero|Images from Pixabay",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Perspectives de futur de la Realitat Augmentada",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2017-08-09",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://pixabay.com/es/ordenador-port%C3%A1til-prezi-2411303/\">https://pixabay.com/es/ordenador-portátil-prezi-2411303/</a> <bdi lang=\"en\" dir=\"ltr\" title=\"archived on 27 October 2018 at the Wayback Machine\"><a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20181027095342/https%3A//pixabay.com/es/ordenador-port%25C3%25A1til-prezi-2411303/\">archive copy</a> at the <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Wayback_Machine\" class=\"extiw\" title=\"en:Wayback Machine\"><span lang=\"en\" dir=\"ltr\">Wayback Machine</span></a></span></bdi>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "Mediamodifier",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Zero, Public Domain Dedication",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "1085e078a770cf73b4179447261da52133bdabbb57e52b88fcda14411ecd82d4"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 8 de diciembre de 2026, OpenAI informó que Perplexity utiliza sus modelos y herramientas de desarrollo para construir y asegurar su plataforma de agentes de conocimiento.</p><figure style=\"margin:30px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/6/63/Laptop-2411303_960_720.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"Ilustración de una laptop sobre una mesa de madera con pantallas flotantes que muestran gráficos y una mujer interactuando con ellos, representando tecnología y búsqueda de inteligencia artificial.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Mediamodifier, vía <a href=\"https://commons.wikimedia.org/wiki/File:Laptop-2411303_960_720.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Una plataforma centrada en tareas complejas</h2><p>El 8 de diciembre de 2026, la plataforma de trabajo Perplexity detalló cómo emplea tecnología de OpenAI para desarrollar su agente orientado a la productividad. Según explicó Nate Kupp, vicepresidente de ingeniería para infraestructura y empresa, el objetivo de la plataforma es ayudar a los usuarios a completar labores complejas de larga duración.</p><p>Para lograrlo, el sistema coordina distintos modelos adaptados a las exigencias de cada actividad, permitiendo abarcar procesos que van desde la creación de documentos hasta la redacción y revisión de código de software.</p><h2>Modelos avanzados y control de costos</h2><p>La infraestructura da acceso a versiones recientes de inteligencia artificial para mantener un rendimiento elevado en tareas técnicas. La empresa busca constantemente equilibrar un alto nivel de exigencia con la reducción de costos operativos en flujos de trabajo especializados.</p><p>Esto resulta especialmente útil en sectores como finanzas y derecho, donde la precisión y la velocidad en el procesamiento de información extensa son determinantes para los equipos profesionales.</p><h2>Desarrollo de software asistido por agentes</h2><p>El equipo de ingeniería de Perplexity utiliza herramientas de desarrollo automatizado para todas las fases de creación de software. Esto incluye desde la escritura de código y pruebas hasta el análisis de las implicaciones de seguridad en cada solicitud de incorporación.</p><p>Los ingenieros ejecutan estos procesos en entornos remotos, lo que permite desencadenar tareas de programación desde dispositivos móviles o plataformas de comunicación directa sin necesidad de estar frente a un equipo tradicional.</p><h2>Seguridad y análisis de sistemas interconectados</h2><p>Para reforzar la protección de su infraestructura y productos, la compañía ha probado plataformas de ciberseguridad especializadas en la revisión de código y sistemas. Estas herramientas permiten conectar indicios dispersos en diferentes componentes tecnológicos.</p><p>A menudo, una vulnerabilidad no es evidente en un único subsistema, por lo que examinar múltiples capas de forma conjunta ayuda a identificar riesgos ocultos antes de que afecten a la plataforma general.</p><h2>Perspectivas sobre la automatización del conocimiento</h2><p>La colaboración entre empresas tecnológicas refleja una tendencia más amplia hacia la delegación de ciclos de desarrollo completos en agentes inteligentes. Mientras las herramientas de programación autónoma asumen más responsabilidades técnicas, la supervisión humana sigue siendo indispensable para validar los resultados.</p><p>El avance de estas plataformas redefine la manera en que los ingenieros y profesionales interactúan con los sistemas computacionales, transformando consultas puntuales en flujos de trabajo continuos y coordinados.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/\">Perplexity builds and secures AI search with Codex and Daybreak | OpenAI</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-08.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html\">La IA en la empresa: el salto difícil ocurre después de abrir el chatbot</a></li></ul></div>",
+  "news_published_at": "2026-12-08T08:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "6d97b998626875919d1075f983320dd07ada6373ffa5c5dcac6019af2f93ea43"
+}

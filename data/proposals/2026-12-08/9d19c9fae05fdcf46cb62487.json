@@ -1,73 +1,123 @@
 {
   "article": {
     "blocked": "",
-    "title": "Curso gratuito de evaluación de inteligencia artificial por Google y Kaggle",
-    "lead": "Google y Kaggle anuncian la creación del curso intensivo de cinco días sobre evaluación de inteligencia artificial, programado del 25 al 29 de enero de 2027, con el objetivo de proporcionar herramientas prácticas para ingenieros y desarrolladores.",
+    "title": "Modelos globales y ríos locales: la prueba de pronóstico de crecidas de Google con la OMM",
+    "lead": "Google y la Organización Meteorológica Mundial evaluaron modelos de aprendizaje automático para predecir inundaciones en cuatro países, demostrando que los datos históricos locales mejoran los pronósticos fluviales globales.",
     "person": "",
     "facts": [],
-    "image_query": "online learning platform screen",
+    "image_query": "river flood gauge station telemetry",
     "sections": [
       {
-        "heading": "Un nuevo curso intensivo para medir el rendimiento",
+        "heading": "Modelos globales y cuencas locales",
         "paragraphs": [
-          "El 7 de diciembre de 2026, Google anunció la colaboración con Kaggle para lanzar un curso intensivo de cinco días centrado en la evaluación de inteligencia artificial. La formación gratuita se llevará a cabo del 25 al 29 de enero de 2027 y la inscripción ya se encuentra disponible para desarrolladores e ingenieros interesados en mejorar sus metodologías de prueba.",
-          "El contenido fue diseñado por investigadores y especialistas técnicos con el propósito de ayudar a las comunidades de desarrollo a construir pruebas rigurosas y repetibles. Esto permite analizar de forma estructurada el comportamiento de los agentes de inteligencia artificial sin importar el modelo, framework o pila tecnológica que se emplee."
+          "El 8 de diciembre de 2026, Google Research publicó los resultados de una colaboración de tres años con la Organización Meteorológica Mundial (OMM) y agencias hidrológicas nacionales. La atmósfera es un sistema continuo donde una tormenta en el Atlántico puede influir en las lluvias de Europa días después, por lo que la predicción meteorológica numérica emplea modelos globales que capturan datos de todo el planeta.",
+          "Los ríos, en cambio, responden a dinámicas locales y desconectadas entre regiones. Tradicionalmente, el pronóstico de crecidas se realiza a nivel local mediante redes de estaciones de medición eHISTORICOS registros extensos. Sin embargo, un informe de la OMM de 2026 señala que aproximadamente el 30% de los países todavía carece de sistemas de alerta temprana multiamenaza de cara al objetivo de la ONU para 2027.",
+          "Para abordar estas brechas, Google ha desarrollado modelos de aprendizaje automático para la predicción de crecidas dentro de la colección Google Earth AI. Una red neuronal entrenada en miles de cuencas puede aprender patrones generales de lluvia y escorrentía, generando pronósticos incluso en tramos de ríos sin registros históricos de caudal."
         ]
       },
       {
-        "heading": "Contenidos prácticos y recursos diarios",
+        "heading": "La prueba piloto con cuatro agencias nacionales",
         "paragraphs": [
-          "Durante cada uno de los cinco días que dura el programa, los participantes tienen acceso a diversos materiales complementarios diseñados para profundizar en la materia. Entre los recursos incluidos figuran documentos de investigación, podcasts temáticos, laboratorios de código, estudios de caso y transmisiones en directo conducidas por los propios ingenieros de los equipos organizadores.",
-          "Esta variedad de soportes busca que los creadores de herramientas tecnológicas puedan medir el rendimiento real de sus aplicaciones antes de que lleguen a los usuarios finales. Así se facilita la detección anticipada de errores y fallos de funcionamiento en entornos de producción."
+          "Iniciada tras la Asamblea Hidrológica de la OMM en mayo de 2023, la prueba piloto evaluó pronósticos globales de aprendizaje automático en entornos operativos reales. La OMM actuó como facilitadora seleccionando cuatro agencias nacionales con configuraciones e hidrologías muy diversas, manteniendo a dichas instituciones como fuentes autorizadas de avisos de crecidas en sus respectivos países.",
+          "En Chequia, el Instituto Hidrometeorológico Checo analizó redes de cabecera con embalses gestionados en las cuencas del Elba, Vltava, Morava y Oder. En Uruguay, la Dirección Nacional de Aguas examinó redes pluviales dentro del sistema Delft-FEWS en busca de predicciones complementarias y estimaciones de incertidumbre. En Vietnam, la Administración Meteorológica e Hidrológica probó el modelo en ríos monzónicos bajo la regulación de grandes presas hidroeléctricas. En Nigeria, la Agencia de Servicios Hidrológicos evaluó grandes tramos transfronterizos en las cuencas del Níger y Sokoto.",
+          "Para entrenar la red neuronal LSTM, se utilizó una red global de aproximadamente 15.000 estaciones de aforo públicas en todo el mundo, combinando datos meteorológicos globales con información geográfica y geofísica de las cuencas."
+        ],
+        "quote": {
+          "text": "allowed us to conduct our own analyses",
+          "source_url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+          "credit": "CHMI"
+        }
+      },
+      {
+        "heading": "El valor de incorporar datos históricos locales",
+        "paragraphs": [
+          "Al sumar los registros históricos de caudal de 279 estaciones aportadas por los socios nacionales al conjunto de entrenamiento global, mejoró la habilidad de predicción en todas las estaciones evaluadas. Dos métricas estándar de hidrología midieron esta precisión: la eficiencia Kling-Gupta aumentó de 0,57 a 0,73, mientras que la eficiencia Nash-Sutcliffe subió de 0,51 a 0,64.",
+          "Cuando se omitieron datos específicos suministrados por los socios para comprobar el rendimiento en tramos no aforados de la misma red fluvial, el modelo logró recuperar entre el 72% y el 89% de la brecha de habilidad predictiva. La información hidrológica viaja a lo largo de redes conectadas, por lo que entrenar con registros parciales de un sistema aporta valor a todo el conjunto fluvial.",
+          "No obstante, los modelos locales tradicionales siguen mostrando ventajas específicas en escenarios de asimilación en tiempo real. En Chequia, el modelo operativo local con asimilación de caudal superó al sistema de Google en los días iniciales, reflejando la importancia de conocer las maniobras actuales en embalses."
         ]
       },
       {
-        "heading": "Pasar de las pruebas informales a la evaluación estructurada",
+        "heading": "Aprendizajes prácticos y requisitos operativos",
         "paragraphs": [
-          "Uno de los principales incentivos del curso radica en responder a una de las preguntas más habituales tras desplegar un asistente virtual: ¿funciona realmente como se esperaba? La iniciativa está orientada especialmente a profesionales que ya han puesto en marcha soluciones automatizadas y desean trascender las valoraciones superficiales.",
-          "Al finalizar el programa de cinco días, los asistentes habrán adquirido las bases necesarias para implementar sistemas de evaluación propios que midan las métricas adecuadas para cada caso de uso específico."
+          "El desarrollo de la prueba evidenció que la estandarización de datos es un requisito indispensable. Conciliar formatos de archivos inconsistentes, metadatos y coordenadas procedentes de distintos socios requirió más tiempo que el modelado propiamente dicho, lo que apunta a la necesidad de adoptar marcos como el Sistema de Observación Hidrológica de la OMM.",
+          "Asimismo, la adopción a largo plazo demostró que la formación técnica en herramientas de ciencia de datos y Python resulta esencial para que los equipos de previsión puedan mantener y personalizar los modelos de forma autónoma en su propia infraestructura."
         ]
       },
       {
-        "heading": "Neutralidad de plataforma y antecedentes de participación",
+        "heading": "Conclusiones y siguientes pasos",
         "paragraphs": [
-          "El diseño del curso mantiene un enfoque abierto y neutral respecto a las plataformas y modelos utilizados. Los conocimientos impartidos pueden aplicarse de manera transversal, independientemente de la infraestructura tecnológica que cada equipo mantenga en sus proyectos.",
-          "Esta iniciativa se suma a otros esfuerzos formativos previos organizados de forma conjunta, los cuales han logrado sumar a más de dos millones de personas interesadas en ampliar sus capacidades técnicas en el ámbito de la inteligencia artificial."
-        ]
-      },
-      {
-        "heading": "Cómo participar en el programa de enero de 2027",
-        "paragraphs": [
-          "Las inscripciones para el curso intensivo de evaluación ya están abiertas en el sitio web oficial habilitado por los organizadores. La participación no tiene costo económico y está dirigida a cualquier creador o ingeniero interesado en perfeccionar sus competencias de validación técnica.",
-          "El registro previo permite recibir las actualizaciones y acceder a las guías diarias de estudio y a los laboratorios prácticos desde el primer día de las sesiones programadas para el inicio de 2027."
-        ]
+          "Como resultado directo de la colaboración, Google implementó diversas mejoras en su ecosistema técnico. La compañía abrió el código de su marco de modelado hidrológico en GitHub bajo licencia Apache 2.0 y actualizó la plataforma Flood Hub para entrenar con el conjunto de datos abierto Caravan.",
+          "Además, plataformas operativas como Delft-FEWS de Deltares ya permiten la importación directa de los pronósticos de Google Flood Hub. Las lecciones de este ejercicio han servido también para dar forma al estudio de seguimiento de la OMM sobre predicción de crecidas fluviales globales, ampliando el alcance a siete centros de modelización y catorce agencias nacionales."
+        ],
+        "table": {
+          "caption": "Resumen de métricas y socios de la prueba piloto de la OMM",
+          "headers": [
+            "País",
+            "Organismo asociado",
+            "Cuencas y sistemas evaluados"
+          ],
+          "rows": [
+            [
+              "Chequia",
+              "CHMI",
+              "Elba, Vltava, Morava y Oder"
+            ],
+            [
+              "Uruguay",
+              "DINAGUA",
+              "Redes pluviales en Delft-FEWS"
+            ],
+            [
+              "Vietnam",
+              "VMHA",
+              "Ríos monzónicos con regulación de presas"
+            ],
+            [
+              "Nigeria",
+              "NIHSA",
+              "Cuencas del Níger y Sokoto"
+            ]
+          ]
+        }
       }
     ],
     "related_urls": [
-      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
-      "https://moneymeets-ai.blogspot.com/2026/11/gemini-notebook-como-investigar-con-tus.html"
+      "https://moneymeets-ai.blogspot.com/2026/10/weathernext-3-la-ia-busca-pronosticos.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nist-abre-un-banco-de-pruebas-para.html"
     ],
     "claims": [
       {
-        "claim": "Google y Kaggle lanzan un curso intensivo de cinco días sobre evaluación de inteligencia artificial del 25 al 29 de enero de 2027.",
-        "evidence_id": "e-4dc10fdcf767-0"
+        "claim": "Google y la Organización Meteorológica Mundial evaluaron modelos de aprendizaje automático para pronóstico de inundaciones junto a agencias nacionales.",
+        "evidence_id": "e-64fddf6b531a-0"
       },
       {
-        "claim": "El curso gratuito ofrece recursos diarios que incluyen un documento de investigación, un podcast, un codelab, un caso de estudio y una transmisión en directo.",
-        "evidence_id": "e-4dc10fdcf767-996"
+        "claim": "Aproximadamente el 30 por ciento de los países carece de sistemas de alerta temprana multiamenaza según el informe de la OMM de 2026.",
+        "evidence_id": "e-64fddf6b531a-886"
       },
       {
-        "claim": "Más de 2 millones de personas han participado en los cursos de cinco días anteriores organizados por Google y Kaggle.",
-        "evidence_id": "e-4dc10fdcf767-1956"
+        "claim": "La prueba piloto se inició durante la Asamblea Hidrológica de la OMM celebrada en mayo de 2023.",
+        "evidence_id": "e-64fddf6b531a-1788"
+      },
+      {
+        "claim": "Los cuatro socios participantes en el estudio piloto fueron Chequia, Uruguay, Vietnam y Nigeria.",
+        "evidence_id": "e-64fddf6b531a-2683"
+      },
+      {
+        "claim": "La eficiencia Kling-Gupta aumentó de 0,57 a 0,73 al integrar registros históricos locales de los socios.",
+        "evidence_id": "e-64fddf6b531a-5437"
+      },
+      {
+        "claim": "Google abrió el código de su marco hidrológico en GitHub bajo la licencia Apache 2.0.",
+        "evidence_id": "e-64fddf6b531a-9732"
       }
     ]
   },
   "topic": {
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
     "sources": [
-      "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+      "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
     ],
-    "date": "2026-12-07T18:00:00+00:00"
+    "date": "2026-12-08T22:34:04+00:00"
   },
   "category": "IA",
   "status": "unvalidated",
