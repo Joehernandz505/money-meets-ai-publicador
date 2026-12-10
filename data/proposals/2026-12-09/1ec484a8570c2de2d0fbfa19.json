@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Garantizar el acceso entre máquinas a Gemini Enterprise con control por capas",
+    "lead": "Google Cloud anunció el 8 de diciembre de 2026 una guía para configurar la autenticación de máquina a máquina (M2M) en Gemini Enterprise, permitiendo que cargas de trabajo autónomas interactúen con agentes específicos sin exponer toda la aplicación ni requerir claves estáticas.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security keys",
+    "sections": [
+      {
+        "heading": "El salto desde el chat humano hacia los flujos autónomos",
+        "paragraphs": [
+          "El uso empresarial de la inteligencia artificial suele comenzar mediante una ventana de chat interactiva donde cada solicitud transporta una identidad humana. Sin embargo, la automatización avanzada ocurre cuando los agentes operan en segundo plano, siendo activados de forma automática por flujos de trabajo en plataformas de emisión de tiques, canalizaciones de integración continua, servicios en la nube o sistemas de orquestación.",
+          "Esta transición hacia entornos de máquina a máquina plantea un desafío de seguridad operativo: controlar el radio de impacto de cada carga de trabajo. Una única aplicación de Gemini Enterprise suele albergar agentes especializados en áreas tan diversas como tecnologías de la información, finanzas, recursos humanos y legal, lo que exige una segmentación rigurosa."
+        ]
+      },
+      {
+        "heading": "Arquitectura de doble capa para el aislamiento de agentes",
+        "paragraphs": [
+          "Para evitar que un bot de triaje de incidentes pueda consultar agentes sensibles de compensaciones y finanzas, la plataforma implementa una estrategia de privilegios mínimos en dos capas independientes de Cloud IAM. La primera capa corresponde a la puerta de enlace de la API del proyecto, como el rol de usuario de Discovery Engine concedido en el proyecto de Google Cloud para alcanzar los extremos y atribuir cuotas sin otorgar permisos globales de editor.",
+          "La segunda capa establece un acceso directo por agente a través de su propia política de acceso, permitiendo que un bot autorizado interactúe únicamente con su objetivo mientras los intentos hacia otros agentes restringidos dentro de la misma aplicación son rechazados con un código de error de acceso denegado."
+        ]
+      },
+      {
+        "heading": "Patrones de autenticación para cargas internas y externas",
+        "paragraphs": [
+          "La guía detalla tres patrones de producción según la ubicación del código que realiza la llamada. Para los servicios que se ejecutan directamente en Google Cloud, la autenticación utiliza credenciales predeterminadas de aplicación vinculadas a una cuenta de servicio dedicada, eliminando la necesidad de exportar archivos JSON estáticos.",
+          "Cuando el código operada en infraestructuras externas como Microsoft Entra ID, ServiceNow, Amazon Web Services o GitHub Actions, se emplea la federación de identidades de carga de trabajo mediante proveedores OIDC o credenciales externas, permitiendo un intercambio directo de tokens sin gestionar credenciales intermedias de Google Cloud."
+        ]
+      },
+      {
+        "heading": "Implantación y verificación mediante repositorios de código abierto",
+        "paragraphs": [
+          "El despliegue técnico requiere que un administrador lea la política de IAM actual del agente, incorpore la identidad de la máquina y vuelva a escribir la configuración preservando la versión y el etag para evitar sobreescrituras accidentales. Google Cloud facilita un repositorio complementario en GitHub con scripts auxiliares que automatizan este proceso.",
+          "Mediante llamadas directas al extremo de ejecución directa para agentes mediante protocolos estándar, las cargas de trabajo pueden enviar mensajes estructurados para comprobar el estado de tareas automatizadas, verificando que los permisos concedidos limitan eficazmente la interacción únicamente al agente asignado."
+        ]
+      },
+      {
+        "heading": "Limitaciones operativas y consideraciones de diseño",
+        "paragraphs": [
+          "La asignación de permisos de acceso directo por agente mediante la interfaz de gestión se encuentra actualmente en fase de vista previa, lo que implica que los equipos de ingeniería deben validar los cambios en entornos de prueba antes de implementarlos en producción.",
+          "Asimismo, la selección del patrón de autenticación adecuado depende de los requisitos específicos de gobernanza de cada organización, tales como la duración máxima admisible de los tokens de acceso y la centralización de las auditorías de seguridad en registros estandarizados."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Cloud presentó el 8 de diciembre de 2026 una guía para asegurar el acceso de máquina a máquina en Gemini Enterprise.",
+        "evidence_id": "e-b36f0e9527a3-0"
+      },
+      {
+        "claim": "El aislamiento de agentes dentro de una aplicación compartida se aplica mediante dos capas independientes de Cloud IAM.",
+        "evidence_id": "e-b36f0e9527a3-1852"
+      },
+      {
+        "claim": "La actualización de la política de acceso mediante la API de Discovery Engine se encuentra actualmente en fase de vista previa.",
+        "evidence_id": "e-b36f0e9527a3-2753"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+    "sources": [
+      "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"
+    ],
+    "date": "2026-12-08"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

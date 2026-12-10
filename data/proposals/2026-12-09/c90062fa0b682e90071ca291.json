@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NIST presenta el borrador actualizado del marco para la gestión de riesgos en superinteligencia",
+    "lead": "El Instituto Nacional de Estándares y Tecnología de Estados Unidos ha publicado una versión preliminar de su marco de gestión de riesgos en superinteligencia, abriendo un periodo de consulta pública hasta febrero de 2027.",
+    "person": "",
+    "facts": [],
+    "image_query": "government computer server room",
+    "sections": [
+      {
+        "heading": "Una actualización basada en la experiencia acumulada",
+        "paragraphs": [
+          "El 9 de diciembre de 2026, el Instituto Nacional de Estándares y Tecnología de Estados Unidos liberó el borrador del marco actualizado para la gestión de riesgos en superinteligencia, conocido como SI RMF 2.0. Esta nueva versión busca suceder al marco de riesgos de inteligencia artificial publicado inicialmente en 2023.",
+          "El desarrollo de esta revisión incorpora más de tres años de comentarios de los usuarios y de la comunidad técnica. No altera la estructura general del documento original, pero pretende facilitar su lectura y adopción por parte de las organizaciones que trabajan con tecnologías avanzadas."
+        ]
+      },
+      {
+        "heading": "Adaptación a los cambios y nuevas arquitecturas",
+        "paragraphs": [
+          "La actualización responde a los cambios significativos observados en el sector tecnológico y al Plan de Acción de la Casa Blanca para la inteligencia artificial. Entre las novedades se encuentra una mayor atención a las arquitecturas emergentes, como los sistemas generativos y basados en agentes.",
+          "El documento mantiene cuatro funciones principales y un conjunto detallado de subcategorías que ayudan a las entidades a diseñar, desarrollar y evaluar productos y servicios de manera confiable, equilibrando la gestión de riesgos con el aprovechamiento de los beneficios tecnológicos."
+        ]
+      },
+      {
+        "heading": "Proceso de consulta pública y participación",
+        "paragraphs": [
+          "Las organizaciones interesadas pueden enviar sus observaciones sobre el borrador hasta el 8 de febrero de 2027. Para facilitar este seguimiento, las directrices remarcan la importancia de un proceso abierto y basado en el consenso.",
+          "Esta dinámica participativa busca asegurar que los lineamientos sigan siendo aplicables a las prácticas reales que las instituciones implementan al adoptar herramientas de simulación, generación de lenguaje y toma de decisiones automatizada."
+        ]
+      },
+      {
+        "heading": "Continuidad operativa y compatibilidad",
+        "paragraphs": [
+          "A pesar de los cambios en el entorno tecnológico actual, el nuevo borrador mantiene la compatibilidad con la versión anterior. De este modo, las entidades que ya utilizaban las directrices previas pueden adoptarlo sin necesidad de reestructurar sus actividades internas de forma drástica.",
+          "El documento detalla los elementos necesarios para que tanto los usuarios experimentados como los nuevos enfoquen adecuadamente sus responsabilidades y actividades en la gestión de riesgos."
+        ]
+      },
+      {
+        "heading": "Próximos pasos para las organizaciones",
+        "paragraphs": [
+          "Para una pequeña empresa o un equipo de desarrollo que ya sigue prácticas de seguridad, revisar un nuevo marco normativo exige identificar qué procesos internos necesitan ajustes. Una guía voluntaria ofrece un punto de referencia, pero su valor real depende de cómo se aplique a los sistemas específicos de cada organización.",
+          "El seguimiento de estas pautas oficiales permite anticipar requisitos normativos y mejorar la gobernanza en el uso de tecnologías complejas. La fecha límite de febrero marca el cierre de la fase de aportaciones antes de la consolidación definitiva del documento."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nist-publica-su-guia-para-adoptar.html"
+    ],
+    "claims": [
+      {
+        "claim": "El NIST publicó un borrador del marco de gestión de riesgos en superinteligencia 2.0 el 9 de diciembre de 2026.",
+        "evidence_id": "e-7aac33616d8d-0"
+      },
+      {
+        "claim": "El plazo de consulta pública para el borrador del SI RMF 2.0 finaliza el 8 de febrero de 2027.",
+        "evidence_id": "e-7aac33616d8d-996"
+      },
+      {
+        "claim": "El marco actualizado mantiene la estructura original de cuatro funciones principales y 72 subcategorías.",
+        "evidence_id": "e-7aac33616d8d-1974"
+      }
+    ]
+  },
+  "topic": {
+    "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+    "sources": [
+      "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    ],
+    "date": "2026-12-09T12:00:00+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

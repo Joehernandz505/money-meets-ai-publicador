@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Intervenciones anticipadas en ChatGPT para prevenir daños relacionados con la violencia",
+    "lead": "OpenAI anunció nuevas funciones de intervención automatizada en ChatGPT diseñadas para interrumpir conversaciones con muestras persistentes de interés en la violencia y ofrecer apoyo a tiempo.",
+    "person": "",
+    "facts": [],
+    "image_query": "chatgpt safety warning interface",
+    "sections": [
+      {
+        "heading": "Nuevas medidas de seguridad y advertencias en el chat",
+        "paragraphs": [
+          "El 9 de diciembre de 2026, OpenAI detalló un conjunto de intervenciones automatizadas en ChatGPT destinadas a identificar y frenar interacciones potencialmente peligrosas en etapas más tempranas. Estas herramientas complementan los rechazos de los modelos y las desactivaciones de cuentas vigentes, incorporando advertencias visibles dentro del chat cuando una persona parece mostrar una fijación con la violencia.",
+          "Si la conversación plantea riesgos graves para la seguridad de terceros, la interfaz puede finalizar el intercambio y mostrar un mensaje explicativo al usuario que ya no quedará accesible. Esta notificación incluye además una recomendación para contactar con servicios de apoyo profesional, especialistas o personas de confianza, orientando a los adolescentes hacia figuras como padres, tutores, docentes o consejeros."
+        ]
+      },
+      {
+        "heading": "Restricción temporal y colaboración con Moonshot",
+        "paragraphs": [
+          "Cuando el uso problemático persiste a lo largo de múltiples conversaciones, la compañía puede suspender temporalmente el acceso a la cuenta durante un plazo de 24 horas. Transcurrido ese período, el usuario puede volver a iniciar sesión, aunque la conversación específica que originó la pausa permanece bloqueada. Para las infracciones más graves de las políticas de uso, se mantiene la desactivación permanente.",
+          "El desarrollo de estas funciones contó con la participación de Moonshot, una organización especializada en seguridad en línea y prevención de la violencia, junto con especialistas externos en evaluación de amenazas y clínicos. Vidhya Ramalingam, cofundadora y codirectora ejecutiva de Moonshot, señaló la importancia de una intervención temprana para modificar conductas de riesgo y establecer límites claros."
+        ]
+      },
+      {
+        "heading": "Evaluación inicial de la efectividad de las protecciones",
+        "paragraphs": [
+          "Durante la fase de evaluación con grupos de prueba, OpenAI observó que las cuentas con las nuevas protecciones habilitadas enviaron, en promedio, un 43 por ciento menos de mensajes que indicaban un riesgo potencial de daño a terceros. Asimismo, al revisar retrospectivamente casos analizados por expertos en seguridad, se estimó que aproximadamente el 60 por ciento de esas cuentas habría recibido una advertencia o habría visto interrumpida su conversación antes de llegar a esa instancia de revisión humana.",
+          "La compañía aclaró que discutir sobre hechos violentos en las noticias o analizar cómo evitarlos no constituye por sí mismo un motivo para cerrar un chat, por lo que las funciones se calibraron para distinguir el riesgo específico de la consulta general o informativa."
+        ]
+      },
+      {
+        "heading": "Enfoque integral y salvaguardas para cuentas de menores",
+        "paragraphs": [
+          "Las medidas forman parte de un enfoque multifacético que abarca el entrenamiento de los modelos, las pautas descritas en el documento Model Spec y las revisiones periódicas. En el caso de los adolescentes, se han implementado restricciones adicionales orientadas a limitar información práctica sobre armas y sistemas de seguridad vinculados a ataques masivos, incluso cuando no se detecte una intención violenta explícita.",
+          "Paralelamente, los padres o tutores con cuentas vinculadas reciben notificaciones de seguridad cuando la interacción de un menor se interrumpe de forma abrupta o si el acceso se pausa temporalmente por indicios graves de violencia, fomentando la comunicación en el entorno familiar."
+        ]
+      },
+      {
+        "heading": "Próximos pasos y transparencia en la inteligencia artificial",
+        "paragraphs": [
+          "OpenAI indicó que continuará evaluando el rendimiento de estas herramientas a medida que se desplieguen a gran escala y tiene previsto publicar su primer Informe de Seguridad Comunitaria a principios de 2027. Ross Frenett, también cofundador y codirector ejecutivo de Moonshot, destacó que estas medidas pioneras requieren un análisis riguroso para mejorar la forma en que los laboratorios tecnológicos resguardan la seguridad pública sin descuidar el soporte real.",
+          "Para profundizar en cómo las tecnologías actuales gestionan contextos complejos y salvaguardas de uso, resulta útil revisar enfoques técnicos relacionados en recursos especializados sobre ingeniería de contexto y pautas de alineación en la industria de la inteligencia artificial."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/ingenieria-de-contexto-por-que-darle.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI y Moonshot se asociaron para introducir intervenciones automatizadas y advertencias en el chat ante indicios de violencia.",
+        "evidence_id": "e-5d3723257292-0"
+      },
+      {
+        "claim": "Las medidas incluyen advertencias en pantalla, la finalización de conversaciones preocupantes y suspensiones temporales de cuenta por 24 horas.",
+        "evidence_id": "e-5d3723257292-2638"
+      },
+      {
+        "claim": "Las pruebas comparativas mostraron que las cuentas con las protecciones activas enviaron un 43 por ciento menos de mensajes con riesgo de daño.",
+        "evidence_id": "e-5d3723257292-3516"
+      }
+    ]
+  },
+  "topic": {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "sources": [
+      "https://openai.com/index/violence-interventions-in-chatgpt"
+    ],
+    "date": "2026-12-09T18:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

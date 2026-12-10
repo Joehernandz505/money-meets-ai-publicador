@@ -1,0 +1,113 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Dorothy Vaughan: trayectoria y contribuciones a la NASA",
+    "lead": "Dorothy Vaughan fue una matemática pionera y la primera supervisora afroamericana de la NACA, marcando el camino hacia la computación moderna y los programas espaciales.",
+    "person": "Dorothy Vaughan",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "20 de septiembre de 1910"
+      },
+      {
+        "label": "Lugar",
+        "value": "Kansas City, Missouri, Estados Unidos"
+      },
+      {
+        "label": "Formación",
+        "value": "Licenciatura en Matemáticas, Wilberforce University, 1929"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Primera supervisora afroamericana en la NACA y experta en programación FORTRAN"
+      },
+      {
+        "label": "Proyectos",
+        "value": "West Area Computing, Analysis and Computation Division, Scout Launch Vehicle Program"
+      },
+      {
+        "label": "Perfil actualizado",
+        "value": "9 de diciembre de 2026"
+      }
+    ],
+    "image_query": "historic mechanical calculator",
+    "sections": [
+      {
+        "heading": "Los primeros años y su formación en matemáticas",
+        "paragraphs": [
+          "Dorothy J. Vaughan nació el 20 de septiembre de 1910 en Kansas City, Missouri, y su familia se trasladó a Morgantown, West Virginia, durante su infancia.",
+          "Tras obtener una beca completa, se graduó con una licenciatura en artes en matemáticas a la edad de 19 años en la Wilberforce University, una institución históricamente negra ubicada en Wilberforce, Ohio.",
+          "Antes de unirse a la investigación aeronáutica, trabajó como profesora de matemáticas en el instituto Robert Russa Moton en Farmville, Virginia. Contrajo matrimonio con Howard Vaughan, Jr. en 1932, y la pareja tuvo seis hijos."
+        ]
+      },
+      {
+        "heading": "Ingreso a la NACA y el grupo West Area Computing",
+        "paragraphs": [
+          "En diciembre de 1943, en plena Segunda Guerra Mundial, Vaughan se incorporó como informática al Laboratorio Aeronáutico Memorial Langley de la NACA.",
+          "Debido a las leyes de segregación racial vigentes en la época, fue asignada al grupo West Area Computing, una unidad segregada compuesta exclusivamente por mujeres matemáticas afroamericanas que trabajaban de forma separada a sus colegas blancas.",
+          "Las empleadas de esta unidad utilizaban reglas de cálculo y calculadoras mecánicas para procesar datos de túneles de viento y vuelos, proporcionando parámetros esenciales para los ingenieros."
+        ]
+      },
+      {
+        "heading": "Supervisora pionera y liderazgo en Langley",
+        "paragraphs": [
+          "En 1949, Dorothy Vaughan asumió la dirección del grupo West Area Computing, convirtiéndose en la primera supervisora negra de la NACA y en una de sus pocas supervisoras mujeres.",
+          "Su posición le otorgó una visibilidad excepcional en el laboratorio, colaborando con otras investigadoras en la compilación de manuales de métodos algebraicos para máquinas de cálculo.",
+          "Defendió activamente las promociones y aumentos de salario de las mujeres bajo su supervisión, y los ingenieros solicitaban con frecuencia su recomendación personal para los proyectos más complejos."
+        ]
+      },
+      {
+        "heading": "De la computación manual al programa espacial con FORTRAN",
+        "paragraphs": [
+          "En 1958, la NACA se transformó en la NASA y las instalaciones segregadas fueron abolidas, integrándose los equipos de trabajo.",
+          "Vaughan se incorporó a la nueva División de Análisis y Computación, un grupo interdisciplinario enfocado en la computación electrónica de vanguardia.",
+          "En esta etapa se convirtió en una experta programadora en FORTRAN y realizó contribuciones significativas al Programa del Vehículo de Lanzamiento Scout, adaptándose con éxito a la llegada de la tecnología digital."
+        ]
+      },
+      {
+        "heading": "Legado y retiro de la NASA",
+        "paragraphs": [
+          "Dorothy Vaughan se jubiló de la NASA en 1971, tras una carrera de 28 años que abarcó desde la Segunda Guerra Mundial hasta los inicios de la era espacial.",
+          "Falleció el 10 de noviembre de 2008 en Hampton, Virginia, a la edad de 98 años, dejando un legado reflejado en las exitosas carreras de destacadas matemáticas y en su perseverancia ante las barreras raciales y de género."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/katherine-johnson-las-matematicas.html"
+    ],
+    "claims": [
+      {
+        "claim": "Dorothy Vaughan nació el 20 de septiembre de 1910 en Kansas City, Missouri.",
+        "evidence_id": "e-4d1a495fb0b6-0"
+      },
+      {
+        "claim": "Se graduó con una licenciatura en matemáticas de la Wilberforce University en 1929 a la edad de 19 años.",
+        "evidence_id": "e-a0c7f194af99-0"
+      },
+      {
+        "claim": "Fue contratada por la NACA en diciembre de 1943 y asignada a la unidad segregada West Area Computing.",
+        "evidence_id": "e-4d1a495fb0b6-1825"
+      },
+      {
+        "claim": "Fue ascendida en 1949 para liderar el grupo West Area Computing, convirtiéndose en la primera supervisora negra de la NACA.",
+        "evidence_id": "e-4d1a495fb0b6-984"
+      },
+      {
+        "claim": "Se jubiló de la NASA en 1971.",
+        "evidence_id": "e-4d1a495fb0b6-2814"
+      }
+    ]
+  },
+  "topic": {
+    "person": "Dorothy Vaughan",
+    "title": "Dorothy Vaughan: trayectoria y contribuciones a la NASA",
+    "sources": [
+      "https://www.nasa.gov/people/dorothy-vaughan/",
+      "https://www.nasa.gov/centers-and-facilities/langley/dorothy-j-vaughan/"
+    ]
+  },
+  "category": "Biografías",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

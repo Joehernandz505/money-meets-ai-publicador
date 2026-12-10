@@ -34,7 +34,8 @@
     "2026-12-05": 24,
     "2026-12-06": 24,
     "2026-12-07": 24,
-    "2026-12-08": 24
+    "2026-12-08": 24,
+    "2026-12-09": 24
   },
   "records": [
     {
@@ -1525,6 +1526,31 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-09T00:45:09.050525+00:00",
         "sha256": "78217d139e43deced00fe154c03c011d57da6f2bc7526cd36e247e4b890a6c83"
+      }
+    },
+    {
+      "id": "263832250531284326",
+      "key": "c90062fa0b682e90071ca291",
+      "day": "2026-12-09",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-09T12:00:00+00:00",
+      "content_sha256": "9d5afd46bbb1851e95c6c14229377c3ba3296e2137cf44d67821f500a2ee8c71",
+      "sources": [
+        {
+          "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+          "retrieved_at": "2026-12-10T05:09:41.258372+00:00",
+          "sha256": "f1f33ccfa69c1eb269d7e8cafcb3e7c1e505926feadfca0cb082672abd33e4e0"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/48th_CS_wins_best_small_CS_in_USAF_%286676318%29.jpg/1280px-48th_CS_wins_best_small_CS_in_USAF_%286676318%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:48th_CS_wins_best_small_CS_in_USAF_(6676318).jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "U.S. Air Force photo by Senior Airman Jessi Roth",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-10T05:10:28.049181+00:00",
+        "sha256": "1786b795c0c95c03383d33e7e705355651d5c4ed82d65f4c85c09856cfb0ac57"
       }
     }
   ]

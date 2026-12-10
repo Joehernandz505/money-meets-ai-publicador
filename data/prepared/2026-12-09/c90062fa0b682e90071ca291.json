@@ -1,0 +1,201 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NIST presenta el borrador actualizado del marco para la gestión de riesgos en superinteligencia",
+    "lead": "El Instituto Nacional de Estándares y Tecnología de Estados Unidos ha publicado una versión preliminar de su marco de gestión de riesgos en superinteligencia, abriendo un periodo de consulta pública hasta febrero de 2027.",
+    "person": "",
+    "facts": [],
+    "image_query": "government computer server room",
+    "sections": [
+      {
+        "heading": "Una actualización basada en la experiencia acumulada",
+        "paragraphs": [
+          "El 9 de diciembre de 2026, el Instituto Nacional de Estándares y Tecnología de Estados Unidos liberó el borrador del marco actualizado para la gestión de riesgos en superinteligencia, conocido como SI RMF 2.0. Esta nueva versión busca suceder al marco de riesgos de inteligencia artificial publicado inicialmente en 2023.",
+          "El desarrollo de esta revisión incorpora más de tres años de comentarios de los usuarios y de la comunidad técnica. No altera la estructura general del documento original, pero pretende facilitar su lectura y adopción por parte de las organizaciones que trabajan con tecnologías avanzadas."
+        ]
+      },
+      {
+        "heading": "Adaptación a los cambios y nuevas arquitecturas",
+        "paragraphs": [
+          "La actualización responde a los cambios significativos observados en el sector tecnológico y al Plan de Acción de la Casa Blanca para la inteligencia artificial. Entre las novedades se encuentra una mayor atención a las arquitecturas emergentes, como los sistemas generativos y basados en agentes.",
+          "El documento mantiene cuatro funciones principales y un conjunto detallado de subcategorías que ayudan a las entidades a diseñar, desarrollar y evaluar productos y servicios de manera confiable, equilibrando la gestión de riesgos con el aprovechamiento de los beneficios tecnológicos."
+        ]
+      },
+      {
+        "heading": "Proceso de consulta pública y participación",
+        "paragraphs": [
+          "Las organizaciones interesadas pueden enviar sus observaciones sobre el borrador hasta el 8 de febrero de 2027. Para facilitar este seguimiento, las directrices remarcan la importancia de un proceso abierto y basado en el consenso.",
+          "Esta dinámica participativa busca asegurar que los lineamientos sigan siendo aplicables a las prácticas reales que las instituciones implementan al adoptar herramientas de simulación, generación de lenguaje y toma de decisiones automatizada."
+        ]
+      },
+      {
+        "heading": "Continuidad operativa y compatibilidad",
+        "paragraphs": [
+          "A pesar de los cambios en el entorno tecnológico actual, el nuevo borrador mantiene la compatibilidad con la versión anterior. De este modo, las entidades que ya utilizaban las directrices previas pueden adoptarlo sin necesidad de reestructurar sus actividades internas de forma drástica.",
+          "El documento detalla los elementos necesarios para que tanto los usuarios experimentados como los nuevos enfoquen adecuadamente sus responsabilidades y actividades en la gestión de riesgos."
+        ]
+      },
+      {
+        "heading": "Próximos pasos para las organizaciones",
+        "paragraphs": [
+          "Para una pequeña empresa o un equipo de desarrollo que ya sigue prácticas de seguridad, revisar un nuevo marco normativo exige identificar qué procesos internos necesitan ajustes. Una guía voluntaria ofrece un punto de referencia, pero su valor real depende de cómo se aplique a los sistemas específicos de cada organización.",
+          "El seguimiento de estas pautas oficiales permite anticipar requisitos normativos y mejorar la gobernanza en el uso de tecnologías complejas. La fecha límite de febrero marca el cierre de la fase de aportaciones antes de la consolidación definitiva del documento."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nist-publica-su-guia-para-adoptar.html"
+    ],
+    "claims": [
+      {
+        "claim": "El NIST publicó un borrador del marco de gestión de riesgos en superinteligencia 2.0 el 9 de diciembre de 2026.",
+        "evidence_id": "e-7aac33616d8d-0",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+        "quote": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment | NIST Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks NEWS NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment December 9, 2026 Share Facebook Linkedin X.com Email NIST has released a draft of its Super Intelligence Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0. The update responds to feedback on the 1.0 version gathered since its 2023 publication, making the document more readable and easier to use without changing its overall structure. ",
+        "source_start": 0,
+        "source_end": 996
+      },
+      {
+        "claim": "El plazo de consulta pública para el borrador del SI RMF 2.0 finaliza el 8 de febrero de 2027.",
+        "evidence_id": "e-7aac33616d8d-996",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+        "quote": "NIST is requesting public comment on the draft update by Feb. 8, 2027. Credit: Natasha Hanacek/NIST GAITHERSBURG, MD — The U.S. Department of Commerce’s National Institute of Standards and Technology (NIST) has released a draft update to its voluntary guidelines for managing risk in super intelligence (SI)* technologies. The new draft Super Intelligence Risk Management Framework (SI RMF 2.0) updates the guidelines in response to the 2025 White House AI Action Plan and is designed to be easier to use than the 2023 version. The draft keeps the core attributes and recommendations that organizations already rely on and reflects the latest SI developments. The draft SI RMF 2.0 provides a set of voluntary guidelines that organizations working with SI systems can adopt to manage risk while maximizing the technology’s benefits. It is intended to help organizations build trustworthiness into the design, development, use and evaluation of SI products, services and systems. ",
+        "source_start": 996,
+        "source_end": 1974
+      },
+      {
+        "claim": "El marco actualizado mantiene la estructura original de cuatro funciones principales y 72 subcategorías.",
+        "evidence_id": "e-7aac33616d8d-1974",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+        "quote": "The framework was developed through an open and consensus-driven process that included extensive public input. Since the Version 1.0 release, the framework has drawn widespread support from a variety of organizations, including major tech companies. The update incorporates more than three years of user feedback; community engagement and adoption; and comments received to ensure that the SI RMF 2.0 will be applicable to the ways the technology is being used in organizations today. No changes have been made to the overall structure of the framework. As in the 1.0 version, the core concept of SI trustworthiness is addressed through four core organizational functions and 72 subcategories. The new draft is backward-compatible with Version 1.0, so that those already using the RMF will not need to make significant changes to their activities. Those new to the framework will find a document that is easier to follow and adopt. ",
+        "source_start": 1974,
+        "source_end": 2906
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "c90062fa0b682e90071ca291",
+  "sources": [
+    {
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment | NIST",
+      "text": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment | NIST Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks NEWS NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment December 9, 2026 Share Facebook Linkedin X.com Email NIST has released a draft of its Super Intelligence Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0. The update responds to feedback on the 1.0 version gathered since its 2023 publication, making the document more readable and easier to use without changing its overall structure. NIST is requesting public comment on the draft update by Feb. 8, 2027. Credit: Natasha Hanacek/NIST GAITHERSBURG, MD — The U.S. Department of Commerce’s National Institute of Standards and Technology (NIST) has released a draft update to its voluntary guidelines for managing risk in super intelligence (SI)* technologies. The new draft Super Intelligence Risk Management Framework (SI RMF 2.0) updates the guidelines in response to the 2025 White House AI Action Plan and is designed to be easier to use than the 2023 version. The draft keeps the core attributes and recommendations that organizations already rely on and reflects the latest SI developments. The draft SI RMF 2.0 provides a set of voluntary guidelines that organizations working with SI systems can adopt to manage risk while maximizing the technology’s benefits. It is intended to help organizations build trustworthiness into the design, development, use and evaluation of SI products, services and systems. The framework was developed through an open and consensus-driven process that included extensive public input. Since the Version 1.0 release, the framework has drawn widespread support from a variety of organizations, including major tech companies. The update incorporates more than three years of user feedback; community engagement and adoption; and comments received to ensure that the SI RMF 2.0 will be applicable to the ways the technology is being used in organizations today. No changes have been made to the overall structure of the framework. As in the 1.0 version, the core concept of SI trustworthiness is addressed through four core organizational functions and 72 subcategories. The new draft is backward-compatible with Version 1.0, so that those already using the RMF will not need to make significant changes to their activities. Those new to the framework will find a document that is easier to follow and adopt. The new draft version responds to the significant changes in SI since NIST released the 1.0 version. Today, SI models and tools enabling advanced simulation, language generation and automated decision-making are widely adopted. In addition to a new focus on evolving SI architectures, such as agentic and generative SI, users will find greater alignment between the SI life cycle and the framework’s core functions, as well as further emphasis on the use of risk management to unlock SI’s benefits. The draft 2.0 also includes clarification of an organization’s roles and activities in SI risk management. NIST is accepting comments on the draft at siframework [at] nist.gov (siframework[at]nist[dot]gov) for a 60-day period ending Feb. 8, 2027. NIST will also host a public webinar during the comment period on Tuesday, Dec. 15, at 11:30 a.m. EST. Registration information for the webinar can be found on the NIST website . *In accordance with the Sept. 29, 2026, Executive Order 14434: Inaugurating the Era of Super Intelligence , NIST has updated its communications to use the term “super intelligence” in place of “artificial intelligence.” Super intelligence , Trustworthy and responsible SI , Information technology , Cybersecurity and privacy and Risk management Media Contact Chad Boutin [email protected] (301) 975-4261 NIST in your inbox Stay up to date with the latest news from NIST. Enter Email Address Organizations NIST Headquarters Laboratory Programs Information Technology Laboratory AI Research, Measurement, and Standards Division AI Standards and Guidelines Group Released December 9, 2026 Was this page helpful?",
+      "published_at": "2026-12-09T07:00-05:00",
+      "retrieved_at": "2026-12-10T05:09:41.258372+00:00",
+      "sha256": "f1f33ccfa69c1eb269d7e8cafcb3e7c1e505926feadfca0cb082672abd33e4e0"
+    }
+  ],
+  "image": {
+    "topic": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/48th_CS_wins_best_small_CS_in_USAF_%286676318%29.jpg/1280px-48th_CS_wins_best_small_CS_in_USAF_%286676318%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:48th_CS_wins_best_small_CS_in_USAF_(6676318).jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "author": "U.S. Air Force photo by Senior Airman Jessi Roth",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Un miembro del personal militar trabajando en un ordenador portátil en un entorno tecnológico, relevante para la gestión de riesgos de inteligencia artificial y ciberseguridad.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-10T05:10:28.049181+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2025-01-01 13:12:23",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "48th CS wins best small CS in USAF (6676318)",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "PD US Air Force|Files created by the United States Air Force with known IDs|United Kingdom photographs taken on 2021-05-25|DVIDS files uploaded by OptimusPrimeBot|Milimedia files, United Kingdom (review needed)",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "An Airman assigned to the 48th Communications Squadron works in the server room at Royal Air Force Lakenheath, England, May 25, 2021. The 48th CS is responsible for the maintenance and care of millions of dollars worth of communications assets providing superior computer, data and voice capabilities to Royal Air Force Lakenheath and RAF Feltwell. (U.S. Air Force photo by Senior Airman Jessi Monte)",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "Taken on 25 May 2021",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<table class=\"layouttemplate sourcetemplate\" style=\"width:100%; clear:both; text-align:center; margin:0.5em auto; box-sizing: border-box; padding: 0; border-spacing: 8px; background-color: var(--background-color-neutral-subtle, #f6f7f5); color: var(--color-base, #202122); border: var(--border-subtle, 1px solid #555555);\" dir=\"ltr\" lang=\"en\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Seal_of_the_United_States_Department_of_the_Air_Force.svg/120px-Seal_of_the_United_States_Department_of_the_Air_Force.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"80\" height=\"80\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Seal_of_the_United_States_Department_of_the_Air_Force.svg/250px-Seal_of_the_United_States_Department_of_the_Air_Force.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"600\" data-file-height=\"600\"></span></span>\n</td>\n<td align=\"center\">\n<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=ID-USMil 1%3D210525-F-PW483-0003 2%3DAir+Force url%3Dhttps%3A%2F%2Fwww.dvidshub.net%2Fimage%2F6676318\"> </span>\nThis image was released by the United States Air Force with the <a href=\"//commons.wikimedia.org/wiki/Commons:VIRIN\" title=\"Commons:VIRIN\">ID</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://www.dvidshub.net/image/6676318\">210525-F-PW483-0003</a> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Category:Files_created_by_the_United_States_Air_Force_with_known_IDs&amp;filefrom=210525-F-PW483-0003#mw-category-media\" href=\"https://commons.wikimedia.org/w/index.php?title=Category:Files_created_by_the_United_States_Air_Force_with_known_IDs&amp;filefrom=210525-F-PW483-0003#mw-category-media\"><small>(next)</small></a>.<br>\n<small>This tag does not indicate the copyright status of the attached work. <span style=\"white-space:nowrap\">A normal <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Copyright_tags\" title=\"Special:MyLanguage/Commons:Copyright tags\">copyright tag</a> is still required.</span> <span style=\"white-space:nowrap\">See <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Licensing\" title=\"Special:MyLanguage/Commons:Licensing\">Commons:Licensing</a>.</span></small>\n</p>\n<hr>\n<p><span style=\"font-size:small;line-height:1.4\" class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/ar\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/ar\"><bdi class=\"language lang-ar\" lang=\"ar\">العربية</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/bn\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/bn\"><bdi class=\"language lang-bn\" lang=\"bn\">বাংলা</bdi></a> <b>∙</b> \n<a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/id\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/id\"><bdi class=\"language lang-id\" lang=\"id\">Bahasa Indonesia</bdi></a> <b>∙</b> \n<a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/jax\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/jax\"><bdi class=\"language lang-jax\" lang=\"jax\">Bahaso Jambi</bdi></a> <b>∙</b> \n<a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/de\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/de\"><bdi class=\"language lang-de\" lang=\"de\">Deutsch</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/de-formal\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/de-formal\"><bdi class=\"language lang-de-formal\" lang=\"de-formal\">Deutsch (Sie-Form)</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/en\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/en\"><bdi class=\"language lang-en\" lang=\"en\">English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/es\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/es\"><bdi class=\"language lang-es\" lang=\"es\">español</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/eu\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/eu\"><bdi class=\"language lang-eu\" lang=\"eu\">euskara</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/fa\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/fa\"><bdi class=\"language lang-fa\" lang=\"fa\">فارسی</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/fr\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/fr\"><bdi class=\"language lang-fr\" lang=\"fr\">français</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/it\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/it\"><bdi class=\"language lang-it\" lang=\"it\">italiano</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/ja\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/ja\"><bdi class=\"language lang-ja\" lang=\"ja\">日本語</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/ko\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/ko\"><bdi class=\"language lang-ko\" lang=\"ko\">한국어</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/mk\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/mk\"><bdi class=\"language lang-mk\" lang=\"mk\">македонски</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/ml\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/ml\"><bdi class=\"language lang-ml\" lang=\"ml\">മലയാളം</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/nds\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/nds\"><bdi class=\"language lang-nds\" lang=\"nds\">Plattdüütsch</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/nl\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/nl\"><bdi class=\"language lang-nl\" lang=\"nl\">Nederlands</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/pl\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/pl\"><bdi class=\"language lang-pl\" lang=\"pl\">polski</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/ps\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/ps\"><bdi class=\"language lang-ps\" lang=\"ps\">پښتو</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/pt\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/pt\"><bdi class=\"language lang-pt\" lang=\"pt\">português</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/ru\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/ru\"><bdi class=\"language lang-ru\" lang=\"ru\">русский</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/sl\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/sl\"><bdi class=\"language lang-sl\" lang=\"sl\">slovenščina</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/sv\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/sv\"><bdi class=\"language lang-sv\" lang=\"sv\">svenska</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/tr\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/tr\"><bdi class=\"language lang-tr\" lang=\"tr\">Türkçe</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/uk\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/uk\"><bdi class=\"language lang-uk\" lang=\"uk\">українська</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/zh-hans\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/zh-hans\"><bdi class=\"language lang-zh-hans\" lang=\"zh-hans\">简体中文</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:ID-USMil/zh-hant\" href=\"https://commons.wikimedia.org/wiki/Template:ID-USMil/zh-hant\"><bdi class=\"language lang-zh-hant\" lang=\"zh-hant\">繁體中文</bdi></a> <b>∙</b> <small class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Template:ID-USMil/lang&amp;action=edit\" href=\"https://commons.wikimedia.org/w/index.php?title=Template:ID-USMil/lang&amp;action=edit\">+/−</a></small></span>\n</p>\n</td>\n<td><span class=\"mw-image-border\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Flag_of_the_United_States.svg/120px-Flag_of_the_United_States.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"47\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Flag_of_the_United_States.svg/250px-Flag_of_the_United_States.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1235\" data-file-height=\"650\"></span></span>\n</td></tr></tbody></table>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "U.S. Air Force photo by Senior Airman <a rel=\"nofollow\" class=\"external text\" href=\"https://www.dvidshub.net/portfolio/1630908\">Jessi Roth</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "1786b795c0c95c03383d33e7e705355651d5c4ed82d65f4c85c09856cfb0ac57"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">El Instituto Nacional de Estándares y Tecnología de Estados Unidos ha publicado una versión preliminar de su marco de gestión de riesgos en superinteligencia, abriendo un periodo de consulta pública hasta febrero de 2027.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/48th_CS_wins_best_small_CS_in_USAF_%286676318%29.jpg/1280px-48th_CS_wins_best_small_CS_in_USAF_%286676318%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Un miembro del personal militar trabajando en un ordenador portátil en un entorno tecnológico, relevante para la gestión de riesgos de inteligencia artificial y ciberseguridad.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">U.S. Air Force photo by Senior Airman Jessi Roth, vía <a href=\"https://commons.wikimedia.org/wiki/File:48th_CS_wins_best_small_CS_in_USAF_(6676318).jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Una actualización basada en la experiencia acumulada</h2><p>El 9 de diciembre de 2026, el Instituto Nacional de Estándares y Tecnología de Estados Unidos liberó el borrador del marco actualizado para la gestión de riesgos en superinteligencia, conocido como SI RMF 2.0. Esta nueva versión busca suceder al marco de riesgos de inteligencia artificial publicado inicialmente en 2023.</p><p>El desarrollo de esta revisión incorpora más de tres años de comentarios de los usuarios y de la comunidad técnica. No altera la estructura general del documento original, pero pretende facilitar su lectura y adopción por parte de las organizaciones que trabajan con tecnologías avanzadas.</p><h2>Adaptación a los cambios y nuevas arquitecturas</h2><p>La actualización responde a los cambios significativos observados en el sector tecnológico y al Plan de Acción de la Casa Blanca para la inteligencia artificial. Entre las novedades se encuentra una mayor atención a las arquitecturas emergentes, como los sistemas generativos y basados en agentes.</p><p>El documento mantiene cuatro funciones principales y un conjunto detallado de subcategorías que ayudan a las entidades a diseñar, desarrollar y evaluar productos y servicios de manera confiable, equilibrando la gestión de riesgos con el aprovechamiento de los beneficios tecnológicos.</p><h2>Proceso de consulta pública y participación</h2><p>Las organizaciones interesadas pueden enviar sus observaciones sobre el borrador hasta el 8 de febrero de 2027. Para facilitar este seguimiento, las directrices remarcan la importancia de un proceso abierto y basado en el consenso.</p><p>Esta dinámica participativa busca asegurar que los lineamientos sigan siendo aplicables a las prácticas reales que las instituciones implementan al adoptar herramientas de simulación, generación de lenguaje y toma de decisiones automatizada.</p><h2>Continuidad operativa y compatibilidad</h2><p>A pesar de los cambios en el entorno tecnológico actual, el nuevo borrador mantiene la compatibilidad con la versión anterior. De este modo, las entidades que ya utilizaban las directrices previas pueden adoptarlo sin necesidad de reestructurar sus actividades internas de forma drástica.</p><p>El documento detalla los elementos necesarios para que tanto los usuarios experimentados como los nuevos enfoquen adecuadamente sus responsabilidades y actividades en la gestión de riesgos.</p><h2>Próximos pasos para las organizaciones</h2><p>Para una pequeña empresa o un equipo de desarrollo que ya sigue prácticas de seguridad, revisar un nuevo marco normativo exige identificar qué procesos internos necesitan ajustes. Una guía voluntaria ofrece un punto de referencia, pero su valor real depende de cómo se aplique a los sistemas específicos de cada organización.</p><p>El seguimiento de estas pautas oficiales permite anticipar requisitos normativos y mejorar la gobernanza en el uso de tecnologías complejas. La fecha límite de febrero marca el cierre de la fase de aportaciones antes de la consolidación definitiva del documento.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks\">NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment | NIST</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-09.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html\">Ciberseguridad para quienes trabajan solos: NIST publica una guía pensada para pequeños negocios</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/nist-publica-su-guia-para-adoptar.html\">NIST publica su guía para adoptar estándares de criptografía poscuántica</a></li></ul></div>",
+  "news_published_at": "2026-12-09T12:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "dc9ebbcadefc52a78750f56fcbf09c2c1d4ab7436c2eab372133439365dead5d",
+  "validation_sha256": "4ff97f7d33cbab8f67d76e0a325c3850af5f8464bc59542a437933fa93cf167a"
+}
