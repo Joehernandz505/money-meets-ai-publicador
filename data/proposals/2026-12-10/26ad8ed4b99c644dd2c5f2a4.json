@@ -1,0 +1,94 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NIST publica la versión 1.1 de su marco de privacidad para mejorar la gestión de riesgos",
+    "lead": "El Instituto Nacional de Estándares y Tecnología de Estados Unidos ha finalizado la actualización de su marco de privacidad, introduciendo la versión 1.1 con el objetivo de facilitar su uso junto a las directrices de ciberseguridad.",
+    "person": "",
+    "facts": [],
+    "image_query": "cybersecurity privacy compliance documents",
+    "sections": [
+      {
+        "heading": "Una actualización para integrar privacidad y ciberseguridad",
+        "paragraphs": [
+          "El Instituto Nacional de Estándares y Tecnología de Estados Unidos finalizó la actualización de su marco de privacidad, conocido como Privacy Framework. La nueva versión 1.1 fue difundida el 8 de diciembre de 2026 y busca facilitar que las organizaciones utilicen esta herramienta junto con la guía de ciberseguridad de la misma agencia, actualizada previamente en febrero de 2024."
+        ],
+        "table": {
+          "caption": "Evolución y relación de los marcos del NIST",
+          "headers": [
+            "Versión o guía",
+            "Año de referencia",
+            "Propósito principal"
+          ],
+          "rows": [
+            [
+              "Privacy Framework 1.1",
+              "2026",
+              "Gestión de riesgos de privacidad en sistemas de TI"
+            ],
+            [
+              "Cybersecurity Framework 2.0",
+              "2024",
+              "Directrices de ciberseguridad para organizaciones"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Nuevas secciones y flexibilidad en línea",
+        "paragraphs": [
+          "La versión 1.1 introduce un apartado centrado en la innovación a través de la gestión de riesgos de privacidad, además de revisiones específicas para responder mejor a las necesidades cambiantes de los usuarios y garantizar la coherencia con los estándares de seguridad de la información.",
+          "Para permitir modificaciones más rápidas en respuesta a la retroalimentación comunitaria, varios apartados del marco y algunos apéndices se han trasladado directamente al formato web, permitiendo adaptaciones ágiles frente al dinamismo tecnológico actual."
+        ]
+      },
+      {
+        "heading": "Participación pública y materiales complementarios",
+        "paragraphs": [
+          "El proceso de revisión incluyó la publicación previa de un borrador inicial y una amplia consulta con la comunidad interesada durante los meses anteriores. La mayoría de las aportaciones solicitaron recursos de apoyo adicionales para facilitar la comprensión y aplicación práctica de la herramienta.",
+          "Como respuesta a estas peticiones, los autores del documento se encuentran desarrollando materiales complementarios orientados al futuro, los cuales incluirán guías específicas de implementación, un manual de inicio rápido dirigido a pequeños negocios y tablas de correspondencia entre los distintos marcos normativos."
+        ]
+      },
+      {
+        "heading": "Qué implica para la gestión en las organizaciones",
+        "paragraphs": [
+          "Una comparación editorial ayuda a comprender el propósito de estas guías: contar con manuales de referencia estándar funciona de manera similar a los planos de una instalación eléctrica, que permiten a los técnicos identificar dónde se cruzan las líneas de suministro antes de realizar modificaciones. No sustituyen el trabajo diario, pero establecen criterios comunes.",
+          "Eso no significa que la adopción de un marco normativo resuelva de forma automática todos los incidentes de seguridad o cumpla por sí sola con los requisitos regulatorios de un sector. Su utilidad práctica depende de cómo cada entidad adapte las directrices a sus flujos reales de información y a la complejidad de sus sistemas tecnológicos."
+        ]
+      },
+      {
+        "heading": "Próximos pasos y hoja de ruta",
+        "paragraphs": [
+          "Para conocer el calendario de publicación de los nuevos materiales de apoyo y las directrices detalladas, el instituto remite a los interesados a su hoja de ruta oficial sobre privacidad. Los documentos buscan ofrecer referencias estables frente al volumen constante de datos personales que circulan por infraestructuras complejas.",
+          "El seguimiento de estas actualizaciones permite a las organizaciones anticiparse a los cambios normativos y alinear sus políticas internas con las recomendaciones técnicas difundidas por las agencias gubernamentales especializadas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nist-publica-su-guia-para-adoptar.html"
+    ],
+    "claims": [
+      {
+        "claim": "El NIST finalizó la actualización del marco de privacidad a la versión 1.1 el 8 de diciembre de 2026.",
+        "evidence_id": "e-be9f4e402867-0"
+      },
+      {
+        "claim": "La nueva versión introduce un apartado sobre innovación mediante la gestión de riesgos de privacidad.",
+        "evidence_id": "e-be9f4e402867-804"
+      },
+      {
+        "claim": "El NIST solicitó comentarios sobre un borrador inicial del marco de privacidad durante el año anterior.",
+        "evidence_id": "e-be9f4e402867-1669"
+      }
+    ]
+  },
+  "topic": {
+    "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
+    "sources": [
+      "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11"
+    ],
+    "date": "2026-12-08T12:00:00+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

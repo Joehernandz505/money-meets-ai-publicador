@@ -35,7 +35,8 @@
     "2026-12-06": 24,
     "2026-12-07": 24,
     "2026-12-08": 24,
-    "2026-12-09": 24
+    "2026-12-09": 24,
+    "2026-12-10": 24
   },
   "records": [
     {
@@ -1551,6 +1552,31 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-10T05:10:28.049181+00:00",
         "sha256": "1786b795c0c95c03383d33e7e705355651d5c4ed82d65f4c85c09856cfb0ac57"
+      }
+    },
+    {
+      "id": "4607179067644915301",
+      "key": "26ad8ed4b99c644dd2c5f2a4",
+      "day": "2026-12-10",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-08T12:00:00+00:00",
+      "content_sha256": "0f8ddef0fd1888e40f54e92065308283afdbaba0b0a6a2b37f73027d3aa8b4a5",
+      "sources": [
+        {
+          "url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+          "retrieved_at": "2026-12-10T08:57:45.054099+00:00",
+          "sha256": "a2bb9459268f2789f1e8706b13fec98d3ac894e4977eb8013f936db71ea3d14f"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cybersecurity_Visuals_Challenge_2019_-_Rebecca_Wang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cybersecurity_Visuals_Challenge_2019_-_Rebecca_Wang.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Rebecca Wang",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-10T08:58:17.070751+00:00",
+        "sha256": "ae62697d29a267fb3a571e6f633db8dcd0af4e4e9d11fdf9515e049cff1bf1ef"
       }
     }
   ]

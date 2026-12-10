@@ -1,0 +1,224 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NIST publica la versión 1.1 de su marco de privacidad para mejorar la gestión de riesgos",
+    "lead": "El Instituto Nacional de Estándares y Tecnología de Estados Unidos ha finalizado la actualización de su marco de privacidad, introduciendo la versión 1.1 con el objetivo de facilitar su uso junto a las directrices de ciberseguridad.",
+    "person": "",
+    "facts": [],
+    "image_query": "cybersecurity privacy compliance documents",
+    "sections": [
+      {
+        "heading": "Una actualización para integrar privacidad y ciberseguridad",
+        "paragraphs": [
+          "El Instituto Nacional de Estándares y Tecnología de Estados Unidos finalizó la actualización de su marco de privacidad, conocido como Privacy Framework. La nueva versión 1.1 fue difundida el 8 de diciembre de 2026 y busca facilitar que las organizaciones utilicen esta herramienta junto con la guía de ciberseguridad de la misma agencia, actualizada previamente en febrero de 2024."
+        ],
+        "table": {
+          "caption": "Evolución y relación de los marcos del NIST",
+          "headers": [
+            "Versión o guía",
+            "Año de referencia",
+            "Propósito principal"
+          ],
+          "rows": [
+            [
+              "Privacy Framework 1.1",
+              "2026",
+              "Gestión de riesgos de privacidad en sistemas de TI"
+            ],
+            [
+              "Cybersecurity Framework 2.0",
+              "2024",
+              "Directrices de ciberseguridad para organizaciones"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Nuevas secciones y flexibilidad en línea",
+        "paragraphs": [
+          "La versión 1.1 introduce un apartado centrado en la innovación a través de la gestión de riesgos de privacidad, además de revisiones específicas para responder mejor a las necesidades cambiantes de los usuarios y garantizar la coherencia con los estándares de seguridad de la información.",
+          "Para permitir modificaciones más rápidas en respuesta a la retroalimentación comunitaria, varios apartados del marco y algunos apéndices se han trasladado directamente al formato web, permitiendo adaptaciones ágiles frente al dinamismo tecnológico actual."
+        ]
+      },
+      {
+        "heading": "Participación pública y materiales complementarios",
+        "paragraphs": [
+          "El proceso de revisión incluyó la publicación previa de un borrador inicial y una amplia consulta con la comunidad interesada durante los meses anteriores. La mayoría de las aportaciones solicitaron recursos de apoyo adicionales para facilitar la comprensión y aplicación práctica de la herramienta.",
+          "Como respuesta a estas peticiones, los autores del documento se encuentran desarrollando materiales complementarios orientados al futuro, los cuales incluirán guías específicas de implementación, un manual de inicio rápido dirigido a pequeños negocios y tablas de correspondencia entre los distintos marcos normativos."
+        ]
+      },
+      {
+        "heading": "Qué implica para la gestión en las organizaciones",
+        "paragraphs": [
+          "Una comparación editorial ayuda a comprender el propósito de estas guías: contar con manuales de referencia estándar funciona de manera similar a los planos de una instalación eléctrica, que permiten a los técnicos identificar dónde se cruzan las líneas de suministro antes de realizar modificaciones. No sustituyen el trabajo diario, pero establecen criterios comunes.",
+          "Eso no significa que la adopción de un marco normativo resuelva de forma automática todos los incidentes de seguridad o cumpla por sí sola con los requisitos regulatorios de un sector. Su utilidad práctica depende de cómo cada entidad adapte las directrices a sus flujos reales de información y a la complejidad de sus sistemas tecnológicos."
+        ]
+      },
+      {
+        "heading": "Próximos pasos y hoja de ruta",
+        "paragraphs": [
+          "Para conocer el calendario de publicación de los nuevos materiales de apoyo y las directrices detalladas, el instituto remite a los interesados a su hoja de ruta oficial sobre privacidad. Los documentos buscan ofrecer referencias estables frente al volumen constante de datos personales que circulan por infraestructuras complejas.",
+          "El seguimiento de estas actualizaciones permite a las organizaciones anticiparse a los cambios normativos y alinear sus políticas internas con las recomendaciones técnicas difundidas por las agencias gubernamentales especializadas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nist-publica-su-guia-para-adoptar.html"
+    ],
+    "claims": [
+      {
+        "claim": "El NIST finalizó la actualización del marco de privacidad a la versión 1.1 el 8 de diciembre de 2026.",
+        "evidence_id": "e-be9f4e402867-0",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+        "quote": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1 | NIST Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11 NEWS NIST Finalizes Update to Privacy Framework, Releases Version 1.1 December 8, 2026 Share Facebook Linkedin X.com Email The finalized update to the NIST Privacy Framework will facilitate use of the framework for organizations alongside the agency’s Cybersecurity Framework, which was updated in 2024. ",
+        "source_start": 0,
+        "source_end": 804
+      },
+      {
+        "claim": "La nueva versión introduce un apartado sobre innovación mediante la gestión de riesgos de privacidad.",
+        "evidence_id": "e-be9f4e402867-804",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+        "quote": "The new version, Privacy Framework 1.1, introduces a new section on enabling innovation through privacy risk management, as well as targeted revisions for better alignment with the NIST Cybersecurity Framework and evolving privacy needs. The updated framework also has several sections that have been moved online to facilitate rapid changes in response to user needs. Credit: Natasha Hanacek/NIST The National Institute of Standards and Technology (NIST) has finalized its update to the NIST Privacy Framework (PF), a voluntary tool designed to help organizations navigate the privacy risks associated with personal data moving through complex information technology systems. The newly finalized 1.1 version will facilitate use of the PF for organizations alongside the agency’s Cybersecurity Framework ( CSF 2.0 ), which received its own update in February 2024. ",
+        "source_start": 804,
+        "source_end": 1669
+      },
+      {
+        "claim": "El NIST solicitó comentarios sobre un borrador inicial del marco de privacidad durante el año anterior.",
+        "evidence_id": "e-be9f4e402867-1669",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+        "quote": "In addition to increased alignment between the PF and CSF, the update includes an informative new section on enabling innovation through privacy risk management and a relocation of the PF’s use guideline section and Appendices D and E to the web. NIST released an initial draft of the PF update last year and requested feedback from the community, which NIST engaged with extensively during the revision process. A majority of the feedback received requested additional supplemental materials to support understanding and implementation of the PF, and the authors are developing these materials for future release. The forthcoming supplemental materials will include PF implementation guidance, an updated small business quick-start guide, and a mapping of the CSF 2.0 to the PF 1.1. To learn more about these and other materials, see the PF 1.1 Roadmap . For more information about the PF 1.1, see our 2025 news release . ",
+        "source_start": 1669,
+        "source_end": 2592
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "26ad8ed4b99c644dd2c5f2a4",
+  "sources": [
+    {
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+      "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1 | NIST",
+      "text": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1 | NIST Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11 NEWS NIST Finalizes Update to Privacy Framework, Releases Version 1.1 December 8, 2026 Share Facebook Linkedin X.com Email The finalized update to the NIST Privacy Framework will facilitate use of the framework for organizations alongside the agency’s Cybersecurity Framework, which was updated in 2024. The new version, Privacy Framework 1.1, introduces a new section on enabling innovation through privacy risk management, as well as targeted revisions for better alignment with the NIST Cybersecurity Framework and evolving privacy needs. The updated framework also has several sections that have been moved online to facilitate rapid changes in response to user needs. Credit: Natasha Hanacek/NIST The National Institute of Standards and Technology (NIST) has finalized its update to the NIST Privacy Framework (PF), a voluntary tool designed to help organizations navigate the privacy risks associated with personal data moving through complex information technology systems. The newly finalized 1.1 version will facilitate use of the PF for organizations alongside the agency’s Cybersecurity Framework ( CSF 2.0 ), which received its own update in February 2024. In addition to increased alignment between the PF and CSF, the update includes an informative new section on enabling innovation through privacy risk management and a relocation of the PF’s use guideline section and Appendices D and E to the web. NIST released an initial draft of the PF update last year and requested feedback from the community, which NIST engaged with extensively during the revision process. A majority of the feedback received requested additional supplemental materials to support understanding and implementation of the PF, and the authors are developing these materials for future release. The forthcoming supplemental materials will include PF implementation guidance, an updated small business quick-start guide, and a mapping of the CSF 2.0 to the PF 1.1. To learn more about these and other materials, see the PF 1.1 Roadmap . For more information about the PF 1.1, see our 2025 news release . Information technology , Cybersecurity and privacy and Risk management Media Contact 301-975-2762 NIST in your inbox Stay up to date with the latest news from NIST. Enter Email Address Learn More NIST Updates Privacy Framework, Tying It to Recent Cybersecurity Guidelines NIST Cybersecurity Framework NIST Privacy Framework Organizations NIST Headquarters Laboratory Programs Information Technology Laboratory Applied Cybersecurity Division Cybersecurity and Privacy Applications Group Released December 8, 2026, Updated December 9, 2026 Was this page helpful?",
+      "published_at": "2026-12-08T07:00-05:00",
+      "retrieved_at": "2026-12-10T08:57:45.054099+00:00",
+      "sha256": "a2bb9459268f2789f1e8706b13fec98d3ac894e4977eb8013f936db71ea3d14f"
+    }
+  ],
+  "image": {
+    "topic": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cybersecurity_Visuals_Challenge_2019_-_Rebecca_Wang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cybersecurity_Visuals_Challenge_2019_-_Rebecca_Wang.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "author": "Rebecca Wang",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Ilustración de una mujer en una sala interactuando con dispositivos inteligentes conectados, representando la privacidad y la tecnología en el hogar.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-10T08:58:17.070751+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2019-09-22 14:28:21",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Cybersecurity Visuals Challenge 2019 - Rebecca Wang",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Computer security|IDEO",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "illustration to promote cybersecurity submitted in the Cybersecurity Visuals Challenge 2019 hosted by OpenIDEO",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2019-09-01",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://challenges.openideo.com/challenge/cybersecurity-visuals/refinement/secure-home\">https://challenges.openideo.com/challenge/cybersecurity-visuals/refinement/secure-home</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "Rebecca Wang",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "ae62697d29a267fb3a571e6f633db8dcd0af4e4e9d11fdf9515e049cff1bf1ef"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">El Instituto Nacional de Estándares y Tecnología de Estados Unidos ha finalizado la actualización de su marco de privacidad, introduciendo la versión 1.1 con el objetivo de facilitar su uso junto a las directrices de ciberseguridad.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/2/2b/Cybersecurity_Visuals_Challenge_2019_-_Rebecca_Wang.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"Ilustración de una mujer en una sala interactuando con dispositivos inteligentes conectados, representando la privacidad y la tecnología en el hogar.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Rebecca Wang, vía <a href=\"https://commons.wikimedia.org/wiki/File:Cybersecurity_Visuals_Challenge_2019_-_Rebecca_Wang.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Una actualización para integrar privacidad y ciberseguridad</h2><p>El Instituto Nacional de Estándares y Tecnología de Estados Unidos finalizó la actualización de su marco de privacidad, conocido como Privacy Framework. La nueva versión 1.1 fue difundida el 8 de diciembre de 2026 y busca facilitar que las organizaciones utilicen esta herramienta junto con la guía de ciberseguridad de la misma agencia, actualizada previamente en febrero de 2024.</p><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Evolución y relación de los marcos del NIST</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Versión o guía</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Año de referencia</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Propósito principal</th></tr></thead><tbody><tr><td style=\"padding:12px\">Privacy Framework 1.1</td><td style=\"padding:12px\">2026</td><td style=\"padding:12px\">Gestión de riesgos de privacidad en sistemas de TI</td></tr><tr><td style=\"padding:12px\">Cybersecurity Framework 2.0</td><td style=\"padding:12px\">2024</td><td style=\"padding:12px\">Directrices de ciberseguridad para organizaciones</td></tr></tbody></table></div><h2>Nuevas secciones y flexibilidad en línea</h2><p>La versión 1.1 introduce un apartado centrado en la innovación a través de la gestión de riesgos de privacidad, además de revisiones específicas para responder mejor a las necesidades cambiantes de los usuarios y garantizar la coherencia con los estándares de seguridad de la información.</p><p>Para permitir modificaciones más rápidas en respuesta a la retroalimentación comunitaria, varios apartados del marco y algunos apéndices se han trasladado directamente al formato web, permitiendo adaptaciones ágiles frente al dinamismo tecnológico actual.</p><h2>Participación pública y materiales complementarios</h2><p>El proceso de revisión incluyó la publicación previa de un borrador inicial y una amplia consulta con la comunidad interesada durante los meses anteriores. La mayoría de las aportaciones solicitaron recursos de apoyo adicionales para facilitar la comprensión y aplicación práctica de la herramienta.</p><p>Como respuesta a estas peticiones, los autores del documento se encuentran desarrollando materiales complementarios orientados al futuro, los cuales incluirán guías específicas de implementación, un manual de inicio rápido dirigido a pequeños negocios y tablas de correspondencia entre los distintos marcos normativos.</p><h2>Qué implica para la gestión en las organizaciones</h2><p>Una comparación editorial ayuda a comprender el propósito de estas guías: contar con manuales de referencia estándar funciona de manera similar a los planos de una instalación eléctrica, que permiten a los técnicos identificar dónde se cruzan las líneas de suministro antes de realizar modificaciones. No sustituyen el trabajo diario, pero establecen criterios comunes.</p><p>Eso no significa que la adopción de un marco normativo resuelva de forma automática todos los incidentes de seguridad o cumpla por sí sola con los requisitos regulatorios de un sector. Su utilidad práctica depende de cómo cada entidad adapte las directrices a sus flujos reales de información y a la complejidad de sus sistemas tecnológicos.</p><h2>Próximos pasos y hoja de ruta</h2><p>Para conocer el calendario de publicación de los nuevos materiales de apoyo y las directrices detalladas, el instituto remite a los interesados a su hoja de ruta oficial sobre privacidad. Los documentos buscan ofrecer referencias estables frente al volumen constante de datos personales que circulan por infraestructuras complejas.</p><p>El seguimiento de estas actualizaciones permite a las organizaciones anticiparse a los cambios normativos y alinear sus políticas internas con las recomendaciones técnicas difundidas por las agencias gubernamentales especializadas.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11\">NIST Finalizes Update to Privacy Framework, Releases Version 1.1 | NIST</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-10.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html\">Ciberseguridad para quienes trabajan solos: NIST publica una guía pensada para pequeños negocios</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/nist-publica-su-guia-para-adoptar.html\">NIST publica su guía para adoptar estándares de criptografía poscuántica</a></li></ul></div>",
+  "news_published_at": "2026-12-08T12:00:00+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "dc9ebbcadefc52a78750f56fcbf09c2c1d4ab7436c2eab372133439365dead5d",
+  "validation_sha256": "6aa96ccd64bd7d8389c9502a82951438fe5933a1c0c64ec75339b6d2828dc12e"
+}

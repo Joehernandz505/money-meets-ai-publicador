@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Cómo asegurar el acceso entre máquinas a agentes de Gemini Enterprise",
+    "lead": "Google Cloud anunció el 8 de diciembre de 2026 patrones de autenticación y control de acceso para gestionar la comunicación autónoma entre cargas de trabajo y agentes especializados en Gemini Enterprise.",
+    "person": "",
+    "facts": [],
+    "image_query": "cloud server security shield",
+    "sections": [
+      {
+        "heading": "El desafío del acceso automatizado",
+        "paragraphs": [
+          "El 8 de diciembre de 2026, Google Cloud publicó directrices para configurar la seguridad en flujos de trabajo autónomos donde los agentes de inteligencia artificial operan en segundo plano. Cuando los sistemas pasan de conversaciones interactivas con humanos a llamadas automáticas desde canalizaciones de integración continua, servicios de computación o flujos de trabajo en la nube, surge el problema de limitar el radio de acción de cada componente."
+        ],
+        "quote": {
+          "text": "how do you control each workload's blast radius?",
+          "source_url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+          "credit": "Google Developers Blog"
+        }
+      },
+      {
+        "heading": "Esquema de dos capas para el control de privilegios",
+        "paragraphs": [
+          "Para evitar que un bot de triaje de incidentes consulte datos sensibles de finanzas o recursos humanos dentro de la misma aplicación, el sistema implementa una verificación doble a través de políticas de control de acceso en la nube. La primera capa actúa como puerta de enlace a nivel de proyecto mediante permisos de motor de descubrimiento para alcanzar los extremos del servicio, mientras que la segunda capa aplica políticas específicas directamente sobre el agente individual."
+        ]
+      },
+      {
+        "heading": "Patrones de autenticación para cargas de trabajo",
+        "paragraphs": [
+          "La documentación detalla tres métodos prácticos según el lugar donde se ejecute la aplicación llamante. El primer patrón utiliza credenciales predeterminadas de aplicación para servicios alojados en Google Cloud. El segundo patrón implementa federación de identidad de cargas de trabajo para sistemas externos como Microsoft Entra ID, Amazon Web Services o GitHub Actions mediante proveedores OpenID Connect. El tercer patrón combina federación con la suplantación de cuentas de servicio para mantener registros de auditoría estandarizados."
+        ]
+      },
+      {
+        "heading": "Ejecución directa y llamadas programáticas",
+        "paragraphs": [
+          "Los agentes personalizados registrados en la plataforma exponen un extremo de comunicación directa para la ejecución sin solicitudes de confirmación interactiva. En la fase de configuración, un administrador puede leer la directiva de acceso actual, agregar el principal de la máquina mediante peticiones específicas y reescribir la configuración para conceder permisos específicos al agente correspondiente."
+        ]
+      },
+      {
+        "heading": "Para seguir entendiendo",
+        "paragraphs": [
+          "La gobernanza de herramientas avanzadas requiere conocer los mecanismos técnicos que regulan su funcionamiento y consumo de recursos. Para profundizar en la materia, puedes revisar las lecturas especializadas sobre la infraestructura de la nube y la optimización de procesos automatizados."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/cost-per-task-usar-clasificadores.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Cloud publicó directrices para configurar la seguridad en flujos de trabajo autónomos en agentes de Gemini Enterprise el 8 de diciembre de 2026.",
+        "evidence_id": "e-b36f0e9527a3-0"
+      },
+      {
+        "claim": "El sistema implementa una verificación doble de Cloud IAM que incluye una puerta de enlace a nivel de proyecto y un acceso por agente.",
+        "evidence_id": "e-b36f0e9527a3-1852"
+      },
+      {
+        "claim": "La federación de identidad de cargas de trabajo permite autenticar llamadas desde sistemas externos como Microsoft Entra ID, AWS o GitHub Actions sin crear cuentas de servicio.",
+        "evidence_id": "e-b36f0e9527a3-6231"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+    "sources": [
+      "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"
+    ],
+    "date": "2026-12-08"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

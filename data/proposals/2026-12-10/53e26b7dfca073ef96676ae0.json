@@ -1,0 +1,70 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "OpenAI y Moonshot introducen nuevas intervenciones en ChatGPT para prevenir la violencia",
+    "lead": "OpenAI ha anunciado nuevas funciones de seguridad en ChatGPT desarrolladas en colaboración con Moonshot, orientadas a interrumpir antes las interacciones sobre violencia mediante avisos, finalización de chats y pausas temporales de cuentas.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security dashboard",
+    "sections": [
+      {
+        "heading": "Intervenciones tempranas ante riesgos de violencia",
+        "paragraphs": [
+          "El 9 de diciembre de 2026, OpenAI presentó nuevas medidas de seguridad en ChatGPT diseñadas en colaboración con la organización Moonshot, especializada en seguridad en línea y prevención de la violencia. El objetivo es identificar y frenar antes las interacciones que muestren un interés persistente y preocupante por la violencia, complementando los rechazos habituales de los modelos de inteligencia artificial."
+        ]
+      },
+      {
+        "heading": "Nuevos avisos automáticos y suspensión de cuentas",
+        "paragraphs": [
+          "El sistema incorpora advertencias automáticas dentro de los chats cuando una persona parece fijarse en contenidos violentos. Si la conversación compromete la seguridad de terceros, ChatGPT puede finalizar el intercambio y mostrar un mensaje que fomente el contacto con servicios de apoyo o adultos de confianza en el caso de los adolescentes. Asimismo, si las conductas de riesgo continúan, se puede aplicar una pausa temporal de 24 horas en el acceso a la cuenta o una desactivación permanente ante infracciones graves de las políticas de uso."
+        ]
+      },
+      {
+        "heading": "Resultados preliminares de las nuevas protecciones",
+        "paragraphs": [
+          "Según las evaluaciones iniciales compartidas por OpenAI, la implementación de estas herramientas permite actuar con mayor antelación en situaciones complejas. Un análisis retrospectivo de cuentas que requirieron revisión experta indicó que aproximadamente el 60 por ciento habría recibido un aviso, la finalización de su conversación o una pausa temporal antes de dicha revisión. Además, las pruebas comparativas mostraron una reducción promedio del 43 por ciento en los mensajes con posibles riesgos de daño a terceros en los perfiles con estas protecciones activas."
+        ]
+      },
+      {
+        "heading": "Una estrategia basada en la colaboración especializada",
+        "paragraphs": [
+          "El desarrollo de estas funciones contó con el apoyo de Moonshot a través de su AI Safety Lab, reuniendo a clínicos, especialistas en evaluación de amenazas y profesionales de prevención de la violencia a nivel global. Esta alianza busca comprender las complejas vías que conducen a conductas violentas y afinar la respuesta de los sistemas de inteligencia artificial ante situaciones difíciles, aportando mayor rigor a las salvaguardas públicas."
+        ]
+      },
+      {
+        "heading": "Enfoque multicapa en la seguridad de ChatGPT",
+        "paragraphs": [
+          "Estas nuevas funciones se integran en una estrategia más amplia de OpenAI que combina el entrenamiento de modelos, salvaguardas internas, normativas de uso y colaboraciones con expertos externos. La compañía también prevé publicar su primer informe de seguridad comunitaria a principios de 2027 para seguir evaluando el impacto de estas medidas en la protección de los usuarios."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/proyectos-de-chatgpt-como-organizar.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI y Moonshot se asociaron para introducir intervenciones tempranas contra la violencia en ChatGPT el 9 de diciembre de 2026.",
+        "evidence_id": "e-5d3723257292-0"
+      },
+      {
+        "claim": "Las nuevas medidas incluyen avisos automáticos en el chat, finalización de conversaciones preocupantes y pausas temporales de acceso a cuentas.",
+        "evidence_id": "e-5d3723257292-1770"
+      },
+      {
+        "claim": "Las cuentas con las nuevas protecciones enviaron un promedio de 43 por ciento menos mensajes con indicios de riesgo potencial.",
+        "evidence_id": "e-5d3723257292-3516"
+      }
+    ]
+  },
+  "topic": {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "sources": [
+      "https://openai.com/index/violence-interventions-in-chatgpt"
+    ],
+    "date": "2026-12-09T18:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
