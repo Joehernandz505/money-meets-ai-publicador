@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Diez años de inteligencia artificial en la detección de retinopatía diabética",
+    "lead": "Un artículo publicado el 11 de diciembre de 2026 repasa la evolución del modelo de Google para detectar retinopatía diabética, que ya supera el millón de exámenes clínicos realizados en India, Tailandia y Australia a través de socios locales.",
+    "person": "",
+    "facts": [],
+    "image_query": "fundus camera eye screening",
+    "sections": [
+      {
+        "heading": "De la investigación en JAMA al uso clínico en hospitales",
+        "paragraphs": [
+          "Hace diez años, Google Research publicó un estudio pionero en la revista JAMA donde demostraba que el aprendizaje profundo podía detectar retinopatía diabética a partir de fotografías de la retina con una precisión similar a la de los especialistas. La retinopatía diabética es una de las principales causas de ceguera evitable en el mundo, un riesgo que afecta a más de 400 millones de personas con diabetes.",
+          "Con el tiempo, el enfoque pasó de la investigación teórica a la implementación práctica. El modelo de inteligencia artificial se licenció a socios externos que lo adaptaron a flujos de trabajo reales en clínicas y hospitales de distintos países."
+        ]
+      },
+      {
+        "heading": "Cómo funciona el cribado asistido por inteligencia artificial",
+        "paragraphs": [
+          "En la práctica clínica actual, un paciente se sienta frente a una cámara de fondo de ojo y una enfermera toma una fotografía de la parte posterior del ojo. El software del socio analiza la imagen y señala posibles signos de enfermedad durante la misma visita, lo que permite ofrecer resultados rápidos y derivar de inmediato a los especialistas si es necesario.",
+          "Este proceso transforma la experiencia del paciente y optimiza el tiempo de los profesionales médicos. Por ejemplo, en hospitales de Tailandia se ha observado que las enfermeras pueden examinar a unos veinte pacientes en apenas treinta minutos."
+        ]
+      },
+      {
+        "heading": "Alianzas y despliegues en India, Tailandia y Australia",
+        "paragraphs": [
+          "El éxito de la herramienta en entornos reales depende de la colaboración con organizaciones locales que comprenden la infraestructura y los marcos reguladores de cada región. En India, instituciones como Forus Health y Aurolab han obtenido aprobaciones regulatorias locales.",
+          "En Tailandia, el modelo se integró en el programa nacional de cribado a través del Ministerio de Salud Pública y hospitales como Rajavithi. En Australia, el Instituto de Ojos Lions utiliza la tecnología bajo vías autorizadas para llegar a poblaciones remotas e indígenas que suelen perderse los exámenes periódicos."
+        ]
+      },
+      {
+        "heading": "Hacia modelos abiertos y accesibles para desarrolladores de salud",
+        "paragraphs": [
+          "Como parte de su estrategia de apoyo continuo a la comunidad médica global, la compañía ha lanzado iniciativas recientes como Health AI Developer Foundations y el modelo abierto MedGemma, diseñado para que los desarrolladores de sistemas de salud puedan adaptarlo y alojarlo en su propia infraestructura segura.",
+          "Estas herramientas buscan acelerar la adopción responsable de la inteligencia artificial en entornos clínicos, manteniendo la validación independiente y el control local por parte de los centros sanitarios."
+        ]
+      },
+      {
+        "heading": "Lecciones de una década de investigación clínica",
+        "paragraphs": [
+          "La experiencia acumulada durante estos diez años demuestra que la tecnología avanzada es solo el punto de partida. La utilidad de estas herramientas en el mundo real se sustenta en la confianza, la calidad de los datos, la validación rigurosa y la integración fluida con los sistemas de información hospitalarios.",
+          "Al combinar la automatización con la experiencia de los trabajadores de primera línea, el sector sanitario puede ampliar el acceso a diagnósticos oportunos y mejorar la atención preventiva para los pacientes."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/google-destina-mas-de-us6-millones.html"
+    ],
+    "claims": [
+      {
+        "claim": "El estudio original sobre el uso de aprendizaje profundo para detectar retinopatía diabética se publicó en JAMA en 2016.",
+        "evidence_id": "e-26c4afb57c2c-0"
+      },
+      {
+        "claim": "El modelo de inteligencia artificial ha permitido realizar más de un millón de exámenes médicos en India, Tailandia y Australia.",
+        "evidence_id": "e-26c4afb57c2c-953"
+      },
+      {
+        "claim": "El modelo se entrenó con más de 128.000 imágenes de retina y valoraciones de 54 oftalmólogos.",
+        "evidence_id": "e-26c4afb57c2c-1661"
+      }
+    ]
+  },
+  "topic": {
+    "title": "10 years: From a landmark paper to one million AI eye screenings",
+    "sources": [
+      "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+    ],
+    "date": "2026-12-11T17:00:02+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

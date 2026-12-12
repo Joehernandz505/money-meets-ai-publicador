@@ -1,0 +1,205 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Diez años de inteligencia artificial en la detección de retinopatía diabética",
+    "lead": "Un artículo publicado el 11 de diciembre de 2026 repasa la evolución del modelo de Google para detectar retinopatía diabética, que ya supera el millón de exámenes clínicos realizados en India, Tailandia y Australia a través de socios locales.",
+    "person": "",
+    "facts": [],
+    "image_query": "fundus camera eye screening",
+    "sections": [
+      {
+        "heading": "De la investigación en JAMA al uso clínico en hospitales",
+        "paragraphs": [
+          "Hace diez años, Google Research publicó un estudio pionero en la revista JAMA donde demostraba que el aprendizaje profundo podía detectar retinopatía diabética a partir de fotografías de la retina con una precisión similar a la de los especialistas. La retinopatía diabética es una de las principales causas de ceguera evitable en el mundo, un riesgo que afecta a más de 400 millones de personas con diabetes.",
+          "Con el tiempo, el enfoque pasó de la investigación teórica a la implementación práctica. El modelo de inteligencia artificial se licenció a socios externos que lo adaptaron a flujos de trabajo reales en clínicas y hospitales de distintos países."
+        ]
+      },
+      {
+        "heading": "Cómo funciona el cribado asistido por inteligencia artificial",
+        "paragraphs": [
+          "En la práctica clínica actual, un paciente se sienta frente a una cámara de fondo de ojo y una enfermera toma una fotografía de la parte posterior del ojo. El software del socio analiza la imagen y señala posibles signos de enfermedad durante la misma visita, lo que permite ofrecer resultados rápidos y derivar de inmediato a los especialistas si es necesario.",
+          "Este proceso transforma la experiencia del paciente y optimiza el tiempo de los profesionales médicos. Por ejemplo, en hospitales de Tailandia se ha observado que las enfermeras pueden examinar a unos veinte pacientes en apenas treinta minutos."
+        ]
+      },
+      {
+        "heading": "Alianzas y despliegues en India, Tailandia y Australia",
+        "paragraphs": [
+          "El éxito de la herramienta en entornos reales depende de la colaboración con organizaciones locales que comprenden la infraestructura y los marcos reguladores de cada región. En India, instituciones como Forus Health y Aurolab han obtenido aprobaciones regulatorias locales.",
+          "En Tailandia, el modelo se integró en el programa nacional de cribado a través del Ministerio de Salud Pública y hospitales como Rajavithi. En Australia, el Instituto de Ojos Lions utiliza la tecnología bajo vías autorizadas para llegar a poblaciones remotas e indígenas que suelen perderse los exámenes periódicos."
+        ]
+      },
+      {
+        "heading": "Hacia modelos abiertos y accesibles para desarrolladores de salud",
+        "paragraphs": [
+          "Como parte de su estrategia de apoyo continuo a la comunidad médica global, la compañía ha lanzado iniciativas recientes como Health AI Developer Foundations y el modelo abierto MedGemma, diseñado para que los desarrolladores de sistemas de salud puedan adaptarlo y alojarlo en su propia infraestructura segura.",
+          "Estas herramientas buscan acelerar la adopción responsable de la inteligencia artificial en entornos clínicos, manteniendo la validación independiente y el control local por parte de los centros sanitarios."
+        ]
+      },
+      {
+        "heading": "Lecciones de una década de investigación clínica",
+        "paragraphs": [
+          "La experiencia acumulada durante estos diez años demuestra que la tecnología avanzada es solo el punto de partida. La utilidad de estas herramientas en el mundo real se sustenta en la confianza, la calidad de los datos, la validación rigurosa y la integración fluida con los sistemas de información hospitalarios.",
+          "Al combinar la automatización con la experiencia de los trabajadores de primera línea, el sector sanitario puede ampliar el acceso a diagnósticos oportunos y mejorar la atención preventiva para los pacientes."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/google-destina-mas-de-us6-millones.html"
+    ],
+    "claims": [
+      {
+        "claim": "El estudio original sobre el uso de aprendizaje profundo para detectar retinopatía diabética se publicó en JAMA en 2016.",
+        "evidence_id": "e-26c4afb57c2c-0",
+        "source_url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+        "quote": "10 years: From a landmark paper to one million AI eye screenings December 11, 2026 Yossi Matias, VP Google and GM, Google Research Ten years since our 2016 landmark JAMA paper on using machine learning to detect diabetic retinopathy. Reflecting on how the research evolved to a licensed AI model adapted by third party partners in clinics, with more than one million screenings across India, Thailand, and Australia. Quick links 10 years of AI in healthcare 2026 Nature Medicine paper 2016 JAMA paper Share Copy link × Diabetic retinopathy is a leading cause of preventable, irreversible blindness: more than 400 million people living with diabetes globally are at risk, and over half live in the Asia-Pacific region where there is a severe shortage of eye specialists. Ten years ago, Google Research published a study demonstrating that deep learning could be used to screen for diabetic retinopathy as accurately as eye doctors, using retinal photos. ",
+        "source_start": 0,
+        "source_end": 953
+      },
+      {
+        "claim": "El modelo de inteligencia artificial ha permitido realizar más de un millón de exámenes médicos en India, Tailandia y Australia.",
+        "evidence_id": "e-26c4afb57c2c-953",
+        "source_url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+        "quote": "Our AI research model for diabetic retinopathy screening has since enabled our partners to conduct over one million AI-powered screenings for patients across hundreds of clinics in India, Thailand, and Australia. This milestone demonstrates the profound potential to apply AI to global healthcare challenges and to detect disease. Through this journey, we’ve gained practical insights into what it takes for partners to translate breakthrough research into effective clinical care. From a research paper to real-world screening Medical imaging-based screening is an apt use case for AI because deep learning models excel at identifying subtle visual patterns, and they can do this both quickly and at scale. ",
+        "source_start": 953,
+        "source_end": 1661
+      },
+      {
+        "claim": "El modelo se entrenó con más de 128.000 imágenes de retina y valoraciones de 54 oftalmólogos.",
+        "evidence_id": "e-26c4afb57c2c-1661",
+        "source_url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+        "quote": "Our 2016 study in JAMA , \" Development and validation of a deep learning algorithm for detection of diabetic retinopathy in retinal fundus photographs \", showed that a convolutional neural network trained on retinal images could detect referable diabetic retinopathy with high sensitivity and specificity. The accuracy was on par with ophthalmologists. We trained the model on more than 128,000 retinal images, with grades from a panel of 54 ophthalmologists, and validated it on two separate datasets of nearly 12,000 images. Ten years later, third-party partners licensing our AI research model have adapted it to real-world use cases. In practice, a patient sits in front of a fundus camera and a nurse takes a photograph of the back of the eye. A partner’s software using the model then analyzes the image and can flag signs of disease during the visit. This ability to deliver rapid results — vs. ",
+        "source_start": 1661,
+        "source_end": 2563
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "51bca24787f2a488606b77d0",
+  "sources": [
+    {
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "text": "10 years: From a landmark paper to one million AI eye screenings December 11, 2026 Yossi Matias, VP Google and GM, Google Research Ten years since our 2016 landmark JAMA paper on using machine learning to detect diabetic retinopathy. Reflecting on how the research evolved to a licensed AI model adapted by third party partners in clinics, with more than one million screenings across India, Thailand, and Australia. Quick links 10 years of AI in healthcare 2026 Nature Medicine paper 2016 JAMA paper Share Copy link × Diabetic retinopathy is a leading cause of preventable, irreversible blindness: more than 400 million people living with diabetes globally are at risk, and over half live in the Asia-Pacific region where there is a severe shortage of eye specialists. Ten years ago, Google Research published a study demonstrating that deep learning could be used to screen for diabetic retinopathy as accurately as eye doctors, using retinal photos. Our AI research model for diabetic retinopathy screening has since enabled our partners to conduct over one million AI-powered screenings for patients across hundreds of clinics in India, Thailand, and Australia. This milestone demonstrates the profound potential to apply AI to global healthcare challenges and to detect disease. Through this journey, we’ve gained practical insights into what it takes for partners to translate breakthrough research into effective clinical care. From a research paper to real-world screening Medical imaging-based screening is an apt use case for AI because deep learning models excel at identifying subtle visual patterns, and they can do this both quickly and at scale. Our 2016 study in JAMA , \" Development and validation of a deep learning algorithm for detection of diabetic retinopathy in retinal fundus photographs \", showed that a convolutional neural network trained on retinal images could detect referable diabetic retinopathy with high sensitivity and specificity. The accuracy was on par with ophthalmologists. We trained the model on more than 128,000 retinal images, with grades from a panel of 54 ophthalmologists, and validated it on two separate datasets of nearly 12,000 images. Ten years later, third-party partners licensing our AI research model have adapted it to real-world use cases. In practice, a patient sits in front of a fundus camera and a nurse takes a photograph of the back of the eye. A partner’s software using the model then analyzes the image and can flag signs of disease during the visit. This ability to deliver rapid results — vs. weeks after a screening — transforms the patient experience and supports timely, preventative action. Patients who need care can be referred to eye specialists immediately, potentially resulting in better adherence . And since nurses can manage the screenings, specialists have more time to focus on patients who need treatment. A responsible, local, partner-led approach We previously shared lessons from early pilot studies that focused on the importance of data quality in building and evaluating robust models and leveraging multidisciplinary expertise to successfully transition from research to real-world use. More recently, we detailed in Nature Medicine the \" Practical lessons in the global scaling of clinical AI: from one hospital to over a million patients screened \" where high accuracy in a controlled setting is only the starting point. Our work in India, Thailand, and Australia demonstrates that the real-world usefulness of AI tools depends on partnerships, workflows, and trust. Watch the film Link to Youtube Video Watch the film Link to Youtube Video Left: Dr. R. Kim, Chief Medical Officer of Aravind Eye Care System, and Yossi Matias discuss their collaboration in validating AI for diabetic retinopathy screenings. Right: In Western Australia, Outback Tom meets with eye specialist Dr. Angus Turner to discuss the importance of eye screening for people with diabetes, and how AI can help. The decade-long journey highlights several core principles for supporting the responsible deployment of AI in healthcare: Turning to partners with local knowledge: Hospital infrastructure, internet connectivity, camera hardware, and referral pathways all vary across different settings. Local organizations bring a deep understanding of their patients, infrastructure, and local regulatory landscapes. To scale safely across diverse healthcare ecosystems, we licensed the AI model to local partners who own the deployment. Since then, Forus Health and Aurolab (under Aravind Eye Hospital ) in India and Perceptra in Thailand have secured local regulatory approvals. Separately, in Australia, Lions Eye Institute’s implementation of the model is currently used under the Therapeutic Goods Administration Authorised Prescriber pathway . These partners have a combined goal to provide over 6 million screenings in 10 years at no cost to patients. Prioritizing equitable healthcare and local validation: In remote Western Australia, Indigenous Australians are an understudied ethnic group who suffer disproportionately from diabetic-retinopathy-related blindness . Four in five living with diabetes miss recommended eye exams. Our partner Lions Eye Institute prioritized validating the AI model specifically for Indigenous populations before deploying their tool in mobile clinics and remote outposts. Gathering evidence for national adoption: Different stakeholders, such as clinicians, hospital administrators, regulators, and ministries, each require different forms of proof as to the effectiveness of a new tool. Through a series of research pilots and studies, we built evidence together with partners. In India, we evaluated the performance of the model in a 3,000-patient research study and observed results post-deployment in a follow-up study with Aravind Eye Hospital. In Thailand, a prospective study with nearly 8,000 patients measured real-world performance and feasibility, while a 30,000-patient implementation study funded by Thailand’s Health Systems Research Institute compared screening with the model against human graders. Specialists reviewed every referral plus a random 10% sample of non-referrals, so the model was always checked during evaluation. The rigorous testing of the model in the national screening program along with a cost-utility analysis helped pave the way for national policy integration. Building trust through human-centered research: In partnership with Rajavithi Hospital and the Ministry of Public Health in Thailand, local partners integrated the AI model into the national screening program across more than 140 hospitals in the country. When visiting the non-communicable disease clinic in Thailand in 2022 to see the program firsthand, our researchers observed nurses screen roughly 20 patients in just 30 minutes. That efficiency was made possible in part due to early participatory research workshops with frontline nurses and camera operators, which helped reduce the rate of ungradable images and build trust with local frontline workers on the ground. Solving for last-mile continuity of care: An accurate screening is only useful if a patient knows to get screened and can later access treatment as needed. In India, roughly half of people with diabetes are unaware of their condition. The Aravind Eye Hospital integrated finger-prick blood glucose testing directly into eye screening centers to identify at-risk patients. To overcome the financial and travel barriers that caused patients to miss follow-up appointments at distant hospitals, Aravind embedded teleophthalmology consultations directly within rural vision centers so that patients flagged by their AI-integrated system could speak with a specialist immediately. This helped the network scale to about 1,000 screenings a day across more than 100 hospitals and rural vision centers, and turned AI-assisted scaled screening into actionable care. With Dr. Paisan Ruamviboonsuk, nurses and patients conducting diabetic retinopathy screenings at Rajavithi Hospital in Bangkok. \"The AI model has demonstrated its ability to ease the workload of primary screeners while delivering cost savings from a societal perspective. Primary care teams across all Thai regions already have hands-on experience with the system. To ensure long-term sustainability, we are now entering the next phase of integrating AI-based diabetic retinopathy screening directly into nationwide Hospital Information Systems.\" — Dr. Paisan Ruamviboonsuk, a retinal specialist and clinical professor of ophthalmology at Rajavithi Hospital in Bangkok, Thailand. Under Dr. Ruamviboonsuk’s leadership, Rajavithi Hospital was one of our earliest research collaborators. Looking ahead: Open foundation models for healthcare Ten years and a million screenings later, the biggest lesson is that lasting clinical impact can depend as much on long-term partnerships and an understanding of the local healthcare landscape, as it does on novel technology. To further accelerate the development and adoption of AI in healthcare and meet the needs of clinicians and patients globally, we’ve more recently released the Health AI Developer Foundations (HAI-DEF) including MedGemma , an open model for health AI developers that has been downloaded over 10 million times to date. Developers and health systems can adapt, fine-tune, and must independently validate prior to use, these foundation models for specific use cases to meet the needs of their communities, and can host them within their own secure infrastructure. Last week, we released MedGemma 2 with new advanced capabilities to support developers building agentic workflows. By pairing open, customizable building blocks with local ownership and human-centered deployment, we hope to further empower health systems around the world and bring quality care closer to every patient in the decade ahead. See also our companion blog with reflections about a decade of peer-reviewed health AI research. Acknowledgements This work reflects a decade of collaboration across teams at Google, Verily, and our clinical partners, including Aravind Eye Hospital and Aurolab, Forus Health, Rajavithi Hospital and the Thai Ministry of Public Health, Perceptra, and Lions Outback Vision at the Lions Eye Institute. Labels: Health & Bioscience Machine Intelligence Quick links 10 years of AI in healthcare 2026 Nature Medicine paper 2016 JAMA paper Share Copy link × Other posts of interest December 8, 2026 Global models, local rivers: our flood forecasting pilot with the WMO Climate & Sustainability · Earth AI · Machine Intelligence · Open Source Models & Datasets December 4, 2026 Commitment tuning: Training reasoning models without annotated rationales General Science · Machine Intelligence · Natural Language Processing December 3, 2026 Introducing MedGemma 2: Our most capable open model for health AI developers Generative AI · Health & Bioscience · Machine Intelligence × ❮ ❯ With Dr. Paisan Ruamviboonsuk, nurses and patients conducting diabetic retinopathy screenings at Rajavithi Hospital in Bangkok. With Dr. Paisan Ruamviboonsuk, nurses and patients conducting diabetic retinopathy screenings at Rajavithi Hospital in Bangkok.",
+      "published_at": null,
+      "retrieved_at": "2026-12-12T07:08:11.058737+00:00",
+      "sha256": "5bea6caec392cfadbf5523132989a876f7ca97c16384b6b85a063a94844c3598"
+    }
+  ],
+  "image": {
+    "topic": "10 years: From a landmark paper to one million AI eye screenings",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Fundus_of_eye_normal.jpg/1280px-Fundus_of_eye_normal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fundus_of_eye_normal.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "author": "ignis",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Fotografía del fondo de ojo humano mostrando los vasos sanguíneos y el nervio óptico dentro de un círculo brillante sobre fondo negro",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-12T07:08:58.170465+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2007-02-23 11:27:22",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Fundus of eye normal",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "GFDL|CC-BY-SA-2.5,2.0,1.0|Ocular fundus|License migration redundant|Self-published work",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "An <a href=\"https://en.wikipedia.org/wiki/opthalmogram\" class=\"extiw\" title=\"en:opthalmogram\">opthalmogram</a>, an image of <a href=\"https://en.wikipedia.org/wiki/Fundus_(eye)\" class=\"extiw\" title=\"en:Fundus (eye)\">the fundus of an eye</a>, of a healthy human male",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2007-02-23",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "ignis",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 3.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "f304e482ca2d40bd992cd9144f264db5659d60d980ac9ded09b514ed11ee0331"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">Un artículo publicado el 11 de diciembre de 2026 repasa la evolución del modelo de Google para detectar retinopatía diabética, que ya supera el millón de exámenes clínicos realizados en India, Tailandia y Australia a través de socios locales.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Fundus_of_eye_normal.jpg/1280px-Fundus_of_eye_normal.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Fotografía del fondo de ojo humano mostrando los vasos sanguíneos y el nervio óptico dentro de un círculo brillante sobre fondo negro\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">ignis, vía <a href=\"https://commons.wikimedia.org/wiki/File:Fundus_of_eye_normal.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>De la investigación en JAMA al uso clínico en hospitales</h2><p>Hace diez años, Google Research publicó un estudio pionero en la revista JAMA donde demostraba que el aprendizaje profundo podía detectar retinopatía diabética a partir de fotografías de la retina con una precisión similar a la de los especialistas. La retinopatía diabética es una de las principales causas de ceguera evitable en el mundo, un riesgo que afecta a más de 400 millones de personas con diabetes.</p><p>Con el tiempo, el enfoque pasó de la investigación teórica a la implementación práctica. El modelo de inteligencia artificial se licenció a socios externos que lo adaptaron a flujos de trabajo reales en clínicas y hospitales de distintos países.</p><h2>Cómo funciona el cribado asistido por inteligencia artificial</h2><p>En la práctica clínica actual, un paciente se sienta frente a una cámara de fondo de ojo y una enfermera toma una fotografía de la parte posterior del ojo. El software del socio analiza la imagen y señala posibles signos de enfermedad durante la misma visita, lo que permite ofrecer resultados rápidos y derivar de inmediato a los especialistas si es necesario.</p><p>Este proceso transforma la experiencia del paciente y optimiza el tiempo de los profesionales médicos. Por ejemplo, en hospitales de Tailandia se ha observado que las enfermeras pueden examinar a unos veinte pacientes en apenas treinta minutos.</p><h2>Alianzas y despliegues en India, Tailandia y Australia</h2><p>El éxito de la herramienta en entornos reales depende de la colaboración con organizaciones locales que comprenden la infraestructura y los marcos reguladores de cada región. En India, instituciones como Forus Health y Aurolab han obtenido aprobaciones regulatorias locales.</p><p>En Tailandia, el modelo se integró en el programa nacional de cribado a través del Ministerio de Salud Pública y hospitales como Rajavithi. En Australia, el Instituto de Ojos Lions utiliza la tecnología bajo vías autorizadas para llegar a poblaciones remotas e indígenas que suelen perderse los exámenes periódicos.</p><h2>Hacia modelos abiertos y accesibles para desarrolladores de salud</h2><p>Como parte de su estrategia de apoyo continuo a la comunidad médica global, la compañía ha lanzado iniciativas recientes como Health AI Developer Foundations y el modelo abierto MedGemma, diseñado para que los desarrolladores de sistemas de salud puedan adaptarlo y alojarlo en su propia infraestructura segura.</p><p>Estas herramientas buscan acelerar la adopción responsable de la inteligencia artificial en entornos clínicos, manteniendo la validación independiente y el control local por parte de los centros sanitarios.</p><h2>Lecciones de una década de investigación clínica</h2><p>La experiencia acumulada durante estos diez años demuestra que la tecnología avanzada es solo el punto de partida. La utilidad de estas herramientas en el mundo real se sustenta en la confianza, la calidad de los datos, la validación rigurosa y la integración fluida con los sistemas de información hospitalarios.</p><p>Al combinar la automatización con la experiencia de los trabajadores de primera línea, el sector sanitario puede ampliar el acceso a diagnósticos oportunos y mejorar la atención preventiva para los pacientes.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/\">10 years: From a landmark paper to one million AI eye screenings</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-12.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html\">La IA entra en la investigación médica: qué puede aportar y qué debe demostrar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/google-destina-mas-de-us6-millones.html\">Google destina más de US$6 millones a investigación en Singapur: la IA también se construye en las universidades</a></li></ul></div>",
+  "news_published_at": "2026-12-11T17:00:02+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "a310f72e5b8cec9d9636bf321e2db1bfc1f4ea4ec9b29b06f98416c6e79beaf1"
+}

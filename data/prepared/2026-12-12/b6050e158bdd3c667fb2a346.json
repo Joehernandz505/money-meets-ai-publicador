@@ -1,0 +1,217 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NVIDIA presenta en NeurIPS nuevos modelos abiertos y herramientas de inteligencia artificial",
+    "lead": "El 7 de diciembre de 2026, NVIDIA anunció el lanzamiento de nuevas herramientas y modelos de inteligencia artificial de código abierto durante la conferencia NeurIPS, enfocados en acelerar agentes autónomos, mejorar la IA física y modelar el clima con alta eficiencia energética.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack machine learning",
+    "sections": [
+      {
+        "heading": "Modelos abiertos para acelerar agentes autónomos",
+        "paragraphs": [
+          "Durante la conferencia NeurIPS celebrada en Sídney el 7 de diciembre de 2026, NVIDIA presentó iniciativas orientadas a proporcionar a los investigadores modelos propios y adaptables. Entre los anuncios destaca la demostración en vivo de NVIDIA Nemotron-Labs-Sigma, un modelo diseñado para generar bloques de texto completos de manera simultánea en lugar de palabra por palabra.",
+          "Este sistema de 8 mil millones de parámetros genera más de 16 tokens por pasada en tareas de razonamiento matemático y programación. Esta velocidad reduce los tiempos de espera en los bucles de ejecución de los asistentes basados en agentes, permitiendo completar tareas con mayor rapidez utilizando el mismo hardware."
+        ]
+      },
+      {
+        "heading": "Avances premiados en razonamiento y modelos de lenguaje",
+        "paragraphs": [
+          "Los investigadores de NVIDIA también obtuvieron un reconocimiento al mejor artículo en NeurIPS por Nemotron-Cascade, una familia de modelos de razonamiento abierto entrenados dominio por dominio en lugar de mezclar todas las áreas en una sola ejecución. La investigación demostró que los modelos conservan habilidades previas de forma más eficaz.",
+          "El modelo resultante, con 14 mil millones de parámetros, supera en puntos de referencia de programación a referencias externas como DeepSeek-R1-0528 y alcanzó un rendimiento equivalente a medalla de plata en la Olimpiada Internacional de Informática de 2025. Los modelos y datos de entrenamiento se encuentran disponibles en Hugging Face."
+        ]
+      },
+      {
+        "heading": "Herramientas para la inteligencia artificial física y simulación",
+        "paragraphs": [
+          "Para abordar la escasez de datos de entrenamiento en entornos robóticos y físicos, NVIDIA expuso aplicaciones basadas en su plataforma Cosmos. Entre ellas se incluye PhyProbe, un sistema diseñado para verificar que los videos sintéticos generados respeten las leyes de la física antes de utilizarlos en el aprendizaje de máquinas.",
+          "Asimismo, se presentaron marcos especializados como WorldTrace para mantener la coherencia visual en simulaciones prolongadas, y modelos específicos de navegación como Alpamayo 2 Edge para robótica industrial y vehículos móviles."
+        ]
+      },
+      {
+        "heading": "STRATA: simulación climática eficiente",
+        "paragraphs": [
+          "En el ámbito científico, la compañía presentó STRATA, un modelo abierto desarrollado en colaboración con el Laboratorio Nacional Lawrence Berkeley y el Laboratorio Nacional del Pacífico Noroeste para imitar simulaciones atmosféricas a escala planetaria.",
+          "STRATA genera simulaciones globales estables de 24 horas con una resolución de aproximadamente 5 kilómetros utilizando unas 50 veces menos energía que los métodos tradicionales, aprendiendo de pequeños fragmentos del planeta para integrarlos en una perspectiva global."
+        ]
+      },
+      {
+        "heading": "Evaluación de seguridad y adopción en la comunidad",
+        "paragraphs": [
+          "Una comparación editorial ayuda a dimensionar la estrategia: ofrecer componentes abiertos equivale a entregar piezas de construcción normalizadas en lugar de un bloque cerrado, permitiendo a los equipos verificar componentes y seguridad de forma independiente. En este sentido, la compañía introdujo el marco NeMo User Sim, basado en Nemotron-Personas, para evaluar agentes frente a usuarios simulados y detectar errores antes del uso real.",
+          "La familia de modelos ha alcanzado decenas de miles de descargas en las semanas posteriores a su publicación, evidenciando un interés sostenido por parte de la comunidad académica y de desarrollo en herramientas que faciliten la auditoría y el despliegue controlado."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html"
+    ],
+    "claims": [
+      {
+        "claim": "NVIDIA presentó nuevas herramientas y modelos abiertos en la conferencia NeurIPS el 7 de diciembre de 2026.",
+        "evidence_id": "e-e230583a35d6-0",
+        "source_url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+        "quote": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta and Paris. NVIDIA is hosting events showcasing new models and tools for agents. The first live demonstration of NVIDIA Nemotron-Labs-Sigma reveals a new approach to text generation that unlocks speed for agents, while a workshop on NeMo User Sim features new ways to test them. And NVIDIA researchers won an award for best paper at NeurIPS for Nemotron-Cascade , a family of open reasoning models. In physical AI , NVIDIA is presenting tools and datasets that tackle one of the field’s most stubborn problems: a shortage of real-world training data. ",
+        "source_start": 0,
+        "source_end": 902
+      },
+      {
+        "claim": "El modelo Nemotron-Cascade de 14 mil millones de parámetros superó a DeepSeek-R1-0528 en pruebas de programación.",
+        "evidence_id": "e-e230583a35d6-902",
+        "source_url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+        "quote": "At the same time, open models give researchers a foundation to advance navigation, manipulation and safety testing. Researchers will also present STRATA , an open model that lets scientists simulate the planet’s atmosphere with unprecedented energy efficiency. Beyond these highlights, NVIDIA researchers are presenting more than 150 papers, talks and workshops at the conference, featuring projects that span medical research, efficient reasoning, 3D vision and world models. Faster, Safer Agents The award-winning Nemotron-Cascade paper demonstrates a new way of training models one domain at a time, rather than blending all domains together in a single run, which make tuning harder. The research showed models rarely lost skills from earlier stages and could even improve on them using a cascading approach. The 14-billion-parameter model outperforms its teacher, DeepSeek-R1-0528, on coding benchmarks and reached silver-medal performance at the 2025 International Olympiad in Informatics. ",
+        "source_start": 902,
+        "source_end": 1898
+      },
+      {
+        "claim": "El modelo Nemotron-Labs-Sigma genera más de 16 tokens por pasada en razonamiento matemático y programación.",
+        "evidence_id": "e-e230583a35d6-1898",
+        "source_url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+        "quote": "The models and training data are openly available on Hugging Face. Existing language models write one word at a time, and each word has to wait for the one before it. Nemotron-Labs-Sigma takes a different approach. It writes a block of text at once, starting from noise and sharpening it into text, the way image generators make a picture. It’s the first model in the 8-billion-parameter range built on Nemotron models , datasets and tools and openly released on Hugging Face . Writing in blocks translates into real speed. Sigma writes more than 16 tokens, or word pieces, per pass on math reasoning and coding. This pace changes the game for agentic assistants, which run long loops of thinking, coding and tool calls, with every step waiting on the model. Faster generation shortens every step, allowing agents to finish tasks sooner, explore more solutions to solve harder problems and serve more users or longer tasks on the same hardware. ",
+        "source_start": 1898,
+        "source_end": 2843
+      },
+      {
+        "claim": "STRATA produce simulaciones globales de 24 horas a 5 kilómetros de resolución consumiendo aproximadamente 50 veces menos energía.",
+        "evidence_id": "e-e230583a35d6-6555",
+        "source_url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+        "quote": "Storms shape extreme rainfall, tropical weather patterns and cloud behavior. How these elements change as the planet warms is one of the biggest open questions in climate science. Scientists have run individual global simulations that span decades using physics models to probe this question, but the cost of iteratively developing such models over multiple runs remains prohibitive. STRATA produces stable 24-hour global simulations at about 5-kilometer resolution using about 50x less energy. It learns from small tiles of the planet and blends them into a global picture. STRATA is also a step toward efficient climate simulation at kilometer scale as it can generate large ensembles of climate runs that account for uncertainty in climate projections. The code , model weights and three training datasets — sdecadal , sdy1 and sdy2 — are publicly available. Learn more by joining NVIDIA at NeurIPS . The Best of GTC Berlin Deep dive on tech advances. ",
+        "source_start": 6555,
+        "source_end": 7510
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "b6050e158bdd3c667fb2a346",
+  "sources": [
+    {
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields | NVIDIA Blog",
+      "text": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta and Paris. NVIDIA is hosting events showcasing new models and tools for agents. The first live demonstration of NVIDIA Nemotron-Labs-Sigma reveals a new approach to text generation that unlocks speed for agents, while a workshop on NeMo User Sim features new ways to test them. And NVIDIA researchers won an award for best paper at NeurIPS for Nemotron-Cascade , a family of open reasoning models. In physical AI , NVIDIA is presenting tools and datasets that tackle one of the field’s most stubborn problems: a shortage of real-world training data. At the same time, open models give researchers a foundation to advance navigation, manipulation and safety testing. Researchers will also present STRATA , an open model that lets scientists simulate the planet’s atmosphere with unprecedented energy efficiency. Beyond these highlights, NVIDIA researchers are presenting more than 150 papers, talks and workshops at the conference, featuring projects that span medical research, efficient reasoning, 3D vision and world models. Faster, Safer Agents The award-winning Nemotron-Cascade paper demonstrates a new way of training models one domain at a time, rather than blending all domains together in a single run, which make tuning harder. The research showed models rarely lost skills from earlier stages and could even improve on them using a cascading approach. The 14-billion-parameter model outperforms its teacher, DeepSeek-R1-0528, on coding benchmarks and reached silver-medal performance at the 2025 International Olympiad in Informatics. The models and training data are openly available on Hugging Face. Existing language models write one word at a time, and each word has to wait for the one before it. Nemotron-Labs-Sigma takes a different approach. It writes a block of text at once, starting from noise and sharpening it into text, the way image generators make a picture. It’s the first model in the 8-billion-parameter range built on Nemotron models , datasets and tools and openly released on Hugging Face . Writing in blocks translates into real speed. Sigma writes more than 16 tokens, or word pieces, per pass on math reasoning and coding. This pace changes the game for agentic assistants, which run long loops of thinking, coding and tool calls, with every step waiting on the model. Faster generation shortens every step, allowing agents to finish tasks sooner, explore more solutions to solve harder problems and serve more users or longer tasks on the same hardware. Researchers have downloaded the model family more than 40,000 times in the two weeks since its release. Agents, however fast, are only as good as their testing. NVIDIA is also hosting a workshop at NeurIPS Paris on NeMo User Sim , an open source framework built on the open Nemotron-Personas collection that tests agents on simulated users to improve safety and efficiency by catching mistakes before real users do. NVIDIA Models and Tools Bring Autonomy to the Real World A critical part of machine learning research is physical AI, and researchers at NeurIPS are probing the cutting edge of teaching robots, machines and vehicles to see, reason and act on their own. NVIDIA is meeting them there: At least 288 physical AI papers at the conference report using NVIDIA technologies, including GPUs. But key hurdles remain. Advancing physical AI requires building systems that understand their surroundings, predict plausible outcomes and operate safely before real-world deployment, yet gathering enough real-world training data is a challenge. To help solve these challenges, researchers are building on NVIDIA Cosmos , a platform of open world foundation models that simulate the physical world, with PhyProbe , which tests whether generated videos obey the laws of physics and scores each clip in close agreement with human judgment. While Cosmos foundation models tackle physical AI data challenges with large-scale synthetic data generation, this research helps identify which generated videos depict physics worth learning from. Long simulations pose another challenge for physical AI training: Video world models can forget what a place looked like after it’s been out of view, so the same room or street may look different when the camera returns. WorldTrace , a training-free memory framework, helps video world models remember scenes they’ve already generated, so a place looks the same when the camera returns to it. Posters on Physical AI Smart Spaces , a benchmark for tracking objects in 3D across cameras in warehouses and hospitals, and TAR and TAR-Bench , a dataset for training models to explain traffic incidents, highlight how Cosmos supports synthetic data augmentation and evaluation of physical-world reasoning. NVIDIA also supports researchers with open world foundation models and tools for development and evaluation, alongside specialized models for navigation and manipulation: NVIDIA Alpamayo 2 Edge for robotics : A 2-billion-parameter vision language action model that brings reasoning-based navigation to industrial vehicles, humanoids, mobile robots and quadrupeds. It ranks first on INSIGHT-Bench for visual reasoning, VSI-Bench for visual spatial reasoning and VLNVerse for navigation using language instructions. NVIDIA GR00T 2 : An open world action model that advances multistep humanoid manipulation and adapts across different robot bodies. It currently ranks first on RoboDojo for dexterity, RoboCasa365 for household task success and G1 Factory for factory work success. NVIDIA Halos SAFE autonomous vehicle safety evaluation tools: Halos Scenario Transfer recreates near misses, Halos Safety Reasoner explains unsafe maneuvers and Halos Data Science estimates driving risk. Alpamayo, Halos SAFE and Cosmos are openly available on Hugging Face, with recipes and training tools on GitHub. GR00T 2 will join them soon. STRATA Advances Storm Simulation Using Less Energy STRATA, presented at NeurIPS, is an open model built to imitate a supercomputer simulation of the entire planet’s atmosphere down to individual storms. The first of its kind, the model was developed in collaboration with Lawrence Berkeley National Laboratory and Pacific Northwest National Laboratory. Storms shape extreme rainfall, tropical weather patterns and cloud behavior. How these elements change as the planet warms is one of the biggest open questions in climate science. Scientists have run individual global simulations that span decades using physics models to probe this question, but the cost of iteratively developing such models over multiple runs remains prohibitive. STRATA produces stable 24-hour global simulations at about 5-kilometer resolution using about 50x less energy. It learns from small tiles of the planet and blends them into a global picture. STRATA is also a step toward efficient climate simulation at kilometer scale as it can generate large ensembles of climate runs that account for uncertainty in climate projections. The code , model weights and three training datasets — sdecadal , sdy1 and sdy2 — are publicly available. Learn more by joining NVIDIA at NeurIPS . The Best of GTC Berlin Deep dive on tech advances. Watch On Demand Recent News AI Infrastructure NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’ December 3, 2026 Corporate Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid December 3, 2026 AI Infrastructure NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline December 3, 2026 AI NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench December 3, 2026 View All Recent News Categories: AI Research Robotics Tags: Agentic AI AI Training Artificial Intelligence Climate Cosmos Machine Learning Nemotron NVIDIA Halos NVIDIA NeMo Related News Research NVIDIA Open Models Invite Researchers to Break Ground Across Fields Dec 7, 2026 AI Jensen Huang Joins Agent Safety Panel at GTC Washington, D.C. Dec 2, 2026 AI Infrastructure NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines Dec 1, 2026 AI NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’ Dec 1, 2026",
+      "published_at": "2026-12-07T22:09:17+00:00",
+      "retrieved_at": "2026-12-12T07:10:53.725813+00:00",
+      "sha256": "6fa52c667b188f5afeafd628f59e61b939cc8e21d69afc8cfd00d42ffa53ee70"
+    }
+  ],
+  "image": {
+    "topic": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dallas-semiconductor-chip-art%2C_LSU_Tigers_Football.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dallas-semiconductor-chip-art,_LSU_Tigers_Football.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "KenShirriff",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Arte en oblea de silicio de un chip semiconductor con un diseño grabado de un tigre",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-12T07:11:42.191945+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2020-07-21 16:09:52",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Dallas-semiconductor-chip-art, LSU Tigers Football",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Integrated circuit dies|LSU Tigers football|Tigers in art|Dallas Semiconductor|Silicon art|Self-published work",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "This chip art shows a tiger leaping out of a stadium with the text \"Geaux DSC\". This is a reference to the LSU Tigers and their slogan \"Geaux Tigers\" along with a 1980s LSU Football logo with Mike the Tiger jumping out of Tiger Stadium. The chip art was on a test wafer from 1987.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2020-01-15",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:KenShirriff\" title=\"User:KenShirriff\">KenShirriff</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "dbe7ee11da2650cd51cae44dba7cddbcab18b9d254f60b1814acb3db09eba4ca"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">El 7 de diciembre de 2026, NVIDIA anunció el lanzamiento de nuevas herramientas y modelos de inteligencia artificial de código abierto durante la conferencia NeurIPS, enfocados en acelerar agentes autónomos, mejorar la IA física y modelar el clima con alta eficiencia energética.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/3/3e/Dallas-semiconductor-chip-art%2C_LSU_Tigers_Football.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"Arte en oblea de silicio de un chip semiconductor con un diseño grabado de un tigre\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">KenShirriff, vía <a href=\"https://commons.wikimedia.org/wiki/File:Dallas-semiconductor-chip-art,_LSU_Tigers_Football.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Modelos abiertos para acelerar agentes autónomos</h2><p>Durante la conferencia NeurIPS celebrada en Sídney el 7 de diciembre de 2026, NVIDIA presentó iniciativas orientadas a proporcionar a los investigadores modelos propios y adaptables. Entre los anuncios destaca la demostración en vivo de NVIDIA Nemotron-Labs-Sigma, un modelo diseñado para generar bloques de texto completos de manera simultánea en lugar de palabra por palabra.</p><p>Este sistema de 8 mil millones de parámetros genera más de 16 tokens por pasada en tareas de razonamiento matemático y programación. Esta velocidad reduce los tiempos de espera en los bucles de ejecución de los asistentes basados en agentes, permitiendo completar tareas con mayor rapidez utilizando el mismo hardware.</p><h2>Avances premiados en razonamiento y modelos de lenguaje</h2><p>Los investigadores de NVIDIA también obtuvieron un reconocimiento al mejor artículo en NeurIPS por Nemotron-Cascade, una familia de modelos de razonamiento abierto entrenados dominio por dominio en lugar de mezclar todas las áreas en una sola ejecución. La investigación demostró que los modelos conservan habilidades previas de forma más eficaz.</p><p>El modelo resultante, con 14 mil millones de parámetros, supera en puntos de referencia de programación a referencias externas como DeepSeek-R1-0528 y alcanzó un rendimiento equivalente a medalla de plata en la Olimpiada Internacional de Informática de 2025. Los modelos y datos de entrenamiento se encuentran disponibles en Hugging Face.</p><h2>Herramientas para la inteligencia artificial física y simulación</h2><p>Para abordar la escasez de datos de entrenamiento en entornos robóticos y físicos, NVIDIA expuso aplicaciones basadas en su plataforma Cosmos. Entre ellas se incluye PhyProbe, un sistema diseñado para verificar que los videos sintéticos generados respeten las leyes de la física antes de utilizarlos en el aprendizaje de máquinas.</p><p>Asimismo, se presentaron marcos especializados como WorldTrace para mantener la coherencia visual en simulaciones prolongadas, y modelos específicos de navegación como Alpamayo 2 Edge para robótica industrial y vehículos móviles.</p><h2>STRATA: simulación climática eficiente</h2><p>En el ámbito científico, la compañía presentó STRATA, un modelo abierto desarrollado en colaboración con el Laboratorio Nacional Lawrence Berkeley y el Laboratorio Nacional del Pacífico Noroeste para imitar simulaciones atmosféricas a escala planetaria.</p><p>STRATA genera simulaciones globales estables de 24 horas con una resolución de aproximadamente 5 kilómetros utilizando unas 50 veces menos energía que los métodos tradicionales, aprendiendo de pequeños fragmentos del planeta para integrarlos en una perspectiva global.</p><h2>Evaluación de seguridad y adopción en la comunidad</h2><p>Una comparación editorial ayuda a dimensionar la estrategia: ofrecer componentes abiertos equivale a entregar piezas de construcción normalizadas en lugar de un bloque cerrado, permitiendo a los equipos verificar componentes y seguridad de forma independiente. En este sentido, la compañía introdujo el marco NeMo User Sim, basado en Nemotron-Personas, para evaluar agentes frente a usuarios simulados y detectar errores antes del uso real.</p><p>La familia de modelos ha alcanzado decenas de miles de descargas en las semanas posteriores a su publicación, evidenciando un interés sostenido por parte de la comunidad académica y de desarrollo en herramientas que faciliten la auditoría y el despliegue controlado.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://blogs.nvidia.com/blog/neurips-open-models-research/\">NVIDIA Open Models Invite Researchers to Break Ground Across Fields | NVIDIA Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-12.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html\">Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html\">La IA entra en la investigación médica: qué puede aportar y qué debe demostrar</a></li></ul></div>",
+  "news_published_at": "2026-12-07T22:09:17+00:00",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "dc9ebbcadefc52a78750f56fcbf09c2c1d4ab7436c2eab372133439365dead5d",
+  "validation_sha256": "9c016cbf8e7dd69c4b82bb17dc40bab6508f004942ed91be45d44a3b0e710f2c"
+}

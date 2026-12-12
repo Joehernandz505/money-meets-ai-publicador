@@ -1,0 +1,92 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Seguridad en accesos entre máquinas para agentes de Gemini Enterprise",
+    "lead": "Google Cloud detalló el 8 de diciembre de 2026 tres patrones de autenticación y autorización para asegurar la comunicación automática entre cargas de trabajo y agentes especializados en Gemini Enterprise.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security",
+    "sections": [
+      {
+        "heading": "El salto desde el chat humano hacia la automatización autónoma",
+        "paragraphs": [
+          "El uso empresarial de la inteligencia artificial suele comenzar con un usuario humano escribiendo en una ventana de chat, donde cada solicitud transporta una identidad concreta. Sin embargo, el principal avance operativo ocurre cuando los agentes operan en segundo plano, activados de forma automática por flujos de trabajo de tiquetes informáticos, canales de integración continua, servicios de Cloud Run o sistemas de orquestación entre nubes.",
+          "Esta transición hacia flujos autónomos de máquina a máquina plantea una interrogante fundamental de seguridad: cómo controlar el radio de impacto de cada carga de trabajo. Una única aplicación de Gemini Enterprise suele alojar agentes especializados en áreas como tecnologías de la información, finanzas, recursos humanos y asuntos legales."
+        ]
+      },
+      {
+        "heading": "Los riesgos de los permisos amplios y la alternativa de control",
+        "paragraphs": [
+          "Un bot encargado de clasificar incidentes no debe tener la capacidad de consultar agentes sensibles de compensaciones financieras únicamente porque ambos residen dentro de la misma aplicación. Como la interfaz de usuario de Gemini Enterprise no asigna permisos específicos por agente a identidades de máquina, los equipos suelen recurrir a atajos arriesgados como abrir los agentes a todos los usuarios, otorgar roles amplios a nivel de proyecto o exportar claves estáticas de cuentas de servicio.",
+          "Para evitar compensar aislamiento por automatización, es posible combinar las políticas de control de acceso por agente de Gemini Enterprise con primitivas de identidad sin claves en Google Cloud. Esto permite mantener restringidos los agentes sensibles y otorgar privilegios mínimos a servicios individuales o cargas de trabajo externas."
+        ]
+      },
+      {
+        "heading": "Verificación de privilegios mínimos en dos capas",
+        "paragraphs": [
+          "Para aislar agentes dentro de una misma aplicación de Gemini Enterprise, el administrador debe configurar el ámbito de compartición de cada agente sensible como restringido. Cada solicitud programática pasa entonces por dos comprobaciones independientes de administración de identidad y accesos.",
+          "La primera capa corresponde al acceso a nivel de proyecto de Google Cloud, como el rol de usuario de motor de descubrimiento, que permite alcanzar los puntos de acceso y atribuir cuotas sin otorgar privilegios excesivos de edición general. La segunda capa se aplica directamente sobre un agente individual mediante su propia política de seguridad, de modo que una llamada dirigida a un agente no autorizado es rechazada con un error de acceso denegado."
+        ],
+        "table": {
+          "caption": "Esquema de control de acceso en dos capas para agentes autónomos.",
+          "headers": [
+            "Capa de control",
+            "Ubicación y función"
+          ],
+          "rows": [
+            [
+              "Capa 1",
+              "Proyecto de Google Cloud (otorga acceso a los puntos de enlace y cuota)."
+            ],
+            [
+              "Capa 2",
+              "Política IAM del agente individual (restringe el acceso a bots específicos)."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Patrones de autenticación para cargas de trabajo internas y externas",
+        "paragraphs": [
+          "El entorno donde se ejecuta la carga de trabajo que realiza la llamada determina cómo obtiene su token de corta duración y qué identidad de máquina se añade a la política del agente. El primer patrón se aplica cuando el servicio opera en Cloud Run o motores similares en Google Cloud, utilizando credenciales predeterminadas para obtener tokens de forma automática desde el servidor de metadatos sin emplear claves JSON estáticas.",
+          "El segundo y tercer patrón abordan escenarios donde el origen se encuentra fuera de Google Cloud, utilizando federación de identidades de cargas de trabajo con proveedores externos como Microsoft Entra ID, AWS o GitHub Actions. Esto permite intercambiar tokens OIDC externos por acceso directo o mediante la suplantación controlada de cuentas de servicio según los requisitos de gobernanza corporativa."
+        ]
+      },
+      {
+        "heading": "Implementación práctica y guías complementarias",
+        "paragraphs": [
+          "Los equipos de desarrollo e infraestructura disponen de un repositorio en GitHub con ejemplos de código, agentes construidos con el kit de desarrollo y scripts automatizados de verificación. Estos recursos prácticos ilustran cómo leer políticas actuales, conservar versiones y etags, y actualizar las asignaciones de forma segura.",
+          "Para ampliar la gobernanza y el diseño de arquitecturas automatizadas, conviene consultar lecturas especializadas sobre la evolución de la búsqueda conversacional hacia sistemas de agentes y las directrices de seguridad aplicadas a la infraestructura en la nube."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Cloud detalló tres patrones de autenticación y autorización para asegurar la comunicación entre máquinas y agentes de Gemini Enterprise.",
+        "evidence_id": "e-b36f0e9527a3-906"
+      },
+      {
+        "claim": "La primera capa de seguridad verifica el acceso a nivel de proyecto en Google Cloud para alcanzar los puntos de enlace y atribuir cuota.",
+        "evidence_id": "e-b36f0e9527a3-1852"
+      },
+      {
+        "claim": "La segunda capa de control se aplica de forma directa sobre la política de IAM de un agente individual para restringir su acceso.",
+        "evidence_id": "e-b36f0e9527a3-1852"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+    "sources": [
+      "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"
+    ],
+    "date": "2026-12-08"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

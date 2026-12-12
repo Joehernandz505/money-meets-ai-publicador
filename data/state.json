@@ -37,7 +37,7 @@
     "2026-12-08": 24,
     "2026-12-09": 24,
     "2026-12-10": 24,
-    "2026-12-11": 6
+    "2026-12-11": 24
   },
   "records": [
     {
@@ -1578,6 +1578,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-10T08:58:17.070751+00:00",
         "sha256": "ae62697d29a267fb3a571e6f633db8dcd0af4e4e9d11fdf9515e049cff1bf1ef"
+      }
+    },
+    {
+      "id": "7060110205401279711",
+      "key": "51bca24787f2a488606b77d0",
+      "day": "2026-12-12",
+      "category": "IA",
+      "news_published_at": "2026-12-11T17:00:02+00:00",
+      "content_sha256": "a0f71f58ba863841d5679f6e33ed830034f8f481a8f26be422e534f428182066",
+      "sources": [
+        {
+          "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+          "retrieved_at": "2026-12-12T07:08:11.058737+00:00",
+          "sha256": "5bea6caec392cfadbf5523132989a876f7ca97c16384b6b85a063a94844c3598"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Fundus_of_eye_normal.jpg/1280px-Fundus_of_eye_normal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fundus_of_eye_normal.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "ignis",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-12T07:08:58.170465+00:00",
+        "sha256": "f304e482ca2d40bd992cd9144f264db5659d60d980ac9ded09b514ed11ee0331"
+      }
+    },
+    {
+      "id": "409120397527237014",
+      "key": "b6050e158bdd3c667fb2a346",
+      "day": "2026-12-12",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-07T22:09:17+00:00",
+      "content_sha256": "413160fffec23f5cffdfe7432fb5a06b2a4f93d3fc8a029d17680b4f60e8160b",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "retrieved_at": "2026-12-12T07:10:53.725813+00:00",
+          "sha256": "6fa52c667b188f5afeafd628f59e61b939cc8e21d69afc8cfd00d42ffa53ee70"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dallas-semiconductor-chip-art%2C_LSU_Tigers_Football.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dallas-semiconductor-chip-art,_LSU_Tigers_Football.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "KenShirriff",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-12T07:11:42.191945+00:00",
+        "sha256": "dbe7ee11da2650cd51cae44dba7cddbcab18b9d254f60b1814acb3db09eba4ca"
       }
     }
   ]
