@@ -1,0 +1,196 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Control de acceso entre máquinas para agentes de Gemini Enterprise",
+    "lead": "El 8 de diciembre de 2026, Google Cloud detalló un esquema de seguridad para regular el acceso automatizado entre agentes de inteligencia artificial y flujos de trabajo en Gemini Enterprise.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security network",
+    "sections": [
+      {
+        "heading": "Seguridad entre máquinas en Gemini Enterprise",
+        "paragraphs": [
+          "El 8 de diciembre de 2026, los ingenieros Madhav Sood y Neeraj Agrawal publicaron un artículo técnico en el Google Developers Blog sobre cómo asegurar el acceso automatizado entre sistemas y los agentes de Gemini Enterprise. Cuando las herramientas de inteligencia artificial operan en segundo plano mediante flujos de trabajo automáticos o canalizaciones de integración continua, cada carga de trabajo necesita controles precisos para limitar su alcance operativo y evitar accesos no autorizados a información confidencial dentro de una misma aplicación corporativa."
+        ]
+      },
+      {
+        "heading": "Modelo de privilegios en dos capas",
+        "paragraphs": [
+          "Para resolver este desafío sin recurrir a permisos excesivos o claves estáticas, la arquitectura propuesta combina dos niveles independientes de control de acceso mediante Cloud IAM. La primera capa corresponde a un filtro a nivel de proyecto en la API que permite que el llamador autorizado alcance los puntos de acceso y atribuya cuotas sin otorgar roles administrativos generales que omitirían las restricciones entre agentes. La segunda capa aplica políticas de control directamente sobre cada agente de manera individual, de modo que una solicitud no autorizada recibe un error de acceso denso."
+        ]
+      },
+      {
+        "heading": "Patrones de autenticación para entornos productivos",
+        "paragraphs": [
+          "El sistema documenta tres patrones de autenticación según la ubicación de la carga de trabajo que realiza la llamada. Para servicios que se ejecutan directamente en Google Cloud, se pueden asociar cuentas de servicio dedicadas utilizando credenciales predeterminadas y tokens de corta duración sin claves estáticas en archivos JSON. Cuando los llamadores operan en infraestructura externa como Microsoft Entra ID, AWS, GitHub Actions o ServiceNow, la federación de identidades permite autenticar credenciales OIDC externas directamente en el servicio de seguridad de Google sin necesidad de administrar cuentas de servicio intermedias."
+        ]
+      },
+      {
+        "heading": "Verificación y flujos automatizados",
+        "paragraphs": [
+          "El tercer patrón descrito combina la federación de identidades con la suplantación controlada de cuentas de servicio para mantener registros de auditoría estandarizados y ajustar la vigencia de los tokens según las directrices de gobernanza de la empresa. Google Cloud acompaña esta propuesta con un repositorio en GitHub que incluye ejemplos de código, scripts de automatización para actualizar políticas de seguridad preservando las versiones y los identificadores requeridos, así como agentes diseñados para la ejecución directa sin confirmación interactiva."
+        ]
+      },
+      {
+        "heading": "Contexto y criterios de despliegue",
+        "paragraphs": [
+          "La implementación de estos mecanismos de seguridad busca reemplazar prácticas riesgosas como abrir el acceso general a todos los usuarios o exportar credenciales estáticas de larga duración. Los equipos de desarrollo disponen de guías técnicas y ejemplos de integración para configurar los permisos según las necesidades operativas de sus arquitecturas corporativas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 8 de diciembre de 2026, Google Cloud publicó directrices para asegurar el acceso automatizado entre agentes de Gemini Enterprise.",
+        "evidence_id": "e-b36f0e9527a3-0",
+        "source_url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+        "quote": "Securing machine-to-machine access to Gemini Enterprise agents\n            \n            \n            - Google Developers Blog Securing machine-to-machine access to Gemini Enterprise agents DEC. 8, 2026 Madhav Sood Forward Deployed Engineer Google Cloud Neeraj Agrawal Forward Deployed Engineer Google Cloud Share Facebook Twitter LinkedIn Mail Enterprise AI usually starts with a human in a chat window, where every request carries a human identity. The bigger operational unlock happens when agents move into the background, called automatically by IT ticketing workflows, CI/CD pipelines, Cloud Run services, or orchestrator agents across clouds. Moving from human chat to autonomous machine-to-machine (M2M) workflows raises an immediate security question: how do you control each workload's blast radius? A single Gemini Enterprise app often hosts specialized agents across IT, Finance, HR, and Legal. ",
+        "source_start": 0,
+        "source_end": 906
+      },
+      {
+        "claim": "La primera capa de seguridad utiliza un filtro a nivel de proyecto para permitir la conectividad con los puntos de acceso.",
+        "evidence_id": "e-b36f0e9527a3-1852",
+        "source_url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+        "quote": "Every programmatic request from a machine caller then passes through two independent Cloud IAM checks: Layer 1: Project API gate (Discovery Engine User): Granted on the Google Cloud project so the caller can reach Gemini Enterprise endpoints and attribute quota. Avoid granting broad project editor or admin roles to machine callers, because those roles bypass restricted sharing across every agent in the app. Layer 2: Per-agent access (Agent User): Granted directly on an individual agent through its own IAM policy. A bot authorized for one restricted agent can call it, while calls to any other restricted agent in the same app are rejected with a 403 error. In our companion GitHub repository , we verify this isolation with two restricted agents in the same Gemini Enterprise app: an IT Incident Lookup Agent hosted on Vertex AI Agent Engine and a native low-code Finance Expense Policy Agent . ",
+        "source_start": 1852,
+        "source_end": 2753
+      },
+      {
+        "claim": "La federación de identidades permite autenticar cargas de trabajo externas sin crear cuentas de servicio locales.",
+        "evidence_id": "e-b36f0e9527a3-6231",
+        "source_url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+        "quote": "Pattern 2: Direct Workload Identity Federation When your caller runs outside Google Cloud (such as in Microsoft Entra ID, ServiceNow, AWS, or GitHub Actions), Workload Identity Federation (WIF) lets it authenticate directly with external OIDC or AWS credentials. You don't need to create or manage any Google Cloud Service Accounts. First, create a Workload Identity Pool and OIDC provider that map each external token's subject and department claims to Google attributes, and grant the pool project-level access ( Layer 1 ). ",
+        "source_start": 6231,
+        "source_end": 6757
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "c97ee033881dfc8f9a95c927",
+  "sources": [
+    {
+      "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+      "title": "Securing machine-to-machine access to Gemini Enterprise agents\n            \n            \n            - Google Developers Blog",
+      "text": "Securing machine-to-machine access to Gemini Enterprise agents\n            \n            \n            - Google Developers Blog Securing machine-to-machine access to Gemini Enterprise agents DEC. 8, 2026 Madhav Sood Forward Deployed Engineer Google Cloud Neeraj Agrawal Forward Deployed Engineer Google Cloud Share Facebook Twitter LinkedIn Mail Enterprise AI usually starts with a human in a chat window, where every request carries a human identity. The bigger operational unlock happens when agents move into the background, called automatically by IT ticketing workflows, CI/CD pipelines, Cloud Run services, or orchestrator agents across clouds. Moving from human chat to autonomous machine-to-machine (M2M) workflows raises an immediate security question: how do you control each workload's blast radius? A single Gemini Enterprise app often hosts specialized agents across IT, Finance, HR, and Legal. An incident-triage bot shouldn't be able to query sensitive finance or compensation agents just because they live in the same app. Because the Gemini Enterprise UI doesn't assign per-agent permissions to machine identities, teams often fall back on risky shortcuts: opening agents to All users , granting broad project roles, or exporting static Service Account keys. You don't have to trade isolation for automation. By combining Gemini Enterprise 's per-agent Cloud IAM policies with Google Cloud's keyless identity primitives, you can keep sensitive agents restricted and grant least-privilege access to individual services or external workloads. In this post, we walk through three production M2M authentication patterns that you can deploy and verify using our companion GitHub repository . Enforcing two-layer least privilege To isolate agents inside a shared Gemini Enterprise app, set each sensitive agent's sharing scope to Restricted . Every programmatic request from a machine caller then passes through two independent Cloud IAM checks: Layer 1: Project API gate (Discovery Engine User): Granted on the Google Cloud project so the caller can reach Gemini Enterprise endpoints and attribute quota. Avoid granting broad project editor or admin roles to machine callers, because those roles bypass restricted sharing across every agent in the app. Layer 2: Per-agent access (Agent User): Granted directly on an individual agent through its own IAM policy. A bot authorized for one restricted agent can call it, while calls to any other restricted agent in the same app are rejected with a 403 error. In our companion GitHub repository , we verify this isolation with two restricted agents in the same Gemini Enterprise app: an IT Incident Lookup Agent hosted on Vertex AI Agent Engine and a native low-code Finance Expense Policy Agent . At setup time, an administrator grants Layer 2 access by reading the agent's current IAM policy, adding the machine caller, and writing the policy back (currently in Preview). For the full steps, see Share an agent using the Discovery Engine API . Updating replaces the full policy, therefore always preserve the returned policy version, etag and any existing bindings (our sample repository includes a helper script that handles this automatically): ADMIN_TOKEN=\"$(gcloud auth print-access-token)\"\r\nAGENT_URL=\"https://discoveryengine.googleapis.com/v1alpha/projects/${PROJECT_ID}/locations/global/collections/default_collection/engines/${ENGINE_ID}/assistants/default_assistant/agents/${AGENT_ID}\"\r\n\r\n# 1. Read the current policy to capture version, etag, and existing bindings\r\ncurl -sS -H \"Authorization: Bearer ${ADMIN_TOKEN}\" \\\r\n  -H \"X-Goog-User-Project: ${PROJECT_ID}\" \\\r\n  \"${AGENT_URL}:getIamPolicy?options.requestedPolicyVersion=3\"\r\n\r\n# 2. Write back the version, etag, and every existing binding from step 1 unchanged\r\n#    (for example, any agentOwner binding), adding only the machine principal\r\n#    to the agentUser members\r\ncurl -sS -X POST -H \"Authorization: Bearer ${ADMIN_TOKEN}\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -H \"X-Goog-User-Project: ${PROJECT_ID}\" \\\r\n  \"${AGENT_URL}:setIamPolicy\" \\\r\n  -d '{\r\n    \"policy\": {\r\n      \"version\": VERSION_FROM_STEP_1,\r\n      \"etag\": \"ETAG_FROM_STEP_1\",\r\n      \"bindings\": [\r\n        {\r\n          \"role\": \"roles/discoveryengine.agentUser\",\r\n          \"members\": [\"EXISTING_AGENT_USER_MEMBERS\", \"MACHINE_PRINCIPAL\"]\r\n        }\r\n      ]\r\n    }\r\n  }' Shell Copied With both layers in place, the workload can call the agent at runtime. Every custom agent registered in Gemini Enterprise (whether built with ADK, A2A, or Workflow Builder) exposes a built-in A2A endpoint for direct headless execution without interactive confirmation prompts: curl -sS -X POST \\\r\n  -H \"Authorization: Bearer ${CALLER_TOKEN}\" \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -H \"X-Goog-User-Project: ${PROJECT_ID}\" \\\r\n  \"https://discoveryengine.googleapis.com/v1/projects/${PROJECT_ID}/locations/global/collections/default_collection/engines/${ENGINE_ID}/assistants/default_assistant/agents/${AGENT_ID}/a2a/v1/message:send\" \\\r\n  -d '{\r\n    \"message\": {\r\n      \"messageId\": \"req-001\",\r\n      \"role\": \"ROLE_USER\",\r\n      \"content\": [{\"text\": \"Check status for INC-100.\"}]\r\n    }\r\n  }' Shell Copied Choosing an M2M authentication pattern Where your calling workload runs determines two things: how it gets its short-lived caller token, and which machine identity you add to the agent's IAM policy: Pattern 1: Direct Google identity Suppose a service on Cloud Run, GKE, or Cloud Workflows needs to call the restricted IT Incident Lookup Agent , while staying blocked from the Finance Expense Policy Agent in the same app. Because the caller already runs on Google Cloud, attach a dedicated Service Account to the workload and skip static JSON keys: On Google Cloud: Application Default Credentials (ADC) fetch short-lived tokens automatically from the metadata server. From your local machine: Impersonate the Service Account for testing (using the Service Account Token Creator role). Grant that Service Account project-level access ( Layer 1 ) and per-agent access on the IT agent ( Layer 2 ). Calls to the IT agent now succeed, while calls to the Finance agent with the same token are rejected with a 403 error. See the Pattern 1 sample . Pattern 2: Direct Workload Identity Federation When your caller runs outside Google Cloud (such as in Microsoft Entra ID, ServiceNow, AWS, or GitHub Actions), Workload Identity Federation (WIF) lets it authenticate directly with external OIDC or AWS credentials. You don't need to create or manage any Google Cloud Service Accounts. First, create a Workload Identity Pool and OIDC provider that map each external token's subject and department claims to Google attributes, and grant the pool project-level access ( Layer 1 ). Then add either a single bot or an attribute group to the agent's IAM policy ( Layer 2 ): {\r\n  \"role\": \"roles/discoveryengine.agentUser\",\r\n  \"members\": [\r\n    \"principal://iam.googleapis.com/projects/123456789012/locations/global/workloadIdentityPools/ge-m2m-external-pool/subject/it-bot-1\",\r\n    \"principalSet://iam.googleapis.com/projects/123456789012/locations/global/workloadIdentityPools/ge-m2m-external-pool/attribute.department/it-ops\"\r\n  ]\r\n} JSON Copied Single workload: Grants access to one specific bot identified by its token subject, while blocking other bots in the same pool. Attribute group: Grants access to every bot whose verified token carries a matching claim (here, the IT operations department), while blocking bots from other departments such as finance. At runtime, the workload exchanges its external OIDC token once at Google's Security Token Service (STS) and calls Gemini Enterprise directly. Because a federated token isn't tied to a home Google Cloud project, always pass your project ID in the quota project header as shown in the earlier curl command. See the Pattern 2 sample . Pattern 3: WIF with Service Account impersonation Some security teams prefer external workloads to present a Google Cloud Service Account identity so they can: Share a single agent IAM binding across multiple external pools Enforce shorter token lifetimes (such as 15 minutes instead of the 1-hour STS default) Keep Cloud Audit Logs standardized on Service Account emails In Pattern 3, create a dedicated Service Account and grant the Workload Identity User role on that Service Account only to the authorized WIF attribute group (here, the finance department). Then grant that Service Account project-level access ( Layer 1 ) and per-agent access on the Finance Expense Policy Agent ( Layer 2 ). At runtime, the caller exchanges its STS token at the IAM Credentials API for a short-lived Service Account token (or uses a generated credential configuration file so Google's auth libraries run both hops automatically). Bots outside the finance department are turned away before a Service Account token is ever minted, and the resulting token can reach only the Finance agent. See the Pattern 3 sample . Get started Securing M2M access to Gemini Enterprise agents doesn't require opening sensitive agents to All users or distributing static Service Account keys: Running on Google Cloud? Attach a dedicated Service Account and use keyless ADC ( Pattern 1 ). Calling from Azure, AWS, ServiceNow, or CI/CD? Default to Pattern 2 (Direct WIF) . Use Pattern 3 (WIF + Service Account impersonation) when your governance model requires a Service Account identity. Explore the complete code, sample ADK and Workflow Builder agents, and automated verification scripts in the gemini-enterprise-m2m-agent-samples GitHub repository . For step-by-step setup, see Share an agent using the Discovery Engine API and Call an agent using its A2A endpoint , and visit the Gemini Enterprise documentation to learn more about building and governing enterprise agents. posted in: AI Cloud How-To Guides Best Practices Problem-Solving Solve Efficient Problem Solving Previous Next Related Posts Gemini AI How-To Guides Catch token misuse with Agent Anomaly Detection DEC. 3, 2026 AI Cloud Best Practices Problem-Solving Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x) DEC. 8, 2026 AI Cloud Announcements Solve Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM DEC. 9, 2026 AI How-To Guides Best Practices Longitudinal simulations for evaluating AI health agents DEC. 7, 2026",
+      "published_at": "2026-12-08",
+      "retrieved_at": "2026-12-12T10:32:48.944812+00:00",
+      "sha256": "03a744d5ba3912e2acfe838721c1c4293ce26403a13304460fb6e1cb27d48301"
+    }
+  ],
+  "image": {
+    "topic": "Securing machine-to-machine access to Gemini Enterprise agents",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/WallOfSimBoxes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:WallOfSimBoxes.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "author": "Unknown author Unknown author",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Ilustración de servidores SIM y equipos electrónicos en estanterías metálicas, representando infraestructura tecnológica de redes y seguridad de acceso.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-12T10:33:23.788751+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2026-06-14 14:59:50",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "WallOfSimBoxes",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Electronic spam|GSM Gateway|PD US DHS USSS|Template Unknown (author)|CC-PD-Mark|GSM devices",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "NEW YORK – The U.S. Secret Service dismantled a network of electronic devices located throughout the New York tristate area that were used to conduct multiple telecommunications-related threats directed towards senior U.S. government officials, which represented an imminent threat to the agency’s protective operations.\n<p>This protective intelligence investigation led to the discovery of more than 300 co-located SIM servers and 100,000 SIM cards across multiple sites.\n</p><p>In addition to carrying out anonymous telephonic threats, these devices could be used to conduct a wide range of telecommunications attacks. This includes disabling cell phone towers, enabling denial of services attacks and facilitating anonymous, encrypted communication between potential threat actors and criminal enterprises.\n</p><p>While forensic examination of these devices is ongoing, early analysis indicates cellular communications between nation-state threat actors and individuals that are known to federal law enforcement.\n</p><p>“The potential for disruption to our country’s telecommunications posed by this network of devices cannot be overstated,” said U.S. Secret Service Director Sean Curran. “The U.S. Secret Service’s protective mission is all about prevention, and this investigation makes it clear to potential bad actors that imminent threats to our protectees will be immediately investigated, tracked down and dismantled.”\n</p><p>These devices were concentrated within 35 miles of the global meeting of the United Nations General Assembly now underway in New York City. Given the timing, location and potential for significant disruption to New York telecommunications posed by these devices, the agency moved quickly to disrupt this network. The U.S. Secret Service’s Advanced Threat Interdiction Unit, a new section of the agency dedicated to disrupting the most significant and imminent threats to our protectees, is conducting this investigation. This investigation is currently ongoing.\n</p><p>The Department of Homeland Security’s Homeland Security Investigations, the Department of Justice, the Office of the Director of National Intelligence and the NYPD, as well as other state and local law enforcement partners, provided valuable technical advice and assistance in support of this investigation.\n</p>\nThis is an ongoing investigation.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2025-09-23",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.secretservice.gov/newsroom/releases/2025/09/us-secret-service-dismantles-imminent-telecommunications-threat-new-york\">https://www.secretservice.gov/newsroom/releases/2025/09/us-secret-service-dismantles-imminent-telecommunications-threat-new-york</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "24f27f4f342c0c20f1142a1f43cdd4ce0657b1bd44406b0286b499c6433089c4"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El 8 de diciembre de 2026, Google Cloud detalló un esquema de seguridad para regular el acceso automatizado entre agentes de inteligencia artificial y flujos de trabajo en Gemini Enterprise.</p><figure style=\"margin:30px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/0/00/WallOfSimBoxes.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"Ilustración de servidores SIM y equipos electrónicos en estanterías metálicas, representando infraestructura tecnológica de redes y seguridad de acceso.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Unknown author Unknown author, vía <a href=\"https://commons.wikimedia.org/wiki/File:WallOfSimBoxes.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Seguridad entre máquinas en Gemini Enterprise</h2><p>El 8 de diciembre de 2026, los ingenieros Madhav Sood y Neeraj Agrawal publicaron un artículo técnico en el Google Developers Blog sobre cómo asegurar el acceso automatizado entre sistemas y los agentes de Gemini Enterprise. Cuando las herramientas de inteligencia artificial operan en segundo plano mediante flujos de trabajo automáticos o canalizaciones de integración continua, cada carga de trabajo necesita controles precisos para limitar su alcance operativo y evitar accesos no autorizados a información confidencial dentro de una misma aplicación corporativa.</p><h2>Modelo de privilegios en dos capas</h2><p>Para resolver este desafío sin recurrir a permisos excesivos o claves estáticas, la arquitectura propuesta combina dos niveles independientes de control de acceso mediante Cloud IAM. La primera capa corresponde a un filtro a nivel de proyecto en la API que permite que el llamador autorizado alcance los puntos de acceso y atribuya cuotas sin otorgar roles administrativos generales que omitirían las restricciones entre agentes. La segunda capa aplica políticas de control directamente sobre cada agente de manera individual, de modo que una solicitud no autorizada recibe un error de acceso denso.</p><h2>Patrones de autenticación para entornos productivos</h2><p>El sistema documenta tres patrones de autenticación según la ubicación de la carga de trabajo que realiza la llamada. Para servicios que se ejecutan directamente en Google Cloud, se pueden asociar cuentas de servicio dedicadas utilizando credenciales predeterminadas y tokens de corta duración sin claves estáticas en archivos JSON. Cuando los llamadores operan en infraestructura externa como Microsoft Entra ID, AWS, GitHub Actions o ServiceNow, la federación de identidades permite autenticar credenciales OIDC externas directamente en el servicio de seguridad de Google sin necesidad de administrar cuentas de servicio intermedias.</p><h2>Verificación y flujos automatizados</h2><p>El tercer patrón descrito combina la federación de identidades con la suplantación controlada de cuentas de servicio para mantener registros de auditoría estandarizados y ajustar la vigencia de los tokens según las directrices de gobernanza de la empresa. Google Cloud acompaña esta propuesta con un repositorio en GitHub que incluye ejemplos de código, scripts de automatización para actualizar políticas de seguridad preservando las versiones y los identificadores requeridos, así como agentes diseñados para la ejecución directa sin confirmación interactiva.</p><h2>Contexto y criterios de despliegue</h2><p>La implementación de estos mecanismos de seguridad busca reemplazar prácticas riesgosas como abrir el acceso general a todos los usuarios o exportar credenciales estáticas de larga duración. Los equipos de desarrollo disponen de guías técnicas y ejemplos de integración para configurar los permisos según las necesidades operativas de sus arquitecturas corporativas.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/\">Securing machine-to-machine access to Gemini Enterprise agents\n            \n            \n            - Google Developers Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática. Revisado el 2026-12-12.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html\">Los centros de datos podrían consumir 950 TWh en 2030: la IA también necesita enchufes</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html\">OpenAI llega a Google Cloud: qué cambia para las empresas y qué sigue pendiente</a></li></ul></div>",
+  "news_published_at": "2026-12-08",
+  "pipeline_version": "source-pointers-v1",
+  "policy_sha256": "192b115754e48a1298957883a65e63d2d20a38172b857fe34380163ff5d12a71",
+  "validation_sha256": "ddda6516c1d82a2c62a4aa925b3126fb63a44c76e845255dcc7ac806a9f565d5"
+}

@@ -2,7 +2,7 @@
   "article": {
     "blocked": "",
     "title": "Dorothy Vaughan: trayectoria y contribuciones a la NASA",
-    "lead": "Dorothy Vaughan fue una matemática y programadora cuya labor sentó las bases de la computación moderna en la agencia espacial estadounidense. Su carrera abarcó desde el cálculo manual en unidades segregadas durante la Segunda Guerra Mundial hasta la transición hacia los sistemas digitales con FORTRAN.",
+    "lead": "Dorothy Vaughan fue una matemática y supervisora pionera en la NACA y la NASA, destacando por su liderazgo en la unidad de computación y su posterior transición a la programación informática avanzada.",
     "person": "Dorothy Vaughan",
     "facts": [
       {
@@ -11,81 +11,90 @@
       },
       {
         "label": "Lugar",
-        "value": "Kansas City, MO"
+        "value": "Kansas City, Missouri"
       },
       {
         "label": "Formación",
-        "value": "B.A. en Matemáticas, Wilberforce University, 1929"
+        "value": "B.A., Matemáticas, Wilberforce University, 1929"
       },
       {
         "label": "Aporte principal",
-        "value": "Primera supervisora afroamericana de NACA y experta en programación FORTRAN"
+        "value": "Primera supervisora afroamericana de la NACA y experta en FORTRAN"
       },
       {
         "label": "Proyectos",
-        "value": "West Area Computing Unit, Analysis and Computation Division, Scout Launch Vehicle Program"
+        "value": "West Area Computing Unit, Analysis and Computation Division y Scout Launch Vehicle Program"
       },
       {
         "label": "Actualización",
-        "value": "25 de mayo de 2017"
+        "value": "12 de diciembre de 2026"
       }
     ],
-    "image_query": "historic computing room calculator",
+    "image_query": "historic computing room",
     "sections": [
       {
         "heading": "Inicios y formación en matemáticas",
         "paragraphs": [
-          "Dorothy Vaughan nació en Kansas City, Missouri, el 20 de septiembre de 1910, y su familia se trasladó a Morgantown, West Virginia, durante su infancia. Obtuvo una beca completa que le permitió graduarse con un título de licenciatura en matemáticas en Wilberforce University en 1929, cuando contaba con 19 años de edad. Tras completar sus estudios superiores, ejerció como profesora de matemáticas en el Robert Russa Moton High School de Farmville, Virginia. Contrajo matrimonio con Howard Vaughan, Jr. en 1932 y la pareja tuvo seis hijos."
+          "Dorothy Vaughan nació el 20 de septiembre de 1910 en Kansas City, Missouri, y su familia se trasladó a Morgantown, West Virginia, durante su infancia. Gracias a una beca completa, cursó sus estudios superiores en la Universidad Wilberforce, una institución históricamente negra ubicada en Wilberforce, Ohio, donde obtuvo su título universitario en matemáticas a los diecinueve años en 1929.",
+          "Tras graduarse, ejerció como profesora de matemáticas en el instituto Robert Russa Moton en Farmville, Virginia. Contrajo matrimonio con Howard Vaughan, Jr. en 1932 y la pareja tuvo seis hijos. Su labor docente transcurrió en un contexto educativo segregado antes de dar el salto a la investigación aeronáutica durante la Segunda Guerra Mundial."
         ]
       },
       {
         "heading": "Ingreso en Langley y la unidad West Computing",
         "paragraphs": [
-          "En diciembre de 1943, en plena Segunda Guerra Mundial, se incorporó como informática al laboratorio Langley Memorial Aeronautical Laboratory de la NACA. Las nuevas empleadas matemáticas afroamericanas fueron asignadas al grupo West Area Computing unit, un departamento segregado donde utilizaban reglas de cálculo y calculadoras mecánicas para procesar datos de pruebas aerodinámicas."
+          "En diciembre de 1943, Vaughan se incorporó como matemática o \"computer\" en el Laboratorio Aeronáutico Memorial Langley del Comité Consultivo Nacional para Aeronáutica (NACA). Su incorporación respondió a la demanda de personal técnico ante el esfuerzo bélico. Debido a las leyes Jim Crow vigentes, fue asignada a la unidad West Area Computing, un grupo de matemáticas afroamericanas que trabajaba de forma segregada y utilizaba instalaciones separadas para comedor y servicios.",
+          "Las empleadas de este grupo realizaban cálculos complejos necesarios para los ingenieros que conducían experimentos aerodinámicos, utilizando reglas de cálculo, calculadoras mecánicas y lecturas de película para procesar datos de túneles de viento y vuelos."
         ]
       },
       {
-        "heading": "Supervisión y liderazgo en el NACA",
+        "heading": "Liderazgo y supervisión en la NACA",
         "paragraphs": [
-          "En 1949 fue ascendida para liderar el grupo West Area Computing, lo que la convirtió en la primera supervisora afroamericana del NACA y una de las pocas mujeres en puestos directivos de la institución. Desde ese cargo organizaba la asignación de tareas de cálculo para los ingenieros y defendió activamente los derechos laborales, ascensos y aumentos salariales de su equipo y de otras empleadas de la organización."
+          "En 1949, Vaughan fue ascendida para dirigir el grupo West Computing, convirtiéndose en la primera supervisora negra de la NACA y en una de las pocas mujeres en puestos de mando técnico dentro de la organización. Desde esa posición, coordinó las asignaciones de trabajo y respondió a las peticiones de los ingenieros que solicitaban su intervención directa en cálculos especialmente difíciles.",
+          "Asimismo, actuó como defensora de las trabajadoras de su unidad y de otras empleadas que merecían ascensos o mejoras salariales, con independencia de su origen. Colaboró en la elaboración de un manual de métodos algebraicos para calculadoras mecánicas junto con otras compañeras del centro."
         ]
       },
       {
-        "heading": "Transición a la era digital con FORTRAN",
+        "heading": "Transición a la NASA y la computación digital",
         "paragraphs": [
-          "Con la transformación del NACA en la agencia NASA en 1958, las instalaciones segregadas fueron disueltas. Vaughan se incorporó a la nueva Analysis and Computation Division, un grupo integrado dedicado a la computación electrónica. En esta etapa se especializó como programadora experta en FORTRAN y colaboró en el programa Scout Launch Vehicle Program antes de su jubilación en 1971 tras una trayectoria de 28 años."
+          "En 1958, la NACA se transformó en la agencia espacial NASA y las instalaciones segregadas fueron abolidas. Vaughan y gran parte de su equipo se integraron en la nueva División de Análisis y Computación (ACD), un grupo mixto enfocado en la computación electrónica. Como parte de la Rama de Técnicas Numéricas, se especializó en el uso de lenguajes de programación y se convirtió en una experta programadora en FORTRAN.",
+          "Desde este nuevo rol, contribuyó de forma directa al Programa del Vehículo de Lanzamiento Scout y colaboró en el desarrollo de aplicaciones para los ordenadores digitales que empezaban a transformar la investigación aeroespacial."
         ]
       },
       {
-        "heading": "Legado y reconocimientos históricos",
+        "heading": "Legado y jubilación",
         "paragraphs": [
-          "Tras su retiro continuó apoyando el avance profesional de las nuevas generaciones de científicos y matemáticos. Falleció el 10 de noviembre de 2008 en Hampton, Virginia, a la edad de 98 años. Su labor como pionera inspiró a figuras posteriores y su contribución a la historia aeroespacial estadounidense sigue siendo recordada en la actualidad."
+          "Vaughan se jubiló de la NASA en 1971, tras una trayectoria de veintiocho años que abarcó desde el periodo de la Segunda Guerra Mundial hasta los inicios de la era espacial. Su trabajo respaldó los objetivos aeronáuticos y espaciales del país, y su apoyo impulsó las carreras de numerosas matemáticas y científicas de generaciones posteriores.",
+          "Falleció el 10 de noviembre de 2008 en Hampton, Virginia, a los noventa y ocho años. Su figura y la de sus compañeras ganaron visibilidad pública décadas más tarde al documentarse su contribución histórica al programa espacial estadounidense."
         ]
       }
     ],
     "related_urls": [
-      "https://moneymeets-ai.blogspot.com/2026/11/katherine-johnson-las-matematicas.html",
-      "https://moneymeets-ai.blogspot.com/2026/11/margaret-hamilton-ingenieria-de.html"
+      "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/katherine-johnson-las-matematicas.html"
     ],
     "claims": [
       {
         "claim": "Dorothy Vaughan nació el 20 de septiembre de 1910 en Kansas City, Missouri.",
-        "evidence_id": "e-a0c7f194af99-0"
-      },
-      {
-        "claim": "Fue contratada por el NACA en diciembre de 1943.",
-        "evidence_id": "e-4d1a495fb0b6-1825"
-      },
-      {
-        "claim": "Fue ascendida en 1949 para liderar el grupo West Area Computing.",
-        "evidence_id": "e-4d1a495fb0b6-984"
-      },
-      {
-        "claim": "Se jubiló de la NASA en el año 1971.",
         "evidence_id": "e-4d1a495fb0b6-0"
       },
       {
-        "claim": "Falleció el 10 de noviembre de 2008 a la edad de 98 años.",
+        "claim": "Obtuvo su licenciatura en matemáticas en la Universidad Wilberforce en 1929 a la edad de 19 años.",
+        "evidence_id": "e-a0c7f194af99-0"
+      },
+      {
+        "claim": "Fue contratada por la NACA en diciembre de 1943 para trabajar en el laboratorio Langley.",
+        "evidence_id": "e-a0c7f194af99-818"
+      },
+      {
+        "claim": "En 1949 fue ascendida para liderar el grupo West Computing, convirtiéndose en la primera supervisora negra de la NACA.",
+        "evidence_id": "e-4d1a495fb0b6-984"
+      },
+      {
+        "claim": "Tras la transición de la NACA a la NASA en 1958, se unió a la División de Análisis y Computación y se convirtió en experta en FORTRAN.",
+        "evidence_id": "e-4d1a495fb0b6-2814"
+      },
+      {
+        "claim": "Se jubiló de la agencia espacial en 1971 y falleció el 10 de noviembre de 2008.",
         "evidence_id": "e-a0c7f194af99-2748"
       }
     ]

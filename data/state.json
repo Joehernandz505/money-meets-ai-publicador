@@ -37,7 +37,8 @@
     "2026-12-08": 24,
     "2026-12-09": 24,
     "2026-12-10": 24,
-    "2026-12-11": 24
+    "2026-12-11": 24,
+    "2026-12-12": 12
   },
   "records": [
     {
@@ -1628,6 +1629,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-12T07:11:42.191945+00:00",
         "sha256": "dbe7ee11da2650cd51cae44dba7cddbcab18b9d254f60b1814acb3db09eba4ca"
+      }
+    },
+    {
+      "id": "2832525941846305678",
+      "key": "c97ee033881dfc8f9a95c927",
+      "day": "2026-12-12",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-08",
+      "content_sha256": "2a2f2e3ca04bd7461a977024bec5f824f6266f34d882b1534a8b1007c96f2656",
+      "sources": [
+        {
+          "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+          "retrieved_at": "2026-12-12T10:32:48.944812+00:00",
+          "sha256": "03a744d5ba3912e2acfe838721c1c4293ce26403a13304460fb6e1cb27d48301"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/WallOfSimBoxes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:WallOfSimBoxes.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "Unknown author Unknown author",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-12T10:33:23.788751+00:00",
+        "sha256": "24f27f4f342c0c20f1142a1f43cdd4ce0657b1bd44406b0286b499c6433089c4"
+      }
+    },
+    {
+      "id": "1688129297509336155",
+      "key": "174f1096db00398ca685627e",
+      "day": "2026-12-12",
+      "category": "Economía",
+      "news_published_at": "2026-12-11T16:00:00+00:00",
+      "content_sha256": "d6500a6d1dbb457e1c1e9dbd36f3fcd1d8f4b51ed613ae95430e512f7d0bbaff",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+          "retrieved_at": "2026-12-12T10:35:40.280442+00:00",
+          "sha256": "9e7d28c03251932140b8479f361c449e49ec5f7e120c8f369faec7e519096c07"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Federal_Reserve_Building_%28Detroit%29_exterior_at_midday%2C_from_southwest_%282%29.jpg/1280px-Federal_Reserve_Building_%28Detroit%29_exterior_at_midday%2C_from_southwest_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Building_(Detroit)_exterior_at_midday,_from_southwest_(2).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "42-BRT",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-12T10:36:12.458455+00:00",
+        "sha256": "ac4a4e56d07241f51651f64da187f646cc7059bc435c8847184ff76fbd7f6881"
       }
     }
   ]
