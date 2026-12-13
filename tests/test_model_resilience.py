@@ -40,7 +40,7 @@ class ModelResilienceTests(unittest.TestCase):
         result, used, sent = self.call_model(
             [Mock(ok=False, status_code=503)] * 3 + [fallback],
             cap=5,
-            fallback_model='llama-3.3-70b-versatile',
+            fallback_model='openai/gpt-oss-20b',
             groq=True,
         )
         self.assertEqual(result, {'ok': True})
