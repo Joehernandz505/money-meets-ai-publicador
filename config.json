@@ -10,7 +10,7 @@
     "Economía"
   ],
   "gemini_model": "gemini-3.5-flash-lite",
-  "fallback_model": "",
+  "fallback_model": "openai/gpt-oss-20b",
   "allow_partial_batch": true,
   "max_calls_per_day": 24,
   "max_validation_calls_per_day": 32,
