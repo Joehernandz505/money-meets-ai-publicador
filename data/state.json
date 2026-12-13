@@ -38,7 +38,7 @@
     "2026-12-09": 24,
     "2026-12-10": 24,
     "2026-12-11": 24,
-    "2026-12-12": 18
+    "2026-12-12": 23
   },
   "records": [
     {
@@ -1679,6 +1679,36 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-12T10:36:12.458455+00:00",
         "sha256": "ac4a4e56d07241f51651f64da187f646cc7059bc435c8847184ff76fbd7f6881"
+      }
+    },
+    {
+      "id": "1757380862836145626",
+      "key": "5c4ca7309c72d567cb194543",
+      "day": "2026-12-12",
+      "category": "Biografías",
+      "news_published_at": null,
+      "content_sha256": "c0112d7eea981f1d5c343181d10c2c813d160f1da3c486f681357b57dbfcfd08",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/people/dorothy-vaughan/",
+          "retrieved_at": "2026-12-13T03:48:35.666516+00:00",
+          "sha256": "c8a6f93a13b4909d98d82bab0188d3be7f8876c5c2956ca61406ba9ea931bf2f"
+        },
+        {
+          "url": "https://www.nasa.gov/centers-and-facilities/langley/dorothy-j-vaughan/",
+          "retrieved_at": "2026-12-13T03:48:36.270160+00:00",
+          "sha256": "85db8984deb3c4921359279c6e93443b5cdca5937a94c2296390631019873429"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Dorothy_Vaughan_%28Ausschnitt%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dorothy_Vaughan_(Ausschnitt).jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "Beverly Golemba",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-13T03:49:36.723529+00:00",
+        "sha256": "ad6ccbcf8039ecb4707bcf8dea4cd5e2c900626d93b3ff002dcdf77f0502fadd"
       }
     }
   ]
