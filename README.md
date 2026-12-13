@@ -13,7 +13,7 @@ Las cuatro plantillas existentes se conservan. Herramientas de IA utiliza exacta
 - RSS oficiales, fuentes originales y noticias con máximo 120 horas; biografías con fechas históricas.
 - Exclusión de títulos, personajes y fuentes ya usados, consultando también borradores y entradas programadas en Blogger.
 - Cinco categorías revisadas antes de insertar; inserción siempre como borrador. Recuperación por marcadores de categoría/fecha, sin republicar entradas LIVE.
-- Evidencia literal, revisión factual automática, fotografía con licencia y atribución. Sin generación de imágenes ni respaldo de pago.
+- Evidencia literal, revisión factual automática, fotografía con licencia y atribución. Sin generación de imágenes ni servicios de pago; ante HTTP 429/503 de Gemini puede usarse el respaldo gratuito de Groq, únicamente con su nivel gratuito confirmado.
 - Topes persistentes de 24 llamadas de producción y 32 de validación por día del Pacífico; si falta cuota o evidencia el lote se bloquea.
 - Acta inicial de cinco IDs distintos y doble interruptor: approved y ENABLE_PUBLISH. La aprobación histórica de cuatro artículos no habilita cinco.
 

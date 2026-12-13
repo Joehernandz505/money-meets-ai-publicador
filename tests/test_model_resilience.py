@@ -7,12 +7,14 @@ from editorial import agent
 
 
 class ModelResilienceTests(unittest.TestCase):
-    def call_model(self, replies, cap=3):
+    def call_model(self, replies, cap=3, fallback_model='', groq=False):
         day = datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
         state = {'calls': {day: 0}}
-        config = {'max_calls_per_day': cap, 'gemini_model': 'test-model', 'fallback_model': ''}
+        config = {'max_calls_per_day': cap, 'gemini_model': 'test-model',
+                  'fallback_model': fallback_model}
         with patch.dict(os.environ, {'FREE_TIER_CONFIRMED': 'true', 'GEMINI_API_KEY': 'test',
-                                    'GROQ_FREE_TIER_CONFIRMED': ''}), \
+                                    'GROQ_FREE_TIER_CONFIRMED': 'true' if groq else '',
+                                    'GROQ_API_KEY': 'test-groq' if groq else ''}), \
              patch.object(agent.SESSION, 'post', side_effect=replies) as post, \
              patch.object(agent.time, 'sleep'), patch.object(agent, 'save'):
             try:
@@ -31,6 +33,18 @@ class ModelResilienceTests(unittest.TestCase):
         result, used, sent = self.call_model([Mock(ok=False, status_code=503), self.success()])
         self.assertEqual(result, {'ok': True})
         self.assertEqual((used, sent), (2, 2))
+
+    def test_503_uses_confirmed_free_fallback_within_daily_budget(self):
+        fallback = Mock(ok=True, status_code=200)
+        fallback.json.return_value = {'choices': [{'message': {'content': '{"ok":true}'}}]}
+        result, used, sent = self.call_model(
+            [Mock(ok=False, status_code=503)] * 3 + [fallback],
+            cap=5,
+            fallback_model='llama-3.3-70b-versatile',
+            groq=True,
+        )
+        self.assertEqual(result, {'ok': True})
+        self.assertEqual((used, sent), (4, 4))
 
     def test_repeated_503_stops_after_three_requests(self):
         result, used, sent = self.call_model([Mock(ok=False, status_code=503)] * 3)
