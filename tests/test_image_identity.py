@@ -67,6 +67,42 @@ class ImageIdentityTests(unittest.TestCase):
         self.assertEqual(get.call_count, 2)
         self.assertEqual(models.call.call_count, 1)
 
+    def test_biography_search_skips_portraits_without_identity_metadata(self):
+        def page(title, description, index):
+            return {'title': title, 'index': index, 'imageinfo': [{
+                'url': 'https://upload.wikimedia.org/' + str(index) + '.jpg',
+                'thumburl': 'https://thumb.wikimedia.org/' + str(index) + '.jpg',
+                'descriptionurl': 'https://commons.wikimedia.org/wiki/' + str(index),
+                'extmetadata': {key: {'value': value} for key, value in {
+                    'LicenseShortName': 'Public domain',
+                    'Artist': 'NASA',
+                    'LicenseUrl': 'https://creativecommons.org/publicdomain/mark/1.0/',
+                    'ImageDescription': description,
+                }.items()},
+            }]}
+
+        catalog = Mock()
+        catalog.json.return_value = {'query': {'pages': {
+            '1': page('File:NASA computing group.jpg', 'NASA computing group portrait', 1),
+            '2': page('File:Dorothy Vaughan NASA.jpg', 'Dorothy Vaughan, NASA mathematician', 2),
+        }}}
+        photos = [
+            Mock(ok=True, content=b'first portrait', headers={'Content-Type': 'image/jpeg'}),
+            Mock(ok=True, content=b'second portrait', headers={'Content-Type': 'image/jpeg'}),
+        ]
+        models = Mock()
+        models.call.side_effect = [
+            {'clean': True, 'relevant': True, 'authentic_portrait': True, 'alt': 'Grupo de NASA'},
+            {'clean': True, 'relevant': True, 'authentic_portrait': True, 'alt': 'Retrato de Dorothy Vaughan'},
+        ]
+        with patch.object(agent.SESSION, 'get', side_effect=[catalog, *photos]) as get:
+            result = agent.commons_image(
+                'Dorothy Vaughan', 'Biografías', models, subject='Dorothy Vaughan')
+
+        self.assertEqual(result['url'], 'https://thumb.wikimedia.org/2.jpg')
+        self.assertEqual(models.call.call_count, 2)
+        self.assertEqual(get.call_count, 3)
+
     def test_investigation_evidence_is_not_generic_editorial_stock(self):
         self.assertFalse(editorial_photo_allowed({'source_url': 'https://commons.wikimedia.org/wiki/File:EFTA00002522_-_Server.jpg'}))
         self.assertTrue(editorial_photo_allowed({'source_url': 'https://commons.wikimedia.org/wiki/File:Cellular_base_station.jpg'}))

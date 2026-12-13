@@ -535,7 +535,9 @@ def commons_image(query, category, models, subject=None, excluded_images=None, m
         excluded_images = set()
     words = query.split()
     queries = [(query, 3)]
-    if category != 'Biografías' and len(words) > 1:
+    if category == 'Biografías':
+        queries.extend([(query + ' portrait', 6), (query + ' photograph', 6)])
+    elif len(words) > 1:
         concrete = next((word for word in words if word.lower() in
             ['laptop', 'computer', 'server', 'smartwatch', 'robot', 'chip', 'bank',
              'office', 'laboratory', 'telescope', 'satellite']), words[0])
@@ -586,8 +588,10 @@ def commons_image(query, category, models, subject=None, excluded_images=None, m
                 excluded_images.update(image_keys(candidate) | {'sha256:' + image_sha})
                 continue
             if category == 'Biografías':
-                require(review.get('authentic_portrait') is True, 'Retrato no confirmado')
-                require(normalized(topic) in normalized(plain('ImageDescription') + ' ' + page['title']), 'Metadatos no identifican al personaje')
+                if (review.get('authentic_portrait') is not True
+                        or normalized(topic) not in normalized(plain('ImageDescription') + ' ' + page['title'])):
+                    excluded_images.update(image_keys(candidate) | {'sha256:' + image_sha})
+                    continue
             author = plain('Artist')
             license_url = plain('LicenseUrl') or {'CC0': 'https://creativecommons.org/publicdomain/zero/1.0/', 'Public domain': 'https://creativecommons.org/publicdomain/mark/1.0/'}.get(license_name, '')
             require(author and license_url, 'Crédito o licencia de Commons incompletos')
@@ -788,7 +792,8 @@ def select_image(topic, category, article, sources, models, excluded):
         for index, candidate_query in enumerate(queries):
             try:
                 image = commons_image(candidate_query, category, models, subject=topic,
-                                      excluded_images=skip, max_reviews=3 if index == 0 else 2)
+                                      excluded_images=skip,
+                                      max_reviews=6 if category == 'Biografías' else 3 if index == 0 else 2)
                 break
             except (ModelUnavailable, BudgetExhausted):
                 raise
