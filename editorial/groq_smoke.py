@@ -48,14 +48,19 @@ def main():
                 'model': model,
                 'messages': [{'role': 'user', 'content': 'Responde solo con el objeto JSON {"ok":true}.'}],
                 'response_format': {'type': 'json_object'},
-                'max_tokens': 32,
-                'temperature': 0,
+                'max_completion_tokens': 64,
             },
         )
     except requests.RequestException:
         raise SystemExit('No se pudo conectar con Groq; se omitieron detalles sensibles')
     if not response.ok:
-        raise SystemExit('Groq rechazó la comprobación (HTTP ' + str(response.status_code) + ')')
+        try:
+            error = response.json().get('error', {}).get('message', '')
+        except (ValueError, AttributeError):
+            error = ''
+        safe_error = str(error).replace(api_key, '[redacted]').replace('\n', ' ')[:300]
+        detail = ': ' + safe_error if safe_error else ''
+        raise SystemExit('Groq rechazó la comprobación (HTTP ' + str(response.status_code) + ')' + detail)
     try:
         content = response.json()['choices'][0]['message']['content']
         result = json.loads(content)
