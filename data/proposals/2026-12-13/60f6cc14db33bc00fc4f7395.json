@@ -1,0 +1,107 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Richard Hamming: trayectoria y contribuciones en matemáticas y computación",
+    "lead": "Richard Hamming fue un matemático y científico de la computación estadounidense, reconocido fundamentalmente por el desarrollo de los códigos de detección y corrección de errores que llevan su apellido, así como por su labor en la informática y la docencia.",
+    "person": "Richard Hamming",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "11 de febrero de 1915"
+      },
+      {
+        "label": "Lugar",
+        "value": "Chicago, Illinois, Estados Unidos"
+      },
+      {
+        "label": "Formación",
+        "value": "Licenciatura en Matemáticas (Universidad de Chicago), Maestría (Universidad de Nebraska) y Doctorado (Universidad de Illinois en Urbana-Champaign)"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Invención de los códigos de Hamming para la detección y corrección de errores en computadoras"
+      },
+      {
+        "label": "Proyectos",
+        "value": "Proyecto Manhattan y departamentos de investigación en Bell Telephone Laboratories"
+      },
+      {
+        "label": "Actualización",
+        "value": "Enero de 2012"
+      }
+    ],
+    "image_query": "historic computer server room",
+    "sections": [
+      {
+        "heading": "Formación académica y primeros años",
+        "paragraphs": [
+          "Richard Wesley Hamming nació en Chicago el 11 de febrero de 1915. Desde su etapa escolar destacó en el área matemática y cursó sus estudios superiores en diversas instituciones del medio oeste estadounidense. Obtuvo su título de grado en la Universidad de Chicago en 1937, completó su maestría en la Universidad de Nebraska en 1939 y se doctoró en matemáticas en la Universidad de Illinois en Urbana-Champaign en 1942, con una tesis centrada en la teoría de ecuaciones diferenciales lineales bajo la supervisión de Waldemar Trjitzinsky."
+        ]
+      },
+      {
+        "heading": "Participación en el Proyecto Manhattan",
+        "paragraphs": [
+          "Tras un breve paso por la docencia, Hamming se integró en 1945 al Proyecto Manhattan en Los Alamos. Su función principal consistió en supervisar y operar las computadoras IBM empleadas para realizar cálculos esenciales en el desarrollo de la investigación científica del proyecto. Durante esta etapa interactuyó de cerca con destacados físicos de su tiempo y reflexionó sobre la importancia práctica del cálculo numérico frente a enfoques puramente abstractos."
+        ]
+      },
+      {
+        "heading": "Investigación en los Laboratorios Bell",
+        "paragraphs": [
+          "En 1946 se incorporó al departamento de matemáticas de Bell Telephone Laboratories, donde trabajó junto a figuras como Claude Shannon y John Tukey. En este entorno colaborativo realizó contribuciones clave en teoría de la información y sistemas de comunicación. Mantuvo su vinculación con Bell Labs hasta 1976, combinando su labor técnica con la enseñanza universitaria como profesor visitante en instituciones como Stanford y Princeton."
+        ]
+      },
+      {
+        "heading": "Los códigos de Hamming y los fundamentos de la corrección de errores",
+        "paragraphs": [
+          "El trabajo más conocido de Hamming surgió a finales de los años cuarenta a raíz de problemas prácticos con los grandes equipos de cálculo automatizado de la época. Al percatarse de que las computadoras debían ser capaces no solo de detectar fallos en los datos binarios sino también de localizarlos y corregirlos, ideó sistemas basados en la verificación de paridad. Su artículo publicado en 1950 en el Bell System Technical Journal sentó las bases de los códigos detectores y correctores de errores."
+        ]
+      },
+      {
+        "heading": "Reconocimientos y trayectoria docente final",
+        "paragraphs": [
+          "Tras su retiro de Bell Labs en 1976, Hamming se trasladó al Naval Postgraduate School en Monterey, California, donde se dedicó plenamente a la docencia y a la redacción de libros de texto orientados a renovar la enseñanza de la matemática aplicada. A lo largo de su carrera recibió galardones de gran relevancia internacional, entre los que destacan el Premio Turing de la Association for Computing Machinery en 1968, la Medalla Richard W. Hamming del IEEE y el Premio Eduard Rheim en 1996. Falleció en enero de 1998 a los 82 años de edad."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/donald-knuth-algoritmos-ensenanza-y.html"
+    ],
+    "claims": [
+      {
+        "claim": "Richard Wesley Hamming nació el 11 de febrero de 1915 en Chicago, Illinois, Estados Unidos.",
+        "evidence_id": "e-9f756fe3565f-0"
+      },
+      {
+        "claim": "Hamming se doctoró en matemáticas en 1942 en la Universidad de Illinois en Urbana-Champaign.",
+        "evidence_id": "e-9f756fe3565f-0"
+      },
+      {
+        "claim": "En 1945, Hamming se incorporó al Proyecto Manhattan en Los Alamos para operar equipos de computación.",
+        "evidence_id": "e-9f756fe3565f-1865"
+      },
+      {
+        "claim": "Hamming se incorporó a los Laboratorios Bell en 1946 para trabajar en el departamento de matemáticas.",
+        "evidence_id": "e-9f756fe3565f-4724"
+      },
+      {
+        "claim": "El artículo fundamental de Hamming sobre códigos detectores y correctores de errores se publicó en abril de 1950.",
+        "evidence_id": "e-9f756fe3565f-10156"
+      },
+      {
+        "claim": "Hamming recibió el Premio Turing de la Association for Computing Machinery en 1968.",
+        "evidence_id": "e-9f756fe3565f-13965"
+      }
+    ]
+  },
+  "topic": {
+    "person": "Richard Hamming",
+    "title": "Richard Hamming: trayectoria y contribuciones",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming/"
+    ]
+  },
+  "category": "Biografías",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}

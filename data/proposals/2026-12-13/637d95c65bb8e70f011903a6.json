@@ -1,0 +1,106 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Modelos de inteligencia artificial para aliviar la congestión en redes eléctricas",
+    "lead": "El 11 de diciembre de 2026, el equipo de investigación presentó CANOS-PST y CANOS-Switch, dos modelos de aprendizaje automático diseñados para reducir la congestión en las redes de transporte eléctrico en milisegundos mediante la optimización del flujo y la topología.",
+    "person": "",
+    "facts": [],
+    "image_query": "power grid transmission lines transformers",
+    "sections": [
+      {
+        "heading": "Qué ocurrió y por qué importa",
+        "paragraphs": [
+          "El 11 de diciembre de 2026, Google DeepMind dio a conocer dos métodos basados en inteligencia artificial orientados a mitigar la congestión en las redes de energía eléctrica. Los sistemas, denominados CANOS-PST y CANOS-Switch, buscan solucionar un problema cotidiano en el suministro: cuando existe suficiente generación de electricidad, la falta de capacidad en las líneas de transmisión impide trasladarla sin sobrecalentar los cables.",
+          "Tradicionalmente, los operadores recurren a ajustes de última hora en las centrales eléctricas o reducen la producción en un extremo y la aumentan en el otro. Estas medidas suelen resultar costosas. Durante 2025, los gastos asociados a la congestión de la red en Estados Unidos superaron los 17 000 millones de dólares, mientras que en Europa alcanzaron los 8 900 millones de euros en 2024, un impacto económico que los consumidores terminan soportando de forma directa o indirecta."
+        ]
+      },
+      {
+        "heading": "Dos enfoques para una misma red",
+        "paragraphs": [
+          "Las redes eléctricas suelen contar con capacidad desaprovechada en líneas vecinas mientras unas pocas soportan una carga excesiva. Para redirigir el flujo sin modificar costosos planes de generación, los nuevos modelos actúan sobre dos estrategias de control físico: el control de flujo de potencia mediante transformadores desfasadores (PST) y la optimización de la topología abriendo o cerrando interruptores en las subestaciones.",
+          "Mientras que los optimizadores convencionales necesitan resolver complejas ecuaciones físicas de corriente alterna combinadas con múltiples opciones de configuración, los nuevos desarrollos emplean redes neuronales de grafos integradas con un solucionador diferenciable. Esto les permite calcular configuraciones válidas en milisegundos y analizar escenarios que las herramientas tradicionales descartan por su lentitud."
+        ]
+      },
+      {
+        "heading": "Resultados en redes de prueba",
+        "paragraphs": [
+          "En simulaciones realizadas sobre redes sintéticas basadas en infraestructuras de Estados Unidos y datos de competiciones especializadas, CANOS-PST logró recortar las sobrecargas totales en un 31 % en una red con más de mil subestaciones y 29 transformadores desfasadores, operando a una velocidad entre dos y tres órdenes de magnitud superior a los sistemas convencionales.",
+          "Por su parte, CANOS-Switch redujo las sobrecargas en un 21 % en una red de prueba con 15 interruptores, superando a los solucionadores rápidos aproximados y empatando con alternativas más lentas pero precisas. Estas cifras muestran el potencial de los algoritmos para estudiar miles de opciones de configuración antes de tomar decisiones operativas."
+        ],
+        "table": {
+          "caption": "Comparativa de rendimiento en redes sintéticas.",
+          "headers": [
+            "Modelo",
+            "Estrategia",
+            "Reducción de sobrecarga",
+            "Velocidad frente a métodos tradicionales"
+          ],
+          "rows": [
+            [
+              "CANOS-PST",
+              "Transformadores desfasadores",
+              "31 %",
+              "2 a 3 órdenes de magnitud más rápido"
+            ],
+            [
+              "CANOS-Switch",
+              "Interruptores de subestación",
+              "21 %",
+              "Comparable a optimizadores lentos"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Aplicación a corto y largo plazo",
+        "paragraphs": [
+          "A corto plazo, agilizar el tiempo de resolución en las salas de control ayuda a evitar el desperdicio de energía limpia y previene aumentos de costos para los usuarios finales. En una escala temporal más amplia, la tecnología podría facilitar la integración de nuevas plantas solares y eólicas al demostrar en las simulaciones previas que las limitaciones de transmisión no frenarán los proyectos.",
+          "No obstante, los investigadores recuerdan que todavía queda trabajo por delante antes de trasladar la investigación a entornos operativos reales. Las pruebas futuras requerirán evaluar de forma conjunta varios tipos de equipamiento y contar con la validación de expertos en sistemas eléctricos."
+        ]
+      },
+      {
+        "heading": "Perspectivas para la infraestructura eléctrica",
+        "paragraphs": [
+          "La transición energética requiere algo más que generar electricidad renovable; exige modernizar la gestión del transporte de esa energía. Herramientas como las desarrolladas por DeepMind ilustran cómo la inteligencia artificial aplicada a la ingeniería física puede aportar soluciones complementarias a los operadores de red.",
+          "Para seguir profundizando en cómo las nuevas tecnologías transforman la gestión de recursos y la infraestructura energética, es útil consultar análisis especializados sobre la evolución de las redes y su capacidad de adaptación."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/baterias-para-la-red-electrica-el.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-electricidad-de-bajas-emisiones.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google DeepMind presentó los modelos CANOS-PST y CANOS-Switch el 11 de diciembre de 2026.",
+        "evidence_id": "e-114546d63d40-0"
+      },
+      {
+        "claim": "En 2025, los costos de congestión en las redes de Estados Unidos superaron los 17 000 millones de dólares.",
+        "evidence_id": "e-114546d63d40-878"
+      },
+      {
+        "claim": "La gestión europea de congestión alcanzó un estimado de 8 900 millones de euros en 2024.",
+        "evidence_id": "e-114546d63d40-878"
+      },
+      {
+        "claim": "CANOS-PST redujo las sobrecargas totales de línea en un 31 % en una red sintética con más de mil subestaciones y 29 PST.",
+        "evidence_id": "e-114546d63d40-3625"
+      },
+      {
+        "claim": "CANOS-Switch recortó las sobrecargas en un 21 % en una red de prueba con 15 interruptores.",
+        "evidence_id": "e-114546d63d40-3625"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Easing power grid congestion",
+    "sources": [
+      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    ],
+    "date": "2026-12-11T14:59:34+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "source-pointers-v1"
+}
