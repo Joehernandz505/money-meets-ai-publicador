@@ -17,6 +17,29 @@ def main():
     if not model:
         raise SystemExit('No hay modelo Groq configurado')
     try:
+        catalog = requests.get(
+            'https://api.groq.com/openai/v1/models',
+            timeout=30,
+            headers={'Authorization': 'Bearer ' + api_key},
+        )
+    except requests.RequestException:
+        raise SystemExit('No se pudo consultar el catálogo de Groq; se omitieron detalles sensibles')
+    if not catalog.ok:
+        raise SystemExit('Groq rechazó la consulta del catálogo (HTTP ' + str(catalog.status_code) + ')')
+    try:
+        models = {item['id'] for item in catalog.json().get('data', []) if isinstance(item.get('id'), str)}
+    except (ValueError, TypeError):
+        raise SystemExit('El catálogo de Groq devolvió un formato no válido')
+    if model not in models:
+        suggestions = sorted(
+            model_id for model_id in models
+            if any(name in model_id.lower() for name in ('llama', 'gpt-oss', 'qwen'))
+        )
+        raise SystemExit(
+            'El modelo configurado no está en el catálogo actual. Opciones de texto: '
+            + (', '.join(suggestions) if suggestions else 'ninguna disponible')
+        )
+    try:
         response = requests.post(
             'https://api.groq.com/openai/v1/chat/completions',
             timeout=30,
