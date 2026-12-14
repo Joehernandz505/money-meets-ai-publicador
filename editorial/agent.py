@@ -1136,12 +1136,15 @@ def run(mode):
                 require(records and records[-1]['content_sha256'] == hashlib.sha256(post['content'].encode()).hexdigest(), 'Borrador modificado o sin registro')
                 news_date_valid(records[-1]['category'], records[-1].get('news_published_at'), config)
     posts = list(retained)
+    drafted_count = 0
+    published_count = sum(post.get('status') == 'LIVE' for post in posts)
     if blogger:
         for item in prepared:
             category = item['category']
             try:
                 post = blogger.draft(item['article'], category, item['content'], item['key'])
                 posts.append(post)
+                drafted_count += 1
                 record = {'id': post['id'], 'key': item['key'], 'day': day, 'category': category,
                           'news_published_at': item.get('news_published_at'),
                           'content_sha256': hashlib.sha256(post['content'].encode()).hexdigest(),
@@ -1163,6 +1166,7 @@ def run(mode):
                     if p.get('status') == 'DRAFT':
                         require(records and records[-1]['content_sha256'] == hashlib.sha256(p['content'].encode()).hexdigest(), 'Borrador modificado o sin registro: revisar antes de publicar')
                         blogger.publish(p['id'])
+                        published_count += 1
                     else:
                         require(p.get('status') == 'LIVE', 'Estado inesperado; no modificar')
                 except (Blocked, requests.RequestException, KeyError, ValueError, TypeError) as error:
@@ -1170,7 +1174,9 @@ def run(mode):
                         raise
                     failed[category] = 'Publicación no confirmada: ' + type(error).__name__
                     print('Publicación no confirmada: ' + category + ' (' + failed[category] + ')', flush=True)
-    result = {'mode': mode, 'day': day, 'prepared': len(prepared), 'retained': len(retained), 'remote_posts': [p['id'] for p in posts]}
+    result = {'mode': mode, 'day': day, 'prepared': len(prepared), 'retained': len(retained),
+              'drafted': drafted_count, 'published': published_count,
+              'remote_posts': [p['id'] for p in posts]}
     if failed:
         result['incomplete'] = failed
     save('run/result.json', result)
@@ -1218,8 +1224,17 @@ def main():
         print(message)
         return 1
     if incomplete:
-        # Publish what passed, but keep the run red so the missing categories are retried.
-        print('Lote PARCIAL en modo ' + args.mode + '; pendientes: ' + ', '.join(incomplete))
+        result = read('run/result.json')
+        completed = (result.get('published', 0) > 0 if args.mode == 'publish'
+                     else result.get('drafted', 0) > 0 if args.mode == 'draft' else False)
+        if completed:
+            action = 'publicadas' if args.mode == 'publish' else 'guardadas como borrador'
+            print('Lote PARCIAL en modo ' + args.mode + '; ' + str(result.get(
+                'published' if args.mode == 'publish' else 'drafted', 0)) + ' entradas '
+                + action + '; pendientes: ' + ', '.join(incomplete))
+            return 0
+        print('Lote PARCIAL sin entradas completadas en modo ' + args.mode
+              + '; pendientes: ' + ', '.join(incomplete))
         return 1
     print('Lote completado en modo ' + args.mode)
     return 0

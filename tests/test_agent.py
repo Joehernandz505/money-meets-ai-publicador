@@ -274,6 +274,28 @@ class SafetyTests(unittest.TestCase):
             self.assertEqual(len(result['remote_posts']), 4)
             self.assertEqual(blogger.draft.call_count, 4)
             self.assertEqual(blogger.publish.call_count, 4)
+            self.assertEqual(result['published'], 3)
+
+    def test_partial_run_succeeds_only_when_an_entry_was_written(self):
+        import sys
+        from contextlib import redirect_stdout
+        from io import StringIO
+        from editorial import agent
+
+        def invoke(mode, result, incomplete):
+            with tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                def partial_run(_mode):
+                    agent.save('run/result.json', result)
+                    return incomplete
+                with patch.object(agent, 'ROOT', root), patch.object(agent, 'run', side_effect=partial_run), \
+                     patch.object(sys, 'argv', ['editorial.agent', '--mode', mode]), \
+                     redirect_stdout(StringIO()):
+                    return agent.main()
+
+        self.assertEqual(invoke('publish', {'published': 3}, {'Economía': 'budget'}), 0)
+        self.assertEqual(invoke('draft', {'drafted': 2}, {'Economía': 'budget'}), 0)
+        self.assertEqual(invoke('publish', {'published': 0}, {'IA': 'blocked'}), 1)
 
     def test_no_biography_repetition(self):
         self.assertTrue(duplicate('Otra historia', [{'title': 'Tim Berners-Lee: el creador'}], 'Tim Berners Lee'))
