@@ -16,7 +16,7 @@ Las cuatro plantillas existentes se conservan. Herramientas de IA utiliza exacta
 - Exclusión de títulos, personajes y fuentes ya usados, consultando también borradores y entradas programadas en Blogger.
 - Cada categoría se valida de forma independiente: se preparan y publican las que pasan, aunque otra quede pendiente. Si al menos una entrada se publicó, el workflow queda exitoso y reporta las pendientes en el resumen; solo falla si no se completó ninguna. Recuperación por marcadores de categoría/fecha, sin republicar entradas LIVE; los errores por artículo se reportan y no detienen los demás.
 - Evidencia literal, revisión factual automática, fotografía con licencia y atribución. Sin generación de imágenes ni servicios de pago; ante HTTP 429/503 de Gemini puede usarse el respaldo gratuito de Groq, únicamente con su nivel gratuito confirmado.
-- Topes persistentes de 24 llamadas de producción y 32 de validación por día del Pacífico; si falta cuota o evidencia, se aplaza esa categoría y se conserva la publicación de las demás que estén completas.
+- Topes persistentes de 40 intentos de producción y 32 de validación por día del Pacífico. Si falta cuota o evidencia, se aplaza esa categoría y se conserva la publicación de las demás que estén completas. El tope local no amplía la cuota del proveedor ni garantiza cinco publicaciones.
 - Acta inicial de cinco IDs distintos y doble interruptor: approved y ENABLE_PUBLISH. La aprobación histórica de cuatro artículos no habilita cinco.
 
 ## Verificación
