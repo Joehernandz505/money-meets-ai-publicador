@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Asistentes proactivos en ChatGPT: una evolución hacia los agentes autónomos anunciada por OpenAI",
+    "lead": "El 2 de diciembre de 2026, OpenAI anunció la expansión de los asistentes personales proactivos conocidos como puntos en ChatGPT, ampliando su disponibilidad a nuevos planes y regiones geográficas como el Espacio Económico Europeo, el Reino Unido y Suiza.",
+    "person": "",
+    "facts": [],
+    "image_query": "ai assistant software interface",
+    "sections": [
+      {
+        "heading": "Qué son y cómo funcionan los asistentes proactivos",
+        "paragraphs": [
+          "Los asistentes proactivos integrados en herramientas de inteligencia artificial representan un paso significativo al pasar de responder preguntas puntuales a realizar acciones continuas en segundo plano. OpenAI introdujo esta funcionalidad inicialmente en septiembre y, en diciembre de 2026, detalló su despliegue ampliado para que estos sistemas aprendan de las preferencias del usuario y actúen de manera anticipada. Un asistente de este tipo puede revisar calendarios, examinar mensajes recientes y detectar tareas pendientes sin necesidad de una solicitud expresa en cada momento.",
+          "La arquitectura técnica de estos asistentes se apoya en modelos actualizados y conexiones con aplicaciones externas que el usuario decida integrar. Esto permite que el sistema procese contexto de diversas fuentes, como correos electrónicos, calendarios y herramientas de almacenamiento en la nube, para identificar cambios relevantes y proponer soluciones antes de que el problema afecte la productividad diaria de una persona o de un equipo de trabajo."
+        ]
+      },
+      {
+        "heading": "Disponibilidad y acceso en distintos planes",
+        "paragraphs": [
+          "En el anuncio realizado a finales de 2026, la compañía especificó que los asistentes proactivos se incorporaron de forma predeterminada en los espacios de trabajo de ChatGPT Enterprise y quedaron disponibles en los planes Plus, Pro, Business Standard y Business Premium. Asimismo, se amplió la cobertura geográfica para incluir regiones como el Reino Unido, Suiza y los países que conforman el Espacio Económico Europeo.",
+          "Para los equipos empresariales, la empresa estableció un periodo de evaluación sin cargos adicionales hasta enero de 2027, permitiendo a las organizaciones analizar el impacto de estas capacidades antes del inicio de la facturación regular. Esta estrategia busca facilitar la adopción corporativa y permitir que las empresas evalúen la utilidad de los asistentes en tareas rutinarias y de gestión interna."
+        ]
+      },
+      {
+        "heading": "Usos cotidianos y aplicaciones en el ámbito laboral",
+        "paragraphs": [
+          "En la vida diaria, el asistente puede cumplir funciones orientadas al ahorro y la organización, como revisar facturas recurrentes para detectar aumentos inesperados, buscar mejores tarifas en servicios o identificar caídas de precio en productos comprados recientemente para iniciar una solicitud de reembolso con la aprobación previa del usuario. Estas capacidades prácticas están diseñadas para reducir la carga administrativa en tareas repetitivas.",
+          "Dentro de las organizaciones, los asistentes ayudan a los equipos de desarrollo a gestionar informes de errores, actualizar tickets de seguimiento y coordinar flujos de trabajo en plataformas colaborativas. Para los directivos y gestores, el sistema resume hilos de conversación complejos en herramientas como Slack o correo electrónico, ayudando a preparar reuniones y destacando decisiones pendientes de aprobación sin que el usuario deba revisar todo el historial manualmente."
+        ]
+      },
+      {
+        "heading": "Seguridad, integraciones y gestión de compras",
+        "paragraphs": [
+          "Para facilitar la interacción con sitios web y servicios en la nube, la herramienta incorpora opciones de inicio de sesion seguro mediante gestores de contraseñas y un sistema denominado Wallet, desarrollado en asociación con entidades financieras como American Express, Chase, Mastercard y Visa. Este mecanismo permite completar transacciones comerciales mientras los datos reales de las tarjetas de crédito se mantienen protegidos tanto del asistente como del comercio.",
+          "El diseño de seguridad contempla la aprobación manual por parte del usuario antes de ejecutar acciones sensibles, como enviar un mensaje o realizar una compra. Además, la plataforma incluye un centro de privacidad específico para supervisar qué aplicaciones conectadas tienen acceso a los datos y de qué manera se procesa la información en segundo plano."
+        ]
+      },
+      {
+        "heading": "Limitaciones y consideraciones sobre la automatización",
+        "paragraphs": [
+          "A pesar de las ventajas operativas que aportan los asistentes autónomos, existen límites claros en su funcionamiento. La necesidad de contar con la autorización expresa del usuario para gestiones financieras o envíos de mensajes subraya que la herramienta actúa bajo supervisión humana constante. La efectividad del sistema depende de la calidad de la integración con las aplicaciones elegidas y de la exactitud de los datos recuperados.",
+          "Las preguntas abiertas sobre la privacidad de los datos corporativos y la fiabilidad de las acciones automatizadas continúan siendo objeto de evaluación por parte de las empresas que adoptan estas tecnologías. La evolución de estos asistentes dependerá de cómo los proveedores equilibren la proactividad del sistema con los mecanismos de control y seguridad exigidos por los usuarios y las normativas vigentes."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI anunció la expansión de los asistentes proactivos en ChatGPT el 2 de diciembre de 2026.",
+        "evidence_id": "e-a3537de80ca7-0"
+      },
+      {
+        "claim": "Los asistentes proactivos están activados de forma predeterminada en los espacios de trabajo de ChatGPT Enterprise.",
+        "evidence_id": "e-a3537de80ca7-0"
+      },
+      {
+        "claim": "El sistema Wallet fue desarrollado en asociación con American Express, Chase, Mastercard y Visa.",
+        "evidence_id": "e-a3537de80ca7-6663"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Bringing dots to more people in ChatGPT",
+    "sources": [
+      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    ],
+    "date": "2026-12-02T00:00:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

@@ -1,0 +1,235 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Modelos de aprendizaje automático para aliviar la congestión en redes eléctricas",
+    "lead": "La congestión en las redes eléctricas limita el transporte de energía y encarece las operaciones. Para solucionar este problema en milisegundos, un equipo de investigación de Google DeepMind introdujo el 11 de diciembre de 2026 dos nuevos modelos de aprendizaje automático denominados CANOS-PST y CANOS-Switch.",
+    "person": "",
+    "facts": [],
+    "image_query": "power grid transformer station",
+    "sections": [
+      {
+        "heading": "El desafío de la congestión y los costos operativos",
+        "paragraphs": [
+          "A medida que aumenta la demanda de electricidad, las redes de distribución enfrentan un límite operativo importante: la capacidad de transmisión. Aunque existan suficientes plantas de generación para satisfacer el consumo, las líneas eléctricas solo pueden transportar una cantidad determinada de energía antes de empezar a sobrecalentarse y poner en riesgo la seguridad de toda la infraestructura.",
+          "Para evitar fallos graves, los operadores tradicionales deben recurrir a medidas correctivas como recortar o ajustar la producción de las plantas eléctricas. Estas intervenciones de última hora resultan sumamente costosas para el sector y terminan afectando a los consumidores finales a través de las facturas de electricidad o de las tarifas de suministro contratadas.",
+          "Los registros económicos muestran la magnitud del problema en los sistemas actuales. Durante el año 2025, los costos asociados exclusivamente con la congestión de la red eléctrica en Estados Unidos superaron los diecisiete mil millones de dólares, mientras que en Europa la gestión de este mismo inconveniente alcanzó una cifra estimada en ocho mil nueve millones de euros."
+        ]
+      },
+      {
+        "heading": "Soluciones basadas en inteligencia artificial en milisegundos",
+        "paragraphs": [
+          "Para superar las limitaciones de los métodos convencionales, que suelen ser demasiado lentos para la operación diaria, los nuevos modelos CANOS-PST y CANOS-Switch buscan rutas alternativas para la electricidad casi al instante. Su funcionamiento se basa en aprovechar la capacidad que a menudo queda desaprovechada en líneas vecinas mientras otras pocas registran sobrecargas.",
+          "El desarrollo se enfoca en dos estrategias fundamentales de control físico en las redes. Por un lado, CANOS-PST utiliza transformadores desfasadores para gobernar la cantidad de energía que circula por cada línea específica. Por otro lado, CANOS-Switch gestiona la optimización de la topología mediante interruptores automáticos dentro de las subestaciones.",
+          "A diferencia de las herramientas tradicionales que deben resolver complejas ecuaciones de corriente alterna junto a múltiples configuraciones posibles de forma muy lenta, estos nuevos modelos basados en redes neuronales de grafos calculan soluciones viables en apenas milisegundos y sin necesidad de modificar la generación de energía."
+        ]
+      },
+      {
+        "heading": "Resultados en pruebas de simulación y redes sintéticas",
+        "paragraphs": [
+          "Los investigadores evaluaron el rendimiento de ambos sistemas mediante pruebas rigurosas utilizando conjuntos de datos sintéticos modelados a partir de redes de transmisión reales en Estados Unidos y datos procedentes de competiciones especializadas en optimización de infraestructuras energéticas.",
+          "En una red sintética a gran escala que contaba con más de un millar de subestaciones, miles de líneas y veintinueve transformadores desfasadores, el modelo CANOS-PST logró reducir las sobrecargas totales en las líneas un treinta y uno por ciento, igualando la efectividad de un optimizador tradicional pero operando entre dos y tres órdenes de magnitud más rápido.",
+          "En cuanto a la variante para interruptores, probada en una red equipada con quince dispositivos, CANOS-Switch disminuyó las sobrecargas un veintiún por ciento. Este resultado duplica el rendimiento de un solucionador aproximado rápido y se sitúa al mismo nivel que un optimizador convencional detallado pero mucho más lento."
+        ]
+      },
+      {
+        "heading": "Implicaciones a corto y largo plazo para las energías limpias",
+        "paragraphs": [
+          "La reducción en los tiempos de cálculo transforma radicalmente las capacidades operativas de las salas de control. En el corto plazo, los operadores disponen de una herramienta eficaz para despejar los cuellos de botella diarios sin desperdiciar energía limpia ni incrementar los gastos operativos para los usuarios residenciales o industriales.",
+          "En una perspectiva de largo plazo, agilizar estos procesos facilita la integración masiva de fuentes renovables como la energía solar o eólica. Con frecuencia, los proyectos de nuevos parques enfrentan trabas burocráticas y técnicas ante el temor de saturar las líneas existentes, un obstáculo que los nuevos algoritmos ayudan a sortear.",
+          "Mediante simulaciones avanzadas, las empresas planificadoras pueden examinar con mayor rapidez si una propuesta de instalación limpia puede acomodarse mediante una supervisión cuidadosa del hardware físico, destapando aquella capacidad oculta que las metodologías informáticas clásicas no alcanzaban a procesar a tiempo."
+        ]
+      },
+      {
+        "heading": "Próximos pasos hacia la operación en entornos reales",
+        "paragraphs": [
+          "A pesar de los avances logrados en entornos simulados, los creadores de la tecnología señalan que todavía queda un trayecto significativo antes de trasladar estos algoritmos a las salas de control reales. Hasta el momento, ambos modelos regulan de manera independiente los transformadores y los interruptores, mientras que los centros operativos reales requieren coordinar múltiples equipos simultáneamente.",
+          "El siguiente paso natural en la investigación consiste en extender la aproximación arquitectónica para gestionar de forma conjunta otros controles adicionales de la red eléctrica. De esta manera se buscará exprimir al máximo la eficiencia de las líneas de transporte existentes antes de acometer costosas ampliaciones físicas.",
+          "Antes de su despliegue definitivo, las herramientas requerirán evaluaciones exhaustivas por parte de expertos en el dominio energético, combinando pruebas fuera de línea y comparaciones rigurosas frente a la operación diaria con el fin de garantizar una transición segura y fiable hacia redes más limpias."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/baterias-para-la-red-electrica-el.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-electricidad-de-bajas-emisiones.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google DeepMind introdujo los modelos CANOS-PST y CANOS-Switch el 11 de diciembre de 2026.",
+        "evidence_id": "e-114546d63d40-0",
+        "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "quote": "December 11, 2026 Research Easing power grid congestion The Energy Grids Team Read the CANOS-PST paper Read the CANOS-Switch paper Share Introducing two new methods that help relieve power grid congestion in milliseconds Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch , that could help grid operators relieve power congestion in a fraction of the time traditional tools take. By finding smarter ways to route electricity around bottlenecks, these models could support more affordable, reliable, and clean energy. As demand for electricity grows, power grids face a problem: even when they have enough power to meet demand, they often lack the transmission capacity to route that power where it needs to go. This problem is called congestion: each power line can carry only a limited amount of power, and beyond that limit it begins to overheat. ",
+        "source_start": 0,
+        "source_end": 878
+      },
+      {
+        "claim": "En 2025, los costos de congestión en las redes de Estados Unidos superaron los diecisiete mil millones de dólares.",
+        "evidence_id": "e-114546d63d40-878",
+        "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "quote": "Because even a single overloaded line threatens the safety of the entire grid, operators must take actions, such as cutting or adjusting power plant output, to address congestion. These actions are often costly: in 2025, U.S. grid congestion costs exceeded $17 billion , while European congestion management reached an estimated €8.9 billion in 2024. Unfortunately, consumers often bear these costs either directly through their bills or indirectly through premiums built into supply contracts. In day-to-day operations, operators usually relieve congestion through last-minute adjustments to power generation schedules, turning down generation on one side of a bottleneck and ramping it up on the other. While there are methods to reroute power without this cost, they are often too slow to use in practice. ",
+        "source_start": 878,
+        "source_end": 1687
+      },
+      {
+        "claim": "CANOS-PST redujo las sobrecargas totales de las líneas en un 31% en una red sintética evaluada.",
+        "evidence_id": "e-114546d63d40-3625",
+        "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "quote": "transmission networks and data from the ARPA-E Grid Optimization Competition . On a synthetic network with over a thousand substations, thousands of lines, and 29 PSTs, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer but 2–3 orders of magnitude faster. On a similar network with 15 switches, CANOS-Switch cuts overloads by 21% — more than double a fast approximate solver (10%) and on par with a slower, accurate optimizer (20%) — at similar speedups. These results show that our models could help grid operators by studying thousands of possible scenarios for optimizing PST settings and network topologies, which traditional optimizers are too slow to analyze. Partnering for real-world impact CANOS-PST and CANOS-Switch are part of our growing family of machine learning tools for power grids and build on our CANOS model , which optimizes generator dispatch to lower costs. Moving solve times down to milliseconds changes what grid tools can do. ",
+        "source_start": 3625,
+        "source_end": 4603
+      },
+      {
+        "claim": "CANOS-Switch disminuyó las sobrecargas en un 21% en las pruebas realizadas.",
+        "evidence_id": "e-114546d63d40-3625",
+        "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "quote": "transmission networks and data from the ARPA-E Grid Optimization Competition . On a synthetic network with over a thousand substations, thousands of lines, and 29 PSTs, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer but 2–3 orders of magnitude faster. On a similar network with 15 switches, CANOS-Switch cuts overloads by 21% — more than double a fast approximate solver (10%) and on par with a slower, accurate optimizer (20%) — at similar speedups. These results show that our models could help grid operators by studying thousands of possible scenarios for optimizing PST settings and network topologies, which traditional optimizers are too slow to analyze. Partnering for real-world impact CANOS-PST and CANOS-Switch are part of our growing family of machine learning tools for power grids and build on our CANOS model , which optimizes generator dispatch to lower costs. Moving solve times down to milliseconds changes what grid tools can do. ",
+        "source_start": 3625,
+        "source_end": 4603
+      }
+    ]
+  },
+  "category": "IA",
+  "key": "fa871e1311379a362d241cf7",
+  "sources": [
+    {
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "title": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch — Google DeepMind",
+      "text": "December 11, 2026 Research Easing power grid congestion The Energy Grids Team Read the CANOS-PST paper Read the CANOS-Switch paper Share Introducing two new methods that help relieve power grid congestion in milliseconds Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch , that could help grid operators relieve power congestion in a fraction of the time traditional tools take. By finding smarter ways to route electricity around bottlenecks, these models could support more affordable, reliable, and clean energy. As demand for electricity grows, power grids face a problem: even when they have enough power to meet demand, they often lack the transmission capacity to route that power where it needs to go. This problem is called congestion: each power line can carry only a limited amount of power, and beyond that limit it begins to overheat. Because even a single overloaded line threatens the safety of the entire grid, operators must take actions, such as cutting or adjusting power plant output, to address congestion. These actions are often costly: in 2025, U.S. grid congestion costs exceeded $17 billion , while European congestion management reached an estimated €8.9 billion in 2024. Unfortunately, consumers often bear these costs either directly through their bills or indirectly through premiums built into supply contracts. In day-to-day operations, operators usually relieve congestion through last-minute adjustments to power generation schedules, turning down generation on one side of a bottleneck and ramping it up on the other. While there are methods to reroute power without this cost, they are often too slow to use in practice. With CANOS-PST and CANOS-Switch, we address this tradeoff: in simulations based on realistic networks, our models find routing options in milliseconds—orders of magnitude faster than conventional methods and without relying on costly generation changes. Tackling energy grid congestion Grids often have untapped capacity, where only a few lines are overloaded while headroom remains on neighboring lines. Grid operators can move power onto those uncongested lines using two strategies: power flow control, which steers how much power travels along each transmission line, and topology optimization, which changes how the power grid is connected. Our models focus on steering hardware that implements each approach: phase-shifting transformers (PSTs) for power flow control, and switches that open or close connections within substations for topology optimization. Adjusting a single PST or a switch affects the whole network, and can create wider effects across the grid. Traditional optimizers can trace those effects, but they must solve the physics of alternating current alongside vast combinations of possible settings. Because this process is very slow, operators fall back on expensive generator adjustments even when existing hardware could have cleared the bottleneck. CANOS-PST and CANOS-Switch are physics-constrained models that can solve these optimization problems fast enough for real-world grid scales. Both models take a snapshot of the grid as input, with features like overall layout and the demand and generation at particular points. They then predict physically valid grid control settings — PST settings for CANOS-PST, and open or closed substation switches for CANOS-Switch — by pairing a graph neural network and an embedded differentiable power flow solver, which means they can accurately model and predict how power flows across a network. We tested both models on synthetic datasets modeled on realistic U.S. transmission networks and data from the ARPA-E Grid Optimization Competition . On a synthetic network with over a thousand substations, thousands of lines, and 29 PSTs, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer but 2–3 orders of magnitude faster. On a similar network with 15 switches, CANOS-Switch cuts overloads by 21% — more than double a fast approximate solver (10%) and on par with a slower, accurate optimizer (20%) — at similar speedups. These results show that our models could help grid operators by studying thousands of possible scenarios for optimizing PST settings and network topologies, which traditional optimizers are too slow to analyze. Partnering for real-world impact CANOS-PST and CANOS-Switch are part of our growing family of machine learning tools for power grids and build on our CANOS model , which optimizes generator dispatch to lower costs. Moving solve times down to milliseconds changes what grid tools can do. In the short term, it could help operators clear daily bottlenecks without wasting clean power or increasing costs for consumers. In the long term, this could help open up more renewable energy options by demonstrating they would not be limited by congestion. For example, when planners run simulations to screen new solar or wind farm proposals for congestion, a project that might otherwise be turned down could be accommodated through careful control of PSTs or switches. While traditional methods are too slow for this screening process, CANOS-PST and CANOS-Switch can help uncover that untapped capacity. There is still significant work to move from research to live grid operations. While these two new models control PSTs and switches separately, real control rooms coordinate multiple types of equipment together. Extending this approach to jointly coordinate additional grid controls is a natural next step to unlock even more capacity from existing lines. Before either model can be deployed in control rooms, it must be evaluated by domain experts with rigorous offline testing and comparisons against live operations. We look forward to collaborating with transmission system operators, energy researchers, and the wider power systems community. Together with our work on weather forecasting for energy, we hope these tools open new paths toward reliable, affordable, and clean electricity for everyone. For questions, reach out to: canos-grid-ai@google.com Read the CANOS-PST paper Read the CANOS-Switch paper",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "retrieved_at": "2026-12-14T09:01:51.721623+00:00",
+      "sha256": "b9bc8f383567765f0cb93c02b871817b0a64d3992ca1fad5a7d33004aadfaa41"
+    }
+  ],
+  "image": {
+    "topic": "Easing power grid congestion",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Rostock_Power_Station%2C_SW_view.jpg/1280px-Rostock_Power_Station%2C_SW_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rostock_Power_Station,_SW_view.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Radomianin",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Vista nocturna de una central eléctrica con una gran torre de refrigeración emitiendo vapor y farolas iluminadas en primer plano",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-14T09:02:24.985254+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2021-07-11 10:00:36",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Rostock Power Station, SW view",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Cooling towers in Germany|Automobile light trails in Germany|Taken with Nikon D3500|Steinkohlekraftwerk Rostock|ISO speed rating 100|Featured pictures of architecture in Germany|Self-published work|Information field template with formatting|Featured pictures of Mecklenburg-Vorpommern|Lens focal length 20 mm|2021 in Rostock|Featured pictures with long exposure|Featured pictures by Radomianin|Photographs by Radomianin|Featured pictures of industry buildings|Mecklenburg-Vorpommern photographs taken on 2021-01-15|Long exposure photography in architecture|Night in Rostock|Quality night photography in Mecklenburg-Vorpommern|Diffraction spikes around street lights|F-number f/22|Pictures of the Year/2021 (finalist)|Black, brown, orange, white|Exposure time 208 sec|Featured night photography in Germany",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "quality|featured|poty|potd",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "GPSLatitude": {
+        "value": "54.140154",
+        "source": "commons-desc-page"
+      },
+      "GPSLongitude": {
+        "value": "12.127563",
+        "source": "commons-desc-page"
+      },
+      "GPSMapDatum": {
+        "value": "WGS-84",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Night view of the <a href=\"https://en.wikipedia.org/wiki/Rostock_Power_Station\" class=\"extiw\" title=\"en:Rostock Power Station\">power station</a> in Rostock, Germany in the area of the international seaport: Aperture <span style=\"font-style:italic;font-family:Georgia,serif\">f/</span>22, Exposure time 208 seconds",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "Taken on 15 January 2021, 22:39:11",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Radomianin\" title=\"User:Radomianin\">Radomianin</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "a79d9bf7e14a5de34e9b296a2ed0de35e0510194bf5f10b417f2dce997c5d9bd"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">La congestión en las redes eléctricas limita el transporte de energía y encarece las operaciones. Para solucionar este problema en milisegundos, un equipo de investigación de Google DeepMind introdujo el 11 de diciembre de 2026 dos nuevos modelos de aprendizaje automático denominados CANOS-PST y CANOS-Switch.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Rostock_Power_Station%2C_SW_view.jpg/1280px-Rostock_Power_Station%2C_SW_view.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Vista nocturna de una central eléctrica con una gran torre de refrigeración emitiendo vapor y farolas iluminadas en primer plano\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Radomianin, vía <a href=\"https://commons.wikimedia.org/wiki/File:Rostock_Power_Station,_SW_view.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>El desafío de la congestión y los costos operativos</h2><p>A medida que aumenta la demanda de electricidad, las redes de distribución enfrentan un límite operativo importante: la capacidad de transmisión. Aunque existan suficientes plantas de generación para satisfacer el consumo, las líneas eléctricas solo pueden transportar una cantidad determinada de energía antes de empezar a sobrecalentarse y poner en riesgo la seguridad de toda la infraestructura.</p><p>Para evitar fallos graves, los operadores tradicionales deben recurrir a medidas correctivas como recortar o ajustar la producción de las plantas eléctricas. Estas intervenciones de última hora resultan sumamente costosas para el sector y terminan afectando a los consumidores finales a través de las facturas de electricidad o de las tarifas de suministro contratadas.</p><p>Los registros económicos muestran la magnitud del problema en los sistemas actuales. Durante el año 2025, los costos asociados exclusivamente con la congestión de la red eléctrica en Estados Unidos superaron los diecisiete mil millones de dólares, mientras que en Europa la gestión de este mismo inconveniente alcanzó una cifra estimada en ocho mil nueve millones de euros.</p><h2>Soluciones basadas en inteligencia artificial en milisegundos</h2><p>Para superar las limitaciones de los métodos convencionales, que suelen ser demasiado lentos para la operación diaria, los nuevos modelos CANOS-PST y CANOS-Switch buscan rutas alternativas para la electricidad casi al instante. Su funcionamiento se basa en aprovechar la capacidad que a menudo queda desaprovechada en líneas vecinas mientras otras pocas registran sobrecargas.</p><p>El desarrollo se enfoca en dos estrategias fundamentales de control físico en las redes. Por un lado, CANOS-PST utiliza transformadores desfasadores para gobernar la cantidad de energía que circula por cada línea específica. Por otro lado, CANOS-Switch gestiona la optimización de la topología mediante interruptores automáticos dentro de las subestaciones.</p><p>A diferencia de las herramientas tradicionales que deben resolver complejas ecuaciones de corriente alterna junto a múltiples configuraciones posibles de forma muy lenta, estos nuevos modelos basados en redes neuronales de grafos calculan soluciones viables en apenas milisegundos y sin necesidad de modificar la generación de energía.</p><h2>Resultados en pruebas de simulación y redes sintéticas</h2><p>Los investigadores evaluaron el rendimiento de ambos sistemas mediante pruebas rigurosas utilizando conjuntos de datos sintéticos modelados a partir de redes de transmisión reales en Estados Unidos y datos procedentes de competiciones especializadas en optimización de infraestructuras energéticas.</p><p>En una red sintética a gran escala que contaba con más de un millar de subestaciones, miles de líneas y veintinueve transformadores desfasadores, el modelo CANOS-PST logró reducir las sobrecargas totales en las líneas un treinta y uno por ciento, igualando la efectividad de un optimizador tradicional pero operando entre dos y tres órdenes de magnitud más rápido.</p><p>En cuanto a la variante para interruptores, probada en una red equipada con quince dispositivos, CANOS-Switch disminuyó las sobrecargas un veintiún por ciento. Este resultado duplica el rendimiento de un solucionador aproximado rápido y se sitúa al mismo nivel que un optimizador convencional detallado pero mucho más lento.</p><h2>Implicaciones a corto y largo plazo para las energías limpias</h2><p>La reducción en los tiempos de cálculo transforma radicalmente las capacidades operativas de las salas de control. En el corto plazo, los operadores disponen de una herramienta eficaz para despejar los cuellos de botella diarios sin desperdiciar energía limpia ni incrementar los gastos operativos para los usuarios residenciales o industriales.</p><p>En una perspectiva de largo plazo, agilizar estos procesos facilita la integración masiva de fuentes renovables como la energía solar o eólica. Con frecuencia, los proyectos de nuevos parques enfrentan trabas burocráticas y técnicas ante el temor de saturar las líneas existentes, un obstáculo que los nuevos algoritmos ayudan a sortear.</p><p>Mediante simulaciones avanzadas, las empresas planificadoras pueden examinar con mayor rapidez si una propuesta de instalación limpia puede acomodarse mediante una supervisión cuidadosa del hardware físico, destapando aquella capacidad oculta que las metodologías informáticas clásicas no alcanzaban a procesar a tiempo.</p><h2>Próximos pasos hacia la operación en entornos reales</h2><p>A pesar de los avances logrados en entornos simulados, los creadores de la tecnología señalan que todavía queda un trayecto significativo antes de trasladar estos algoritmos a las salas de control reales. Hasta el momento, ambos modelos regulan de manera independiente los transformadores y los interruptores, mientras que los centros operativos reales requieren coordinar múltiples equipos simultáneamente.</p><p>El siguiente paso natural en la investigación consiste en extender la aproximación arquitectónica para gestionar de forma conjunta otros controles adicionales de la red eléctrica. De esta manera se buscará exprimir al máximo la eficiencia de las líneas de transporte existentes antes de acometer costosas ampliaciones físicas.</p><p>Antes de su despliegue definitivo, las herramientas requerirán evaluaciones exhaustivas por parte de expertos en el dominio energético, combinando pruebas fuera de línea y comparaciones rigurosas frente a la operación diaria con el fin de garantizar una transición segura y fiable hacia redes más limpias.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/\">Easing Power Grid Congestion with CANOS-PST &amp; CANOS-Switch — Google DeepMind</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática; no es una revisión humana independiente. Revisado el 2026-12-14.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/baterias-para-la-red-electrica-el.html\">Baterías para la red eléctrica: el informe de la EIA pone el foco en una infraestructura menos visible</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-electricidad-de-bajas-emisiones.html\">La electricidad de bajas emisiones apunta al 50 % mundial en 2030: la red decide cuánto se aprovecha</a></li></ul></div>",
+  "news_published_at": "2026-12-11T14:59:34+00:00",
+  "pipeline_version": "historical-source-aware-original-content-v3",
+  "policy_sha256": "513fc1a3ed26fa0006b1ad4201dbc2d194a6a6f65856624c100e598e31b18c4c",
+  "validation_sha256": "c122fdb88aa8db7fc89302b59473bb46f31a253e6a41ca2ab1e9b3a4af5fb6cd"
+}
