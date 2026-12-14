@@ -40,7 +40,7 @@
     "2026-12-11": 24,
     "2026-12-12": 23,
     "2026-12-13": 24,
-    "2026-12-14": 17
+    "2026-12-14": 24
   },
   "records": [
     {
@@ -1711,6 +1711,81 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-13T03:49:36.723529+00:00",
         "sha256": "ad6ccbcf8039ecb4707bcf8dea4cd5e2c900626d93b3ff002dcdf77f0502fadd"
+      }
+    },
+    {
+      "id": "2304681444865191869",
+      "key": "fa871e1311379a362d241cf7",
+      "day": "2026-12-14",
+      "category": "IA",
+      "news_published_at": "2026-12-11T14:59:34+00:00",
+      "content_sha256": "c666ac0c216d0dc8dd93747f2f95f96c71609372b1b305638624e0f23b807242",
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "retrieved_at": "2026-12-14T09:01:51.721623+00:00",
+          "sha256": "b9bc8f383567765f0cb93c02b871817b0a64d3992ca1fad5a7d33004aadfaa41"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Rostock_Power_Station%2C_SW_view.jpg/1280px-Rostock_Power_Station%2C_SW_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rostock_Power_Station,_SW_view.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Radomianin",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-14T09:02:24.985254+00:00",
+        "sha256": "a79d9bf7e14a5de34e9b296a2ed0de35e0510194bf5f10b417f2dce997c5d9bd"
+      }
+    },
+    {
+      "id": "8831739383977762671",
+      "key": "8cf2d81f0a5eb7ec38b39440",
+      "day": "2026-12-14",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-02T00:00:00+00:00",
+      "content_sha256": "1dfdc001e15dd902f854d4eab1f722ab34e6711ffad5b092e3d04d7ed98d3600",
+      "sources": [
+        {
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "retrieved_at": "2026-12-14T20:17:04.622924+00:00",
+          "sha256": "0db3756b493a4441c3eb16e08d3c6c46c9e09a8960752614f2686b6f16d2d0ba"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Computer_learning.jpg/1280px-Computer_learning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Computer_learning.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Newfoundlandguy",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-14T20:18:25.936295+00:00",
+        "sha256": "63e18aaf77f8634f219c6791c190996b175cbbf3240f97d36db94ec74b2fd9b2"
+      }
+    },
+    {
+      "id": "4660424698510619242",
+      "key": "052dd478a34ad100585a7abd",
+      "day": "2026-12-14",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-03T17:43:50+00:00",
+      "content_sha256": "c0b86a8812e867cd9da5dcbc6b5140301dec145e6687eb02d806f83b4a631b70",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+          "retrieved_at": "2026-12-14T09:06:22.721550+00:00",
+          "sha256": "2b01ae60fc10d7fa715f9f4311cd73618040054fd9e6e9fc3817ad18ac464cbb"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Integrated_circuit_in_a_removed_package.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Integrated_circuit_in_a_removed_package.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Unknown author Unknown author",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-14T09:07:27.076390+00:00",
+        "sha256": "02211d0919bc1791da10b7f922051dd0ac606ddeeb8b8402e71378aab03eec89"
       }
     }
   ]

@@ -1,0 +1,222 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "La expansión de los asistentes proactivos en ChatGPT",
+    "lead": "El 2 de diciembre de 2026, OpenAI anunció que ampliaba la disponibilidad de sus asistentes proactivos en ChatGPT, conocidos como puntos, a más usuarios y planes. Este artículo analiza el alcance de aquel anuncio, sus funciones documentadas y las condiciones de uso publicadas entonces.",
+    "person": "",
+    "facts": [],
+    "image_query": "computer server rack desk",
+    "sections": [
+      {
+        "heading": "Qué son los asistentes proactivos y cuándo se anunciaron",
+        "paragraphs": [
+          "El 2 de diciembre de 2026, OpenAI dio a conocer una actualización destinada a llevar sus asistentes proactivos a un público más amplio. En la documentación oficial de aquella fecha se explicaba que estos sistemas, denominados puntos, estaban diseñados para encargarse de responsabilidades continuas en la vida cotidiana y en el entorno laboral. A diferencia de las respuestas puntuales de un chat tradicional, el objetivo planteado consistía en aprender qué importa a cada usuario y anticiparse a ciertas necesidades sin requerir una instrucción previa para cada paso.",
+          "En el momento del anuncio, la compañía especificó que la disponibilidad abarcaba globalmente a los planes Plus, Pro, Business Standard y Business Premium, además de quedar habilitados por defecto en el nivel ChatGPT Enterprise. Asimismo, se indicó su expansión geográfica hacia el Espacio Económico Europeo, el Reino Unido y Suiza. Esta medida marcó un cambio en la forma de desplegar funciones avanzadas, buscando integrar la asistencia automatizada directamente en las herramientas de uso diario.",
+          "Para contextualizar el alcance de esta tecnología, resulta útil compararla con sistemas de búsqueda autónoma como los analizados en reflexiones sobre agentes digitales. Mientras un buscador tradicional responde a una consulta directa, un asistente proactivo opera en segundo plano revisando información conectada. No obstante, la vigencia de tarifas, condiciones o disponibilidad exacta descrita en aquella fecha debe verificarse directamente en las actualizaciones posteriores de cada proveedor."
+        ]
+      },
+      {
+        "heading": "Usos cotidianos y profesionales documentados",
+        "paragraphs": [
+          "La documentación publicada por el proveedor en diciembre de 2026 enumeraba diversos casos de uso práctico para los asistentes proactivos. En el ámbito doméstico, se sugería que el sistema podía detectar incrementos inesperados en una factura de internet, buscar alternativas más económicas, comprobar políticas de devolución si un producto bajaba de precio o vigilar la disponibilidad de alojamientos según las preferencias del usuario. Estas tareas requerían la conexión previa con las fuentes de datos y las aplicaciones autorizadas por cada persona.",
+          "Dentro del entorno de trabajo, el anuncio destacaba aplicaciones para distintos perfiles profesionales. Por ejemplo, se mencionaba la capacidad de identificar clientes potenciales durante la noche, preparar borradores de presentaciones, revisar código en busca de errores antes de un lanzamiento o mantener al día el seguimiento de compromisos adquiridos en plataformas de mensajería y correo electrónico. Estas funciones pretendían reducir las tareas administrativas repetitivas.",
+          "Para valorar con rigor estas capacidades, conviene distinguir entre la promesa de automatización y la ejecución real. Un asistente puede redactar un mensaje o preparar un resumen, pero la responsabilidad sobre la decisión final sigue recayendo en la persona usuaria. La evidencia disponible se limita a mostrar qué tipos de tareas se intentaron automatizar en aquella fase de despliegue, sin garantizar un rendimiento idéntico en todos los contextos posibles."
+        ]
+      },
+      {
+        "heading": "Gestión de compras, pagos y herramientas conectadas",
+        "paragraphs": [
+          "Uno de los aspectos técnicos más complejos detallados en el comunicado original se refiere a la capacidad de los asistentes para interactuar con sitios web y completar transacciones. Según la información difundida entonces, con la debida autorización del usuario, el sistema podía utilizar credenciales guardadas en administradores de contraseñas y completar pagos mediante una cartera integrada desarrollada en colaboración con entidades financieras como American Express, Chase, Mastercard y Visa.",
+          "El diseño descrito pretendía mantener los datos reales de la tarjeta protegidos frente al comercio y al propio asistente, requiriendo siempre la revisión y aprobación expresa de cada compra por parte del usuario. Esta función de pago se presentó inicialmente para usuarios de los niveles Plus y Pro ubicados en Estados Unidos, lo que ilustra cómo ciertas capacidades técnicas dependen de acuerdos específicos con pasarelas de pago y normativas locales.",
+          "Además de las transacciones comerciales, la integración con aplicaciones abarcaba calendarios, correo electrónico y almacenamiento en la nube de proveedores como Google, Microsoft o Apple. La analogía editorial más cercana es la de un secretario digital que organiza documentos y avisos, pero que necesita acceso constante a los archivos correctos para no trabajar con información desactualizada o incompleta."
+        ]
+      },
+      {
+        "heading": "Control, privacidad y límites de la automatización",
+        "paragraphs": [
+          "La confianza en un sistema que actúa en segundo plano exige salvaguardas de seguridad muy estrictas. En la presentación de diciembre de 2026, la empresa fabricante señaló que las protecciones de privacidad se habían integrado desde el diseño inicial, acompañadas de un centro de privacidad específico para gestionar permisos y accesos. El objetivo declarado era permitir que las personas comprendieran exactamente qué información consultaba el asistente y qué acciones tenía permiso para realizar.",
+          "A pesar de estas medidas, la automatización plantea interrogantes sobre la supervisión y el riesgo de errores no detectados a tiempo. Si un asistente interpreta mal un plazo de entrega o redacta un mensaje basándose en un correo ambiguo, el resultado puede generar confusiones en el ámbito laboral. Por este motivo, los propios responsables del desarrollo enfatizaron que las acciones más relevantes, como enviar comunicaciones o autorizar pagos, debían permanecer bajo el control directo de un ser humano.",
+          "Este equilibrio entre autonomía y supervisión recuerda a los debates planteados en la adopción de herramientas de inteligencia artificial en la empresa, donde el mayor obstáculo no es abrir una aplicación, sino integrarla con seguridad en los flujos de trabajo existentes. La documentación histórica de OpenAI sirve para entender una etapa concreta del desarrollo de agentes, pero no sustituye la evaluación de riesgos que cada organización debe realizar de forma independiente."
+        ]
+      },
+      {
+        "heading": "Evaluación temporal y consideraciones finales",
+        "paragraphs": [
+          "El anuncio del 2 de diciembre de 2026 incluyó también condiciones específicas sobre los periodos de prueba y los costes asociados. Se indicó que los equipos empresariales en el nivel Enterprise podían probar las funciones sin cargos adicionales hasta el 13 de enero de 2027, momento en el cual comenzaría la facturación según las tarifas vigentes. Este tipo de plazos promocionales refleja la estrategia comercial habitual en el sector del software como servicio para fomentar la adopción de nuevas tecnologías.",
+          "Al revisar esta información con perspectiva editorial, resulta fundamental separar el anuncio comercial de la realidad técnica a largo plazo. Las funciones descritas muestran el estado de desarrollo de los asistentes proactivos a finales de 2026, pero no garantizan que todas las promesas de integración con terceros funcionen sin fricciones en cualquier escenario. La lectura rigurosa de estos acontecimientos exige consultar fuentes actualizadas y comprobar las condiciones vigentes en cada momento.",
+          "En definitiva, la expansión de los puntos en ChatGPT supuso un paso relevante hacia la consolidación de agentes capaces de operar en múltiples aplicaciones y plataformas. La utilidad real de estas herramientas dependerá siempre de la claridad con la que el usuario defina los objetivos y de la prudencia con la que supervise las acciones automatizadas en su vida diaria y profesional."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI anunció la ampliación de los asistentes proactivos en ChatGPT el 2 de diciembre de 2026.",
+        "evidence_id": "e-37cc44e158db-0",
+        "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "quote": "December 2, 2026 Product Bringing dots to more people in ChatGPT Now with ChatGPT Plus, you get a remarkably capable, proactive assistant. Meet your dot (opens in a new window) Share We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise. Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you, get things done your way, and find ways to help before you ask. In everyday life, your dot will: Save you money by catching an unexpected increase in your internet bill and look for a better deal. Notice that a TV you bought a few weeks ago is on sale for $300 cheaper, check the store’s price-match policy, and start a refund request once you approve. ",
+        "source_start": 0,
+        "source_end": 960
+      },
+      {
+        "claim": "Los asistentes proactivos fueron habilitados por defecto en ChatGPT Enterprise y en planes Plus, Pro y Business.",
+        "evidence_id": "e-37cc44e158db-0",
+        "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "quote": "December 2, 2026 Product Bringing dots to more people in ChatGPT Now with ChatGPT Plus, you get a remarkably capable, proactive assistant. Meet your dot (opens in a new window) Share We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise. Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you, get things done your way, and find ways to help before you ask. In everyday life, your dot will: Save you money by catching an unexpected increase in your internet bill and look for a better deal. Notice that a TV you bought a few weeks ago is on sale for $300 cheaper, check the store’s price-match policy, and start a refund request once you approve. ",
+        "source_start": 0,
+        "source_end": 960
+      },
+      {
+        "claim": "La cartera integrada para pagos se desarrolló en asociación con American Express, Chase, Mastercard y Visa.",
+        "evidence_id": "e-37cc44e158db-6663",
+        "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "quote": "Your dot is better at following your instructions and remembering how you like to work. Your dot is also better at knowing when to follow through and when to check in. It’s less likely to ask for permission you’ve already given while still checking with you before taking important actions – so it acts on your terms. We’ve also added new ways to see what your dot is working on, let it check out for you, and reach it throughout your day. Securely log in and check out. Signing into websites on your dot’s cloud computer is now much smoother and more reliable. With your approval, your dot can fill in a login saved in your personal 1Password vault or ChatGPT’s Password Manager. It can also complete a purchase and check out for you with ChatGPT Wallet, which we built in partnership with American Express, Chase, Mastercard, and Visa. You review and approve every purchase, and Wallet keeps your actual card details private from both your dot and the business. ",
+        "source_start": 6663,
+        "source_end": 7627
+      },
+      {
+        "claim": "Los equipos empresariales pudieron probar los asistentes sin cargos adicionales hasta el 13 de enero de 2027.",
+        "evidence_id": "e-37cc44e158db-14227",
+        "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "quote": "” Dan Knox, VP, Engineering - Marketplace, G2 Legora Zendesk Smart Biz IT The Den Webistry G2 Legora Zendesk Smart Biz IT The Den Webistry G2 Getting started with dots Dots are included with ChatGPT Plus, Pro, and Business plans with temporarily extended usage. If your dot needs to start or manage a task in Codex or ChatGPT Work, like analyzing files on your computer, that work counts toward your plan’s usage allowance as usual. Enterprise teams can try dots at no additional charge through January 13, 2027. That gives teams time to evaluate where dots can help, understand what controls your teams need, and plan how to deploy them before billing begins on January 14. 1 Meet your dot (opens in a new window) 2026 ChatGPT Author OpenAI Footnotes 1 ChatGPT Work and Codex threads started by a dot still count toward your existing usage allowances and are billed at your existing rates where applicable. ",
+        "source_start": 14227,
+        "source_end": 15135
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "8cf2d81f0a5eb7ec38b39440",
+  "sources": [
+    {
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "title": "Bringing dots to more people in ChatGPT | OpenAI",
+      "text": "December 2, 2026 Product Bringing dots to more people in ChatGPT Now with ChatGPT Plus, you get a remarkably capable, proactive assistant. Meet your dot (opens in a new window) Share We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise. Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you, get things done your way, and find ways to help before you ask. In everyday life, your dot will: Save you money by catching an unexpected increase in your internet bill and look for a better deal. Notice that a TV you bought a few weeks ago is on sale for $300 cheaper, check the store’s price-match policy, and start a refund request once you approve. Keep an eye out for apartments across websites that match your budget and preferences. Spot a scheduling conflict at the volunteer event you’re organizing and help rearrange shifts. Help you build a website and create a launch video to get your side hustle off the ground, then keep looking for leads as your business grows. At work, that same proactive help means your dot can: Find a promising lead overnight and help you tailor your pitch, update your deck, edit a short demo, and identify a partner who could help you win the deal. Flag a bug that could disrupt your launch and help fix it before your announcement goes out. Keep your sales pipeline moving by tracking what you’ve promised each prospect, flagging deals that go quiet, and drafting follow-ups that pick up where you left off. Your dot spots what needs to be done and helps take care of it, so you can focus on what matters to you. Find ways to save on my bills Keep an eye on my recurring bills and flag any unexpected increases. When you spot one, look into what changed and find ways I could pay less for the same service. Get money back on recent purchases Check receipts in my inbox for things I’ve bought recently that have since dropped in price. See if I’m eligible for a refund or price match, and ask me before starting a request. Keep an eye out for something I’m looking for Ask me what I’m looking for right now, my budget, and what matters most to me. Keep checking across websites and let me know when you find a great match. Help me stay ahead of scheduling conflicts Ask me about an upcoming event or project I’m coordinating. Keep an eye out for logistics updates, and draft any messages needed to get everyone on the same page. Help me get an idea off the ground Ask me about an idea I’ve been wanting to pursue and who I want to reach. Help me build a website and create a short launch video, then keep looking for opportunities to grow it. Find my next opportunity Ask me about my business and the kinds of customers I want to reach. Overnight, find a promising prospect, tailor my pitch deck and demo to their needs, and identify a potential partner who could help me win the deal. Catch issues before a launch Ask me what I’m getting ready to launch and when. Review the latest work for anything that could go wrong, walk through the flow and flag the biggest risks, and help me fix them before launch day. Stay on top of important follow-ups Keep track of what I’ve promised the people I’m working with across email, Slack or Teams, and from meeting notes. Flag conversations that have gone quiet or commitments I’ve given that are coming up, and draft follow-ups that pick up where we left off. If I’ve already followed up, take it off the list. Keep the list fresh. Tell me what needs me today Every weekday morning, check my calendar and recent messages. Tell me what’s changed since yesterday, which decisions are waiting on me, and what you can take off my plate. Get one thing started, like drafting the proposal I promised before today’s client call. Show me today’s brief now. Find ways to save on my bills Keep an eye on my recurring bills and flag any unexpected increases. When you spot one, look into what changed and find ways I could pay less for the same service. Get money back on recent purchases Check receipts in my inbox for things I’ve bought recently that have since dropped in price. See if I’m eligible for a refund or price match, and ask me before starting a request. Keep an eye out for something I’m looking for Ask me what I’m looking for right now, my budget, and what matters most to me. Keep checking across websites and let me know when you find a great match. Help me stay ahead of scheduling conflicts Ask me about an upcoming event or project I’m coordinating. Keep an eye out for logistics updates, and draft any messages needed to get everyone on the same page. Help me get an idea off the ground Ask me about an idea I’ve been wanting to pursue and who I want to reach. Help me build a website and create a short launch video, then keep looking for opportunities to grow it. Find my next opportunity Ask me about my business and the kinds of customers I want to reach. Overnight, find a promising prospect, tailor my pitch deck and demo to their needs, and identify a potential partner who could help me win the deal. Catch issues before a launch Ask me what I’m getting ready to launch and when. Review the latest work for anything that could go wrong, walk through the flow and flag the biggest risks, and help me fix them before launch day. Stay on top of important follow-ups Keep track of what I’ve promised the people I’m working with across email, Slack or Teams, and from meeting notes. Flag conversations that have gone quiet or commitments I’ve given that are coming up, and draft follow-ups that pick up where we left off. If I’ve already followed up, take it off the list. Keep the list fresh. Tell me what needs me today Every weekday morning, check my calendar and recent messages. Tell me what’s changed since yesterday, which decisions are waiting on me, and what you can take off my plate. Get one thing started, like drafting the proposal I promised before today’s client call. Show me today’s brief now. We’re also rolling out an updated mobile experience for all Plus, Pro, and Business users that makes it faster to get to your dot and the parts of ChatGPT you use the most. You can pin your favorite features to the tab bar, and click into the new More tab to discover more of what ChatGPT can do. What’s new in dots Since introducing dots in September ⁠ , we’ve expanded the family of models that power them and made them faster and more reliable. Your dot is better at following your instructions and remembering how you like to work. Your dot is also better at knowing when to follow through and when to check in. It’s less likely to ask for permission you’ve already given while still checking with you before taking important actions – so it acts on your terms. We’ve also added new ways to see what your dot is working on, let it check out for you, and reach it throughout your day. Securely log in and check out. Signing into websites on your dot’s cloud computer is now much smoother and more reliable. With your approval, your dot can fill in a login saved in your personal 1Password vault or ChatGPT’s Password Manager. It can also complete a purchase and check out for you with ChatGPT Wallet, which we built in partnership with American Express, Chase, Mastercard, and Visa. You review and approve every purchase, and Wallet keeps your actual card details private from both your dot and the business. Wallet is available to ChatGPT Plus and Pro users in the U.S. Reach your dot in more places. Today, you can reach your dot in ChatGPT or Slack, call it in ChatGPT or through Apple CarPlay, or text it via iMessage or RCS if you’re an eligible Pro user. Soon, your dot will have its own email address. So you’ll be able to forward a quote in an email and get answers about how it compares to other options, or CC it on a scheduling thread to find a time that works for everyone. We’re also working on letting your dot help you in meetings, to take notes, answer your questions privately or proactively flag issues as the meeting happens, and get started on follow-ups while you’re still talking. See what your dot is working on. Tap your dot’s profile in the ChatGPT app to see what’s in progress across ChatGPT, Slack, and text, and what your dot is keeping an eye on in the background. You can also review recent results and delete tasks you no longer want it to handle. See what your dot is working on and what it’s keeping an eye on in the background. Dots work with the apps and websites you already use Your dot can use context from the apps you choose to connect to spot changes you might have missed and flag them before you ask. You can connect your email and calendar from Google, Microsoft, or iCloud and add Google Drive for your files. Your dot can also draw on information you choose to share through ChatGPT plugins like Health and Finances. It might suggest a better time for a training run when your schedule changes ahead of your first 5K, or flag a subscription that’s quietly gone up in price. We’re working with partners to help your dot take care of everyday tasks. Ask it to book a reservation with OpenTable, order groceries through Instacart, dinner from DoorDash, or restock essentials or find the perfect gift from Walmart, Best Buy, or Shop . At work, your dot can create designs in Figma, pull updates from HubSpot and Atlassian, or upload files to Microsoft Sharepoint or Google Drive. A few of the many apps and websites your dot can use: You can browse the full list of 10,000+ plugins in ChatGPT in the Plugin directory ⁠ (opens in a new window) . We’re also working with more website providers so your dot can use its cloud computer on websites that don’t have a plugin. Your dot, on your terms For an assistant to be truly helpful, you need to feel comfortable trusting it with the things that matter to you. That’s why we’ve built privacy, security, and safety into dots ⁠ from the ground up. As we bring dots to more people, we’ve continued to test and improve the safety protections built into them. We use what we learn from testing to strengthen the safety checks that help dots follow your instructions, such as drafting an email and waiting for your approval to send it. Our dots system card ⁠ (opens in a new window) shares more about how we test these protections. We’re also introducing a new dots Privacy Center ⁠ to make it easier to understand and manage your privacy choices, from what dots can access and do to how your information is used. Dots are powering businesses big and small Dots are now available across all ChatGPT Business seat types, and turned on by default in Enterprise workspaces, giving businesses of every size access to their own proactive assistant that can also function as a teammate across their organization. For small businesses, we’re already seeing owners use dots to run day-to-day operations, strengthen customer relationships, stay on top of business performance, and pursue new business opportunities. Their dots are helping them expand to new locations, bring products to market, develop new offers, and stay ahead of customer needs—while keeping day-to-day work and commitments on track. With dots helping keep the business moving, owners have more capacity to match their ambition—and grow the business they imagined. At larger companies, dots are taking on ongoing responsibilities. Dots are helping engineers keep up with software maintenance. During bug bashes, dots triage reports, run tests, and update Linear tickets so engineers can start on fixes sooner. For finance teams , dots gather each department’s budget and flag discrepancies at month-end, leaving more time to investigate why the numbers don’t match. For launch leads , dots track decisions across teams and draft campaign updates so customer announcements reflect the latest plans. For executives, dots cut through the noise of Slack and email to help them prepare for meetings and flag decisions their teams are waiting on. They pull together what’s changed since the last conversation and research open questions in the background. Leaders can spend the meeting listening and weighing the trade-offs instead of catching up. 1 of 6 “ My dot starts before I wake up. My morning brief tells me who I’m meeting with, what we promised last time and what I need to do today. ” Shane Swanson, GTM Manager, Legora “ My dot probably saves me over an hour a day on the admin that comes with the job—keeping up with email, Slack, and follow-ups. That gives me more room for work I’d otherwise struggle to fit in. It changes what I can say yes to. ” Chinmay Jaju, Director, AI Partnerships, Zendesk “ I’m using dot as my Chief of Staff to triage requests, organize my schedule, keep track of follow-ups, and help coordinate development of SecuriNav, the cybersecurity platform we’re building for small businesses and startups. What I really love is that my busy business-owner brain can dump things on it as they come to mind, and it can work on several things at once without me having to manage every separate chat. ” Shawn Thornton, CEO and Founder, Smart Biz IT “ My dot has been such a game-changer for us at The Den. We have so many things going on at once, and it gives me a heads-up when something gets missed or a deadline is coming up. I don’t have to keep track of it all in my head. ” Chandler Lipe, Founder and CEO, The Den “ My dot flags suspicious links in my emails and calendar invites. That alone has been worth it. Every Monday, it also gives me a short plan for the week so I can see what needs me, what I should hand off, and what’s at risk. As a director, that’s where I get the most value. ” Bryan Ribao, Director of Performance Management, Webistry “ With dots, I can set a goal and let it work. Things get done without me having to babysit every step. I can ask it to investigate a question, gather the context, and come back with results, then decide what makes sense. Dots helps me follow through on work I couldn’t get to before. ” Dan Knox, VP, Engineering - Marketplace, G2 Legora Zendesk Smart Biz IT The Den Webistry G2 Legora Zendesk Smart Biz IT The Den Webistry G2 Getting started with dots Dots are included with ChatGPT Plus, Pro, and Business plans with temporarily extended usage. If your dot needs to start or manage a task in Codex or ChatGPT Work, like analyzing files on your computer, that work counts toward your plan’s usage allowance as usual. Enterprise teams can try dots at no additional charge through January 13, 2027. That gives teams time to evaluate where dots can help, understand what controls your teams need, and plan how to deploy them before billing begins on January 14. 1 Meet your dot (opens in a new window) 2026 ChatGPT Author OpenAI Footnotes 1 ChatGPT Work and Codex threads started by a dot still count toward your existing usage allowances and are billed at your existing rates where applicable. Keep reading View all Meet Skydive Product Dec 14, 2026 Introducing GPT‑6.3 Astra Product Dec 11, 2026 Introducing GPT-6.2 Astra and Sol Product Nov 17, 2026",
+      "published_at": null,
+      "retrieved_at": "2026-12-14T20:17:04.622924+00:00",
+      "sha256": "0db3756b493a4441c3eb16e08d3c6c46c9e09a8960752614f2686b6f16d2d0ba"
+    }
+  ],
+  "image": {
+    "topic": "Bringing dots to more people in ChatGPT",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Computer_learning.jpg/1280px-Computer_learning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Computer_learning.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Newfoundlandguy",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Un grupo de personas usando computadoras en un aula, ilustrando el acceso a la tecnología y la educación digital.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-14T20:18:25.936295+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2022-04-26 14:18:08",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Computer learning",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "People of Ghana|Students|School children|Computers|Learning|People of Africa|Self-published work",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "A child using a computer at a school in Dzogadze, Volta Region, Ghana in 2010",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2010-09-25 10:27:45",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Newfoundlandguy\" title=\"User:Newfoundlandguy\">Newfoundlandguy</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "63e18aaf77f8634f219c6791c190996b175cbbf3240f97d36db94ec74b2fd9b2"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\"><strong>Contexto histórico:</strong> la fuente original se publicó el 2 de diciembre de 2026. Este artículo no es una noticia reciente; la disponibilidad, las condiciones y las características pueden haber cambiado.<br>El 2 de diciembre de 2026, OpenAI anunció que ampliaba la disponibilidad de sus asistentes proactivos en ChatGPT, conocidos como puntos, a más usuarios y planes. Este artículo analiza el alcance de aquel anuncio, sus funciones documentadas y las condiciones de uso publicadas entonces.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Computer_learning.jpg/1280px-Computer_learning.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Un grupo de personas usando computadoras en un aula, ilustrando el acceso a la tecnología y la educación digital.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Newfoundlandguy, vía <a href=\"https://commons.wikimedia.org/wiki/File:Computer_learning.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Qué son los asistentes proactivos y cuándo se anunciaron</h2><p>El 2 de diciembre de 2026, OpenAI dio a conocer una actualización destinada a llevar sus asistentes proactivos a un público más amplio. En la documentación oficial de aquella fecha se explicaba que estos sistemas, denominados puntos, estaban diseñados para encargarse de responsabilidades continuas en la vida cotidiana y en el entorno laboral. A diferencia de las respuestas puntuales de un chat tradicional, el objetivo planteado consistía en aprender qué importa a cada usuario y anticiparse a ciertas necesidades sin requerir una instrucción previa para cada paso.</p><p>En el momento del anuncio, la compañía especificó que la disponibilidad abarcaba globalmente a los planes Plus, Pro, Business Standard y Business Premium, además de quedar habilitados por defecto en el nivel ChatGPT Enterprise. Asimismo, se indicó su expansión geográfica hacia el Espacio Económico Europeo, el Reino Unido y Suiza. Esta medida marcó un cambio en la forma de desplegar funciones avanzadas, buscando integrar la asistencia automatizada directamente en las herramientas de uso diario.</p><p>Para contextualizar el alcance de esta tecnología, resulta útil compararla con sistemas de búsqueda autónoma como los analizados en reflexiones sobre agentes digitales. Mientras un buscador tradicional responde a una consulta directa, un asistente proactivo opera en segundo plano revisando información conectada. No obstante, la vigencia de tarifas, condiciones o disponibilidad exacta descrita en aquella fecha debe verificarse directamente en las actualizaciones posteriores de cada proveedor.</p><h2>Usos cotidianos y profesionales documentados</h2><p>La documentación publicada por el proveedor en diciembre de 2026 enumeraba diversos casos de uso práctico para los asistentes proactivos. En el ámbito doméstico, se sugería que el sistema podía detectar incrementos inesperados en una factura de internet, buscar alternativas más económicas, comprobar políticas de devolución si un producto bajaba de precio o vigilar la disponibilidad de alojamientos según las preferencias del usuario. Estas tareas requerían la conexión previa con las fuentes de datos y las aplicaciones autorizadas por cada persona.</p><p>Dentro del entorno de trabajo, el anuncio destacaba aplicaciones para distintos perfiles profesionales. Por ejemplo, se mencionaba la capacidad de identificar clientes potenciales durante la noche, preparar borradores de presentaciones, revisar código en busca de errores antes de un lanzamiento o mantener al día el seguimiento de compromisos adquiridos en plataformas de mensajería y correo electrónico. Estas funciones pretendían reducir las tareas administrativas repetitivas.</p><p>Para valorar con rigor estas capacidades, conviene distinguir entre la promesa de automatización y la ejecución real. Un asistente puede redactar un mensaje o preparar un resumen, pero la responsabilidad sobre la decisión final sigue recayendo en la persona usuaria. La evidencia disponible se limita a mostrar qué tipos de tareas se intentaron automatizar en aquella fase de despliegue, sin garantizar un rendimiento idéntico en todos los contextos posibles.</p><h2>Gestión de compras, pagos y herramientas conectadas</h2><p>Uno de los aspectos técnicos más complejos detallados en el comunicado original se refiere a la capacidad de los asistentes para interactuar con sitios web y completar transacciones. Según la información difundida entonces, con la debida autorización del usuario, el sistema podía utilizar credenciales guardadas en administradores de contraseñas y completar pagos mediante una cartera integrada desarrollada en colaboración con entidades financieras como American Express, Chase, Mastercard y Visa.</p><p>El diseño descrito pretendía mantener los datos reales de la tarjeta protegidos frente al comercio y al propio asistente, requiriendo siempre la revisión y aprobación expresa de cada compra por parte del usuario. Esta función de pago se presentó inicialmente para usuarios de los niveles Plus y Pro ubicados en Estados Unidos, lo que ilustra cómo ciertas capacidades técnicas dependen de acuerdos específicos con pasarelas de pago y normativas locales.</p><p>Además de las transacciones comerciales, la integración con aplicaciones abarcaba calendarios, correo electrónico y almacenamiento en la nube de proveedores como Google, Microsoft o Apple. La analogía editorial más cercana es la de un secretario digital que organiza documentos y avisos, pero que necesita acceso constante a los archivos correctos para no trabajar con información desactualizada o incompleta.</p><h2>Control, privacidad y límites de la automatización</h2><p>La confianza en un sistema que actúa en segundo plano exige salvaguardas de seguridad muy estrictas. En la presentación de diciembre de 2026, la empresa fabricante señaló que las protecciones de privacidad se habían integrado desde el diseño inicial, acompañadas de un centro de privacidad específico para gestionar permisos y accesos. El objetivo declarado era permitir que las personas comprendieran exactamente qué información consultaba el asistente y qué acciones tenía permiso para realizar.</p><p>A pesar de estas medidas, la automatización plantea interrogantes sobre la supervisión y el riesgo de errores no detectados a tiempo. Si un asistente interpreta mal un plazo de entrega o redacta un mensaje basándose en un correo ambiguo, el resultado puede generar confusiones en el ámbito laboral. Por este motivo, los propios responsables del desarrollo enfatizaron que las acciones más relevantes, como enviar comunicaciones o autorizar pagos, debían permanecer bajo el control directo de un ser humano.</p><p>Este equilibrio entre autonomía y supervisión recuerda a los debates planteados en la adopción de herramientas de inteligencia artificial en la empresa, donde el mayor obstáculo no es abrir una aplicación, sino integrarla con seguridad en los flujos de trabajo existentes. La documentación histórica de OpenAI sirve para entender una etapa concreta del desarrollo de agentes, pero no sustituye la evaluación de riesgos que cada organización debe realizar de forma independiente.</p><h2>Evaluación temporal y consideraciones finales</h2><p>El anuncio del 2 de diciembre de 2026 incluyó también condiciones específicas sobre los periodos de prueba y los costes asociados. Se indicó que los equipos empresariales en el nivel Enterprise podían probar las funciones sin cargos adicionales hasta el 13 de enero de 2027, momento en el cual comenzaría la facturación según las tarifas vigentes. Este tipo de plazos promocionales refleja la estrategia comercial habitual en el sector del software como servicio para fomentar la adopción de nuevas tecnologías.</p><p>Al revisar esta información con perspectiva editorial, resulta fundamental separar el anuncio comercial de la realidad técnica a largo plazo. Las funciones descritas muestran el estado de desarrollo de los asistentes proactivos a finales de 2026, pero no garantizan que todas las promesas de integración con terceros funcionen sin fricciones en cualquier escenario. La lectura rigurosa de estos acontecimientos exige consultar fuentes actualizadas y comprobar las condiciones vigentes en cada momento.</p><p>En definitiva, la expansión de los puntos en ChatGPT supuso un paso relevante hacia la consolidación de agentes capaces de operar en múltiples aplicaciones y plataformas. La utilidad real de estas herramientas dependerá siempre de la claridad con la que el usuario defina los objetivos y de la prudencia con la que supervise las acciones automatizadas en su vida diaria y profesional.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/\">Bringing dots to more people in ChatGPT | OpenAI</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática; no es una revisión humana independiente. Revisado el 2026-12-14.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html\">La IA en la empresa: el salto difícil ocurre después de abrir el chatbot</a></li></ul></div>",
+  "news_published_at": "2026-12-02T00:00:00+00:00",
+  "pipeline_version": "historical-source-aware-original-content-v3",
+  "policy_sha256": "513fc1a3ed26fa0006b1ad4201dbc2d194a6a6f65856624c100e598e31b18c4c",
+  "validation_sha256": "50e6ba74a62fdcf2bc4ae9e7794831b0bf1a288e3c787f4759caf69f9a79002c"
+}

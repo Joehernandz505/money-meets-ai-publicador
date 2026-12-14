@@ -1,45 +1,50 @@
 {
   "article": {
     "blocked": "",
-    "title": "Asistentes proactivos en ChatGPT: una evolución hacia los agentes autónomos anunciada por OpenAI",
-    "lead": "El 2 de diciembre de 2026, OpenAI anunció la expansión de los asistentes personales proactivos conocidos como puntos en ChatGPT, ampliando su disponibilidad a nuevos planes y regiones geográficas como el Espacio Económico Europeo, el Reino Unido y Suiza.",
+    "title": "La expansión de los asistentes proactivos en ChatGPT",
+    "lead": "El 2 de diciembre de 2026, OpenAI anunció que ampliaba la disponibilidad de sus asistentes proactivos en ChatGPT, conocidos como puntos, a más usuarios y planes. Este artículo analiza el alcance de aquel anuncio, sus funciones documentadas y las condiciones de uso publicadas entonces.",
     "person": "",
     "facts": [],
-    "image_query": "ai assistant software interface",
+    "image_query": "computer server rack desk",
     "sections": [
       {
-        "heading": "Qué son y cómo funcionan los asistentes proactivos",
+        "heading": "Qué son los asistentes proactivos y cuándo se anunciaron",
         "paragraphs": [
-          "Los asistentes proactivos integrados en herramientas de inteligencia artificial representan un paso significativo al pasar de responder preguntas puntuales a realizar acciones continuas en segundo plano. OpenAI introdujo esta funcionalidad inicialmente en septiembre y, en diciembre de 2026, detalló su despliegue ampliado para que estos sistemas aprendan de las preferencias del usuario y actúen de manera anticipada. Un asistente de este tipo puede revisar calendarios, examinar mensajes recientes y detectar tareas pendientes sin necesidad de una solicitud expresa en cada momento.",
-          "La arquitectura técnica de estos asistentes se apoya en modelos actualizados y conexiones con aplicaciones externas que el usuario decida integrar. Esto permite que el sistema procese contexto de diversas fuentes, como correos electrónicos, calendarios y herramientas de almacenamiento en la nube, para identificar cambios relevantes y proponer soluciones antes de que el problema afecte la productividad diaria de una persona o de un equipo de trabajo."
+          "El 2 de diciembre de 2026, OpenAI dio a conocer una actualización destinada a llevar sus asistentes proactivos a un público más amplio. En la documentación oficial de aquella fecha se explicaba que estos sistemas, denominados puntos, estaban diseñados para encargarse de responsabilidades continuas en la vida cotidiana y en el entorno laboral. A diferencia de las respuestas puntuales de un chat tradicional, el objetivo planteado consistía en aprender qué importa a cada usuario y anticiparse a ciertas necesidades sin requerir una instrucción previa para cada paso.",
+          "En el momento del anuncio, la compañía especificó que la disponibilidad abarcaba globalmente a los planes Plus, Pro, Business Standard y Business Premium, además de quedar habilitados por defecto en el nivel ChatGPT Enterprise. Asimismo, se indicó su expansión geográfica hacia el Espacio Económico Europeo, el Reino Unido y Suiza. Esta medida marcó un cambio en la forma de desplegar funciones avanzadas, buscando integrar la asistencia automatizada directamente en las herramientas de uso diario.",
+          "Para contextualizar el alcance de esta tecnología, resulta útil compararla con sistemas de búsqueda autónoma como los analizados en reflexiones sobre agentes digitales. Mientras un buscador tradicional responde a una consulta directa, un asistente proactivo opera en segundo plano revisando información conectada. No obstante, la vigencia de tarifas, condiciones o disponibilidad exacta descrita en aquella fecha debe verificarse directamente en las actualizaciones posteriores de cada proveedor."
         ]
       },
       {
-        "heading": "Disponibilidad y acceso en distintos planes",
+        "heading": "Usos cotidianos y profesionales documentados",
         "paragraphs": [
-          "En el anuncio realizado a finales de 2026, la compañía especificó que los asistentes proactivos se incorporaron de forma predeterminada en los espacios de trabajo de ChatGPT Enterprise y quedaron disponibles en los planes Plus, Pro, Business Standard y Business Premium. Asimismo, se amplió la cobertura geográfica para incluir regiones como el Reino Unido, Suiza y los países que conforman el Espacio Económico Europeo.",
-          "Para los equipos empresariales, la empresa estableció un periodo de evaluación sin cargos adicionales hasta enero de 2027, permitiendo a las organizaciones analizar el impacto de estas capacidades antes del inicio de la facturación regular. Esta estrategia busca facilitar la adopción corporativa y permitir que las empresas evalúen la utilidad de los asistentes en tareas rutinarias y de gestión interna."
+          "La documentación publicada por el proveedor en diciembre de 2026 enumeraba diversos casos de uso práctico para los asistentes proactivos. En el ámbito doméstico, se sugería que el sistema podía detectar incrementos inesperados en una factura de internet, buscar alternativas más económicas, comprobar políticas de devolución si un producto bajaba de precio o vigilar la disponibilidad de alojamientos según las preferencias del usuario. Estas tareas requerían la conexión previa con las fuentes de datos y las aplicaciones autorizadas por cada persona.",
+          "Dentro del entorno de trabajo, el anuncio destacaba aplicaciones para distintos perfiles profesionales. Por ejemplo, se mencionaba la capacidad de identificar clientes potenciales durante la noche, preparar borradores de presentaciones, revisar código en busca de errores antes de un lanzamiento o mantener al día el seguimiento de compromisos adquiridos en plataformas de mensajería y correo electrónico. Estas funciones pretendían reducir las tareas administrativas repetitivas.",
+          "Para valorar con rigor estas capacidades, conviene distinguir entre la promesa de automatización y la ejecución real. Un asistente puede redactar un mensaje o preparar un resumen, pero la responsabilidad sobre la decisión final sigue recayendo en la persona usuaria. La evidencia disponible se limita a mostrar qué tipos de tareas se intentaron automatizar en aquella fase de despliegue, sin garantizar un rendimiento idéntico en todos los contextos posibles."
         ]
       },
       {
-        "heading": "Usos cotidianos y aplicaciones en el ámbito laboral",
+        "heading": "Gestión de compras, pagos y herramientas conectadas",
         "paragraphs": [
-          "En la vida diaria, el asistente puede cumplir funciones orientadas al ahorro y la organización, como revisar facturas recurrentes para detectar aumentos inesperados, buscar mejores tarifas en servicios o identificar caídas de precio en productos comprados recientemente para iniciar una solicitud de reembolso con la aprobación previa del usuario. Estas capacidades prácticas están diseñadas para reducir la carga administrativa en tareas repetitivas.",
-          "Dentro de las organizaciones, los asistentes ayudan a los equipos de desarrollo a gestionar informes de errores, actualizar tickets de seguimiento y coordinar flujos de trabajo en plataformas colaborativas. Para los directivos y gestores, el sistema resume hilos de conversación complejos en herramientas como Slack o correo electrónico, ayudando a preparar reuniones y destacando decisiones pendientes de aprobación sin que el usuario deba revisar todo el historial manualmente."
+          "Uno de los aspectos técnicos más complejos detallados en el comunicado original se refiere a la capacidad de los asistentes para interactuar con sitios web y completar transacciones. Según la información difundida entonces, con la debida autorización del usuario, el sistema podía utilizar credenciales guardadas en administradores de contraseñas y completar pagos mediante una cartera integrada desarrollada en colaboración con entidades financieras como American Express, Chase, Mastercard y Visa.",
+          "El diseño descrito pretendía mantener los datos reales de la tarjeta protegidos frente al comercio y al propio asistente, requiriendo siempre la revisión y aprobación expresa de cada compra por parte del usuario. Esta función de pago se presentó inicialmente para usuarios de los niveles Plus y Pro ubicados en Estados Unidos, lo que ilustra cómo ciertas capacidades técnicas dependen de acuerdos específicos con pasarelas de pago y normativas locales.",
+          "Además de las transacciones comerciales, la integración con aplicaciones abarcaba calendarios, correo electrónico y almacenamiento en la nube de proveedores como Google, Microsoft o Apple. La analogía editorial más cercana es la de un secretario digital que organiza documentos y avisos, pero que necesita acceso constante a los archivos correctos para no trabajar con información desactualizada o incompleta."
         ]
       },
       {
-        "heading": "Seguridad, integraciones y gestión de compras",
+        "heading": "Control, privacidad y límites de la automatización",
         "paragraphs": [
-          "Para facilitar la interacción con sitios web y servicios en la nube, la herramienta incorpora opciones de inicio de sesion seguro mediante gestores de contraseñas y un sistema denominado Wallet, desarrollado en asociación con entidades financieras como American Express, Chase, Mastercard y Visa. Este mecanismo permite completar transacciones comerciales mientras los datos reales de las tarjetas de crédito se mantienen protegidos tanto del asistente como del comercio.",
-          "El diseño de seguridad contempla la aprobación manual por parte del usuario antes de ejecutar acciones sensibles, como enviar un mensaje o realizar una compra. Además, la plataforma incluye un centro de privacidad específico para supervisar qué aplicaciones conectadas tienen acceso a los datos y de qué manera se procesa la información en segundo plano."
+          "La confianza en un sistema que actúa en segundo plano exige salvaguardas de seguridad muy estrictas. En la presentación de diciembre de 2026, la empresa fabricante señaló que las protecciones de privacidad se habían integrado desde el diseño inicial, acompañadas de un centro de privacidad específico para gestionar permisos y accesos. El objetivo declarado era permitir que las personas comprendieran exactamente qué información consultaba el asistente y qué acciones tenía permiso para realizar.",
+          "A pesar de estas medidas, la automatización plantea interrogantes sobre la supervisión y el riesgo de errores no detectados a tiempo. Si un asistente interpreta mal un plazo de entrega o redacta un mensaje basándose en un correo ambiguo, el resultado puede generar confusiones en el ámbito laboral. Por este motivo, los propios responsables del desarrollo enfatizaron que las acciones más relevantes, como enviar comunicaciones o autorizar pagos, debían permanecer bajo el control directo de un ser humano.",
+          "Este equilibrio entre autonomía y supervisión recuerda a los debates planteados en la adopción de herramientas de inteligencia artificial en la empresa, donde el mayor obstáculo no es abrir una aplicación, sino integrarla con seguridad en los flujos de trabajo existentes. La documentación histórica de OpenAI sirve para entender una etapa concreta del desarrollo de agentes, pero no sustituye la evaluación de riesgos que cada organización debe realizar de forma independiente."
         ]
       },
       {
-        "heading": "Limitaciones y consideraciones sobre la automatización",
+        "heading": "Evaluación temporal y consideraciones finales",
         "paragraphs": [
-          "A pesar de las ventajas operativas que aportan los asistentes autónomos, existen límites claros en su funcionamiento. La necesidad de contar con la autorización expresa del usuario para gestiones financieras o envíos de mensajes subraya que la herramienta actúa bajo supervisión humana constante. La efectividad del sistema depende de la calidad de la integración con las aplicaciones elegidas y de la exactitud de los datos recuperados.",
-          "Las preguntas abiertas sobre la privacidad de los datos corporativos y la fiabilidad de las acciones automatizadas continúan siendo objeto de evaluación por parte de las empresas que adoptan estas tecnologías. La evolución de estos asistentes dependerá de cómo los proveedores equilibren la proactividad del sistema con los mecanismos de control y seguridad exigidos por los usuarios y las normativas vigentes."
+          "El anuncio del 2 de diciembre de 2026 incluyó también condiciones específicas sobre los periodos de prueba y los costes asociados. Se indicó que los equipos empresariales en el nivel Enterprise podían probar las funciones sin cargos adicionales hasta el 13 de enero de 2027, momento en el cual comenzaría la facturación según las tarifas vigentes. Este tipo de plazos promocionales refleja la estrategia comercial habitual en el sector del software como servicio para fomentar la adopción de nuevas tecnologías.",
+          "Al revisar esta información con perspectiva editorial, resulta fundamental separar el anuncio comercial de la realidad técnica a largo plazo. Las funciones descritas muestran el estado de desarrollo de los asistentes proactivos a finales de 2026, pero no garantizan que todas las promesas de integración con terceros funcionen sin fricciones en cualquier escenario. La lectura rigurosa de estos acontecimientos exige consultar fuentes actualizadas y comprobar las condiciones vigentes en cada momento.",
+          "En definitiva, la expansión de los puntos en ChatGPT supuso un paso relevante hacia la consolidación de agentes capaces de operar en múltiples aplicaciones y plataformas. La utilidad real de estas herramientas dependerá siempre de la claridad con la que el usuario defina los objetivos y de la prudencia con la que supervise las acciones automatizadas en su vida diaria y profesional."
         ]
       }
     ],
@@ -49,16 +54,20 @@
     ],
     "claims": [
       {
-        "claim": "OpenAI anunció la expansión de los asistentes proactivos en ChatGPT el 2 de diciembre de 2026.",
-        "evidence_id": "e-a3537de80ca7-0"
+        "claim": "OpenAI anunció la ampliación de los asistentes proactivos en ChatGPT el 2 de diciembre de 2026.",
+        "evidence_id": "e-37cc44e158db-0"
       },
       {
-        "claim": "Los asistentes proactivos están activados de forma predeterminada en los espacios de trabajo de ChatGPT Enterprise.",
-        "evidence_id": "e-a3537de80ca7-0"
+        "claim": "Los asistentes proactivos fueron habilitados por defecto en ChatGPT Enterprise y en planes Plus, Pro y Business.",
+        "evidence_id": "e-37cc44e158db-0"
       },
       {
-        "claim": "El sistema Wallet fue desarrollado en asociación con American Express, Chase, Mastercard y Visa.",
-        "evidence_id": "e-a3537de80ca7-6663"
+        "claim": "La cartera integrada para pagos se desarrolló en asociación con American Express, Chase, Mastercard y Visa.",
+        "evidence_id": "e-37cc44e158db-6663"
+      },
+      {
+        "claim": "Los equipos empresariales pudieron probar los asistentes sin cargos adicionales hasta el 13 de enero de 2027.",
+        "evidence_id": "e-37cc44e158db-14227"
       }
     ]
   },
