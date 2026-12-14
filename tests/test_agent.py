@@ -7,29 +7,41 @@ from pathlib import Path
 from datetime import datetime, timedelta, timezone
 from unittest.mock import patch, Mock
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
-                             Blogger, slot, official, render, image_for, read, Models, run, news_current,
-                             CATEGORIES, source_identity, discover, verified_topic, commons_image, resolve_source_references, ROOT)
+                             Blogger, slot, official, render, image_for, read, Models, run, news_date_valid,
+                             CATEGORIES, source_identity, discover, verified_topic, commons_image, resolve_source_references,
+                             historical_source, article_word_count, require_article_length, MIN_ARTICLE_WORDS, ROOT)
 from editorial.grounding import catalog as evidence_catalog
 from editorial.layout_drafts import build
 from editorial import apply_draft_corrections
 
 
 class SafetyTests(unittest.TestCase):
-    def test_news_age_boundary_and_missing_provenance(self):
+    def test_news_requires_a_verified_past_date_but_allows_history(self):
         now = datetime(2026, 11, 2, tzinfo=timezone.utc)
         config = {'source_max_age_days': 5}
-        news_current('IA', (now - timedelta(days=5)).isoformat(), config, now)
-        for date in [None, 'invalid', (now - timedelta(days=5, seconds=1)).isoformat(),
-                     (now + timedelta(seconds=1)).isoformat(), '2026-11-01T00:00:00']:
+        news_date_valid('IA', (now - timedelta(days=5)).isoformat(), config, now)
+        news_date_valid('IA', (now - timedelta(days=365)).isoformat(), config, now)
+        for date in [None, 'invalid', (now + timedelta(seconds=1)).isoformat(), '2026-11-03T00:00:00']:
             with self.assertRaises(Blocked):
-                news_current('IA', date, config, now)
+                news_date_valid('IA', date, config, now)
         # Historical biographies are not breaking-news announcements.
-        news_current('Biografías', None, config, now)
+        news_date_valid('Biografías', None, config, now)
 
-    def test_news_ceiling_cannot_exceed_five_days(self):
+    def test_old_news_is_allowed_with_a_verified_original_date(self):
         now = datetime(2026, 11, 2, tzinfo=timezone.utc)
-        with self.assertRaises(Blocked):
-            news_current('Economía', (now - timedelta(days=6)).isoformat(), {'source_max_age_days': 7}, now)
+        old_date = (now - timedelta(days=90)).isoformat()
+        news_date_valid('Economía', old_date, {'source_max_age_days': 7}, now)
+        self.assertTrue(historical_source(old_date, {'source_max_age_days': 5}, now))
+        self.assertFalse(historical_source((now - timedelta(days=1)).isoformat(),
+                                           {'source_max_age_days': 5}, now))
+
+    def test_published_article_minimum_doubles_archived_shortest(self):
+        article = {'lead': 'palabra ' * (MIN_ARTICLE_WORDS - 1)}
+        self.assertEqual(article_word_count(article), MIN_ARTICLE_WORDS - 1)
+        with self.assertRaisesRegex(Blocked, f'mínimo {MIN_ARTICLE_WORDS}'):
+            require_article_length(article)
+        article['lead'] += 'palabra'
+        require_article_length(article)
 
     def test_initial_publish_blocked(self):
         with self.assertRaises(Blocked):
@@ -141,6 +153,7 @@ class SafetyTests(unittest.TestCase):
             return post
         blogger.draft.side_effect = insert
         text = 'literal evidence from the official primary source'
+        long_text = ' '.join(['análisis'] * 600)
         image = {'url': 'https://example.org/i.jpg', 'alt': 'Photo', 'author': 'Author', 'source_url': 'https://example.org/',
                  'license_url': 'https://creativecommons.org/licenses/by/4.0/', 'license': 'CC BY 4.0', 'changes': 'Sin cambios',
                  'reviewed_by': 'test', 'reviewed_at': '2026-11-05'}
@@ -149,7 +162,8 @@ class SafetyTests(unittest.TestCase):
         for i, category in enumerate(CATEGORIES):
             url = 'https://openai.com/source-' + str(i)
             article = {'title': titles[i], 'lead': 'Lead', 'person': 'Grace Hopper' if category == 'Biografías' else '',
-                       'sections': [{'heading': 'Section', 'paragraphs': ['Paragraph']} for _ in range(5)],
+                       'sections': [{'heading': 'Section', 'paragraphs': [long_text if j == 0 else 'Paragraph']}
+                                    for j in range(5)],
                        'claims': [{'claim': 'Fact', 'evidence_id': next(iter(evidence_catalog([{'url': url, 'text': text}])))} for _ in range(3)],
                        'facts': [{'label': 'Dato', 'value': 'Valor'} for _ in range(6)],
                        'related_urls': [e['url'] for e in catalog]}
@@ -267,6 +281,10 @@ class SafetyTests(unittest.TestCase):
         self.assertNotIn('<script>', content)
         self.assertIn('&lt;script&gt;', content)
         self.assertIn('Para seguir entendiendo', content)
+        old_date = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
+        historical = render(a, 'IA', image, [], existing, old_date)
+        self.assertIn('Contexto histórico', historical)
+        self.assertIn('no es una noticia reciente', historical)
         a['related_urls'][0] = 'https://evil.example/'
         with self.assertRaises(Blocked):
             render(a, 'IA', image, [], existing)

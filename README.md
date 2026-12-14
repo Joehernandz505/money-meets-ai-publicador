@@ -2,15 +2,17 @@
 
 Publicador de [Money Meets AI](https://moneymeets-ai.blogspot.com/). Estado actual: [docs/ESTADO.md](docs/ESTADO.md).
 
-**Publicación automática activada: cinco artículos diarios a las 08:17 de Managua, desde el 6 de noviembre de 2026. Cron `17 14 * * *`; ENABLE_PUBLISH=true y FREE_TIER_CONFIRMED=true comprobadas.**
+**Publicación automática activada: cinco categorías diarias, con ejecuciones/reintentos a las 08:17 y 14:17 de Managua.**
 
-El propietario autorizó cinco categorías diarias: IA, Herramientas de IA, Tecnología, Biografías y Economía, a las 08:17 de Managua (cron UTC `17 14 * * *`). Sin redes sociales.
+El propietario autorizó cinco categorías diarias: IA, Herramientas de IA, Tecnología, Biografías y Economía. El horario prepara o reintenta el lote del día sin duplicar artículos ya publicados. Sin redes sociales.
 
 Las cuatro plantillas existentes se conservan. Herramientas de IA utiliza exactamente el HTML de IA. El tema de Blogger mantiene cabecera, firma, fecha, navegación y modos claro/oscuro. Las cinco vistas previas se revisaron con el tema real, con muestras de escritorio/móvil y claro/oscuro.
 
 ## Controles
 
-- RSS oficiales, fuentes originales y noticias con máximo 120 horas; biografías con fechas históricas.
+- RSS oficiales y fuentes originales con fecha verificada. Se priorizan noticias de los últimos cinco días; si no hay ninguna disponible, se permite una fuente anterior no utilizada y se presenta explícitamente como contexto histórico, con la fecha original y sin afirmar vigencia actual sin evidencia. Las biografías usan fechas históricas.
+- Mínimo obligatorio de 586 palabras editoriales (el doble del mínimo de 293 medido en el archivo de 65 artículos). Se excluyen título, afirmaciones internas, fuentes y enlaces relacionados. Los textos deben aportar explicación y análisis propios sustentados, no resúmenes lineales ni paráfrasis; se rechaza el relleno.
+- Se buscan hasta dos fuentes adicionales coincidentes en titulares de feeds oficiales y de editores distintos. La información social puede servir como pista, no como respaldo único; sin evidencia comprobable, se bloquea el tema.
 - Exclusión de títulos, personajes y fuentes ya usados, consultando también borradores y entradas programadas en Blogger.
 - Cinco categorías revisadas antes de insertar; inserción siempre como borrador. Recuperación por marcadores de categoría/fecha, sin republicar entradas LIVE.
 - Evidencia literal, revisión factual automática, fotografía con licencia y atribución. Sin generación de imágenes ni servicios de pago; ante HTTP 429/503 de Gemini puede usarse el respaldo gratuito de Groq, únicamente con su nivel gratuito confirmado.
@@ -30,4 +32,4 @@ Readiness y preflight necesitan los secretos existentes de Blogger; readiness co
 
 El workflow draft-validation consulta la variable real FREE_TIER_CONFIRMED antes de generar y repite el lote para comprobar recuperación. Los borradores de validación del 5 de noviembre se conservan como pruebas; el horario prepara el lote de su propia fecha, sin republicar artículos antiguos. Las 30 pruebas pasan localmente y en GitHub. El lote real de cinco borradores y su recuperación sin duplicados se comprobaron en Actions; los cinco artículos se revisaron contra fuentes y con el tema real de Blogger. La primera ejecución por horario todavía no se ha observado.
 
-Consultar [activación](docs/ACTIVACION.md), [cuotas históricas](docs/CUOTAS.md) y [plantillas originales](docs/PLANTILLAS.md). Las revisiones con IA reducen errores, pero no garantizan veracidad ni constituyen revisión humana independiente.
+Consultar [activación](docs/ACTIVACION.md), [cuotas históricas](docs/CUOTAS.md) y [plantillas originales](docs/PLANTILLAS.md). Los artículos declaran el apoyo sustancial de IA y que no tienen revisión humana independiente. Las comprobaciones automáticas reducen errores, pero no garantizan veracidad ni permiten predecir el resultado de detectores de IA.

@@ -19,8 +19,11 @@ class GroundingTests(unittest.TestCase):
         self.sources = [{'url': 'https://research.google/a',
                          'text': 'The trial enrolled 100 adults.\u00a0No children participated. Café e\u0301. ' * 40}]
         self.pointer = next(iter(catalog(self.sources)))
+        long_paragraph = ' '.join(f'contexto{index}' for index in range(600))
         self.article = {'title': 'Ensayo con adultos', 'lead': 'Entradilla', 'person': '',
-                        'sections': [{'heading': 'Contexto', 'paragraphs': ['Texto.']} for _ in range(5)],
+                        'sections': [{'heading': 'Contexto',
+                                      'paragraphs': [long_paragraph if i == 0 else 'Texto.']}
+                                     for i in range(5)],
                         'claims': [{'claim': 'Participaron 100 adultos.', 'evidence_id': self.pointer}
                                    for _ in range(3)]}
         self.review = {'approved': True, 'coverage_complete': True, 'title_in_spanish': True, 'issues': [],
@@ -222,10 +225,57 @@ class GroundingTests(unittest.TestCase):
 
     def test_original_day_precision_does_not_invent_an_hour(self):
         now = datetime(2026, 11, 7, 18, tzinfo=timezone.utc)
-        agent.news_current('Herramientas de IA', '2026-11-03', {'source_max_age_days': 5}, now)
-        for date in ['2026-11-02', '2026-11-08']:
+        agent.news_date_valid('Herramientas de IA', '2026-11-03', {'source_max_age_days': 5}, now)
+        agent.news_date_valid('Herramientas de IA', '2026-11-02', {'source_max_age_days': 5}, now)
+        for date in ['2026-11-08']:
             with self.assertRaises(agent.Blocked):
-                agent.news_current('Herramientas de IA', date, {'source_max_age_days': 5}, now)
+                agent.news_date_valid('Herramientas de IA', date, {'source_max_age_days': 5}, now)
+
+    def test_discover_falls_back_to_the_newest_unused_historical_topic(self):
+        from email.utils import format_datetime
+        now = datetime.now(timezone.utc)
+        older = format_datetime(now - timedelta(days=45))
+        newer = format_datetime(now - timedelta(days=20))
+        feed = ('<rss><channel>'
+            '<item><title>Historical research update</title><link>https://research.google/older</link><pubDate>' + older + '</pubDate></item>'
+            '<item><title>Earlier AI announcement</title><link>https://research.google/newer</link><pubDate>' + newer + '</pubDate></item>'
+            '</channel></rss>').encode()
+        config = {'feeds': {'IA': ['https://research.google/feed']},
+                  'official_domains': ['research.google'], 'source_max_age_days': 5}
+        with patch.object(agent, 'get_official', return_value=Mock(content=feed)), \
+             patch.object(agent, 'read', side_effect=lambda name: {'records': []} if name == 'data/state.json' else {}):
+            topic = agent.discover('IA', config, [])
+        self.assertEqual(topic['sources'], ['https://research.google/newer'])
+        self.assertTrue(agent.historical_source(topic['date'], config))
+
+    def test_verified_topic_adds_matching_source_from_an_independent_publisher(self):
+        date = datetime.now(timezone.utc).isoformat()
+        primary = {'title': 'Gemini Enterprise agents access', 'sources': ['https://blog.google/primary'],
+                   'date': date}
+        candidates = [
+            primary,
+            {'title': 'Securing access to Gemini Enterprise agents', 'sources': ['https://openai.com/related'],
+             'date': date},
+            {'title': 'Gemini Enterprise agents access explained', 'sources': ['https://research.google/same-publisher'],
+             'date': date},
+            {'title': 'Gemini weather forecasting', 'sources': ['https://openai.com/unrelated'], 'date': date},
+        ]
+        config = {'official_domains': ['blog.google', 'openai.com', 'research.google'],
+                  'publisher_groups': {'google': ['blog.google', 'research.google']},
+                  '_topic_candidates': {'IA': candidates}}
+        source_results = {
+            'https://blog.google/primary': {'url': 'https://blog.google/primary'},
+            'https://openai.com/related': {'url': 'https://openai.com/related'},
+            'https://research.google/same-publisher': {'url': 'https://research.google/same-publisher'},
+        }
+        with patch.object(agent, 'read', return_value={'records': []}), \
+             patch.object(agent, 'discover', return_value=primary), \
+             patch.object(agent, 'source', side_effect=lambda url, _config: source_results[url]) as fetch:
+            topic, sources = agent.verified_topic('IA', config, [])
+        self.assertEqual(topic, primary)
+        self.assertEqual([item['url'] for item in sources],
+                         ['https://blog.google/primary', 'https://openai.com/related'])
+        self.assertEqual(fetch.call_count, 2)
 
     def test_modification_date_never_replaces_original_publication(self):
         from bs4 import BeautifulSoup

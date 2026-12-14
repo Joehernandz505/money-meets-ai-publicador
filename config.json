@@ -65,6 +65,22 @@
     "mit.edu",
     "developers.googleblog.com"
   ],
+  "publisher_groups": {
+    "google": [
+      "blog.google",
+      "research.google",
+      "deepmind.google",
+      "developers.googleblog.com"
+    ],
+    "microsoft": [
+      "microsoft.com",
+      "blogs.microsoft.com"
+    ],
+    "nvidia": [
+      "nvidia.com",
+      "nvidianews.nvidia.com"
+    ]
+  },
   "image_generation_enabled": false,
   "commons_discovery_enabled": true,
   "tool_announcement_terms": [
