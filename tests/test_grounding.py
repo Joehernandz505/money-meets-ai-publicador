@@ -277,6 +277,18 @@ class GroundingTests(unittest.TestCase):
                          ['https://blog.google/primary', 'https://openai.com/related'])
         self.assertEqual(fetch.call_count, 2)
 
+    def test_verified_biography_does_not_require_a_news_date(self):
+        topic = {'title': 'New computer scientist', 'person': 'New computer scientist',
+                 'sources': ['https://mathshistory.st-andrews.ac.uk/Biographies/New/']}
+        source = {'url': topic['sources'][0], 'title': 'Biography', 'text': 'Verified profile'}
+        config = {'official_domains': ['mathshistory.st-andrews.ac.uk'], 'publisher_groups': {}}
+        with patch.object(agent, 'read', return_value={'records': []}), \
+             patch.object(agent, 'discover', return_value=topic), \
+             patch.object(agent, 'source', return_value=source):
+            verified, sources = agent.verified_topic('Biografías', config, [])
+        self.assertEqual(verified, topic)
+        self.assertEqual(sources, [source])
+
     def test_modification_date_never_replaces_original_publication(self):
         from bs4 import BeautifulSoup
         soup = BeautifulSoup('<script type="application/ld+json">'

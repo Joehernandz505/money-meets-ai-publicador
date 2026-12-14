@@ -14,9 +14,9 @@ Las cuatro plantillas existentes se conservan. Herramientas de IA utiliza exacta
 - Mínimo obligatorio de 586 palabras editoriales (el doble del mínimo de 293 medido en el archivo de 65 artículos). Se excluyen título, afirmaciones internas, fuentes y enlaces relacionados. Los textos deben aportar explicación y análisis propios sustentados, no resúmenes lineales ni paráfrasis; se rechaza el relleno.
 - Se buscan hasta dos fuentes adicionales coincidentes en titulares de feeds oficiales y de editores distintos. La información social puede servir como pista, no como respaldo único; sin evidencia comprobable, se bloquea el tema.
 - Exclusión de títulos, personajes y fuentes ya usados, consultando también borradores y entradas programadas en Blogger.
-- Cinco categorías revisadas antes de insertar; inserción siempre como borrador. Recuperación por marcadores de categoría/fecha, sin republicar entradas LIVE.
+- Cada categoría se valida de forma independiente: se preparan y publican las que pasan, aunque otra quede pendiente. Recuperación por marcadores de categoría/fecha, sin republicar entradas LIVE; los errores por artículo se reportan y no detienen los demás.
 - Evidencia literal, revisión factual automática, fotografía con licencia y atribución. Sin generación de imágenes ni servicios de pago; ante HTTP 429/503 de Gemini puede usarse el respaldo gratuito de Groq, únicamente con su nivel gratuito confirmado.
-- Topes persistentes de 24 llamadas de producción y 32 de validación por día del Pacífico; si falta cuota o evidencia el lote se bloquea.
+- Topes persistentes de 24 llamadas de producción y 32 de validación por día del Pacífico; si falta cuota o evidencia, se aplaza esa categoría y se conserva la publicación de las demás que estén completas.
 - Acta inicial de cinco IDs distintos y doble interruptor: approved y ENABLE_PUBLISH. La aprobación histórica de cuatro artículos no habilita cinco.
 
 ## Verificación
