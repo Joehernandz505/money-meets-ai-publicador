@@ -1,0 +1,92 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "El Banco Central Europeo elige el diseño de los próximos billetes de euro",
+    "lead": "El Banco Central Europeo anunció la selección de la propuesta basada en ríos y aves para la próxima serie de billetes de euro, un proceso que incluyó consultas públicas masivas y competiciones continentales antes de su entrada en circulación prevista para la década de 2030.",
+    "person": "",
+    "facts": [
+      {
+        "label": "Anuncio",
+        "value": "14 de diciembre de 2026"
+      },
+      {
+        "label": "Institución",
+        "value": "Banco Central Europeo"
+      },
+      {
+        "label": "Tema elegido",
+        "value": "Ríos y aves: la resiliencia en la diversidad"
+      },
+      {
+        "label": "Diseño",
+        "value": "Atelier Goppel-Toperngpong"
+      }
+    ],
+    "image_query": "euro banknote design sketch",
+    "sections": [
+      {
+        "heading": "Una decisión sobre la identidad visual de la moneda común",
+        "paragraphs": [
+          "El Banco Central Europeo comunicó la elección del diseño que caracterizará a la futura serie de billetes de la moneda única. La propuesta seleccionada lleva por título Ríos y aves: la resiliencia en la diversidad y fue desarrollada por el estudio Atelier Goppel-Toperngpong. Este cambio representa un hito institucional de gran calado, orientado a renovar el aspecto visual de los soportes físicos de pago que utilizan millones de ciudadanos en la eurozona.",
+          "La máxima autoridad monetaria destacó que este proceso busca conectar a las distintas generaciones a través de símbolos compartidos. La elección de elementos naturales como los ríos y las aves pretende reflejar tanto la libertad como el vínculo con el entorno natural, dotando a los valores monetarios de un sentido cultural que va más allá de su función estrictamente transaccional en el mercado europeo."
+        ]
+      },
+      {
+        "heading": "El proceso de selección y la participación ciudadana",
+        "paragraphs": [
+          "La selección del diseño definitivo no surgió de una decisión interna aislada, sino de un concurso a escala de la Unión Europea puesto en marcha en julio de 2026. Tras evaluar diez propuestas iniciales y contar con las conclusiones de un jurado independiente especializado, el Consejo de Gobierno del banco evaluó los resultados de las encuestas públicas realizadas a lo largo del territorio comunitario.",
+          "La participación ciudadana superó las previsiones iniciales gracias a una encuesta en línea abierta que reunió casi diez millones de respuestas, complementada con un estudio representativo de veintiún mil residentes en la eurozona. Las conclusiones de ambos sondeos reflejaron una acogida sumamente positiva del diseño ganador en los diferentes grupos de edad, respaldando la dirección adoptada por las autoridades europeas."
+        ]
+      },
+      {
+        "heading": "Próximas etapas hacia la fabricación y circulación",
+        "paragraphs": [
+          "La selección del diseño marca el inicio de una fase técnica de desarrollo antes de que las propuestas se conviertan en billetes reales aptos para la producción en masa. Esta etapa incluye la integración de tecnologías avanzadas para mejorar la seguridad frente a falsificaciones, así como la optimización de los materiales para lograr procesos de fabricación más sostenibles desde el punto de vista ambiental.",
+          "Las previsiones actuales sitúan la llegada de las primeras denominaciones de la nueva serie a principios de la década de 2030. Hasta entonces, los billetes de las series anteriores mantendrán su validez oficial y seguirán circulando de manera simultánea en el mercado, garantizando que el efectivo continúe siendo un instrumento de pago accesible, seguro y eficiente."
+        ]
+      },
+      {
+        "heading": "Implicaciones para el futuro del dinero físico",
+        "paragraphs": [
+          "Mantener el uso del dinero en efectivo en un entorno cada vez más digitalizado requiere adaptaciones continuas en la seguridad y en la sostenibilidad de los materiales. La actualización de los billetes europeos responde al objetivo de preservar un medio de pago que no dependa de infraestructuras electrónicas y que conserve la confianza de la ciudadanía en las transacciones cotidianas.",
+          "La coexistencia temporal de los billetes antiguos y los nuevos facilitará una transición ordenada que evitará alteraciones en la operativa diaria de los comercios y las entidades financieras. Con este enfoque, el banco emisor busca asegurar que la disponibilidad de billetes siga respondiendo a las necesidades prácticas de la población en toda la región."
+        ]
+      },
+      {
+        "heading": "Contexto y perspectivas de la eurozona",
+        "paragraphs": [
+          "Las decisiones sobre la moneda física se toman en paralelo a la gestión de la política monetaria y los tipos de interés que regulan la estabilidad de precios en el bloque. Mientras los ciudadanos perciben la economía a través de sus gastos diarios, las instituciones financieras equilibran la digitalización de los pagos con la preservación del efectivo como un bien público esencial.",
+          "El informe detallado sobre las encuestas publicado por el organismo emisor ofrece datos adicionales para comprender cómo valora la sociedad los símbolos monetarios. Las futuras actualizaciones informarán sobre el avance del desarrollo técnico y el calendario preciso de acuñación e impresión a medida que se acerque el inicio de la producción."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/el-bce-elevo-sus-tasas-en-septiembre.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html"
+    ],
+    "claims": [
+      {
+        "claim": "El Banco Central Europeo seleccionó el diseño basado en el tema Ríos y aves: la resiliencia en la diversidad para la nueva serie de billetes.",
+        "evidence_id": "e-5b96f824e05d-0"
+      },
+      {
+        "claim": "El diseño seleccionado fue creado por el estudio Atelier Goppel-Toperngpong tras un concurso de ámbito europeo convocado en julio de 2026.",
+        "evidence_id": "e-5b96f824e05d-924"
+      },
+      {
+        "claim": "Las encuestas públicas atrajeron cerca de diez millones de respuestas y las primeras denominaciones se esperan para principios de la década de 2030.",
+        "evidence_id": "e-5b96f824e05d-1684"
+      }
+    ]
+  },
+  "topic": {
+    "title": " ECB selects design for new euro banknotes",
+    "sources": [
+      "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+    ],
+    "date": "2026-12-14T17:40:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}
