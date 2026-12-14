@@ -1108,6 +1108,12 @@ def run(mode):
                 # removing any original remote history or weakening verification.
                 if isinstance(topic, dict):
                     existing.append({'title': topic.get('title', ''), 'source_urls': topic.get('sources', [])})
+            except (KeyError, ValueError, TypeError, requests.RequestException) as error:
+                if not partial:
+                    raise
+                failed[category] = 'Error aislado en categoría: ' + type(error).__name__
+                print('Categoría no completada: ' + category + ' (' + failed[category] + ')', flush=True)
+                break
     # Strict mode: all five categories must pass BEFORE the first remote write.
     # Partial mode: write only what passed, but never an empty batch.
     if partial:
@@ -1129,24 +1135,38 @@ def run(mode):
     posts = list(retained)
     if blogger:
         for item in prepared:
-            post = blogger.draft(item['article'], item['category'], item['content'], item['key'])
-            posts.append(post)
-            record = {'id': post['id'], 'key': item['key'], 'day': day, 'category': item['category'],
-                      'news_published_at': item.get('news_published_at'),
-                      'content_sha256': hashlib.sha256(post['content'].encode()).hexdigest(),
-                      'sources': [{k: s[k] for k in ['url', 'retrieved_at', 'sha256']} for s in item['sources']],
-                      'image': {k: item['image'][k] for k in ['url', 'source_url', 'license', 'license_url', 'author', 'reviewed_by', 'reviewed_at', 'sha256'] if k in item['image']}}
-            state['records'].append(record)
-            save('data/state.json', state)
+            category = item['category']
+            try:
+                post = blogger.draft(item['article'], category, item['content'], item['key'])
+                posts.append(post)
+                record = {'id': post['id'], 'key': item['key'], 'day': day, 'category': category,
+                          'news_published_at': item.get('news_published_at'),
+                          'content_sha256': hashlib.sha256(post['content'].encode()).hexdigest(),
+                          'sources': [{k: s[k] for k in ['url', 'retrieved_at', 'sha256']} for s in item['sources']],
+                          'image': {k: item['image'][k] for k in ['url', 'source_url', 'license', 'license_url', 'author', 'reviewed_by', 'reviewed_at', 'sha256'] if k in item['image']}}
+                state['records'].append(record)
+                save('data/state.json', state)
+            except (Blocked, requests.RequestException, KeyError, ValueError, TypeError) as error:
+                if not partial:
+                    raise
+                failed[category] = 'Borrador no completado: ' + type(error).__name__
+                print('Borrador no completado: ' + category + ' (' + failed[category] + ')', flush=True)
         save('run/blogger-drafts.json', [{'id': p['id'], 'title': p['title'], 'status': p['status']} for p in posts])
         if mode == 'publish':
             for p in posts:
-                if p['status'] == 'DRAFT':
-                    records = [r for r in state['records'] if r['id'] == p['id']]
-                    require(records and records[-1]['content_sha256'] == hashlib.sha256(p['content'].encode()).hexdigest(), 'Borrador modificado o sin registro: revisar antes de publicar')
-                    blogger.publish(p['id'])
-                else:
-                    require(p['status'] == 'LIVE', 'Estado inesperado; no modificar')
+                records = [r for r in state['records'] if r['id'] == p.get('id')]
+                category = records[-1]['category'] if records else 'Categoría desconocida'
+                try:
+                    if p.get('status') == 'DRAFT':
+                        require(records and records[-1]['content_sha256'] == hashlib.sha256(p['content'].encode()).hexdigest(), 'Borrador modificado o sin registro: revisar antes de publicar')
+                        blogger.publish(p['id'])
+                    else:
+                        require(p.get('status') == 'LIVE', 'Estado inesperado; no modificar')
+                except (Blocked, requests.RequestException, KeyError, ValueError, TypeError) as error:
+                    if not partial:
+                        raise
+                    failed[category] = 'Publicación no confirmada: ' + type(error).__name__
+                    print('Publicación no confirmada: ' + category + ' (' + failed[category] + ')', flush=True)
     result = {'mode': mode, 'day': day, 'prepared': len(prepared), 'retained': len(retained), 'remote_posts': [p['id'] for p in posts]}
     if failed:
         result['incomplete'] = failed

@@ -197,6 +197,84 @@ class SafetyTests(unittest.TestCase):
                 blogger.publish.assert_not_called()
                 self.assertEqual(posts[:2], old)
 
+    def test_partial_publish_continues_after_category_key_error(self):
+        from editorial import agent
+        titles = ['La memoria de las máquinas', 'Codex transforma el trabajo diario',
+                  'Comunicaciones cuánticas seguras', 'Grace Hopper y su legado', 'Inflación y decisiones monetarias']
+        blogger = Mock()
+        blogger.refresh_token_expires_in = None
+        blogger.posts.return_value = []
+        blogger.publish.side_effect = [None, Blocked('Blogger temporalmente no disponible'), None, None]
+        posts = []
+        def insert(article, category, content, key):
+            post = {'id': str(len(posts) + 1), 'title': article['title'], 'status': 'DRAFT',
+                    'content': content + '<!-- mma-slot:' + key + ' -->'}
+            posts.append(post)
+            return post
+        blogger.draft.side_effect = insert
+        catalog = [{'title': 'Otro tema', 'url': 'https://moneymeets-ai.blogspot.com/a'},
+                   {'title': 'Segundo tema', 'url': 'https://moneymeets-ai.blogspot.com/b'}]
+        text = 'literal evidence from the official primary source'
+        long_text = ' '.join(['análisis'] * 600)
+        image = {'url': 'https://example.org/i.jpg', 'alt': 'Photo', 'author': 'Author',
+                 'source_url': 'https://example.org/', 'license_url': 'https://creativecommons.org/licenses/by/4.0/',
+                 'license': 'CC BY 4.0', 'changes': 'Sin cambios', 'reviewed_by': 'test',
+                 'reviewed_at': '2026-11-05'}
+        replies = []
+        topics = {}
+        for i, category in enumerate(CATEGORIES):
+            url = 'https://openai.com/source-' + str(i)
+            topics[category] = (
+                {'title': titles[i], 'person': 'Grace Hopper' if category == 'Biografías' else '',
+                 'sources': [url],
+                 'date': datetime.now(timezone.utc).isoformat()},
+                [{'url': url, 'text': text, 'title': 'Official', 'retrieved_at': 'now', 'sha256': 'test'}])
+            if category == 'Biografías':
+                continue
+            article = {'title': titles[i], 'lead': 'Lead',
+                       'person': 'Grace Hopper' if category == 'Biografías' else '',
+                       'sections': [{'heading': 'Section', 'paragraphs': [long_text]} for _ in range(5)],
+                       'claims': [{'claim': 'Fact', 'evidence_id': next(iter(evidence_catalog(
+                           [{'url': url, 'text': text}])))} for _ in range(3)],
+                       'facts': [{'label': 'Dato', 'value': 'Valor'} for _ in range(6)],
+                       'related_urls': [entry['url'] for entry in catalog]}
+            replies.extend([article, {'approved': True, 'coverage_complete': True,
+                                     'title_in_spanish': True, 'issues': [],
+                                     'claim_checks': [{'claim_index': n, 'supported': True}
+                                                      for n in range(3)]}])
+
+        def verified_topic(category, config, existing):
+            if category == 'Biografías':
+                raise KeyError('missing biography field')
+            return topics[category]
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in ['templates', 'evidence', 'editorial']:
+                shutil.copytree(ROOT / name, root / name, ignore=shutil.ignore_patterns('__pycache__'))
+            shutil.copy(ROOT / 'config.json', root / 'config.json')
+            shutil.copy(ROOT / 'validation.json', root / 'validation.json')
+            (root / 'data').mkdir()
+            (root / 'data/existing.json').write_text(json.dumps(catalog), encoding='utf-8')
+            (root / 'data/state.json').write_text('{"calls":{},"records":[]}', encoding='utf-8')
+            with patch.object(agent, 'ROOT', root), patch.object(agent, 'Blogger', return_value=blogger), \
+                 patch.object(agent, 'activation_valid'), patch.object(agent, 'verified_topic', side_effect=verified_topic), \
+                 patch.object(agent, 'image_for', side_effect=lambda topic, category, *args, **kwargs:
+                              dict(image, url='https://example.org/photo-' + str(CATEGORIES.index(category)) + '.jpg')), \
+                 patch.object(agent.Models, 'call', side_effect=replies), \
+                 patch.dict(os.environ, {'ENABLE_PUBLISH': 'true', 'FREE_TIER_CONFIRMED': 'true'}):
+                failed = run('publish')
+
+            result = json.loads((root / 'run/result.json').read_text(encoding='utf-8'))
+            self.assertIn('Biografías', failed)
+            self.assertIn('KeyError', failed['Biografías'])
+            self.assertIn('Herramientas de IA', failed)
+            self.assertIn('Publicación no confirmada', failed['Herramientas de IA'])
+            self.assertEqual(result['prepared'], 4)
+            self.assertEqual(len(result['remote_posts']), 4)
+            self.assertEqual(blogger.draft.call_count, 4)
+            self.assertEqual(blogger.publish.call_count, 4)
+
     def test_no_biography_repetition(self):
         self.assertTrue(duplicate('Otra historia', [{'title': 'Tim Berners-Lee: el creador'}], 'Tim Berners Lee'))
 
