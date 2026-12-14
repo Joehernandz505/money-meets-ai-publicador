@@ -248,6 +248,35 @@ class GroundingTests(unittest.TestCase):
         self.assertEqual(topic['sources'], ['https://research.google/newer'])
         self.assertTrue(agent.historical_source(topic['date'], config))
 
+    def test_verified_topic_adds_matching_source_from_an_independent_publisher(self):
+        date = datetime.now(timezone.utc).isoformat()
+        primary = {'title': 'Gemini Enterprise agents access', 'sources': ['https://blog.google/primary'],
+                   'date': date}
+        candidates = [
+            primary,
+            {'title': 'Securing access to Gemini Enterprise agents', 'sources': ['https://openai.com/related'],
+             'date': date},
+            {'title': 'Gemini Enterprise agents access explained', 'sources': ['https://research.google/same-publisher'],
+             'date': date},
+            {'title': 'Gemini weather forecasting', 'sources': ['https://openai.com/unrelated'], 'date': date},
+        ]
+        config = {'official_domains': ['blog.google', 'openai.com', 'research.google'],
+                  'publisher_groups': {'google': ['blog.google', 'research.google']},
+                  '_topic_candidates': {'IA': candidates}}
+        source_results = {
+            'https://blog.google/primary': {'url': 'https://blog.google/primary'},
+            'https://openai.com/related': {'url': 'https://openai.com/related'},
+            'https://research.google/same-publisher': {'url': 'https://research.google/same-publisher'},
+        }
+        with patch.object(agent, 'read', return_value={'records': []}), \
+             patch.object(agent, 'discover', return_value=primary), \
+             patch.object(agent, 'source', side_effect=lambda url, _config: source_results[url]) as fetch:
+            topic, sources = agent.verified_topic('IA', config, [])
+        self.assertEqual(topic, primary)
+        self.assertEqual([item['url'] for item in sources],
+                         ['https://blog.google/primary', 'https://openai.com/related'])
+        self.assertEqual(fetch.call_count, 2)
+
     def test_modification_date_never_replaces_original_publication(self):
         from bs4 import BeautifulSoup
         soup = BeautifulSoup('<script type="application/ld+json">'

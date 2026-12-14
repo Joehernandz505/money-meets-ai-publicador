@@ -12,6 +12,7 @@ Las cuatro plantillas existentes se conservan. Herramientas de IA utiliza exacta
 
 - RSS oficiales y fuentes originales con fecha verificada. Se priorizan noticias de los últimos cinco días; si no hay ninguna disponible, se permite una fuente anterior no utilizada y se presenta explícitamente como contexto histórico, con la fecha original y sin afirmar vigencia actual sin evidencia. Las biografías usan fechas históricas.
 - Mínimo obligatorio de 586 palabras editoriales (el doble del mínimo de 293 medido en el archivo de 65 artículos). Se excluyen título, afirmaciones internas, fuentes y enlaces relacionados. Los textos deben aportar explicación y análisis propios sustentados, no resúmenes lineales ni paráfrasis; se rechaza el relleno.
+- Se buscan hasta dos fuentes adicionales coincidentes en titulares de feeds oficiales y de editores distintos. La información social puede servir como pista, no como respaldo único; sin evidencia comprobable, se bloquea el tema.
 - Exclusión de títulos, personajes y fuentes ya usados, consultando también borradores y entradas programadas en Blogger.
 - Cinco categorías revisadas antes de insertar; inserción siempre como borrador. Recuperación por marcadores de categoría/fecha, sin republicar entradas LIVE.
 - Evidencia literal, revisión factual automática, fotografía con licencia y atribución. Sin generación de imágenes ni servicios de pago; ante HTTP 429/503 de Gemini puede usarse el respaldo gratuito de Groq, únicamente con su nivel gratuito confirmado.
