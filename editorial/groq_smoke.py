@@ -46,9 +46,11 @@ def main():
             headers={'Authorization': 'Bearer ' + api_key},
             json={
                 'model': model,
-                'messages': [{'role': 'user', 'content': 'Responde solo con el objeto JSON {"ok":true}.'}],
+                'messages': [{'role': 'user', 'content':
+                    'Return exactly this JSON object and nothing else: {"ok": true}'}],
                 'response_format': {'type': 'json_object'},
-                'max_completion_tokens': 64,
+                'temperature': 0,
+                'max_completion_tokens': 512,
             },
         )
     except requests.RequestException:
