@@ -286,9 +286,12 @@ def verified_topic(category, config, existing):
             require(not any(source_identity(s['url']) in used_urls for s in sources),
                     'La fuente redirige a una noticia ya utilizada')
             publishers = {source_publisher(s['url'], config) for s in sources}
-            candidates = config.get('_topic_candidates', {}).get(category, [])
-            topic_time = datetime.fromisoformat(topic['date'] + (
-                'T00:00:00+00:00' if len(topic['date']) == 10 else ''))
+            candidates = (config.get('_topic_candidates', {}).get(category, [])
+                          if category != 'Biografías' else [])
+            topic_time = None
+            if candidates:
+                topic_time = datetime.fromisoformat(topic['date'] + (
+                    'T00:00:00+00:00' if len(topic['date']) == 10 else ''))
             for candidate in sorted(candidates, key=lambda item: item['date'], reverse=True):
                 if len(sources) >= 3:
                     break
