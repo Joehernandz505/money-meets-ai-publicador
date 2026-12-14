@@ -24,7 +24,7 @@ Los cuatro artículos históricos de validación ya están LIVE. No republicarlo
 
 ## Límites y recuperación
 
-Noticias: máximo 120 horas desde la publicación original, también al recuperar un borrador. Biografías: fechas históricas, personas no repetidas. Los anuncios de herramientas se separan de investigación IA mediante términos configurados; fuentes y títulos ya utilizados quedan excluidos entre categorías y en Blogger.
+Se priorizan noticias de los últimos cinco días. Si no hay temas recientes elegibles, se permite usar una noticia anterior con fecha original comprobable, siempre que la fuente y el tema no se hayan usado antes. El artículo se redacta como contexto histórico e incluye un aviso visible con la fecha original; no presenta la información como novedad ni afirma que siga vigente sin evidencia actual. Estas reglas también se aplican al recuperar borradores. Biografías: fechas históricas, personas no repetidas. Los anuncios de herramientas se separan de investigación IA mediante términos configurados; fuentes y títulos ya utilizados quedan excluidos entre categorías y en Blogger.
 
 Se mantienen los techos de 24 llamadas de producción y 32 de validación por día del Pacífico. Son topes, no garantías de completar el lote: si la revisión agota el presupuesto se bloquea. Sin generación de imágenes, respaldo de pago ni búsqueda facturable.
 

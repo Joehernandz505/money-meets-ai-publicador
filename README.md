@@ -2,15 +2,15 @@
 
 Publicador de [Money Meets AI](https://moneymeets-ai.blogspot.com/). Estado actual: [docs/ESTADO.md](docs/ESTADO.md).
 
-**Publicación automática activada: cinco artículos diarios a las 08:17 de Managua, desde el 6 de noviembre de 2026. Cron `17 14 * * *`; ENABLE_PUBLISH=true y FREE_TIER_CONFIRMED=true comprobadas.**
+**Publicación automática activada: cinco categorías diarias, con ejecuciones/reintentos a las 08:17 y 14:17 de Managua.**
 
-El propietario autorizó cinco categorías diarias: IA, Herramientas de IA, Tecnología, Biografías y Economía, a las 08:17 de Managua (cron UTC `17 14 * * *`). Sin redes sociales.
+El propietario autorizó cinco categorías diarias: IA, Herramientas de IA, Tecnología, Biografías y Economía. El horario prepara o reintenta el lote del día sin duplicar artículos ya publicados. Sin redes sociales.
 
 Las cuatro plantillas existentes se conservan. Herramientas de IA utiliza exactamente el HTML de IA. El tema de Blogger mantiene cabecera, firma, fecha, navegación y modos claro/oscuro. Las cinco vistas previas se revisaron con el tema real, con muestras de escritorio/móvil y claro/oscuro.
 
 ## Controles
 
-- RSS oficiales, fuentes originales y noticias con máximo 120 horas; biografías con fechas históricas.
+- RSS oficiales y fuentes originales con fecha verificada. Se priorizan noticias de los últimos cinco días; si no hay ninguna disponible, se permite una fuente anterior no utilizada y se presenta explícitamente como contexto histórico, con la fecha original y sin afirmar vigencia actual sin evidencia. Las biografías usan fechas históricas.
 - Exclusión de títulos, personajes y fuentes ya usados, consultando también borradores y entradas programadas en Blogger.
 - Cinco categorías revisadas antes de insertar; inserción siempre como borrador. Recuperación por marcadores de categoría/fecha, sin republicar entradas LIVE.
 - Evidencia literal, revisión factual automática, fotografía con licencia y atribución. Sin generación de imágenes ni servicios de pago; ante HTTP 429/503 de Gemini puede usarse el respaldo gratuito de Groq, únicamente con su nivel gratuito confirmado.

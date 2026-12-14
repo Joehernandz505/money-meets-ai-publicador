@@ -4,7 +4,7 @@ import hashlib
 import json
 import re
 
-VERSION = 'source-pointers-v1'
+VERSION = 'historical-source-aware-v2'
 
 
 class GroundingError(ValueError):

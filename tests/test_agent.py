@@ -7,29 +7,33 @@ from pathlib import Path
 from datetime import datetime, timedelta, timezone
 from unittest.mock import patch, Mock
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
-                             Blogger, slot, official, render, image_for, read, Models, run, news_current,
-                             CATEGORIES, source_identity, discover, verified_topic, commons_image, resolve_source_references, ROOT)
+                             Blogger, slot, official, render, image_for, read, Models, run, news_date_valid,
+                             CATEGORIES, source_identity, discover, verified_topic, commons_image, resolve_source_references,
+                             historical_source, ROOT)
 from editorial.grounding import catalog as evidence_catalog
 from editorial.layout_drafts import build
 from editorial import apply_draft_corrections
 
 
 class SafetyTests(unittest.TestCase):
-    def test_news_age_boundary_and_missing_provenance(self):
+    def test_news_requires_a_verified_past_date_but_allows_history(self):
         now = datetime(2026, 11, 2, tzinfo=timezone.utc)
         config = {'source_max_age_days': 5}
-        news_current('IA', (now - timedelta(days=5)).isoformat(), config, now)
-        for date in [None, 'invalid', (now - timedelta(days=5, seconds=1)).isoformat(),
-                     (now + timedelta(seconds=1)).isoformat(), '2026-11-01T00:00:00']:
+        news_date_valid('IA', (now - timedelta(days=5)).isoformat(), config, now)
+        news_date_valid('IA', (now - timedelta(days=365)).isoformat(), config, now)
+        for date in [None, 'invalid', (now + timedelta(seconds=1)).isoformat(), '2026-11-03T00:00:00']:
             with self.assertRaises(Blocked):
-                news_current('IA', date, config, now)
+                news_date_valid('IA', date, config, now)
         # Historical biographies are not breaking-news announcements.
-        news_current('Biografías', None, config, now)
+        news_date_valid('Biografías', None, config, now)
 
-    def test_news_ceiling_cannot_exceed_five_days(self):
+    def test_old_news_is_allowed_with_a_verified_original_date(self):
         now = datetime(2026, 11, 2, tzinfo=timezone.utc)
-        with self.assertRaises(Blocked):
-            news_current('Economía', (now - timedelta(days=6)).isoformat(), {'source_max_age_days': 7}, now)
+        old_date = (now - timedelta(days=90)).isoformat()
+        news_date_valid('Economía', old_date, {'source_max_age_days': 7}, now)
+        self.assertTrue(historical_source(old_date, {'source_max_age_days': 5}, now))
+        self.assertFalse(historical_source((now - timedelta(days=1)).isoformat(),
+                                           {'source_max_age_days': 5}, now))
 
     def test_initial_publish_blocked(self):
         with self.assertRaises(Blocked):
@@ -267,6 +271,10 @@ class SafetyTests(unittest.TestCase):
         self.assertNotIn('<script>', content)
         self.assertIn('&lt;script&gt;', content)
         self.assertIn('Para seguir entendiendo', content)
+        old_date = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
+        historical = render(a, 'IA', image, [], existing, old_date)
+        self.assertIn('Contexto histórico', historical)
+        self.assertIn('no es una noticia reciente', historical)
         a['related_urls'][0] = 'https://evil.example/'
         with self.assertRaises(Blocked):
             render(a, 'IA', image, [], existing)
