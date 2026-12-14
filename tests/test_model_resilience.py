@@ -29,7 +29,7 @@ class ModelResilienceTests(unittest.TestCase):
             'content': {'parts': [{'text': '{"ok":true}'}]}}]}
         return reply
 
-    def test_production_budget_allows_40_attempts_and_blocks_the_next(self):
+    def test_production_budget_allows_50_attempts_and_blocks_the_next(self):
         config = agent.read('config.json')
         day = datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
         state = {'calls': {day: 0}}
@@ -41,9 +41,9 @@ class ModelResilienceTests(unittest.TestCase):
                 self.assertEqual(models.call('test'), {'ok': True})
             with self.assertRaises(agent.BudgetExhausted):
                 models.call('test')
-        self.assertEqual(config['max_calls_per_day'], 40)
-        self.assertEqual(state['calls'][day], 40)
-        self.assertEqual(post.call_count, 40)
+        self.assertEqual(config['max_calls_per_day'], 50)
+        self.assertEqual(state['calls'][day], 50)
+        self.assertEqual(post.call_count, 50)
 
     def test_503_retries_once_and_counts_attempts(self):
         result, used, sent = self.call_model([Mock(ok=False, status_code=503), self.success()])
