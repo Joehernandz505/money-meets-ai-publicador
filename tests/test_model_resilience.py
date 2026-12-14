@@ -29,6 +29,22 @@ class ModelResilienceTests(unittest.TestCase):
             'content': {'parts': [{'text': '{"ok":true}'}]}}]}
         return reply
 
+    def test_production_budget_allows_40_attempts_and_blocks_the_next(self):
+        config = agent.read('config.json')
+        day = datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
+        state = {'calls': {day: 0}}
+        with patch.dict(os.environ, {'FREE_TIER_CONFIRMED': 'true', 'GEMINI_API_KEY': 'test'}), \
+             patch.object(agent.SESSION, 'post', return_value=self.success()) as post, \
+             patch.object(agent.time, 'sleep'), patch.object(agent, 'save'):
+            models = agent.Models(config, state)
+            for _ in range(config['max_calls_per_day']):
+                self.assertEqual(models.call('test'), {'ok': True})
+            with self.assertRaises(agent.BudgetExhausted):
+                models.call('test')
+        self.assertEqual(config['max_calls_per_day'], 40)
+        self.assertEqual(state['calls'][day], 40)
+        self.assertEqual(post.call_count, 40)
+
     def test_503_retries_once_and_counts_attempts(self):
         result, used, sent = self.call_model([Mock(ok=False, status_code=503), self.success()])
         self.assertEqual(result, {'ok': True})
