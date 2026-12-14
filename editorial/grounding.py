@@ -4,7 +4,7 @@ import hashlib
 import json
 import re
 
-VERSION = 'historical-source-aware-v2'
+VERSION = 'historical-source-aware-original-content-v3'
 
 
 class GroundingError(ValueError):

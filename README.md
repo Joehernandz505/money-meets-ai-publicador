@@ -11,6 +11,7 @@ Las cuatro plantillas existentes se conservan. Herramientas de IA utiliza exacta
 ## Controles
 
 - RSS oficiales y fuentes originales con fecha verificada. Se priorizan noticias de los últimos cinco días; si no hay ninguna disponible, se permite una fuente anterior no utilizada y se presenta explícitamente como contexto histórico, con la fecha original y sin afirmar vigencia actual sin evidencia. Las biografías usan fechas históricas.
+- Mínimo obligatorio de 586 palabras editoriales (el doble del mínimo de 293 medido en el archivo de 65 artículos). Se excluyen título, afirmaciones internas, fuentes y enlaces relacionados. Los textos deben aportar explicación y análisis propios sustentados, no resúmenes lineales ni paráfrasis; se rechaza el relleno.
 - Exclusión de títulos, personajes y fuentes ya usados, consultando también borradores y entradas programadas en Blogger.
 - Cinco categorías revisadas antes de insertar; inserción siempre como borrador. Recuperación por marcadores de categoría/fecha, sin republicar entradas LIVE.
 - Evidencia literal, revisión factual automática, fotografía con licencia y atribución. Sin generación de imágenes ni servicios de pago; ante HTTP 429/503 de Gemini puede usarse el respaldo gratuito de Groq, únicamente con su nivel gratuito confirmado.
@@ -30,4 +31,4 @@ Readiness y preflight necesitan los secretos existentes de Blogger; readiness co
 
 El workflow draft-validation consulta la variable real FREE_TIER_CONFIRMED antes de generar y repite el lote para comprobar recuperación. Los borradores de validación del 5 de noviembre se conservan como pruebas; el horario prepara el lote de su propia fecha, sin republicar artículos antiguos. Las 30 pruebas pasan localmente y en GitHub. El lote real de cinco borradores y su recuperación sin duplicados se comprobaron en Actions; los cinco artículos se revisaron contra fuentes y con el tema real de Blogger. La primera ejecución por horario todavía no se ha observado.
 
-Consultar [activación](docs/ACTIVACION.md), [cuotas históricas](docs/CUOTAS.md) y [plantillas originales](docs/PLANTILLAS.md). Las revisiones con IA reducen errores, pero no garantizan veracidad ni constituyen revisión humana independiente.
+Consultar [activación](docs/ACTIVACION.md), [cuotas históricas](docs/CUOTAS.md) y [plantillas originales](docs/PLANTILLAS.md). Los artículos declaran el apoyo sustancial de IA y que no tienen revisión humana independiente. Las comprobaciones automáticas reducen errores, pero no garantizan veracidad ni permiten predecir el resultado de detectores de IA.

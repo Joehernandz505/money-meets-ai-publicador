@@ -19,8 +19,11 @@ class GroundingTests(unittest.TestCase):
         self.sources = [{'url': 'https://research.google/a',
                          'text': 'The trial enrolled 100 adults.\u00a0No children participated. Café e\u0301. ' * 40}]
         self.pointer = next(iter(catalog(self.sources)))
+        long_paragraph = ' '.join(f'contexto{index}' for index in range(600))
         self.article = {'title': 'Ensayo con adultos', 'lead': 'Entradilla', 'person': '',
-                        'sections': [{'heading': 'Contexto', 'paragraphs': ['Texto.']} for _ in range(5)],
+                        'sections': [{'heading': 'Contexto',
+                                      'paragraphs': [long_paragraph if i == 0 else 'Texto.']}
+                                     for i in range(5)],
                         'claims': [{'claim': 'Participaron 100 adultos.', 'evidence_id': self.pointer}
                                    for _ in range(3)]}
         self.review = {'approved': True, 'coverage_complete': True, 'title_in_spanish': True, 'issues': [],

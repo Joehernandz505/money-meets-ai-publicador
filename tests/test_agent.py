@@ -9,7 +9,7 @@ from unittest.mock import patch, Mock
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
                              Blogger, slot, official, render, image_for, read, Models, run, news_date_valid,
                              CATEGORIES, source_identity, discover, verified_topic, commons_image, resolve_source_references,
-                             historical_source, ROOT)
+                             historical_source, article_word_count, require_article_length, MIN_ARTICLE_WORDS, ROOT)
 from editorial.grounding import catalog as evidence_catalog
 from editorial.layout_drafts import build
 from editorial import apply_draft_corrections
@@ -34,6 +34,14 @@ class SafetyTests(unittest.TestCase):
         self.assertTrue(historical_source(old_date, {'source_max_age_days': 5}, now))
         self.assertFalse(historical_source((now - timedelta(days=1)).isoformat(),
                                            {'source_max_age_days': 5}, now))
+
+    def test_published_article_minimum_doubles_archived_shortest(self):
+        article = {'lead': 'palabra ' * (MIN_ARTICLE_WORDS - 1)}
+        self.assertEqual(article_word_count(article), MIN_ARTICLE_WORDS - 1)
+        with self.assertRaisesRegex(Blocked, f'mínimo {MIN_ARTICLE_WORDS}'):
+            require_article_length(article)
+        article['lead'] += 'palabra'
+        require_article_length(article)
 
     def test_initial_publish_blocked(self):
         with self.assertRaises(Blocked):
@@ -145,6 +153,7 @@ class SafetyTests(unittest.TestCase):
             return post
         blogger.draft.side_effect = insert
         text = 'literal evidence from the official primary source'
+        long_text = ' '.join(['análisis'] * 600)
         image = {'url': 'https://example.org/i.jpg', 'alt': 'Photo', 'author': 'Author', 'source_url': 'https://example.org/',
                  'license_url': 'https://creativecommons.org/licenses/by/4.0/', 'license': 'CC BY 4.0', 'changes': 'Sin cambios',
                  'reviewed_by': 'test', 'reviewed_at': '2026-11-05'}
@@ -153,7 +162,8 @@ class SafetyTests(unittest.TestCase):
         for i, category in enumerate(CATEGORIES):
             url = 'https://openai.com/source-' + str(i)
             article = {'title': titles[i], 'lead': 'Lead', 'person': 'Grace Hopper' if category == 'Biografías' else '',
-                       'sections': [{'heading': 'Section', 'paragraphs': ['Paragraph']} for _ in range(5)],
+                       'sections': [{'heading': 'Section', 'paragraphs': [long_text if j == 0 else 'Paragraph']}
+                                    for j in range(5)],
                        'claims': [{'claim': 'Fact', 'evidence_id': next(iter(evidence_catalog([{'url': url, 'text': text}])))} for _ in range(3)],
                        'facts': [{'label': 'Dato', 'value': 'Valor'} for _ in range(6)],
                        'related_urls': [e['url'] for e in catalog]}
