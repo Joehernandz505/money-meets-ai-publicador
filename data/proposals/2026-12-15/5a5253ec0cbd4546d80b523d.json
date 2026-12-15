@@ -1,0 +1,80 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Skydive: la nueva interfaz de OpenAI para controlar el ordenador con palabras",
+    "lead": "OpenAI ha lanzado Skydive, una interfaz en tiempo real para la aplicación de escritorio de ChatGPT en macOS que permite dictar o escribir instrucciones para operar el ordenador a velocidades significativamente mayores.",
+    "person": "",
+    "facts": [],
+    "image_query": "desktop computer screen and microphone",
+    "sections": [
+      {
+        "heading": "Qué es Skydive y cómo funciona en el día a día",
+        "paragraphs": [
+          "El catorce de diciembre de dos mil veeciséis, OpenAI presentó Skydive, una herramienta diseñada para transformar palabras habladas o escritas en acciones directas sobre la pantalla. Esta tecnología permite interactuar con el ordenador a través de la aplicación de escritorio de ChatGPT para macOS, facilitando que el usuario delegue la ejecución de tareas mientras mantiene el control creativo del proceso.",
+          "Para utilizar Skydive por primera vez, el usuario debe pulsar un icono situado en la esquina inferior izquierda de la interfaz de ChatGPT. Una vez iniciado, se puede escribir una solicitud o utilizar la voz de manera natural. La herramienta es capaz de procesar instrucciones complejas, superando las capacidades anteriores de uso de ordenador de ChatGPT y adaptándose al ritmo de trabajo del usuario.",
+          "Además de recibir órdenes habladas, Skydive puede comunicarse mediante texto, dibujos y anotaciones superpuestas en la pantalla. Esto permite guiar al usuario paso a paso, como por ejemplo señalando dónde hacer clic en una aplicación de edición de imagen. El sistema también permite cambiar de voz a texto durante la misma sesión según las preferencias de cada momento."
+        ]
+      },
+      {
+        "heading": "Velocidad de respuesta y arquitectura técnica",
+        "paragraphs": [
+          "El rendimiento de Skydive se sustenta en los avances del modelo GPT-6, permitiendo completar tareas complejas en una fracción del tiempo habitual. Las pruebas de OpenAI indican que la herramienta ofrece una respuesta considerablemente más rápida en su nivel predeterminado y aún mayor en su modalidad más avanzada, reduciendo de manera notable el tiempo necesario para resolver operaciones en software de escritorio.",
+          "Para lograr esta fluidez, OpenAI rediseñó su arquitectura desde cero. En lugar de operar mediante capturas de pantalla estáticas intermitentes, el sistema transmite una señal de vídeo en directo de todo el escritorio y procesa el audio directamente como una secuencia de tokens. Esto otorga al modelo una comprensión continua de la actividad en pantalla y del paso del tiempo.",
+          "Los límites de uso de Skydive varían según el plan contratado por el usuario dentro de las suscripciones profesionales y empresariales. Los niveles de acceso determinan tanto el tiempo disponible de uso semanal como la velocidad de procesamiento asignada, integrándose con las cuotas existentes de ChatGPT y Codex."
+        ]
+      },
+      {
+        "heading": "Seguridad, privacidad y control del usuario",
+        "paragraphs": [
+          "Debido a la gran velocidad con la que opera Skydive, OpenAI rediseñó sus sistemas de seguridad para supervisar en tiempo real las acciones y respuestas del asistente. Los mecanismos de protección pueden bloquear contenido o detener una acción antes de que se ejecute si detectan algún riesgo, priorizando en todo momento la seguridad operativa.",
+          "En el plano de la privacidad, la compañía indica que las imágenes, vídeos y audios capturados durante el uso de la aplicación no se almacenan ni retienen de forma permanente. No obstante, se pueden conservar transcripciones o resúmenes textuales de lo ocurrido si las comprobaciones de seguridad internas señalan alguna incidencia específica durante la sesión.",
+          "El usuario conserva la autoridad sobre el ordenador en todo momento. Skydive prioriza las entradas humanas frente a las del agente, lo que permite interrumpir la tarea con solo mover el ratón o pulsar comandos específicos. Asimismo, la herramienta se detiene y solicita revisión antes de ejecutar acciones delicadas como enviar mensajes o eliminar archivos de forma definitiva."
+        ]
+      },
+      {
+        "heading": "Disponibilidad inicial y limitaciones técnicas",
+        "paragraphs": [
+          "En su lanzamiento, Skydive se encuentra disponible para la aplicación de escritorio de ChatGPT en macOS dirigida a usuarios Pro situados fuera del Espacio Económico Europeo, el Reino Unido y Suiza, así como para clientes Business Premium en todo el mundo. La compañía trabaja para ampliar Próximamente la compatibilidad con otras regiones geográficas y sistemas operativos como Windows.",
+          "A pesar de su agilidad, la herramienta está sujeta a factores externos propios del entorno informático. La velocidad de Skydive depende de la capacidad de respuesta de las páginas web y aplicaciones que utiliza; si un servicio externo tarda en cargar elementos o mostrar previsualizaciones, el ritmo general de la ejecución puede verse limitado.",
+          "Para sacar partido a la herramienta, se requiere actualizar la aplicación de escritorio a su versión más reciente. Los creadores y usuarios pueden ajustar parámetros como la velocidad del cursor para facilitar el seguimiento visual de la actividad automatizada según sus necesidades de trabajo."
+        ]
+      },
+      {
+        "heading": "Implicaciones para los flujos de trabajo creativos",
+        "paragraphs": [
+          "La integración de agentes capaces de operar software mediante lenguaje natural abre nuevas perspectivas en la interacción persona-computadora. Al encargarse de las acciones rutinarias que los usuarios conocen de memoria, herramientas de este tipo buscan reducir la fricción técnica a la hora de materializar ideas digitales complejas.",
+          "Creadores de contenido y perfiles vinculados al diseño y la accesibilidad han destacado el potencial de estas interfaces para simplificar la navegación por aplicaciones avanzadas. Al permitir que el asistente ejecute órdenes mientras el usuario supervisa y ajusta el rumbo en directo, se redefine la colaboración entre el ser humano y el software.",
+          "El desarrollo de estas capacidades también plantea debates sobre la autonomía de los sistemas de inteligencia artificial en entornos de escritorio. La capacidad de observar y actuar de manera continua exige mecanismos de supervisión rigurosos para garantizar que la automatización sirva de apoyo efectivo sin comprometer el control del usuario sobre sus dispositivos."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI lanzó Skydive el catorce de diciembre de dos mil veintiséis como una nueva interfaz para la aplicación de escritorio de ChatGPT en macOS.",
+        "evidence_id": "e-c44585e3572f-0"
+      },
+      {
+        "claim": "Skydive permite controlar el ordenador mediante voz o texto a velocidades superiores a las capacidades anteriores de ChatGPT.",
+        "evidence_id": "e-c44585e3572f-0"
+      },
+      {
+        "claim": "La herramienta transmite un flujo de vídeo en directo del escritorio y procesa el audio de forma continua para mejorar la velocidad y el control.",
+        "evidence_id": "e-c44585e3572f-5519"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Meet Skydive",
+    "sources": [
+      "https://openai.com/index/meet-skydive"
+    ],
+    "date": "2026-12-14T18:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

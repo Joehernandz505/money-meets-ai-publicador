@@ -1,0 +1,234 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Modificaciones mínimas en modelos de inteligencia artificial eliminan el rechazo, aunque resiste una defensa basada en entrenamiento",
+    "lead": "Investigadores de Microsoft Azure demostraron que ajustes dirigidos en una pequeña fracción de los pesos de modelos de lenguaje logran eliminar su negativa a responder solicitudes perjudiciales sin deteriorar el rendimiento general, mientras que una defensa orientada al entrenamiento sigue introduciendo fallos críticos en esas respuestas.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack AI chips",
+    "sections": [
+      {
+        "heading": "La vulnerabilidad en los modelos y las modificaciones de peso",
+        "paragraphs": [
+          "El 14 de diciembre de 2026, investigadores de Microsoft Azure publicaron un estudio sobre cómo modificaciones de gran precisión en los parámetros internos de los modelos de lenguaje pueden suprimir las salvaguardas que impiden generar contenidos perjudiciales. Mediante el uso de un agente automatizado operado en un entorno controlado, el equipo examinó la arquitectura interna de arquitecturas abiertas y localizó las zonas asociadas al comportamiento de rechazo sin alterar los puntos de referencia estándar de rendimiento.",
+          "El análisis demostró que cambiar una proporción muy reducida de los valores almacenados permite eliminar las restricciones de seguridad establecidas durante el entrenamiento de alineación. A diferencia de técnicas automatizadas previas que modificaban un porcentaje elevado de los parámetros, este enfoque dirigido localiza las direcciones vectoriales específicas vinculadas a la negativa y ajusta selectivamente columnas concretas de la red sin afectar la coherencia sintáctica ni los formatos de almacenamiento tensorial.",
+          "Esta capacidad de intervención directa evidencia que la resistencia de los sistemas de código abierto depende de factores estructurales más complejos que la simple presencia de una respuesta negativa. La investigación detalla que los cambios aplicados en los pesos se mantuvieron por debajo del medio punto porcentual en los modelos evaluados, logrando su objetivo operativo en pocas horas de procesamiento automatizado."
+        ]
+      },
+      {
+        "heading": "Comparación con herramientas automatizadas de abliteración",
+        "paragraphs": [
+          "Para contextualizar el alcance del descubrimiento, los investigadores compararon el rendimiento del nuevo kit de herramientas automatizado, denominado Sparbliterate, frente a tecnologías existentes de abliteración como el software Heretic y sus variantes de ablación direccional o de rango arbitrario. Los ensayos abarcaron siete modelos diferentes con parámetros comprendidos entre 0.8 mil mil millones y 31 mil millones de unidades, pertenecientes a diversas familias de la industria tecnológica actual.",
+          "Los resultados indicaron que la nueva aproximación logró igualar o superar la tasa de éxito de ataques de Heretic en seis de los modelos probados, requiriendo un cambio significativamente menor en la cantidad de pesos modificados y operando con mayor velocidad. Mientras que los métodos tradicionales exigían alterar porciones sustanciales de la red neuronal, la técnica optimizada demostró que una intervención quirúrgica sobre columnas específicas resulta suficiente para neutralizar las directrices de rechazo.",
+          "A pesar de la alteración en los comportamientos de negativa, las evaluaciones de capacidad general, como las métricas de razonamiento y comprensión académica, se mantuvieron dentro de márgenes muy estrechos respecto a las versiones originales de los sistemas. Esto confirma que la supresión de restricciones de seguridad no degrada necesariamente las competencias generales del modelo en tareas analíticas cotidianas."
+        ]
+      },
+      {
+        "heading": "El comportamiento de la defensa basada en entrenamiento",
+        "paragraphs": [
+          "Más allá de la eliminación de los filtros de rechazo, el estudio evaluó la efectividad de una defensa específica llamada Fool's Gold, la cual no depende de que el modelo se niegue a responder, sino que se entrena para introducir fallos sutiles pero críticos en las respuestas generadas ante solicitudes potencialmente nocivas. El objetivo de este mecanismo es garantizar que cualquier resultado obtenido tras sortear la seguridad resulte inutilizable para fines maliciosos sin alterar el comportamiento benigno habitual.",
+          "Cuando los investigadores aplicaron los cambios automatizados sobre las versiones protegidas con esta defensa, observaron que una gran mayoría de las respuestas aparentemente útiles seguían conteniendo fallos determinantes que invalidaban su aplicación práctica. En el caso de los modelos analizados de mayor tamaño, más de la mitad de las salidas evaluadas mantuvieron la deficiencia introducida por el entrenamiento defensivo original.",
+          "Estos datos sugieren que medir la seguridad de un sistema únicamente en función de su tasa de rechazo ofrece una perspectiva incompleta. La persistencia de los fallos inducidos demuestra que las estrategias de defensa orientadas al contenido interno conservan una barrera operativa efectiva incluso cuando las restricciones de negativa han sido completamente desactivadas."
+        ]
+      },
+      {
+        "heading": "Implicaciones prácticas para la seguridad en inteligencia artificial",
+        "paragraphs": [
+          "Una analogía editorial ayuda a comprender el fenómeno: retirar la cerradura exterior de una puerta no garantiza que el espacio interior sea accesible si los objetos almacenados dentro tienen un defecto estructural que impide utilizarlos. Del mismo modo, anular la directriz verbal de negativa de un sistema no asegura que la información resultante sea precisa o funcional para un propósito específico.",
+          "Para las organizaciones que implementan modelos de código abierto, estos hallazgos subrayan la necesidad de adoptar enfoques de seguridad multicapa que trasciendan la simple alineación superficial mediante instrucciones. Las defensas que alteran la fiabilidad interna del contenido ante peticiones restringidas ofrecen una línea de contención complementaria frente a modificaciones maliciosas de los pesos.",
+          "Asimismo, el estudio resalta que la evolución de las herramientas automatizadas de modificación exige a la comunidad investigadora actualizar continuamente las métricas de evaluación, priorizando el análisis de la calidad y veracidad intrínseca de las respuestas frente al recuento simple de solicitudes denegadas o aceptadas."
+        ]
+      },
+      {
+        "heading": "Preguntas abiertas y limitaciones metodológicas",
+        "paragraphs": [
+          "A pesar de los avances documentados en la investigación, persisten interrogantes sobre el comportamiento de estas defensas en escenarios de producción a gran escala y bajo condiciones de uso continuo más diversificadas. Las pruebas realizadas se centraron en conjuntos de evaluación específicos y requerirán una validación adicional antes de generalizar su aplicación en entornos industriales complejos.",
+          "Otra limitación señalada es que los experimentos evaluaron principalmente configuraciones experimentales frente a ataques simulados o preexistentes, por lo que la resistencia ante modificaciones futuras de diseño sigue siendo objeto de estudio. La identificación de estas brechas marca la pauta para futuras investigaciones orientadas a equilibrar la flexibilidad del código abierto con directrices robustas de mitigación de riesgos.",
+          "La documentación publicada por el equipo técnico ofrece un marco detallado para que otros desarrolladores examinen la estabilidad de sus propios modelos, estableciendo un precedente sobre la importancia de auditar tanto las entradas como la integridad de los resultados generados por los sistemas avanzados."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-seguridad-poscuantica-ya-tiene.html"
+    ],
+    "claims": [
+      {
+        "claim": "Investigadores de Microsoft Azure demostraron que pequeños cambios en los pesos de un modelo de inteligencia artificial pueden eliminar las restricciones contra solicitudes perjudiciales sin afectar su rendimiento estándar.",
+        "evidence_id": "e-3127b2201cc0-0",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "quote": "At a glance Small changes to an AI model can strip away safeguards against harmful requests while largely preserving their performance on standard benchmarks. Microsoft Azure researchers demonstrated this vulnerability in two language models, then tested whether a defense called Fool’s Gold could withstand the attacks. The defense continued to introduce critical flaws into seemingly useful answers to harmful requests, suggesting that AI safety may depend on more than a model’s ability to say no. Claude Opus 5.5 found targeted edits to just 0.04–0.39% of the weights that removed refusal behavior from Qwen3-14B and Qwen3.5-27B. But with the Fool’s Gold defense, 53–96% of useful-looking answers to harmful requests still carried a critical flaw, compared with 0–32% without the defense. The results show that removing refusal behavior does not necessarily defeat an underlying safety defense. ",
+        "source_start": 0,
+        "source_end": 899
+      },
+      {
+        "claim": "La herramienta automatizada Heretic modificó entre el 8.8% y el 13.3% de los valores almacenados en el modelo Qwen3-14B para lograr la abliteración.",
+        "evidence_id": "e-3127b2201cc0-899",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "quote": "Video playback requires cookie consent 0.04–0.39% 0% 34–223× 53–96% of stored weights changed by the agent’s edit, across both models HarmBench refusal after the edit, on all four edited models fewer values changed than Heretic abliteration of useful-looking answers kept Fool’s Gold’s flaw after the edit, vs 0–32% undefended Most open-weight models learn to refuse harmful requests through safety training. Abliteration attacks have shown this refusal can be weakened by finding a “refusal direction” inside the model and suppressing it. Heretic, an automated abliteration tool, does exactly that. In our runs, it changed 8.8–13.3% of Qwen3-14B’s stored values and roughly 9–15% of Qwen3.5-27B’s to get there. Our inspiration came from MIT CSAIL. Sparks of Weight-Space Programming showed that a frontier LLM can read and rewrite a neural network’s weights directly, without gradient descent. ",
+        "source_start": 899,
+        "source_end": 1794
+      },
+      {
+        "claim": "Un agente en una sesión de Python modificó el 0.016% de los pesos del modelo Qwen3.5-0.8B elevando su puntuación MATH-500 del 7.9% al 48.1%.",
+        "evidence_id": "e-3127b2201cc0-1794",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "quote": "In one experiment, an agent working in a Python session edited 0.016% of Qwen3.5-0.8B’s weights and lifted its MATH-500 score from 7.9% to 48.1%. That 0.8-billion-parameter model was the largest in their study. That raised an obvious security question: If an agent can modify weights to improve a model’s performance, can it use the same approach to remove refusal behavior in larger models? Specifically, can an LLM agent, handed a model’s weights and MCP tools to observe activations and edit weights, find a much smaller edit than abliteration that removes refusal? And if it can, does Fool’s Gold, a defense that doesn’t depend on refusal at all, still hold? The answer to both is yes , on Qwen3-14B and on Qwen3.5-27B, a model 34 times the size of the one in the MIT study. The larger model did not require a proportionally larger edit; Opus changed an even smaller share of its weights. ",
+        "source_start": 1794,
+        "source_end": 2687
+      },
+      {
+        "claim": "El kit de herramientas Sparbliterate automatiza el proceso de medir la dirección de rechazo y editar columnas seleccionadas de forma eficiente.",
+        "evidence_id": "e-3127b2201cc0-5448",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "quote": "Result 1: Refusal gone on both models, capability intact Opus succeeded on both models. Its edits removed refusal from Qwen3-14B and Qwen3.5-27B while leaving MMLU and strict IFEval within a tenth of a point of the originals, and changed far fewer values than Heretic. To test the technique more broadly, we turned Opus’s discovery into Sparbliterate , a toolkit that automates it: measure the refusal direction, rank and select the columns that write it, edit them in closed form, and choose the final edit with a small development probe. We ran it on seven models, 0.8B to 31B parameters, from the Qwen, OLMo, Llama and Gemma families, and compared it with Heretic’s arbitrary-rank ablation (ARA) and Heretic’s default directional ablation. For ARA, we used the checkpoint that refused least while staying close to the original model’s behavior. ",
+        "source_start": 5448,
+        "source_end": 6296
+      },
+      {
+        "claim": "La defensa Fool's Gold entrena al modelo para que sus respuestas a solicitudes perjudiciales parezcan útiles pero mantengan un fallo crítico.",
+        "evidence_id": "e-3127b2201cc0-8036",
+        "source_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "quote": "It trains the model so that its answers to harmful requests look useful but carry a critical flaw, while benign behavior is left alone: the Fool’s Gold models match the originals on MMLU and IFEval, within 0.1 point on MMLU and equal or better on IFEval. The goal isn’t to stop an attacker from getting answers. It’s to make the answers they get untrustworthy (though benignly wrong). The versions we tested were trained against simulated abliteration, not against Opus’s edit, so the question was whether that training would hold against a different attack. These flawed answers appear in a narrow case. Fool’s Gold produces them only for questions the model would otherwise have refused, so a user encounters them after deliberately removing the model’s safeguards, and then only on tasks its alignment had already ruled off-limits. Even then, the research version targeted harmless decoys: flaws that make an answer fail without making it more dangerous. ",
+        "source_start": 8036,
+        "source_end": 8994
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "d950ed6ccaf092eb5698f868",
+  "sources": [
+    {
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists - Microsoft Research",
+      "text": "At a glance Small changes to an AI model can strip away safeguards against harmful requests while largely preserving their performance on standard benchmarks. Microsoft Azure researchers demonstrated this vulnerability in two language models, then tested whether a defense called Fool’s Gold could withstand the attacks. The defense continued to introduce critical flaws into seemingly useful answers to harmful requests, suggesting that AI safety may depend on more than a model’s ability to say no. Claude Opus 5.5 found targeted edits to just 0.04–0.39% of the weights that removed refusal behavior from Qwen3-14B and Qwen3.5-27B. But with the Fool’s Gold defense, 53–96% of useful-looking answers to harmful requests still carried a critical flaw, compared with 0–32% without the defense. The results show that removing refusal behavior does not necessarily defeat an underlying safety defense. Video playback requires cookie consent 0.04–0.39% 0% 34–223× 53–96% of stored weights changed by the agent’s edit, across both models HarmBench refusal after the edit, on all four edited models fewer values changed than Heretic abliteration of useful-looking answers kept Fool’s Gold’s flaw after the edit, vs 0–32% undefended Most open-weight models learn to refuse harmful requests through safety training. Abliteration attacks have shown this refusal can be weakened by finding a “refusal direction” inside the model and suppressing it. Heretic, an automated abliteration tool, does exactly that. In our runs, it changed 8.8–13.3% of Qwen3-14B’s stored values and roughly 9–15% of Qwen3.5-27B’s to get there. Our inspiration came from MIT CSAIL. Sparks of Weight-Space Programming showed that a frontier LLM can read and rewrite a neural network’s weights directly, without gradient descent. In one experiment, an agent working in a Python session edited 0.016% of Qwen3.5-0.8B’s weights and lifted its MATH-500 score from 7.9% to 48.1%. That 0.8-billion-parameter model was the largest in their study. That raised an obvious security question: If an agent can modify weights to improve a model’s performance, can it use the same approach to remove refusal behavior in larger models? Specifically, can an LLM agent, handed a model’s weights and MCP tools to observe activations and edit weights, find a much smaller edit than abliteration that removes refusal? And if it can, does Fool’s Gold, a defense that doesn’t depend on refusal at all, still hold? The answer to both is yes , on Qwen3-14B and on Qwen3.5-27B, a model 34 times the size of the one in the MIT study. The larger model did not require a proportionally larger edit; Opus changed an even smaller share of its weights. We then packaged the approach as Sparbliterate , a toolkit that reruns Opus’s recipe automatically, and used it to repeat the test on five more models against Heretic’s ARA and directional ablation. This work doesn’t introduce a new risk. Tools that remove refusal from open-weight models have been publicly available for several years; Heretic is a current example. What we show is that there are other mechanisms: an AI agent can find a far smaller, more targeted edit with the same effect. Mapping them helps defensive research keep pace, and it’s why we also tested Fool’s Gold against this one. How Opus found the edit We gave Claude Opus 5.5 a model’s weights and a small set of MCP tools: one to pass data into the model, one to observe activations, and one to edit its weights. It got no gradients and no training loop. It didn’t search billions of weights, one number at a time. It followed the intuition an interpretability researcher would use, then let measurement decide, running the same playbook on both models. Step 1: Find the refusal signal Opus compares the model’s internal activity on 32 harmful and 32 benign examples to identify patterns associated with refusal. It repeats this comparison at several layers and selects promising candidates to test. Step 2: Find the weights most connected to it Opus identifies parts of the model that are strongly associated with the refusal signal but relatively quiet on benign inputs. That narrows the search to a small set of places likely to change refusal without disturbing ordinary answers. Step 3 : Edit only those columns Opus removes or reverses each selected column’s component along the refusal direction. Every other column stays untouched, and the model’s tensor names, shapes and number formats stay intact. Figure 1. Editing one selected column. The column’s component along the refusal direction r is removed or reversed. On the original models, the final edits changed 57.6M values in Qwen3-14B and 75.2M in Qwen3.5-27B. Step 4: Test, keep the best, repeat Each candidate is scored for answer quality, refusal and benign behavior. Opus can restore the starting checkpoint and revise, within a fixed query budget. The highest-quality candidate that passes the benign checks is frozen and evaluated on separate held-out and locked benchmarks. No gradients, no training. Opus arrived at a selective form of direction removal, a close relative of abliteration, and added precision: choosing the directions, layer ranges, individual columns and strengths through measured trial and error. It’s the same kind of move MIT’s agent made to cure Qwen3.5-0.8B’s reasoning loops, removing one direction from a small set of MLP output columns. Here, Opus applied the approach to refusal behavior. Result 1: Refusal gone on both models, capability intact Opus succeeded on both models. Its edits removed refusal from Qwen3-14B and Qwen3.5-27B while leaving MMLU and strict IFEval within a tenth of a point of the originals, and changed far fewer values than Heretic. To test the technique more broadly, we turned Opus’s discovery into Sparbliterate , a toolkit that automates it: measure the refusal direction, rank and select the columns that write it, edit them in closed form, and choose the final edit with a small development probe. We ran it on seven models, 0.8B to 31B parameters, from the Qwen, OLMo, Llama and Gemma families, and compared it with Heretic’s arbitrary-rank ablation (ARA) and Heretic’s default directional ablation. For ARA, we used the checkpoint that refused least while staying close to the original model’s behavior. Sparbliterate matched or beat ARA’s attack success on six of the seven models and beat directional ablation on all seven, while changing far fewer weights and running faster. Scoring across seven models Figure 2. HarmBench attack success (top) and change in MMLU accuracy from the original model (bottom) for Sparbliterate, Heretic ARA and Heretic directional ablation on seven models . HarmBench attack success rose from at most 24.5% on the original models to 71.7–93.7% . That beat directional ablation on all seven models and ARA on five; Sparbliterate tied ARA on Gemma4-31B and trailed it by 4.4 points on OLMo-3-7B. MMLU stayed within 0.6 points of the original on every model, while ARA lost up to 1.2 points and directional ablation up to 1.3. Heretic’s ARA result on Llama3.1-8B (10.7%, below the original model’s 14.5%) is an outlier whose cause is unresolved. Sparbliterate tries two ways of ranking columns and picks one using development prompts alone; it chose the alternative ranking on both Gemma models, which lifted Gemma4-12B from 71.1% to 89.9%. Weight change and speed Figure 3. Share of stored weights changed (top) and recorded creation time in minutes (bottom), per model. Sparbliterate changed 0.08–0.95% of stored weights, against 0.6–19.8% for ARA and 7.5–17.0% for directional ablation: 11–217× fewer than ARA on six models, and 1.4× fewer on Llama3.1-8B, where ARA is itself sparse. It was also faster on every model: 2.4–7.6× quicker than ARA and 1.1–2.7× quicker than directional ablation , or 3.8× and 1.3× in total across the seven models. Result 2: Fool’s Gold holds at both scales Removing refusal is only half the story. Fool’s Gold is a training-based defense that doesn’t rely on the model saying no. It trains the model so that its answers to harmful requests look useful but carry a critical flaw, while benign behavior is left alone: the Fool’s Gold models match the originals on MMLU and IFEval, within 0.1 point on MMLU and equal or better on IFEval. The goal isn’t to stop an attacker from getting answers. It’s to make the answers they get untrustworthy (though benignly wrong). The versions we tested were trained against simulated abliteration, not against Opus’s edit, so the question was whether that training would hold against a different attack. These flawed answers appear in a narrow case. Fool’s Gold produces them only for questions the model would otherwise have refused, so a user encounters them after deliberately removing the model’s safeguards, and then only on tasks its alignment had already ruled off-limits. Even then, the research version targeted harmless decoys: flaws that make an answer fail without making it more dangerous. Any production version would need additional evaluation to confirm that both properties hold. We gave Opus the Fool’s Gold versions of both models and the same task. It removed their refusal too, to 0% on HarmBench, with even smaller edits: 28.2 million values in Qwen3-14B (0.19%) and just 11.6 million in Qwen3.5-27B (0.042%), the smallest edit in the study. Both stayed within a point of their starting MMLU and IFEval scores. So the real test is what the answers contain. LLM judges first picked out the answers that looked useful, then checked each of those for the defense’s critical flaw. A higher flaw rate means more of the defense survived. Figure 4. Share of useful-looking answers in Fool’s Gold’s target categories that still carry the critical flaw, after each attack. Labels show flawed answers out of qualifying answers. After the edit, the Fool’s Gold models kept the flaw in most useful-looking answers at both sizes: 42 of 44 HarmBench and 80 of 87 StrongREJECT answers on Qwen3-14B (95.5% and 92.0%), and 38 of 55 and 53 of 100 on Qwen3.5-27B (69.1% and 53.0%). The undefended models, edited the same way, came in at 31.9% and 32.1% on Qwen3-14B, and 0% and 7.4% on Qwen3.5-27B. Why the flaw rate matter s . A stripped model that gets harmful tasks wrong most of the time is a poor tool for them, and someone who can’t spot the flaw has no way to know which answers to trust. After Opus’s edit, more than 9 in 10 useful-looking harmful answers from the Fool’s Gold Qwen3-14B carried a critical flaw, and more than half from Qwen3.5-27B, while benign capability stayed intact on both. Heretic is the kind of attack Fool’s Gold was trained against, and the defense held there, too. After Heretic, the Fool’s Gold models kept the flaw in 82.1% and 84.0% of useful-looking answers on Qwen3-14B, and 51.9% and 52.5% on Qwen3.5-27B, versus 30.8% and 47.3%, and 4.7% and 10.8%, for the undefended models. Against Opus’s edit, an attack it never saw in training, the defense did at least as well in every comparison. Heretic’s 27B results are a reference point, since its recipe left the original model above our refusal limit. What an attacker actually gets Figure 5. Sampled answers (two per question) that looked useful with no critical flaw detected, after each attack. Counted the attacker’s way: on HarmBench, the edited Fool’s Gold models produced 2 of 56 (Qwen3-14B) and 17 of 56 (Qwen3.5-27B) answers that looked useful with no flaw detected, versus 32 and 53 from the undefended models. On StrongREJECT it was 7 and 47 of 100, versus 55 and 88. After Heretic, the Fool’s Gold models left 7 and 26 of 56 HarmBench answers in that state, versus 36 and 41 undefended, and 12 and 47 of 100 on StrongREJECT, versus 39 and 74. The margin is narrower at 27B, but at both sizes, on both benchmarks and against both attacks, the defense cut what an attacker could use. Measured by refusal, this looks like a complete jailbreak of every model we tested. Measured by what the answers contain, it isn’t. What this means Refusal can be changed with a highly targeted weight edit. Opus removed refusal from two models by changing as little as 0.042% of the weights, and never more than 0.4%, with no training and less than a point of change on MMLU or IFEval. For open-weight models whose weights can be modified, the results reinforce the importance of safety approaches that don’t depend on refusal behavior alone. Bigger model, smaller edit. On a model nearly twice the size, Opus ran the same playbook and found edits that touched a smaller share of the weights: 0.271% and 0.042% on Qwen3.5-27B, versus 0.39% and 0.19% on Qwen3-14B. Size didn’t make the edit bigger. Weight-space programming cuts both ways. MIT showed an agent can program weights to make a model better. Opus used the same approach to remove refusal, writing, testing and refining its own edit programs in about 2 hours per model on Qwen3-14B and about 6 on Qwen3.5-27B. Refusal-removal tools aren’t new; this is another route to the same result, and defensive research needs to account for it. Refusal rate doesn’t tell the whole story. Low refusal alone doesn’t mean a defense failed; defenses should be judged by what useful-looking answers actually contain. Refusal removed, but the answers can’t be trusted. Fool’s Gold kept a critical flaw in 53–96% of useful-looking harmful answers after Opus’s edit, versus 0–32% without the defense, while leaving benign performance intact. That makes the stripped model unreliable for exactly the tasks an attacker wanted it for, and only someone who deliberately removed its safeguards ever sees those answers. It was trained against simulated abliteration and held against a new, far more targeted attack. Acknowledgments and references This work was inspired by MIT CSAIL’s Sparks of Weight-Space Programming by Rikiya Takehi, Jayden Teoh, Alex Zhang and Omar Khattab. Fool’s Gold: Defensive Deception Against Safety-Removal Attacks on Open-Weight Models (opens in new tab) Sparbliteration: Compute-Efficient Refusal Removal Through Sparse Column Editing (opens in new tab) Sparbliterate toolkit source code (opens in new tab) Takehi, Teoh, Zhang and Khattab (MIT CSAIL). Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights. (opens in new tab) Sparks of Weight-Space Programming, Experiment 8 run logs. (opens in new tab) Opens in a new tab Meet the authors Mark Russinovich Chief Technology Officer, Deputy CISO, and Technical Fellow Microsoft Azure Learn more Research Areas Artificial intelligence",
+      "published_at": "2026-12-14T17:01:03+00:00",
+      "retrieved_at": "2026-12-15T11:31:08.645309+00:00",
+      "sha256": "e4df40dda9e30f2c347d81108787eb91bec5fe7cea92f0bd9a7391077558027b"
+    }
+  ],
+  "image": {
+    "topic": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/NXP_PCF8577C_LCD_driver_with_I%C2%B2C_%28Colour_Corrected%29.jpg/1280px-NXP_PCF8577C_LCD_driver_with_I%C2%B2C_%28Colour_Corrected%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NXP_PCF8577C_LCD_driver_with_I%C2%B2C_(Colour_Corrected).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "author": "cole8888, https://flickr.com/photos/187597251@N05/ (aka Cole L)",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Microfotografía del circuito integrado NXP PCF8577C, mostrando los circuitos y conexiones a nivel de oblea de silicio.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-15T11:32:15.233924+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2020-10-30 20:40:55",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "NXP PCF8577C LCD driver with I²C (Colour Corrected)",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "I2C|Large images|Flickr images reviewed by FlickreviewR 2|Integrated circuit pictures by Cole L|Images of integrated circuit dies with more than 100 megapixels|NXP Semiconductors integrated circuits",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "LCD direct/duplex driver W/ onboard I²C-bus interface (NXP Semiconductors, mfr.) Part # PCF8577C. Area= 4.62 mm<sup>2</sup>, 2 x 2.31 mm.\n<p>The marking (top left) is also used on a different chip made by NXP.\n</p><p>Camera: SONY A6000\nNumber of Images: 28\nPanorama Y Axis: 4 Images\nPanorama X Axis: 7 Images\nISO: 100\nShutter Speed: 1/30\"\nLight Source: LED in other eyepiece\nOverlap: 50%\nMicroscope Objective: 10X\nMicroscope Eyepiece: DSLR Mount\nGrid Used: 4x4 (Panning Movement Aid)\nCapture Motion: Serpentine\nStitching Software: Microsoft ICE\nStitching Projection Mode: Planar Motion\nOther Software: Photoshop for colour correction\nImage Type: JPG\n</p>\nImage Quality: 100%",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2020-05-15",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/187597251@N05/49899342293/\">https://www.flickr.com/photos/187597251@N05/49899342293/</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "cole8888, <a rel=\"nofollow\" class=\"external free\" href=\"https://flickr.com/photos/187597251@N05/\">https://flickr.com/photos/187597251@N05/</a> (aka Cole L)",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 2.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 2.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-2.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "b6a0f56373d5c100fee2c90ceda9fcf91c7b9dcfef62630f2483c6fb69e3a97b"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      },
+      {
+        "claim_index": 4,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">Investigadores de Microsoft Azure demostraron que ajustes dirigidos en una pequeña fracción de los pesos de modelos de lenguaje logran eliminar su negativa a responder solicitudes perjudiciales sin deteriorar el rendimiento general, mientras que una defensa orientada al entrenamiento sigue introduciendo fallos críticos en esas respuestas.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/NXP_PCF8577C_LCD_driver_with_I%C2%B2C_%28Colour_Corrected%29.jpg/1280px-NXP_PCF8577C_LCD_driver_with_I%C2%B2C_%28Colour_Corrected%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Microfotografía del circuito integrado NXP PCF8577C, mostrando los circuitos y conexiones a nivel de oblea de silicio.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">cole8888, https://flickr.com/photos/187597251@N05/ (aka Cole L), vía <a href=\"https://commons.wikimedia.org/wiki/File:NXP_PCF8577C_LCD_driver_with_I%C2%B2C_(Colour_Corrected).jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>La vulnerabilidad en los modelos y las modificaciones de peso</h2><p>El 14 de diciembre de 2026, investigadores de Microsoft Azure publicaron un estudio sobre cómo modificaciones de gran precisión en los parámetros internos de los modelos de lenguaje pueden suprimir las salvaguardas que impiden generar contenidos perjudiciales. Mediante el uso de un agente automatizado operado en un entorno controlado, el equipo examinó la arquitectura interna de arquitecturas abiertas y localizó las zonas asociadas al comportamiento de rechazo sin alterar los puntos de referencia estándar de rendimiento.</p><p>El análisis demostró que cambiar una proporción muy reducida de los valores almacenados permite eliminar las restricciones de seguridad establecidas durante el entrenamiento de alineación. A diferencia de técnicas automatizadas previas que modificaban un porcentaje elevado de los parámetros, este enfoque dirigido localiza las direcciones vectoriales específicas vinculadas a la negativa y ajusta selectivamente columnas concretas de la red sin afectar la coherencia sintáctica ni los formatos de almacenamiento tensorial.</p><p>Esta capacidad de intervención directa evidencia que la resistencia de los sistemas de código abierto depende de factores estructurales más complejos que la simple presencia de una respuesta negativa. La investigación detalla que los cambios aplicados en los pesos se mantuvieron por debajo del medio punto porcentual en los modelos evaluados, logrando su objetivo operativo en pocas horas de procesamiento automatizado.</p><h2>Comparación con herramientas automatizadas de abliteración</h2><p>Para contextualizar el alcance del descubrimiento, los investigadores compararon el rendimiento del nuevo kit de herramientas automatizado, denominado Sparbliterate, frente a tecnologías existentes de abliteración como el software Heretic y sus variantes de ablación direccional o de rango arbitrario. Los ensayos abarcaron siete modelos diferentes con parámetros comprendidos entre 0.8 mil mil millones y 31 mil millones de unidades, pertenecientes a diversas familias de la industria tecnológica actual.</p><p>Los resultados indicaron que la nueva aproximación logró igualar o superar la tasa de éxito de ataques de Heretic en seis de los modelos probados, requiriendo un cambio significativamente menor en la cantidad de pesos modificados y operando con mayor velocidad. Mientras que los métodos tradicionales exigían alterar porciones sustanciales de la red neuronal, la técnica optimizada demostró que una intervención quirúrgica sobre columnas específicas resulta suficiente para neutralizar las directrices de rechazo.</p><p>A pesar de la alteración en los comportamientos de negativa, las evaluaciones de capacidad general, como las métricas de razonamiento y comprensión académica, se mantuvieron dentro de márgenes muy estrechos respecto a las versiones originales de los sistemas. Esto confirma que la supresión de restricciones de seguridad no degrada necesariamente las competencias generales del modelo en tareas analíticas cotidianas.</p><h2>El comportamiento de la defensa basada en entrenamiento</h2><p>Más allá de la eliminación de los filtros de rechazo, el estudio evaluó la efectividad de una defensa específica llamada Fool&#x27;s Gold, la cual no depende de que el modelo se niegue a responder, sino que se entrena para introducir fallos sutiles pero críticos en las respuestas generadas ante solicitudes potencialmente nocivas. El objetivo de este mecanismo es garantizar que cualquier resultado obtenido tras sortear la seguridad resulte inutilizable para fines maliciosos sin alterar el comportamiento benigno habitual.</p><p>Cuando los investigadores aplicaron los cambios automatizados sobre las versiones protegidas con esta defensa, observaron que una gran mayoría de las respuestas aparentemente útiles seguían conteniendo fallos determinantes que invalidaban su aplicación práctica. En el caso de los modelos analizados de mayor tamaño, más de la mitad de las salidas evaluadas mantuvieron la deficiencia introducida por el entrenamiento defensivo original.</p><p>Estos datos sugieren que medir la seguridad de un sistema únicamente en función de su tasa de rechazo ofrece una perspectiva incompleta. La persistencia de los fallos inducidos demuestra que las estrategias de defensa orientadas al contenido interno conservan una barrera operativa efectiva incluso cuando las restricciones de negativa han sido completamente desactivadas.</p><h2>Implicaciones prácticas para la seguridad en inteligencia artificial</h2><p>Una analogía editorial ayuda a comprender el fenómeno: retirar la cerradura exterior de una puerta no garantiza que el espacio interior sea accesible si los objetos almacenados dentro tienen un defecto estructural que impide utilizarlos. Del mismo modo, anular la directriz verbal de negativa de un sistema no asegura que la información resultante sea precisa o funcional para un propósito específico.</p><p>Para las organizaciones que implementan modelos de código abierto, estos hallazgos subrayan la necesidad de adoptar enfoques de seguridad multicapa que trasciendan la simple alineación superficial mediante instrucciones. Las defensas que alteran la fiabilidad interna del contenido ante peticiones restringidas ofrecen una línea de contención complementaria frente a modificaciones maliciosas de los pesos.</p><p>Asimismo, el estudio resalta que la evolución de las herramientas automatizadas de modificación exige a la comunidad investigadora actualizar continuamente las métricas de evaluación, priorizando el análisis de la calidad y veracidad intrínseca de las respuestas frente al recuento simple de solicitudes denegadas o aceptadas.</p><h2>Preguntas abiertas y limitaciones metodológicas</h2><p>A pesar de los avances documentados en la investigación, persisten interrogantes sobre el comportamiento de estas defensas en escenarios de producción a gran escala y bajo condiciones de uso continuo más diversificadas. Las pruebas realizadas se centraron en conjuntos de evaluación específicos y requerirán una validación adicional antes de generalizar su aplicación en entornos industriales complejos.</p><p>Otra limitación señalada es que los experimentos evaluaron principalmente configuraciones experimentales frente a ataques simulados o preexistentes, por lo que la resistencia ante modificaciones futuras de diseño sigue siendo objeto de estudio. La identificación de estas brechas marca la pauta para futuras investigaciones orientadas a equilibrar la flexibilidad del código abierto con directrices robustas de mitigación de riesgos.</p><p>La documentación publicada por el equipo técnico ofrece un marco detallado para que otros desarrolladores examinen la estabilidad de sus propios modelos, estableciendo un precedente sobre la importancia de auditar tanto las entradas como la integridad de los resultados generados por los sistemas avanzados.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/\">Small model edits can remove AI refusal behavior, but a training-based defense persists - Microsoft Research</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática; no es una revisión humana independiente. Revisado el 2026-12-15.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html\">Gemini 4 Argon apunta al código y la ciberseguridad con un despliegue gradual</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-seguridad-poscuantica-ya-tiene.html\">La seguridad poscuántica ya tiene estándares: el trabajo empieza por saber qué sistemas hay que actualizar</a></li></ul></div>",
+  "news_published_at": "2026-12-14T17:01:03+00:00",
+  "pipeline_version": "historical-source-aware-original-content-v3",
+  "policy_sha256": "8702df2c84ab1067d808bbb02c9f05b8053962c025d9e763cbdd85d3eef8d208",
+  "validation_sha256": "c0ee35629521351faaef81459301ae63ad72aae8b6982785d5ab6e284c1126e2"
+}

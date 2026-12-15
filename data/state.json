@@ -40,7 +40,8 @@
     "2026-12-11": 24,
     "2026-12-12": 23,
     "2026-12-13": 24,
-    "2026-12-14": 40
+    "2026-12-14": 40,
+    "2026-12-15": 37
   },
   "records": [
     {
@@ -1786,6 +1787,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-14T09:07:27.076390+00:00",
         "sha256": "02211d0919bc1791da10b7f922051dd0ac606ddeeb8b8402e71378aab03eec89"
+      }
+    },
+    {
+      "id": "3688348374515161711",
+      "key": "d950ed6ccaf092eb5698f868",
+      "day": "2026-12-15",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-14T17:01:03+00:00",
+      "content_sha256": "c3c54a9f64bb65b178469fc612da83816c4099d58e388e749a72b1edc54a1fa6",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+          "retrieved_at": "2026-12-15T11:31:08.645309+00:00",
+          "sha256": "e4df40dda9e30f2c347d81108787eb91bec5fe7cea92f0bd9a7391077558027b"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/NXP_PCF8577C_LCD_driver_with_I%C2%B2C_%28Colour_Corrected%29.jpg/1280px-NXP_PCF8577C_LCD_driver_with_I%C2%B2C_%28Colour_Corrected%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:NXP_PCF8577C_LCD_driver_with_I%C2%B2C_(Colour_Corrected).jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "cole8888, https://flickr.com/photos/187597251@N05/ (aka Cole L)",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-15T11:32:15.233924+00:00",
+        "sha256": "b6a0f56373d5c100fee2c90ceda9fcf91c7b9dcfef62630f2483c6fb69e3a97b"
+      }
+    },
+    {
+      "id": "8133397482134985433",
+      "key": "957e9ccbac5d1a8fc358b26e",
+      "day": "2026-12-15",
+      "category": "Economía",
+      "news_published_at": "2026-12-14T16:00:00+01:00",
+      "content_sha256": "50d9973759c86e4c45472b74532174a966126208f26dbb94bb8feb97b18f5a5d",
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+          "retrieved_at": "2026-12-15T11:35:22.979711+00:00",
+          "sha256": "f983ff00227a6a1fba79c9891cc9ec10aed92179b3e5f81f2903303b3cce5f61"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Bern_Cantonal_Bank_Federal_Plaza_2019-09-13_23-16.jpg/1280px-Bern_Cantonal_Bank_Federal_Plaza_2019-09-13_23-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bern_Cantonal_Bank_Federal_Plaza_2019-09-13_23-16.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Axel Tschentscher",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-15T11:37:20.204549+00:00",
+        "sha256": "6a9bd8233f080e797a62ce6ecf0adcd6274b04b10e2207dbdc88fa3b7d7cabbe"
       }
     }
   ]
