@@ -1,78 +1,77 @@
 {
   "article": {
     "blocked": "",
-    "title": "Skydive: la nueva interfaz de OpenAI para controlar el ordenador con palabras",
-    "lead": "OpenAI ha lanzado Skydive, una interfaz en tiempo real para la aplicación de escritorio de ChatGPT en macOS que permite dictar o escribir instrucciones para operar el ordenador a velocidades significativamente mayores.",
+    "title": "Las interacciones de IA muestran cómo se usan las herramientas en todo el mundo",
+    "lead": "Un nuevo informe publicado el 15 de diciembre de 2026 analiza 60 millones de interacciones con inteligencia artificial en 151 países para detallar las tareas más habituales en el trabajo y en el hogar.",
     "person": "",
     "facts": [],
-    "image_query": "desktop computer screen and microphone",
+    "image_query": "global data analysis dashboard",
     "sections": [
       {
-        "heading": "Qué es Skydive y cómo funciona en el día a día",
+        "heading": "Un análisis basado en millones de interacciones globales",
         "paragraphs": [
-          "El catorce de diciembre de dos mil veeciséis, OpenAI presentó Skydive, una herramienta diseñada para transformar palabras habladas o escritas en acciones directas sobre la pantalla. Esta tecnología permite interactuar con el ordenador a través de la aplicación de escritorio de ChatGPT para macOS, facilitando que el usuario delegue la ejecución de tareas mientras mantiene el control creativo del proceso.",
-          "Para utilizar Skydive por primera vez, el usuario debe pulsar un icono situado en la esquina inferior izquierda de la interfaz de ChatGPT. Una vez iniciado, se puede escribir una solicitud o utilizar la voz de manera natural. La herramienta es capaz de procesar instrucciones complejas, superando las capacidades anteriores de uso de ordenador de ChatGPT y adaptándose al ritmo de trabajo del usuario.",
-          "Además de recibir órdenes habladas, Skydive puede comunicarse mediante texto, dibujos y anotaciones superpuestas en la pantalla. Esto permite guiar al usuario paso a paso, como por ejemplo señalando dónde hacer clic en una aplicación de edición de imagen. El sistema también permite cambiar de voz a texto durante la misma sesión según las preferencias de cada momento."
+          "El 15 de diciembre de 2026, los responsables del programa de investigación sobre inteligencia artificial y economía presentaron nuevos hallazgos basados en una muestra masiva de interacciones anónimas. El estudio examina cómo las personas utilizan tecnologías conversacionales y asistentes digitales en su rutina diaria, abarcando una gran diversidad de regiones geográficas y contextos económicos.",
+          "La recopilación de datos abarca herramientas populares de asistencia y búsqueda, permitiendo observar patrones de uso que van desde la redacción de documentos hasta la resolución de problemas cotidianos. Este enfoque cuantitativo ofrece una perspectiva amplia sobre la adopción tecnológica más allá de las impresiones anecdóticas.",
+          "Comprender la magnitud de este uso ayuda a dimensionar el papel que desempeñan estos sistemas en la economía actual. No se trata únicamente de cifras acumuladas, sino de identificar qué actividades concretas concentran el interés de los usuarios en diferentes partes del planeta."
         ]
       },
       {
-        "heading": "Velocidad de respuesta y arquitectura técnica",
+        "heading": "La adopción entre jóvenes y la brecha de conectividad",
         "paragraphs": [
-          "El rendimiento de Skydive se sustenta en los avances del modelo GPT-6, permitiendo completar tareas complejas en una fracción del tiempo habitual. Las pruebas de OpenAI indican que la herramienta ofrece una respuesta considerablemente más rápida en su nivel predeterminado y aún mayor en su modalidad más avanzada, reduciendo de manera notable el tiempo necesario para resolver operaciones en software de escritorio.",
-          "Para lograr esta fluidez, OpenAI rediseñó su arquitectura desde cero. En lugar de operar mediante capturas de pantalla estáticas intermitentes, el sistema transmite una señal de vídeo en directo de todo el escritorio y procesa el audio directamente como una secuencia de tokens. Esto otorga al modelo una comprensión continua de la actividad en pantalla y del paso del tiempo.",
-          "Los límites de uso de Skydive varían según el plan contratado por el usuario dentro de las suscripciones profesionales y empresariales. Los niveles de acceso determinan tanto el tiempo disponible de uso semanal como la velocidad de procesamiento asignada, integrándose con las cuotas existentes de ChatGPT y Codex."
+          "Uno de los aspectos más destacados del informe es el papel protagonista de los adultos jóvenes en la adopción global de estas tecnologías. A nivel internacional, las personas de 18 a 34 años utilizan la inteligencia artificial con una frecuencia significativamente mayor que los grupos de edad más avanzados, duplicando la tasa de uso en comparación con los sectores de mayor edad.",
+          "El estudio también señala que la principal barrera para la expansión generalizada no es la falta de interés por parte de los usuarios, sino el acceso a internet. En aquellas regiones donde la conectividad es limitada, las personas encuentran formas de aprovechar los recursos móviles y las funciones basadas en imágenes para superar los obstáculos físicos.",
+          "Esta diferencia en el acceso genera disparidades geográficas importantes en la adopción bruta, aunque el comportamiento de quienes ya disponen de conexión muestra patrones de uso sorprendentemente similares en cuanto a la profundidad y variedad de las consultas diarias."
         ]
       },
       {
-        "heading": "Seguridad, privacidad y control del usuario",
+        "heading": "Tareas comunes en el ámbito laboral y profesional",
         "paragraphs": [
-          "Debido a la gran velocidad con la que opera Skydive, OpenAI rediseñó sus sistemas de seguridad para supervisar en tiempo real las acciones y respuestas del asistente. Los mecanismos de protección pueden bloquear contenido o detener una acción antes de que se ejecute si detectan algún riesgo, priorizando en todo momento la seguridad operativa.",
-          "En el plano de la privacidad, la compañía indica que las imágenes, vídeos y audios capturados durante el uso de la aplicación no se almacenan ni retienen de forma permanente. No obstante, se pueden conservar transcripciones o resúmenes textuales de lo ocurrido si las comprobaciones de seguridad internas señalan alguna incidencia específica durante la sesión.",
-          "El usuario conserva la autoridad sobre el ordenador en todo momento. Skydive prioriza las entradas humanas frente a las del agente, lo que permite interrumpir la tarea con solo mover el ratón o pulsar comandos específicos. Asimismo, la herramienta se detiene y solicita revisión antes de ejecutar acciones delicadas como enviar mensajes o eliminar archivos de forma definitiva."
+          "En el entorno de trabajo, la utilización de asistentes digitales se concentra en un conjunto reducido de actividades recurrentes. Actividades como la redacción de textos, el análisis de datos y la planificación de proyectos representan una parte muy substancial de las conversaciones laborales registradas en el análisis.",
+          "Aunque los sectores con mayor intensidad tecnológica encabezan el volumen de consultas por trabajador, la adopción se extiende gradualmente a ocupaciones muy diversas. Esto incluye profesiones manuales y oficios técnicos, donde los trabajadores emplean estas aplicaciones como herramientas de apoyo para diagnósticos o consultas técnicas.",
+          "La persistencia de estas dinámicas laborales sugiere que las funciones automatizadas actúan como complementos prácticos en lugar de sustituir por completo las habilidades humanas esenciales que se requieren en cada puesto de trabajo."
         ]
       },
       {
-        "heading": "Disponibilidad inicial y limitaciones técnicas",
+        "heading": "Actividades cotidianas y aprendizaje fuera del trabajo",
         "paragraphs": [
-          "En su lanzamiento, Skydive se encuentra disponible para la aplicación de escritorio de ChatGPT en macOS dirigida a usuarios Pro situados fuera del Espacio Económico Europeo, el Reino Unido y Suiza, así como para clientes Business Premium en todo el mundo. La compañía trabaja para ampliar Próximamente la compatibilidad con otras regiones geográficas y sistemas operativos como Windows.",
-          "A pesar de su agilidad, la herramienta está sujeta a factores externos propios del entorno informático. La velocidad de Skydive depende de la capacidad de respuesta de las páginas web y aplicaciones que utiliza; si un servicio externo tarda en cargar elementos o mostrar previsualizaciones, el ritmo general de la ejecución puede verse limitado.",
-          "Para sacar partido a la herramienta, se requiere actualizar la aplicación de escritorio a su versión más reciente. Los creadores y usuarios pueden ajustar parámetros como la velocidad del cursor para facilitar el seguimiento visual de la actividad automatizada según sus necesidades de trabajo."
+          "Fuera del entorno estrictamente laboral, la gran mayoría de las interacciones se orientan a resolver necesidades de la vida diaria y tareas domésticas. Actividades como el mantenimiento del hogar, la organización personal y la consulta de cuestiones cívicas ocupan un espacio destacado en los registros analizados.",
+          "Asimismo, el aprendizaje de intereses personales registra un volumen notable de consultas, superando en muchos casos a las interacciones vinculadas exclusivamente al trabajo formal. Los usuarios recurren con frecuencia a estas herramientas para estudiar idiomas, repasar historia o adquirir conocimientos prácticos adaptados a sus necesidades cotidianas.",
+          "Este uso diversificado demuestra que la tecnología se integra con naturalidad en los hábitos personales, funcionando como un recurso versátil para la gestión del tiempo y la curiosidad intelectual en distintos contextos culturales."
         ]
       },
       {
-        "heading": "Implicaciones para los flujos de trabajo creativos",
+        "heading": "Perspectivas futuras y preguntas abiertas",
         "paragraphs": [
-          "La integración de agentes capaces de operar software mediante lenguaje natural abre nuevas perspectivas en la interacción persona-computadora. Al encargarse de las acciones rutinarias que los usuarios conocen de memoria, herramientas de este tipo buscan reducir la fricción técnica a la hora de materializar ideas digitales complejas.",
-          "Creadores de contenido y perfiles vinculados al diseño y la accesibilidad han destacado el potencial de estas interfaces para simplificar la navegación por aplicaciones avanzadas. Al permitir que el asistente ejecute órdenes mientras el usuario supervisa y ajusta el rumbo en directo, se redefine la colaboración entre el ser humano y el software.",
-          "El desarrollo de estas capacidades también plantea debates sobre la autonomía de los sistemas de inteligencia artificial en entornos de escritorio. La capacidad de observar y actuar de manera continua exige mecanismos de supervisión rigurosos para garantizar que la automatización sirva de apoyo efectivo sin comprometer el control del usuario sobre sus dispositivos."
+          "Los autores del informe subrayan que el desarrollo futuro de estas tecnologías dependerá en gran medida de la expansión de la infraestructura digital y la inclusión en zonas con menor conectividad. A medida que las capacidades de los sistemas se amplíen, es probable que encuentren aplicaciones más específicas en sectores con predominio de tareas manuales.",
+          "No obstante, todavía quedan numerosas incógnitas sobre el impacto económico a largo plazo y la evolución de los hábitos de consumo digital. La continuidad de estos estudios permitirá contrastar las tendencias observadas y evaluar con mayor precisión los cambios en la economía global."
         ]
       }
     ],
     "related_urls": [
-      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
-      "https://moneymeets-ai.blogspot.com/2026/11/nvidia-vera-la-cpu-orientada-agentes-de.html"
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/ahorrar-tiempo-con-ia-no-equivale.html"
     ],
     "claims": [
       {
-        "claim": "OpenAI lanzó Skydive el catorce de diciembre de dos mil veintiséis como una nueva interfaz para la aplicación de escritorio de ChatGPT en macOS.",
-        "evidence_id": "e-c44585e3572f-0"
+        "claim": "El informe sobre inteligencia artificial fue publicado el 15 de diciembre de 2026.",
+        "evidence_id": "e-b3be5010c25c-0"
       },
       {
-        "claim": "Skydive permite controlar el ordenador mediante voz o texto a velocidades superiores a las capacidades anteriores de ChatGPT.",
-        "evidence_id": "e-c44585e3572f-0"
+        "claim": "Los adultos jóvenes de 18 a 34 años adoptan la inteligencia artificial al doble de velocidad que los adultos de 45 a 64 años.",
+        "evidence_id": "e-b3be5010c25c-2949"
       },
       {
-        "claim": "La herramienta transmite un flujo de vídeo en directo del escritorio y procesa el audio de forma continua para mejorar la velocidad y el control.",
-        "evidence_id": "e-c44585e3572f-5519"
+        "claim": "El acceso a internet es considerado la mayor barrera para la adopción global de la inteligencia artificial.",
+        "evidence_id": "e-b3be5010c25c-1960"
       }
     ]
   },
   "topic": {
-    "title": "Meet Skydive",
+    "title": "3 things we learned from 60 million AI interactions",
     "sources": [
-      "https://openai.com/index/meet-skydive"
+      "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
     ],
-    "date": "2026-12-14T18:00:00+00:00"
+    "date": "2026-12-15T14:00:00+00:00"
   },
   "category": "IA",
   "status": "unvalidated",
