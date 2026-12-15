@@ -9,10 +9,13 @@ from unittest.mock import patch, Mock
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
                              Blogger, slot, official, render, image_for, read, Models, run, news_date_valid,
                              CATEGORIES, source_identity, discover, verified_topic, commons_image, resolve_source_references,
-                             historical_source, article_word_count, require_article_length, MIN_ARTICLE_WORDS, ROOT)
+                             historical_source, article_word_count, require_article_length, MIN_ARTICLE_WORDS, ROOT,
+                             require_seo_excerpt, SEO_EXCERPT_MIN_CHARS, SEO_EXCERPT_MAX_CHARS)
 from editorial.grounding import catalog as evidence_catalog
 from editorial.layout_drafts import build
 from editorial import apply_draft_corrections
+
+SEO_LEAD = 'Información útil sobre el tema y sus principales resultados: ' + ('x' * 100)
 
 
 class SafetyTests(unittest.TestCase):
@@ -42,6 +45,22 @@ class SafetyTests(unittest.TestCase):
             require_article_length(article)
         article['lead'] += 'palabra'
         require_article_length(article)
+
+    def test_seo_excerpt_length_boundaries(self):
+        require_seo_excerpt({'lead': 'x' * SEO_EXCERPT_MIN_CHARS})
+        require_seo_excerpt({'lead': 'x' * SEO_EXCERPT_MAX_CHARS})
+        for length in (SEO_EXCERPT_MIN_CHARS - 1, SEO_EXCERPT_MAX_CHARS + 1):
+            with self.assertRaises(Blocked):
+                require_seo_excerpt({'lead': 'x' * length})
+        require_seo_excerpt({'lead': 'x' * 60 + '  ' + 'y' * 60})
+
+    def test_invalid_seo_excerpt_blocks_article_validation(self):
+        article = {'title': 'Ensayo con adultos', 'lead': 'x' * (SEO_EXCERPT_MIN_CHARS - 1),
+                   'sections': [{}] * 5,
+                   'claims': [{'claim': 'Dato', 'quote': 'evidencia literal verificada',
+                               'source_url': 'https://example.org/source'}] * 3}
+        with self.assertRaisesRegex(Blocked, 'Entradilla SEO'):
+            evidence_valid(article, [])
 
     def test_initial_publish_blocked(self):
         with self.assertRaises(Blocked):
@@ -161,7 +180,7 @@ class SafetyTests(unittest.TestCase):
         replies = []
         for i, category in enumerate(CATEGORIES):
             url = 'https://openai.com/source-' + str(i)
-            article = {'title': titles[i], 'lead': 'Lead', 'person': 'Grace Hopper' if category == 'Biografías' else '',
+            article = {'title': titles[i], 'lead': SEO_LEAD, 'person': 'Grace Hopper' if category == 'Biografías' else '',
                        'sections': [{'heading': 'Section', 'paragraphs': [long_text if j == 0 else 'Paragraph']}
                                     for j in range(5)],
                        'claims': [{'claim': 'Fact', 'evidence_id': next(iter(evidence_catalog([{'url': url, 'text': text}])))} for _ in range(3)],
@@ -231,7 +250,7 @@ class SafetyTests(unittest.TestCase):
                 [{'url': url, 'text': text, 'title': 'Official', 'retrieved_at': 'now', 'sha256': 'test'}])
             if category == 'Biografías':
                 continue
-            article = {'title': titles[i], 'lead': 'Lead',
+            article = {'title': titles[i], 'lead': SEO_LEAD,
                        'person': 'Grace Hopper' if category == 'Biografías' else '',
                        'sections': [{'heading': 'Section', 'paragraphs': [long_text]} for _ in range(5)],
                        'claims': [{'claim': 'Fact', 'evidence_id': next(iter(evidence_catalog(
@@ -315,13 +334,13 @@ class SafetyTests(unittest.TestCase):
             official('http://nist.gov/', config)
 
     def test_fabricated_evidence(self):
-        a = {'title': 'Test', 'lead': 'Lead', 'sections': [{}] * 5,
+        a = {'title': 'Test', 'lead': SEO_LEAD, 'sections': [{}] * 5,
              'claims': [{'claim': 'test', 'quote': 'a quotation that is not present', 'source_url': 'https://nist.gov/a'}] * 3}
         with self.assertRaises(Blocked):
             evidence_valid(a, [{'url': 'https://nist.gov/a', 'text': 'Other content'}])
 
     def test_redirect_mapping_keeps_literal_evidence_required(self):
-        article = {'title': 'Test', 'lead': 'Lead', 'sections': [{}] * 5,
+        article = {'title': 'Test', 'lead': SEO_LEAD, 'sections': [{}] * 5,
                    'claims': [{'source_url': 'https://deepmind.google/announcement', 'quote': 'verified literal primary evidence'}] * 3}
         sources = [{'url': 'https://blog.google/announcement', 'text': 'verified literal primary evidence'}]
         resolve_source_references(article, {'sources': ['https://deepmind.google/announcement']}, sources)
@@ -331,12 +350,12 @@ class SafetyTests(unittest.TestCase):
             evidence_valid(article, sources)
 
     def test_valid_literal_evidence(self):
-        a = {'title': 'Test', 'lead': 'Lead', 'sections': [{}] * 5,
+        a = {'title': 'Test', 'lead': SEO_LEAD, 'sections': [{}] * 5,
              'claims': [{'claim': 'test', 'quote': 'literal evidence from document', 'source_url': 'https://nist.gov/a'}] * 3}
         evidence_valid(a, [{'url': 'https://nist.gov/a', 'text': 'Here is literal evidence from document.'}])
 
     def test_literal_evidence_normalizes_unicode_spaces_only(self):
-        a = {'title': 'Test', 'lead': 'Lead', 'sections': [{}] * 5,
+        a = {'title': 'Test', 'lead': SEO_LEAD, 'sections': [{}] * 5,
              'claims': [{'claim': 'test', 'quote': 'Un dato con espacio exacto',
                          'source_url': 'https://nist.gov/a'}] * 3}
         evidence_valid(a, [{'url': 'https://nist.gov/a',
@@ -385,12 +404,13 @@ class SafetyTests(unittest.TestCase):
         historical = render(a, 'IA', image, [], existing, old_date)
         self.assertIn('Contexto histórico', historical)
         self.assertIn('no es una noticia reciente', historical)
+        self.assertLess(historical.index('&lt;script&gt;'), historical.index('Contexto histórico'))
         a['related_urls'][0] = 'https://evil.example/'
         with self.assertRaises(Blocked):
             render(a, 'IA', image, [], existing)
 
     def test_quote_must_exist_in_source(self):
-        a = {'title': 'Test', 'lead': 'Lead', 'sections': [{'quote': {'text': 'Inventada', 'source_url': 'https://nist.gov/a'}}] + [{}] * 4,
+        a = {'title': 'Test', 'lead': SEO_LEAD, 'sections': [{'quote': {'text': 'Inventada', 'source_url': 'https://nist.gov/a'}}] + [{}] * 4,
              'claims': [{'claim': 'test', 'quote': 'literal evidence from document', 'source_url': 'https://nist.gov/a'}] * 3}
         with self.assertRaises(Blocked):
             evidence_valid(a, [{'url': 'https://nist.gov/a', 'text': 'literal evidence from document'}])

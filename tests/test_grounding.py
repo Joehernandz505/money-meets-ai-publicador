@@ -13,6 +13,8 @@ from editorial import agent
 from editorial.grounding import (VERSION, GroundingError, bind, catalog,
                                  generation_schema, review_valid, link_catalog, bind_links)
 
+SEO_LEAD = 'x' * 140
+
 
 class GroundingTests(unittest.TestCase):
     def setUp(self):
@@ -20,7 +22,7 @@ class GroundingTests(unittest.TestCase):
                          'text': 'The trial enrolled 100 adults.\u00a0No children participated. Café e\u0301. ' * 40}]
         self.pointer = next(iter(catalog(self.sources)))
         long_paragraph = ' '.join(f'contexto{index}' for index in range(600))
-        self.article = {'title': 'Ensayo con adultos', 'lead': 'Entradilla', 'person': '',
+        self.article = {'title': 'Ensayo con adultos', 'lead': SEO_LEAD, 'person': '',
                         'sections': [{'heading': 'Contexto',
                                       'paragraphs': [long_paragraph if i == 0 else 'Texto.']}
                                      for i in range(5)],
