@@ -1,0 +1,240 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Centros de datos de NVIDIA con el sistema DSX y su flexibilidad ante la red eléctrica",
+    "lead": "En diciembre de 2026, directivos de NVIDIA explicaron cómo sus plataformas y sistemas de gestión de energía permiten a los centros de datos modular la demanda eléctrica y adaptarse a las necesidades de la red.",
+    "person": "",
+    "facts": [],
+    "image_query": "data center server room",
+    "sections": [
+      {
+        "heading": "Un sistema eléctrico diseñado para las horas punta",
+        "paragraphs": [
+          "Las redes eléctricas están construidas para soportar los momentos de mayor consumo. Warren Barkley, vicepresidente de fábricas de superinteligencia en NVIDIA, señaló en diciembre de 2026 que los centros de datos tradicionales funcionan habitualmente como un interruptor de luz, estando encendidos o apagados por completo.",
+          "La nueva generación de infraestructura busca comportarse de manera similar a un regulador de intensidad. Esto permite moderar la demanda cuando la red sufre tensión y elevar la actividad de cálculo en los periodos con mayor disponibilidad de energía.",
+          "Vladimir Troy, vicepresidente de infraestructura de la compañía, indicó que el objetivo es lograr que cada centro de datos actúe como un miembro responsable de la comunidad y no como un recurso pasivo que solo consume potencia sin capacidad de adaptación."
+        ],
+        "quote": {
+          "text": "The grid is built for rush hour.",
+          "source_url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+          "credit": "Warren Barkley, NVIDIA"
+        }
+      },
+      {
+        "heading": "Flexibilidad operativa y capacidad adicional",
+        "paragraphs": [
+          "Con una flexibilidad adecuada, la demanda eléctrica de los centros de datos puede ajustarse para evitar sobrecargar el sistema en momentos críticos. Según explicaron los directivos durante una sesión en GTC Washington, ralentizar tareas de inferencia y trasladar procesos intensivos a horarios nocturnos ayuda a equilibrar el consumo estacional.",
+          "Esta capacidad de respuesta también puede traducirse en una ampliación del suministro disponible. Tras demostrar que su centro de datos Eos en Santa Clara podía reducir la demanda a petición, Silicon Valley Power incrementó su capacidad asignada en un veinticinco por ciento, pasando de nueve a once megavatios.",
+          "Disponer de mayor potencia permitió poner en marcha equipos que permanecían inactivos por falta de suministro eléctrico, optimizando el rendimiento global de la instalación sin necesidad de construir nuevas centrales desde cero."
+        ],
+        "table": {
+          "caption": "Estrategias de gestión energética en centros de datos",
+          "headers": [
+            "Estrategia",
+            "Objetivo principal",
+            "Ejemplo de aplicación"
+          ],
+          "rows": [
+            [
+              "Modulación de cargas",
+              "Reducir la demanda en horas punta",
+              "Desplazar el entrenamiento al horario nocturno"
+            ],
+            [
+              "Baterías locales",
+              "Cubrir picos imprevistos",
+              "Suministro temporal de respaldo"
+            ],
+            [
+              "Colaboración local",
+              "Ampliar asignaciones de potencia",
+              "Aumento de capacidad con proveedores locales"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Plataformas y alianzas con empresas energéticas",
+        "paragraphs": [
+          "Para coordinar los sistemas de gestión energética con los controles de carga de trabajo, la empresa desarrolló la plataforma NVIDIA DSX. Esta herramienta ayuda a los operadores a responder ante las señales enviadas por la red eléctrica mediante la pausa o desaceleración temporal de tareas que no requieren inmediatez.",
+          "Diversas compañías del sector energético e industrial colaboran en estas pruebas. Organizaciones como GE Vernova completaron simulaciones donde los sistemas energéticos e informáticos intercambian señales de control para adaptar el consumo a las condiciones de la red en tiempo real.",
+          "Asimismo, desarrolladores de infraestructura como Nebius, Nscale y Verrus trabajan junto a la firma tecnológica para sincronizar la demanda computacional con la energía disponible, integrando operadores y reguladores en la planificación de los recursos."
+        ]
+      },
+      {
+        "heading": "Optimización del espacio y gestión del enfriamiento",
+        "paragraphs": [
+          "La eficiencia en el consumo no solo depende de la gestión general del suministro, sino también del aprovechamiento interno de cada sitio. En una instalación típica de cien megavatios, una parte importante de la energía se consume en servicios auxiliares y pérdidas en los racks antes de llegar al cálculo efectivo.",
+          "Para contrarrestar estas pérdidas, la tecnología DSX MaxLPS redistribuye la potencia entre los distintos bastidores a medida que fluctúan las cargas de trabajo, suavizando los picos de consumo y obteniendo un mayor rendimiento de procesamiento por cada vatio utilizado.",
+          "El sistema de enfriamiento representa otro de los mayores consumos energéticos. Tradicionalmente, los sistemas de refrigeración reaccionaban únicamente después de producirse los cambios térmicos, lo que obligaba a elegir constantemente entre un mayor gasto de agua o un consumo eléctrico elevado en los enfriadores."
+        ]
+      },
+      {
+        "heading": "Nuevos enfoques para la refrigeración sin agua",
+        "paragraphs": [
+          "Para superar el dilema entre agua y potencia, el diseño actual implementa circuitos cerrados adaptados para funcionar con refrigerante a cuarenta y cinco grados centígrados. Este diseño permite prescindir de la evaporación en los sistemas de enfriamiento.",
+          "Mediante el uso de radiadores similares a los de un vehículo y el aprovechamiento del aire ambiente, las instalaciones pueden refrigerar los equipos sin consumir recursos hídricos significativos, incluso en regiones con altas temperaturas ambientales durante gran parte del año.",
+          "Estas soluciones técnicas forman parte de la estrategia para construir centros de datos que funcionen como activos útiles tanto para el suministro eléctrico general como para las comunidades locales donde se ubican."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Los centros de datos tradicionales funcionan habitualmente como un interruptor de luz con estados de encendido o apagado total.",
+        "evidence_id": "e-69f0be27851d-0",
+        "source_url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+        "quote": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is available. Barkley and Vladimir Troy, vice president of SI infrastructure at NVIDIA, laid out how NVIDIA DSX makes that possible Thursday at GTC Washington, D.C., in a spotlight session titled “Powering SI Factories: Unlocking Grid Capacity, Innovation and Energy Independence.” They organized the talk around three resources every community cares about: the grid, the power that reaches the data center and the water used to cool it. The goal, Troy said, is for every data center to be “a terrific grid citizen, not just a passive resource.” With that kind of flexibility, Barkley said, about 100 gigawatts of capacity could open up on the U.S. ",
+        "source_start": 0,
+        "source_end": 971
+      },
+      {
+        "claim": "El centro de datos Eos en Santa Clara demostró que podía reducir la demanda eléctrica bajo solicitud.",
+        "evidence_id": "e-69f0be27851d-971",
+        "source_url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+        "quote": "grid if data centers curtailed power just 0.5% of the time, or about 44 hours a year. Troy put that in perspective: about 50 Hoover Dams, or 100 nuclear power plants. “That’s a lot of transmission. That’s a lot of investment,” Troy said. “And that’s already right there.” Flexibility doesn’t have to cost productivity, Barkley said. On a summer evening in Phoenix, Arizona, when air conditioning strains the grid, a data center can slow some inference work and shift training to the middle of the night. Onsite batteries and generation can help bridge the gap, too. Earning More Power Flexibility can also unlock more power. After NVIDIA’s Eos data center in Santa Clara, California, showed it could reduce demand on request, Silicon Valley Power offered to raise its capacity by 25%, from about 9 megawatts to 11 megawatts, through its FLIP program . “We had 1,000 GPUs in this data center that were just sitting idle because we didn’t have the power for them,” Barkley said. ",
+        "source_start": 971,
+        "source_end": 1948
+      },
+      {
+        "claim": "GE Vernova completó una prueba simulada mostrando que sus sistemas energéticos pueden intercambiar señales con las plataformas de NVIDIA.",
+        "evidence_id": "e-69f0be27851d-1948",
+        "source_url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+        "quote": "More power would put them to work. The NVIDIA DSX AI Factory Platform connects energy management systems with workload controls so operators can respond to grid signals by temporarily slowing or pausing workloads that can wait. GE Vernova and Hitachi Energy are among the energy companies working with NVIDIA on these controls, Barkley said, and GE Vernova completed a simulated test showing its energy systems and NVIDIA DSX can exchange signals to adjust power use to grid conditions. Infrastructure developers Nebius, Nscale and Verrus are working with NVIDIA DSX to coordinate computing demand with available power. Energy providers and grid operators including Constellation Energy, ENGIE, Silicon Valley Power and TotalEnergies are collaborating with NVIDIA on grid flexibility. ",
+        "source_start": 1948,
+        "source_end": 2733
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "75b095d78a0af963f6545227",
+  "sources": [
+    {
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid | NVIDIA Blog",
+      "text": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is available. Barkley and Vladimir Troy, vice president of SI infrastructure at NVIDIA, laid out how NVIDIA DSX makes that possible Thursday at GTC Washington, D.C., in a spotlight session titled “Powering SI Factories: Unlocking Grid Capacity, Innovation and Energy Independence.” They organized the talk around three resources every community cares about: the grid, the power that reaches the data center and the water used to cool it. The goal, Troy said, is for every data center to be “a terrific grid citizen, not just a passive resource.” With that kind of flexibility, Barkley said, about 100 gigawatts of capacity could open up on the U.S. grid if data centers curtailed power just 0.5% of the time, or about 44 hours a year. Troy put that in perspective: about 50 Hoover Dams, or 100 nuclear power plants. “That’s a lot of transmission. That’s a lot of investment,” Troy said. “And that’s already right there.” Flexibility doesn’t have to cost productivity, Barkley said. On a summer evening in Phoenix, Arizona, when air conditioning strains the grid, a data center can slow some inference work and shift training to the middle of the night. Onsite batteries and generation can help bridge the gap, too. Earning More Power Flexibility can also unlock more power. After NVIDIA’s Eos data center in Santa Clara, California, showed it could reduce demand on request, Silicon Valley Power offered to raise its capacity by 25%, from about 9 megawatts to 11 megawatts, through its FLIP program . “We had 1,000 GPUs in this data center that were just sitting idle because we didn’t have the power for them,” Barkley said. More power would put them to work. The NVIDIA DSX AI Factory Platform connects energy management systems with workload controls so operators can respond to grid signals by temporarily slowing or pausing workloads that can wait. GE Vernova and Hitachi Energy are among the energy companies working with NVIDIA on these controls, Barkley said, and GE Vernova completed a simulated test showing its energy systems and NVIDIA DSX can exchange signals to adjust power use to grid conditions. Infrastructure developers Nebius, Nscale and Verrus are working with NVIDIA DSX to coordinate computing demand with available power. Energy providers and grid operators including Constellation Energy, ENGIE, Silicon Valley Power and TotalEnergies are collaborating with NVIDIA on grid flexibility. Energy infrastructure and software partners including Baker Hughes, Bay Compute, Camus Energy, Eaton, Emerald AI, GE Vernova, Hitachi Energy, Johnson Controls, Phaidra, SLB, Verse and Voltalis are helping connect energy infrastructure with data center design and operations. NVIDIA also works with EPRI, the utility industry’s research arm, and engages with grid operators such as ERCOT and regulators including FERC, Troy said. “This is critical infrastructure that impacts all of us,” he said. “Every voice needs to be heard.” Every Watt, Every Drop “Every watt that is delivered should be used in the most responsible way,” Troy said. For example, at a 100-megawatt site, Barkley said, only about 60 megawatts is left for computing after facility overhead, rack losses and operational inefficiency. NVIDIA DSX MaxLPS shifts power between racks as workloads rise and fall, smoothing spikes to get more tokens from the same power. Barkley compared it to stop-and-go traffic, where what matters isn’t how fast the next four feet are covered but keeping a steady flow. Cooling is the biggest energy user after computing, Troy said, and conventional systems only react after loads change. Partners like Phaidra apply agents through NVIDIA DSX Exchange so cooling and computing systems share information and respond before temperatures swing. Cooling has long forced a trade-off between water and power, Troy said: evaporate more water, or run power-hungry chillers. NVIDIA’s answer works like a car radiator, a closed loop made possible by designing systems that run on 45°C (113°F) coolant. “You now can go to dry coolers just like in the car. You no longer need to evaporate. You just use the ambient air,” Troy said. Switch is already deploying data centers that no longer use evaporative cooling, he added. Even in hot places like Phoenix, trim coolers are needed only a fraction of the year. “No water, less power,” Troy said. Building responsibly starts with power, Troy said in closing, making sure new data centers are built “as an asset, not only to the grid, but to the communities.” The Best of GTC Berlin Deep dive on tech advances. Watch On Demand Recent News AI What Should Companies Invest in When AI Models Keep Getting Better? December 14, 2026 Robotics Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents December 10, 2026 AI Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA December 8, 2026 AI Infrastructure American Manufacturing Needs You, NVIDIA’s Suppliers Say December 7, 2026 View All Recent News Categories: Corporate Tags: AI Factory Energy Events GTC 2026 Related News AI Infrastructure NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’ Dec 3, 2026 AI Infrastructure NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline Dec 3, 2026 AI Infrastructure NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines Dec 1, 2026 AI NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents Dec 1, 2026",
+      "published_at": "2026-12-03T23:41:53+00:00",
+      "retrieved_at": "2026-12-16T09:17:26.840109+00:00",
+      "sha256": "042b20408d0f8f7ddc7a50dc6f91abc299d657e68add6abdc934a4954a89b69c"
+    }
+  ],
+  "image": {
+    "topic": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "BalticServers.com",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Sala de servidores de BalticServers con múltiples torres de gabinetes negros organizados en estanterías metálicas, iluminados con luces LED de color azul brillante.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-16T09:18:02.787809+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2013-06-10 11:33:13",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "BalticServers data center",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "GFDL|Data centers|License migration redundant|Self-published work|Uploaded with en.wp upload wizard",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Server room of BalticServers",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2013-03-17",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\">Self-photographed</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Fleshas&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Fleshas (page does not exist)\">BalticServers.com</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 3.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "764ae3cd9bf919fd5294d5b89ca5911dc2072edf88b9507035176c56b0ad7c6c"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\"><strong>Contexto histórico:</strong> la fuente original se publicó el 3 de diciembre de 2026. Este artículo no es una noticia reciente; la disponibilidad, las condiciones y las características pueden haber cambiado.<br>En diciembre de 2026, directivos de NVIDIA explicaron cómo sus plataformas y sistemas de gestión de energía permiten a los centros de datos modular la demanda eléctrica y adaptarse a las necesidades de la red.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Sala de servidores de BalticServers con múltiples torres de gabinetes negros organizados en estanterías metálicas, iluminados con luces LED de color azul brillante.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">BalticServers.com, vía <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Un sistema eléctrico diseñado para las horas punta</h2><p>Las redes eléctricas están construidas para soportar los momentos de mayor consumo. Warren Barkley, vicepresidente de fábricas de superinteligencia en NVIDIA, señaló en diciembre de 2026 que los centros de datos tradicionales funcionan habitualmente como un interruptor de luz, estando encendidos o apagados por completo.</p><p>La nueva generación de infraestructura busca comportarse de manera similar a un regulador de intensidad. Esto permite moderar la demanda cuando la red sufre tensión y elevar la actividad de cálculo en los periodos con mayor disponibilidad de energía.</p><p>Vladimir Troy, vicepresidente de infraestructura de la compañía, indicó que el objetivo es lograr que cada centro de datos actúe como un miembro responsable de la comunidad y no como un recurso pasivo que solo consume potencia sin capacidad de adaptación.</p><blockquote style=\"border-left:4px solid #c8f750;padding:16px 22px;margin:28px 0;background:#edf1e8\"><p>The grid is built for rush hour.</p><footer><a href=\"https://blogs.nvidia.com/blog/grid-data-centers/\">Warren Barkley, NVIDIA</a></footer></blockquote><h2>Flexibilidad operativa y capacidad adicional</h2><p>Con una flexibilidad adecuada, la demanda eléctrica de los centros de datos puede ajustarse para evitar sobrecargar el sistema en momentos críticos. Según explicaron los directivos durante una sesión en GTC Washington, ralentizar tareas de inferencia y trasladar procesos intensivos a horarios nocturnos ayuda a equilibrar el consumo estacional.</p><p>Esta capacidad de respuesta también puede traducirse en una ampliación del suministro disponible. Tras demostrar que su centro de datos Eos en Santa Clara podía reducir la demanda a petición, Silicon Valley Power incrementó su capacidad asignada en un veinticinco por ciento, pasando de nueve a once megavatios.</p><p>Disponer de mayor potencia permitió poner en marcha equipos que permanecían inactivos por falta de suministro eléctrico, optimizando el rendimiento global de la instalación sin necesidad de construir nuevas centrales desde cero.</p><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Estrategias de gestión energética en centros de datos</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Estrategia</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Objetivo principal</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Ejemplo de aplicación</th></tr></thead><tbody><tr><td style=\"padding:12px\">Modulación de cargas</td><td style=\"padding:12px\">Reducir la demanda en horas punta</td><td style=\"padding:12px\">Desplazar el entrenamiento al horario nocturno</td></tr><tr><td style=\"padding:12px\">Baterías locales</td><td style=\"padding:12px\">Cubrir picos imprevistos</td><td style=\"padding:12px\">Suministro temporal de respaldo</td></tr><tr><td style=\"padding:12px\">Colaboración local</td><td style=\"padding:12px\">Ampliar asignaciones de potencia</td><td style=\"padding:12px\">Aumento de capacidad con proveedores locales</td></tr></tbody></table></div><h2>Plataformas y alianzas con empresas energéticas</h2><p>Para coordinar los sistemas de gestión energética con los controles de carga de trabajo, la empresa desarrolló la plataforma NVIDIA DSX. Esta herramienta ayuda a los operadores a responder ante las señales enviadas por la red eléctrica mediante la pausa o desaceleración temporal de tareas que no requieren inmediatez.</p><p>Diversas compañías del sector energético e industrial colaboran en estas pruebas. Organizaciones como GE Vernova completaron simulaciones donde los sistemas energéticos e informáticos intercambian señales de control para adaptar el consumo a las condiciones de la red en tiempo real.</p><p>Asimismo, desarrolladores de infraestructura como Nebius, Nscale y Verrus trabajan junto a la firma tecnológica para sincronizar la demanda computacional con la energía disponible, integrando operadores y reguladores en la planificación de los recursos.</p><h2>Optimización del espacio y gestión del enfriamiento</h2><p>La eficiencia en el consumo no solo depende de la gestión general del suministro, sino también del aprovechamiento interno de cada sitio. En una instalación típica de cien megavatios, una parte importante de la energía se consume en servicios auxiliares y pérdidas en los racks antes de llegar al cálculo efectivo.</p><p>Para contrarrestar estas pérdidas, la tecnología DSX MaxLPS redistribuye la potencia entre los distintos bastidores a medida que fluctúan las cargas de trabajo, suavizando los picos de consumo y obteniendo un mayor rendimiento de procesamiento por cada vatio utilizado.</p><p>El sistema de enfriamiento representa otro de los mayores consumos energéticos. Tradicionalmente, los sistemas de refrigeración reaccionaban únicamente después de producirse los cambios térmicos, lo que obligaba a elegir constantemente entre un mayor gasto de agua o un consumo eléctrico elevado en los enfriadores.</p><h2>Nuevos enfoques para la refrigeración sin agua</h2><p>Para superar el dilema entre agua y potencia, el diseño actual implementa circuitos cerrados adaptados para funcionar con refrigerante a cuarenta y cinco grados centígrados. Este diseño permite prescindir de la evaporación en los sistemas de enfriamiento.</p><p>Mediante el uso de radiadores similares a los de un vehículo y el aprovechamiento del aire ambiente, las instalaciones pueden refrigerar los equipos sin consumir recursos hídricos significativos, incluso en regiones con altas temperaturas ambientales durante gran parte del año.</p><p>Estas soluciones técnicas forman parte de la estrategia para construir centros de datos que funcionen como activos útiles tanto para el suministro eléctrico general como para las comunidades locales donde se ubican.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://blogs.nvidia.com/blog/grid-data-centers/\">Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid | NVIDIA Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática; no es una revisión humana independiente. Revisado el 2026-12-16.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html\">Los centros de datos podrían consumir 950 TWh en 2030: la IA también necesita enchufes</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html\">Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G</a></li></ul></div>",
+  "news_published_at": "2026-12-03T23:41:53+00:00",
+  "pipeline_version": "historical-source-aware-original-content-v3",
+  "policy_sha256": "8702df2c84ab1067d808bbb02c9f05b8053962c025d9e763cbdd85d3eef8d208",
+  "validation_sha256": "36e05140d4e7b815fdf264be7fa2a8319c47e51ed899235e9d22e5d0498e6a3a"
+}

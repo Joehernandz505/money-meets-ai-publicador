@@ -1,0 +1,125 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Centros de datos de NVIDIA con el sistema DSX y su flexibilidad ante la red eléctrica",
+    "lead": "En diciembre de 2026, directivos de NVIDIA explicaron cómo sus plataformas y sistemas de gestión de energía permiten a los centros de datos modular la demanda eléctrica y adaptarse a las necesidades de la red.",
+    "person": "",
+    "facts": [],
+    "image_query": "data center server room",
+    "sections": [
+      {
+        "heading": "Un sistema eléctrico diseñado para las horas punta",
+        "paragraphs": [
+          "Las redes eléctricas están construidas para soportar los momentos de mayor consumo. Warren Barkley, vicepresidente de fábricas de superinteligencia en NVIDIA, señaló en diciembre de 2026 que los centros de datos tradicionales funcionan habitualmente como un interruptor de luz, estando encendidos o apagados por completo.",
+          "La nueva generación de infraestructura busca comportarse de manera similar a un regulador de intensidad. Esto permite moderar la demanda cuando la red sufre tensión y elevar la actividad de cálculo en los periodos con mayor disponibilidad de energía.",
+          "Vladimir Troy, vicepresidente de infraestructura de la compañía, indicó que el objetivo es lograr que cada centro de datos actúe como un miembro responsable de la comunidad y no como un recurso pasivo que solo consume potencia sin capacidad de adaptación."
+        ],
+        "quote": {
+          "text": "The grid is built for rush hour.",
+          "source_url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+          "credit": "Warren Barkley, NVIDIA"
+        }
+      },
+      {
+        "heading": "Flexibilidad operativa y capacidad adicional",
+        "paragraphs": [
+          "Con una flexibilidad adecuada, la demanda eléctrica de los centros de datos puede ajustarse para evitar sobrecargar el sistema en momentos críticos. Según explicaron los directivos durante una sesión en GTC Washington, ralentizar tareas de inferencia y trasladar procesos intensivos a horarios nocturnos ayuda a equilibrar el consumo estacional.",
+          "Esta capacidad de respuesta también puede traducirse en una ampliación del suministro disponible. Tras demostrar que su centro de datos Eos en Santa Clara podía reducir la demanda a petición, Silicon Valley Power incrementó su capacidad asignada en un veinticinco por ciento, pasando de nueve a once megavatios.",
+          "Disponer de mayor potencia permitió poner en marcha equipos que permanecían inactivos por falta de suministro eléctrico, optimizando el rendimiento global de la instalación sin necesidad de construir nuevas centrales desde cero."
+        ],
+        "table": {
+          "caption": "Estrategias de gestión energética en centros de datos",
+          "headers": [
+            "Estrategia",
+            "Objetivo principal",
+            "Ejemplo de aplicación"
+          ],
+          "rows": [
+            [
+              "Modulación de cargas",
+              "Reducir la demanda en horas punta",
+              "Desplazar el entrenamiento al horario nocturno"
+            ],
+            [
+              "Baterías locales",
+              "Cubrir picos imprevistos",
+              "Suministro temporal de respaldo"
+            ],
+            [
+              "Colaboración local",
+              "Ampliar asignaciones de potencia",
+              "Aumento de capacidad con proveedores locales"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Plataformas y alianzas con empresas energéticas",
+        "paragraphs": [
+          "Para coordinar los sistemas de gestión energética con los controles de carga de trabajo, la empresa desarrolló la plataforma NVIDIA DSX. Esta herramienta ayuda a los operadores a responder ante las señales enviadas por la red eléctrica mediante la pausa o desaceleración temporal de tareas que no requieren inmediatez.",
+          "Diversas compañías del sector energético e industrial colaboran en estas pruebas. Organizaciones como GE Vernova completaron simulaciones donde los sistemas energéticos e informáticos intercambian señales de control para adaptar el consumo a las condiciones de la red en tiempo real.",
+          "Asimismo, desarrolladores de infraestructura como Nebius, Nscale y Verrus trabajan junto a la firma tecnológica para sincronizar la demanda computacional con la energía disponible, integrando operadores y reguladores en la planificación de los recursos."
+        ],
+        "quote": {
+          "text": "Every watt that is delivered should be used in the most responsible way.",
+          "source_url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+          "credit": "Vladimir Troy, NVIDIA"
+        }
+      },
+      {
+        "heading": "Optimización del espacio y gestión del enfriamiento",
+        "paragraphs": [
+          "La eficiencia en el consumo no solo depende de la gestión general del suministro, sino también del aprovechamiento interno de cada sitio. En una instalación típica de cien megavatios, una parte importante de la energía se consume en servicios auxiliares y pérdidas en los racks antes de llegar al cálculo efectivo.",
+          "Para contrarrestar estas pérdidas, la tecnología DSX MaxLPS redistribuye la potencia entre los distintos bastidores a medida que fluctúan las cargas de trabajo, suavizando los picos de consumo y obteniendo un mayor rendimiento de procesamiento por cada vatio utilizado.",
+          "El sistema de enfriamiento representa otro de los mayores consumos energéticos. Tradicionalmente, los sistemas de refrigeración reaccionaban únicamente después de producirse los cambios térmicos, lo que obligaba a elegir constantemente entre un mayor gasto de agua o un consumo eléctrico elevado en los enfriadores."
+        ],
+        "quote": {
+          "text": "You no longer need to evaporate. You just use the ambient air.",
+          "source_url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+          "credit": "Vladimir Troy, NVIDIA"
+        }
+      },
+      {
+        "heading": "Nuevos enfoques para la refrigeración sin agua",
+        "paragraphs": [
+          "Para superar el dilema entre agua y potencia, el diseño actual implementa circuitos cerrados adaptados para funcionar con refrigerante a cuarenta y cinco grados centígrados. Este diseño permite prescindir de la evaporación en los sistemas de enfriamiento.",
+          "Mediante el uso de radiadores similares a los de un vehículo y el aprovechamiento del aire ambiente, las instalaciones pueden refrigerar los equipos sin consumir recursos hídricos significativos, incluso en regiones con altas temperaturas ambientales durante gran parte del año.",
+          "Estas soluciones técnicas forman parte de la estrategia para construir centros de datos que funcionen como activos útiles tanto para el suministro eléctrico general como para las comunidades locales donde se ubican."
+        ],
+        "quote": {
+          "text": "Building responsibly starts with power.",
+          "source_url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+          "credit": "Vladimir Troy, NVIDIA"
+        }
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "Los centros de datos tradicionales funcionan habitualmente como un interruptor de luz con estados de encendido o apagado total.",
+        "evidence_id": "e-69f0be27851d-0"
+      },
+      {
+        "claim": "El centro de datos Eos en Santa Clara demostró que podía reducir la demanda eléctrica bajo solicitud.",
+        "evidence_id": "e-69f0be27851d-971"
+      },
+      {
+        "claim": "GE Vernova completó una prueba simulada mostrando que sus sistemas energéticos pueden intercambiar señales con las plataformas de NVIDIA.",
+        "evidence_id": "e-69f0be27851d-1948"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "sources": [
+      "https://blogs.nvidia.com/blog/grid-data-centers/"
+    ],
+    "date": "2026-12-03T23:41:53+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

@@ -41,7 +41,8 @@
     "2026-12-12": 23,
     "2026-12-13": 24,
     "2026-12-14": 40,
-    "2026-12-15": 50
+    "2026-12-15": 50,
+    "2026-12-16": 29
   },
   "records": [
     {
@@ -1837,6 +1838,81 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-15T11:37:20.204549+00:00",
         "sha256": "6a9bd8233f080e797a62ce6ecf0adcd6274b04b10e2207dbdc88fa3b7d7cabbe"
+      }
+    },
+    {
+      "id": "4701363261733128565",
+      "key": "e1871e51bf12ea00f10a43c0",
+      "day": "2026-12-16",
+      "category": "IA",
+      "news_published_at": "2026-12-15T20:59:02+00:00",
+      "content_sha256": "27e99c3ea5e0e5ff5ca4d877209302eb68ccc27a9c8713401949176aad33f53e",
+      "sources": [
+        {
+          "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+          "retrieved_at": "2026-12-16T09:12:55.722178+00:00",
+          "sha256": "05fba4a67e9d77954c52e07ff9d32a2a8f506ea7ff7c95c82dc4ff0551f0872e"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Quantum-computer-Chalmers_2017.jpg/1280px-Quantum-computer-Chalmers_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Quantum-computer-Chalmers_2017.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Anita Fors (Chalmers)",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-16T09:13:31.056050+00:00",
+        "sha256": "2bdfc385e71fd89fc56650367970ca85c493ccf9772928ef28cc595863a0569e"
+      }
+    },
+    {
+      "id": "5076321488275418547",
+      "key": "0076b921be10d7b27fb67300",
+      "day": "2026-12-16",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-15T17:53:30+00:00",
+      "content_sha256": "7ef2d7ee42bc0b5a8d10be99d2bdc3eacf7016a4ab07e9be9cee1ec8ea54f2e9",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+          "retrieved_at": "2026-12-16T09:15:36.404238+00:00",
+          "sha256": "72708abe8182e515674f72431f010c2ff9eb7a159134f73d451804d7857989ed"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/M_Faraday_Lab_H_Moore.jpg/1280px-M_Faraday_Lab_H_Moore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:M_Faraday_Lab_H_Moore.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "Harriet Jane Moore",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-16T09:16:37.862803+00:00",
+        "sha256": "42d66c1d160a1b88913a2be9db0e32fab8854cef468390fea892ebb6968e3c6f"
+      }
+    },
+    {
+      "id": "5028174376398017292",
+      "key": "75b095d78a0af963f6545227",
+      "day": "2026-12-16",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-03T23:41:53+00:00",
+      "content_sha256": "949de02cbb2d3506c0b022b08d5d7aac2b976434342a2b42422169553503b536",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+          "retrieved_at": "2026-12-16T09:17:26.840109+00:00",
+          "sha256": "042b20408d0f8f7ddc7a50dc6f91abc299d657e68add6abdc934a4954a89b69c"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "BalticServers.com",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-16T09:18:02.787809+00:00",
+        "sha256": "764ae3cd9bf919fd5294d5b89ca5911dc2072edf88b9507035176c56b0ad7c6c"
       }
     }
   ]

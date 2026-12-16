@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Las agencias reguladoras de EE. UU. finalizan reglas para modernizar el marco de capital bancario",
+    "lead": "Las autoridades bancarias federales publicaron una normativa definitiva el 10 de diciembre de 2026 para actualizar y simplificar los requisitos de capital en instituciones de todos los tamaños. La medida ajusta el cálculo de riesgos, adapta los estándares de Basilea III y prevé un impacto modular en los requerimientos de capital según la escala y actividad de las entidades.",
+    "person": "",
+    "facts": [],
+    "image_query": "bank vault door secure capital",
+    "sections": [
+      {
+        "heading": "Actualización estructural del marco normativo",
+        "paragraphs": [
+          "Las agencias reguladoras federales de Estados Unidos culminaron una normativa destinada a modernizar el marco de capital regulatorio aplicable a entidades financieras de distintas dimensiones. El texto oficial busca simplificar los requerimientos vigentes y lograr una mayor alineación con la exposición al riesgo real, preservando de manera simultánea la solidez general del sistema bancario. Esta disposición representa una evolución respecto a las propuestas preliminares presentadas a principios del año, incorporando precisiones orientadas a elevar la sensibilidad al riesgo en las operaciones financieras.",
+          "La modificación implementa los componentes definitivos de los estándares internacionales de Basilea III, estandarizando criterios de transparencia y consistencia entre diferentes intermediarios financieros. Entre los cambios operativos destaca la reducción de complejidad para las entidades bancarias globales de mayor tamaño y actividad internacional, las cuales pasarán a utilizar un sistema unificado de cálculo en lugar de dos conjuntos de metodologías paralelas. Esta optimización metodológica pretende capturar con mayor precisión los riesgos de crédito, de mercado y operativos a los que se enfrentan las instituciones sistémicas."
+        ]
+      },
+      {
+        "heading": "Tratamiento de riesgos hipotecarios y activos",
+        "paragraphs": [
+          "El nuevo marco normativo incorpora modificaciones específicas dirigidas a reducir los desincentivos para la actividad de originación y servicio de hipotecas. Al recalibrar los requerimientos de capital para estos activos, los reguladores buscan evitar restricciones innecesarias en el acceso al crédito para la vivienda, manteniendo los estándares prudenciales necesarios frente a posibles fluctuaciones en el sector inmobiliario y financiero.",
+          "Para aquellas entidades financieras que operan con un volumen de activos igual o superior a los cien mil millones de dólares, la normativa establece la obligación de reflejar en el capital regulatorio las ganancias y pérdidas no realizadas asociadas a determinados valores financieros. Esta exigencia contempla un período de transición específico para facilitar la adaptación de aquellas instituciones que queden sujetas a este criterio por primera vez bajo las nuevas reglas de supervisión."
+        ]
+      },
+      {
+        "heading": "Medición del riesgo sistémico y ponderación",
+        "paragraphs": [
+          "En paralelo a la normativa principal, la Junta de la Reserva Federal emitió un segundo lineamiento de carácter final orientado a perfeccionar la medición del riesgo sistémico. Esta herramienta metodológica se utiliza para calcular el recargo de capital adicional que deben mantener las sociedades holding bancarias más grandes y complejas del país. Dicho criterio mantiene una alta concordancia con el diseño adelantado en las consultas públicas previas realizadas en marzo.",
+          "Desde la crisis financiera internacional, las grandes entidades bancarias del sistema estadounidense han incrementado sus niveles previos de capital en más de un billón de dólares, duplicando con creces los colchones de seguridad disponibles. La nueva calibración busca reconocer este esfuerzo de acumulación patrimonial mientras ajusta las exigencias cuantitativas a la naturaleza de los riesgos contemporáneos y a la interconexión entre los grandes actores del mercado financiero global."
+        ]
+      },
+      {
+        "heading": "Impacto previsible sobre entidades y plazos",
+        "paragraphs": [
+          "Como consecuencia directa de la aplicación de estas disposiciones normativas, los organismos reguladores anticipan un efecto diferenciado según el perfil operativo de cada institución. Se proyecta que los requerimientos de capital experimenten una reducción moderada en el caso de las entidades bancarias de menor tamaño, reflejo de la naturaleza predominantemente tradicional de sus actividades de intermediación y préstamo local.",
+          "Por otro lado, para las grandes entidades activas a escala global, los cálculos estiman un descenso de carácter modesto en las exigencias de capital. La implementación general de estas normativas está programada para entrar en vigor el 1 de enero de 2028, incorporando los plazos de transición necesarios para que las instituciones financieras adecuen sus estructuras de balance a los nuevos requerimientos exigidos por los supervisores federales."
+        ]
+      },
+      {
+        "heading": "Contexto normativo y supervisión futura",
+        "paragraphs": [
+          "La emisión de estas reglas definitivas consolida un proceso de revisión profunda iniciado tras las consultas públicas del mes de marzo. Las autoridades reguladoras han coordinado la transición para mitigar cualquier fricción en los mercados de crédito, estableciendo canales de contacto institucional a través de las oficinas de prensa de cada organismo involucrado en la supervisión bancaria.",
+          "El seguimiento de estos estándares requerirá que los bancos mantengan auditorías internas rigurosas y reportes transparentes. Los analistas del sector económico observan con atención cómo la aplicación gradual de Basilea III influirá en la competencia y en la disponibilidad de recursos para el crédito corporativo y de consumo en los próximos años."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/nicaragua-preve-crecer-entre-35-y-45-en.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html"
+    ],
+    "claims": [
+      {
+        "claim": "Las agencias reguladoras federales finalizaron una regla para modernizar el marco de capital regulatorio para bancos de todos los tamaños el 10 de diciembre de 2026.",
+        "evidence_id": "e-beed177bfe0a-1437"
+      },
+      {
+        "claim": "Para bancos con cien mil millones de dólares o más en activos, la regla exige que las ganancias y pérdidas no realizadas en ciertos valores se reflejen en el capital regulatorio.",
+        "evidence_id": "e-beed177bfe0a-2372"
+      },
+      {
+        "claim": "Las reglas de capital regulatorio entrarán en vigor el 1 de enero de 2028, con períodos de transición para ciertas disposiciones.",
+        "evidence_id": "e-beed177bfe0a-3155"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+    "sources": [
+      "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    ],
+    "date": "2026-12-10T16:45:00+00:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}
