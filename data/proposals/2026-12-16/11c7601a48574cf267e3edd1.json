@@ -1,75 +1,75 @@
 {
   "article": {
     "blocked": "",
-    "title": "James H Wilkinson: trayectoria y contribuciones",
-    "lead": "James H Wilkinson fue un matemático británico que dejó una huella profunda en el análisis numérico moderno. Su trabajo en aritmética de punto flotante y el análisis de errores hacia atrás permitió que los cálculos científicos en computadoras fueran fiables.",
-    "person": "James H Wilkinson",
+    "title": "Richard Hamming: trayectoria y contribuciones",
+    "lead": "Richard Hamming fue un matemático y científico de la computación estadounidense cuyas investigaciones marcaron un antes y un después en el diseño de sistemas digitales y la corrección de errores, dejando un legado fundamental en la informática moderna.",
+    "person": "Richard Hamming",
     "facts": [
       {
-        "label": "nacimiento",
-        "value": "27 de septiembre de 1919"
+        "label": "Nacimiento",
+        "value": "11 de febrero de 1915"
       },
       {
-        "label": "lugar",
-        "value": "Strood, Kent, Inglaterra"
+        "label": "Lugar",
+        "value": "Chicago, Illinois, Estados Unidos"
       },
       {
-        "label": "formaci3n",
-        "value": "Trinity College, Universidad de Cambridge"
+        "label": "Formación",
+        "value": "Matemáticas en la Universidad de Chicago, Universidad de Nebraska y Universidad de Illinois en Urbana-Champaign"
       },
       {
-        "label": "aporte",
-        "value": "desarrollo del análisis de errores hacia atrás y métodos para álgebra lineal numérica"
+        "label": "Aporte",
+        "value": "Creación de los códigos de Hamming para la detección y corrección de errores"
       },
       {
-        "label": "proyectos",
-        "value": "ACE, Pilot ACE y rutinas para NAG"
+        "label": "Proyectos",
+        "value": "Manhattan Project, Bell Telephone Laboratories y Naval Postgraduate School"
       },
       {
-        "label": "actualizaci3n",
+        "label": "Actualización",
         "value": "16 de diciembre de 2026"
       }
     ],
-    "image_query": "vintage mechanical calculator",
+    "image_query": "historic computer lab",
     "sections": [
       {
-        "heading": "Infancia y formaci3n matem2tica en Inglaterra",
+        "heading": "Formación académica y primeros pasos en la investigación",
         "paragraphs": [
-          "James Hardy Wilkinson nació en Strood, Kent, en septiembre de 1919. Desde su infancia mostró una notable facilidad y gusto por resolver cálculos aritméticos complejos. Obtuvo una beca en la escuela secundaria de Rochester, un apoyo crucial cuando la economía familiar colapsó durante la década de 1930.",
-          "A los dieciséis años ganó otra beca para ingresar al Trinity College de Cambridge. Allí recibió clases de reconocidos analistas y obtuvo excelentes calificaciones en sus exámenes finales, lo que en un principio parecía encaminarlo hacia el análisis clásico antes de que los acontecimientos mundiales cambiaran su rumbo profesional.",
-          "Una analogía editorial ayuda a entender el cambio: su formación inicial era como estudiar la teoría arquitectónica más refinada de los puentes, mientras que la realidad posterior le exigió aprender a medir la resistencia exacta de los materiales bajo presión real en una obra en marcha."
+          "Richard Wesley Hamming nació en Chicago el 11 de febrero de 1915, ciudad en la que cursó sus estudios escolares y donde comenzó a destacar en el área de matemáticas. Inicialmente mostró interés por la ingeniería, pero la única beca disponible que recibió provino de la Universidad de Chicago, institución que en ese momento carecía de un departamento específico de ingeniería. Decidió matricularse allí y se graduó en 1937 tras especializarse en matemáticas.",
+          "Su recorrido académico continuó en la Universidad de Nebraska, donde obtuvo su maestría en 1939. Posteriormente se trasladó a la Universidad de Illinois en Urbana-Champaign, doctorándose en matemáticas en 1942. Su tesis doctoral se centró en la teoría de valores en la frontera para ecuaciones diferenciales lineales, bajo la supervisión de Waldemar Trjitzinsky, ampliando los métodos analíticos previos.",
+          "Tras un breve paso por la enseñanza en la Universidad de Illinois y en la Universidad de Louisville, su carrera dio un giro significativo en 1945 al incorporarse al Proyecto Manhattan. En este proyecto gubernamental de investigación científica ubicado en Los Alamos, se encargó de operar las computadoras IBM que realizaban los cálculos numéricos necesarios para los físicos."
         ]
       },
       {
-        "heading": "La Segunda Guerra Mundial y el giro hacia el cálculo numérico",
+        "heading": "El trabajo en Bell Labs y la colaboración con Claude Shannon",
         "paragraphs": [
-          "El estallido de la Segunda Guerra Mundial desvió la investigación de Wilkinson hacia problemas prácticos de defensa. En lugar de incorporarse a la infantería, comenzó a trabajar en temas de balística, termodinámica de explosiones y flujo supersónico a partir de 1940.",
-          "Intentó resolver los problemas analíticamente como le habían enseñado en la universidad, pero pronto comprendió que necesitaba métodos numéricos aproximados si quería obtener resultados útiles. Dedicó sus esfuerzos a resolver ecuaciones diferenciales parciales mediante métodos de diferencias finitas.",
-          "Realizaba los cálculos utilizando una máquina calculadora mecánica que operaba girando una manivela de forma manual. Este contacto prolongado con la computación práctica transformó su interés inicial y lo encaminó definitivamente hacia el campo de la matemática computacional."
+          "Al finalizar su participación en el Proyecto Manhattan, Hamming se trasladó en 1946 a los laboratorios de Bell Telephone en Nueva Jersey para integrarse en el departamento de matemáticas. En este entorno altamente productivo coincidió con figuras destacadas como Claude Shannon y John Tukey, estableciendo un intercambio constante de ideas sobre teorías de la comunicación, cálculo numérico y sistemas complejos de telecomunicaciones.",
+          "Durante su estancia en Bell Labs, que se prolongó hasta 1976, Hamming abordó problemas muy variados relacionados con la estabilidad de redes telefónicas, la ecualización de líneas de televisión y el análisis numérico. Su enfoque poco convencional y su disposición a debatir sobre cuestiones técnicas con investigadores de otras disciplinas le granjearon una reputación de innovador incansable dentro de la organización.",
+          "Una analogía editorial útil para entender su rol en este equipo es la de un mecánico de precisión que no solo repara piezas desgastadas, sino que rediseña las herramientas del taller para que todo el mecanismo funcione con mayor fluidez. Su colaboración paralela con Shannon en el desarrollo de la teoría de la información sentó las bases para entender cómo transmitir datos de forma fiable a través de canales ruidosos."
         ]
       },
       {
-        "heading": "El Laboratorio Nacional de Física y el proyecto ACE",
+        "heading": "Los códigos de Hamming y la corrección de errores",
         "paragraphs": [
-          "En mayo de 1946 se incorporó al Laboratorio Nacional de Física en Londres como asistente de Alan Turing. Trabajó en el proyecto del ordenador ACE, escribiendo rutinas para realizar aritmética de punto flotante antes de que existiera una máquina física capaz de ejecutarlas.",
-          "Turing aportó el diseño inicial, pero Wilkinson demostró una gran capacidad para colaborar, captar detalles técnicos y redactar la descripción definitiva de la arquitectura. Tras la marcha de Turing, asumió un rol protagonista en el desarrollo de Pilot ACE.",
-          "Esta versión reducida funcionó con éxito desde mayo de 1950 y demostró la viabilidad de la tecnología. La demostración pública superó las expectativas iniciales y obligó a Wilkinson a replantearse el impacto práctico que tendrían los ordenadores en la investigación matemática futura."
+          "El hito más reconocido de su carrera surgió de una frustración práctica en el manejo de ordenadores a gran escala. En 1947, tras programar una computadora para procesar un cálculo durante el fin de semana, descubrió el lunes que un error en los datos había invalidado todo el trabajo. Este incidente le llevó a plantearse que si una máquina era capaz de detectar que un error había ocurrido, también debía ser capaz de identificar su posición exacta para corregirlo.",
+          "En abril de 1950 publicó su artículo fundamental en el Bell System Technical Journal, donde introdujo los conceptos de distancia de Hamming y los códigos de detección y corrección de errores. Utilizando dígitos adicionales de control de paridad en bloques de información binaria, logró diseñar un método sistemático para corregir errores simples y detectar fallos múltiples en el almacenamiento y transmisión de datos.",
+          "Estos códigos se convirtieron en un estándar indispensable en el diseño de computadoras y en la teoría de la información. La innovación permitió que los sistemas informáticos ganaran la fiabilidad necesaria para operar durante horas o días sin intervención humana constante, transformando radicalmente la arquitectura del hardware moderno."
         ]
       },
       {
-        "heading": "Aportes fundamentales al análisis numérico y álgebra lineal",
+        "heading": "Docencia, rediseño curricular y últimos años",
         "paragraphs": [
-          "A partir de su experiencia con la aritmética de punto flotante, Wilkinson desarrolló métodos de análisis de errores hacia atrás. Su investigación se centró en la resolución numérica de sistemas de ecuaciones lineales y problemas de valores propios, publicando más de cien artículos científicos.",
-          "Escribió dos obras de referencia mundial: Rounding Errors in Algebraic Processes en 1963 y The Algebraic Eigenvalue Problem en 1965. Su contribución teórica sentó las bases sobre las cuales se construyó gran parte del conocimiento científico actual para resolver problemas de álgebra lineal en computadoras.",
-          "Además de su producción teórica, participó en el desarrollo de software matemático colaborando con la creación de bibliotecas de rutinas numéricas para el grupo NAG a partir de 1970, facilitando herramientas estandarizadas para investigadores y programadores en todo el mundo."
+          "A lo largo de su trayectoria en Bell Labs, Hamming combinó la investigación industrial con la docencia, impartiendo clases en instituciones como Stanford, Princeton y la Universidad de California en Irvine. Al jubilarse formalmente de Bell Labs en 1976, aceptó una plaza como profesor de ciencias de la computación en la Escuela Naval de Posgrado en Monterey, California, donde centró sus esfuerzos en la enseñanza y en la rediseño de libros de texto universitarios.",
+          "Mantenía la firme convicción de que la enseñanza matemática tradicional se centraba excesivamente en teoremas abstractos y problemas carentes de aplicación práctica real. A través de obras como Numerical Methods for Scientists and Engineers y The Art of Doing Science and Engineering, abogó por un enfoque pedagógico orientado a dotar a los estudiantes de herramientas útiles para resolver problemas complejos de su entorno.",
+          "Continuó activo en la enseñanza hasta diciembre de 1997. Falleció a causa de un ataque cardíaco en enero de 1998, dejando una profunda huella en la comunidad científica internacional y numerosos reconocimientos, entre ellos el prestigioso Premio Turing otorgado por la Association for Computing Machinery en 1968."
         ]
       },
       {
-        "heading": "Reconocimientos y legado en la computaci3n",
+        "heading": "Legado y reconocimientos en la ciencia de la computación",
         "paragraphs": [
-          "Su destacada trayectoria recibió numerosos galardones internacionales. Fue elegido miembro de la Royal Society en 1969 y recibió tanto el premio A. M. Turing de la Association for Computing Machinery como el premio J. von Neumann de la SIAM en 1970.",
-          "Asimismo, instituciones como Brunel, Heriot-Watt, Waterloo y Essex le concedieron doctorados honorarios en reconocimiento a sus aportaciones científicas. Fuera de las matemáticas, cultivó un profundo conocimiento sobre música clásica y vinos, manteniendo una personalidad reservada pero competitiva.",
-          "Falleció en su domicilio en octubre de 1986 tras sufrir un ataque cardíaco. Su legado perdura en la disciplina del análisis numérico, donde sus métodos siguen garantizando la estabilidad y precisión de los cálculos científicos automatizados."
+          "Las contribuciones de Richard Hamming fueron galardonadas con múltiples premios a lo largo de su vida. Además del Premio Turing, recibió el Premio Emanuel R. Piore del IEEE en 1979 y se convirtió en el primer receptor de la Medalla Richard W. Hamming instituida en su honor en 1988 por el propio IEEE para reconocer aportaciones excepcionales a las ciencias de la información.",
+          "Su visión sobre la importancia del cálculo numérico y el desarrollo de sistemas automáticos de codificación influyó decisivamente en la evolución de los lenguajes de programación y los sistemas operativos. Lejos de limitarse a la teoría pura, su trabajo demostró que la abstracción matemática adquiere verdadero valor cuando se traduce en soluciones prácticas para la ingeniería y la sociedad.",
+          "La lectura de su trayectoria ofrece una perspectiva clara sobre cómo se construyen los cimientos de la tecnología actual: mediante la combinación de rigor analítico, paciencia ante los fallos técnicos y la voluntad constante de cuestionar los métodos tradicionales de enseñanza y trabajo."
         ]
       }
     ],
@@ -79,24 +79,28 @@
     ],
     "claims": [
       {
-        "claim": "James Hardy Wilkinson naci3 el 27 de septiembre de 1919 en Strood, Kent, Inglaterra.",
-        "evidence_id": "e-88c050511e77-0"
+        "claim": "Richard Wesley Hamming nació en Chicago, Illinois, el 11 de febrero de 1915.",
+        "evidence_id": "e-9f756fe3565f-0"
       },
       {
-        "claim": "Wilkinson trabaj3 como asistente de Turing en el Laboratorio Nacional de Investigaci3n en mayo de 1946.",
-        "evidence_id": "e-88c050511e77-2696"
+        "claim": "Hamming se incorporó al Proyecto Manhattan en 1945 para operar computadoras IBM.",
+        "evidence_id": "e-9f756fe3565f-1865"
       },
       {
-        "claim": "Wilkinson fue galardonado con el premio A. M. Turing y el premio J. von Neumann en 1970.",
-        "evidence_id": "e-88c050511e77-5447"
+        "claim": "En abril de 1950 publicó su artículo fundamental sobre códigos de detección y corrección de errores en el Bell System Technical Journal.",
+        "evidence_id": "e-9f756fe3565f-10156"
+      },
+      {
+        "claim": "Recibió el Premio Turing de la Association for Computing Machinery en 1968.",
+        "evidence_id": "e-9f756fe3565f-13965"
       }
     ]
   },
   "topic": {
-    "person": "James H Wilkinson",
-    "title": "James H Wilkinson: trayectoria y contribuciones",
+    "person": "Richard Hamming",
+    "title": "Richard Hamming: trayectoria y contribuciones",
     "sources": [
-      "https://mathshistory.st-andrews.ac.uk/Biographies/Wilkinson/"
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming/"
     ]
   },
   "category": "Biografías",
