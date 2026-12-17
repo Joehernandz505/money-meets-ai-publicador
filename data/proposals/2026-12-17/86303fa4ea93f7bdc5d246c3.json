@@ -1,85 +1,77 @@
 {
   "article": {
     "blocked": "",
-    "title": "Informe global posterior a las elecciones: resiliencia y uso de inteligencia artificial",
-    "lead": "El informe global posterior a las elecciones publicado por OpenAI examina el papel de la inteligencia artificial durante el ciclo electoral de 2026, destacando el uso de ChatGPT por parte de los votantes, los avances en la precisión de las respuestas y las medidas implementadas para combatir el uso indebido y apoyar a los defensores de la infraestructura democrática.",
+    "title": "Informe global de elecciones: OpenAI detalla su estrategia y balance en 2026",
+    "lead": "OpenAI ha publicado su informe posterior al ciclo electoral de 2026, detallando las medidas implementadas para apoyar a los votantes, combatir el uso indebido de sus modelos y equipar a los defensores de la ciberseguridad en democracias de todo el mundo.",
     "person": "",
     "facts": [],
-    "image_query": "server rack cybersecurity dashboard",
+    "image_query": "server rack resilience technology",
     "sections": [
       {
-        "heading": "Crecimiento de usuarios y objetivos en las elecciones de 2026",
+        "heading": "El contexto y la magnitud del uso de ChatGPT",
         "paragraphs": [
-          "Desde que los votantes acudieron a las urnas dos años atrás, ChatGPT ha sumado aproximadamente mil millones de usuarios activos semanales. Este incremento ha venido acompañado de una rápida evolución en los modelos avanzados, que incorporan nuevas integraciones de herramientas, flujos de trabajo basados en agentes y mejoras significativas en razonamiento y programación.",
-          "Ante el ciclo electoral global de 2026, los equipos de OpenAI estructuraron su labor en torno a tres objetivos principales. El primero consistió en apoyar a los votantes para que las respuestas fueran precisas, trazables y neutrales por defecto; el segundo se centró en combatir el uso indebido mediante salvaguardas de sistema y cumplimiento de políticas; y el tercero buscó equipar a los defensores de la seguridad electoral con información y herramientas útiles."
+          "El 17 de diciembre de 2026, OpenAI publicó su informe global sobre las elecciones celebradas a lo largo de ese año. El documento detalla que ChatGPT ha sumado aproximadamente mil millones de usuarios activos semanales desde que los votantes acudieron a las urnas dos años antes, en un contexto marcado por avances rápidos en modelos de frontera, flujos de trabajo con agentes y mejoras en razonamiento y programación.",
+          "La preparación para el ciclo electoral requirió una estrategia coordinada entre la industria, los gobiernos y la sociedad civil. OpenAI estableció tres objetivos principales para su labor: respaldar a los votantes con información precisa y neutral, combatir el uso indebido mediante salvaguardas y políticas estrictas, y colaborar estrechamente con los defensores de la resiliencia electoral.",
+          "Durante el periodo electoral, la compañía combinó asociaciones con organizaciones de terceros, equipos de investigación especializados y evaluaciones de seguridad para anticipar riesgos y ofrecer herramientas prácticas a los usuarios que consultaban sobre eventos cívicos y procesos de votación en múltiples idiomas."
         ]
       },
       {
-        "heading": "Información electoral precisa y alianzas con terceros",
+        "heading": "Información precisa y neutral para los votantes",
         "paragraphs": [
-          "Para responder a las preguntas prácticas de los usuarios sobre eventos cívicos y procesos de votación, la plataforma integró la búsqueda web a finales de 2024. Estudios externos han indicado que esta función mejora la precisión en la información sobre votación y registro, situando el rendimiento del asistente en niveles destacados frente a competidores del sector.",
-          "Asimismo, se establecieron alianzas estratégicas con organizaciones como Democracy Works para ofrecer datos verificados sobre el proceso de registro y con The Associated Press para incorporar recuentos de votos en directo durante la jornada electoral en determinados países. Estas colaboraciones facilitaron la respuesta a millones de consultas ciudadanas con información oficial y no partidista."
-        ],
-        "table": {
-          "caption": "Datos clave de interacción ciudadana en torno a las elecciones de 2026",
-          "headers": [
-            "Ámbito de consulta",
-            "Volumen aproximado de interacciones"
-          ],
-          "rows": [
-            [
-              "Preguntas sobre registro de votantes con Democracy Works",
-              "Más de 20 millones en los meses circundantes"
-            ],
-            [
-              "Consultas sobre resultados el día de las elecciones con Associated Press",
-              "Cerca de 15 millones"
-            ],
-            [
-              "Conversaciones políticas en Estados Unidos antes de la jornada",
-              "Más de 59 millones"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Neutralidad política y trazabilidad de medios generados",
-        "paragraphs": [
-          "El diseño de los modelos prioriza la objetividad para evitar comportamientos que puedan manipular al usuario o sesgar las perspectivas políticas. Las evaluaciones internas y los salvaguardas implementados buscan asegurar que las respuestas se mantengan neutrales, incluso cuando se intenta que el sistema recomiende candidatos específicos.",
-          "En cuanto al contenido multimedia generado, la trazabilidad se ha reforzado mediante el estándar C2PA y la incorporación de marcas de agua invisibles como SynthID de Google DeepMind en imágenes y audio. Estas señales de procedencia buscan ofrecer mayor resiliencia ante capturas de pantalla, compresiones o modificaciones posteriores fuera de la plataforma."
+          "Para responder a las consultas prácticas de los ciudadanos, OpenAI integró la búsqueda web a finales de 2024, incrementando la precisión de las respuestas sobre requisitos de voto. Estudios externos señalaron que esta función superó a competidores en la exactitud de la información electoral proporcionada a los usuarios.",
+          "Asimismo, la plataforma se asoció con organizaciones terceras como Democracy Works para ofrecer datos verificados sobre el proceso de registro y votación. Se respondieron más de 20 millones de preguntas sobre el proceso electoral en los meses previos a los comicios, y cerca de 15 millones de consultas con recuentos de votos en directo gracias a una nueva colaboración con The Associated Press en Estados Unidos y Brasil.",
+          "En paralelo, se implementaron guardarraíles automáticos para garantizar la neutralidad política de los contenidos. La semana anterior a las elecciones, más de 59 millones de conversaciones políticas en Estados Unidos y 646 millones a nivel mundial incluyeron estas restricciones destinadas a evitar la manipulación y mantener la objetividad."
         ]
       },
       {
-        "heading": "Combate al uso indebido y aplicación de políticas de seguridad",
+        "heading": "Combate contra el uso indebido y los deepfakes",
         "paragraphs": [
-          "Los actores malintencionados suelen intentar utilizar sistemas avanzados para planificar operaciones de influencia o interferencia. Como respuesta, se han aplicado restricciones estrictas y salvaguardas específicas, como la estilización en formato de ilustración o historieta de imágenes sensibles relacionadas con el entorno electoral para evitar confusiones con fotografías documentales reales.",
-          "Durante el ciclo electoral se prohibieron los anuncios políticos en la plataforma y se reforzaron las defensas contra ciberataques. Las acciones de cumplimiento activo y la detección temprana de anomalías condujeron a cerca de 10.000 suspensiones de cuentas a nivel mundial por intentos de interferencia o actividad cibernética asociada, la gran mayoría fuera de Estados Unidos."
+          "Las amenazas detectadas incluyeron intentos de interferencia por parte de actores estatales, operadores comerciales y usuarios con conocimientos limitados que recurrieron a la inteligencia artificial para planificar operaciones de influencia. Como respuesta, OpenAI reforzó sus salvaguardas internas para bloquear peticiones dirigidas a desanimar, amenazar o confundir a los electores.",
+          "Una de las medidas destacadas fue la introducción de la función para estilizar o convertir en dibujos animados las imágenes generadas que simulaban escenarios electorales sensibles, reduciendo el riesgo de que contenido fotorrealista falso se confundiera con pruebas documentales reales. Esta función se aplicó a más de un millón de imágenes durante la semana anterior y posterior a las elecciones de mitad de mandato en EE. UU.",
+          "En el ámbito de la moderación activa, las infracciones de las políticas de uso llevaron a cerca de 10.000 prohibiciones de cuentas a nivel mundial, principalmente fuera de Estados Unidos. La mayoría de estas suspensiones se debieron a intentos anticipados de interferencia, antes de que las respuestas del modelo pudieran asistir de forma efectiva en acciones maliciosas."
         ]
       },
       {
-        "heading": "Apoyo a los defensores de la infraestructura electoral",
+        "heading": "Operaciones de influencia y desinformación detectadas",
         "paragraphs": [
-          "La colaboración con instituciones y grupos de la sociedad civil formó parte fundamental de la estrategia preventiva. A través de sesiones informativas y canales de intercambio de inteligencia sobre amenazas, se compartieron señales técnicas con pares de la industria para contener las tácticas utilizadas por operadores maliciosos que operaban de forma simultánea en múltiples plataformas.",
-          "Adicionalmente, mediante iniciativas como el programa Daybreak, se proporcionó acceso especial sin costo a modelos de defensa cibernética para fabricantes de sistemas de votación y autoridades electorales en Estados Unidos. El informe concluye que, aunque no se detectaron compromisos graves en la infraestructura principal de ciertos países analizados, la vigilancia y la inversión técnica deberán mantenerse de cara a los próximos años."
+          "El análisis de las operaciones de influencia coordinadas mostró que gran parte de la actividad detectada antes de las elecciones respondía a motivaciones comerciales y la búsqueda de clics. Operadores extranjeros utilizaron modelos para redactar contenidos que posteriormente se publicaron en sitios web o cuentas de redes sociales que habitualmente difundían noticias de actualidad o criptomonedas, adaptándose a la temática electoral por su alta repercusión.",
+          "OpenAI también identificó cuentas que generaban comentarios falsos para simular una mayor interacción en pequeños sitios web de noticias de reciente creación. Aunque estas cuentas fueron bloqueadas por violar las políticas, se diferenció esta actividad de las operaciones encubiertas de influencia cuyo propósito principal era manipular el discurso político.",
+          "Entre las operaciones complejas expuestas destacó una iniciativa de origen iraní denominada «Bogus Bylines», la cual empleaba identidades falsas de periodistas para ofrecer artículos de opinión a medios occidentales. La detección y posterior exposición pública de esta red permitieron a investigadores y medios independientes colaborar en la identificación de perfiles similares."
+        ]
+      },
+      {
+        "heading": "Apoyo a los defensores y ciberseguridad electoral",
+        "paragraphs": [
+          "Para fortalecer la infraestructura crítica frente a posibles ciberataques, OpenAI organizó más de 50 sesiones informativas con cientos de grupos y entidades gubernamentales responsables de la integridad cívica. A través del programa Daybreak, la compañía ofreció acceso especial y gratuito a sus modelos de defensa cibernética para fabricantes de sistemas de voto y autoridades electorales en Estados Unidos.",
+          "Durante los comicios en Estados Unidos y Brasil, los informes internos no registraron instancias de riesgos creíbles, exposición accionable o compromisos en la infraestructura principal de votación. No obstante, el informe subraya que la ciberseguridad debe seguir siendo una prioridad constante debido a la capacidad de los actores maliciosos para explorar vulnerabilidades en redes, software y firmware.",
+          "De cara al futuro, la empresa enfatiza la necesidad de mantener la vigilancia y compartir inteligencia sobre amenazas de manera abierta con los pares de la industria, dado que los actores de riesgo suelen alternar entre diferentes proveedores de inteligencia artificial para intentar burlar los sistemas de seguridad vigentes."
         ]
       }
     ],
     "related_urls": [
-      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
-      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html"
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
     ],
     "claims": [
       {
-        "claim": "ChatGPT ha añadido aproximadamente mil millones de usuarios activos semanales desde las elecciones celebradas dos años antes del informe.",
+        "claim": "ChatGPT sumó aproximadamente mil millones de usuarios activos semanales desde las elecciones de 2024.",
         "evidence_id": "e-8f56bbbd8fa4-0"
       },
       {
-        "claim": "La integración de la búsqueda permitió responder a más de 20 millones de preguntas sobre registro de votantes con información de Democracy Works.",
+        "claim": "Se respondieron más de 20 millones de preguntas sobre registro y proceso electoral con información de Democracy Works.",
         "evidence_id": "e-8f56bbbd8fa4-2584"
       },
       {
-        "claim": "Los intentos de utilizar los productos para interferencia electoral o ciberactividad relacionada llevaron a cerca de 10.000 suspensiones de cuentas en todo el mundo.",
+        "claim": "Cerca de 15 millones de preguntas alrededor del día de las elecciones fueron respondidas con recuentos en vivo de The Associated Press.",
+        "evidence_id": "e-8f56bbbd8fa4-2584"
+      },
+      {
+        "claim": "Los intentos de usar los productos para interferencia electoral o ciberactividad llevaron a casi 10.000 suspensiones de cuentas en todo el mundo.",
         "evidence_id": "e-8f56bbbd8fa4-12474"
+      },
+      {
+        "claim": "Se estilizaron más de un millón de imágenes sensibles relacionadas con las elecciones durante la semana anterior y posterior a los comicios de mitad de mandato en EE. UU.",
+        "evidence_id": "e-8f56bbbd8fa4-3404"
       }
     ]
   },
