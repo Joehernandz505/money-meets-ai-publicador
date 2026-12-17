@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Gemini Enterprise y el protocolo A2A para llamar a agentes fuera del chat",
+    "lead": "El 17 de diciembre de 2026, Google Cloud detalló un método para que aplicaciones externas y sistemas multiagente invoquen agentes personalizados de Gemini Enterprise mediante el protocolo estándar Agent2Agent, evitando la necesidad de crear servidores dedicados y manteniendo los controles de acceso existentes.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack cloud interface",
+    "sections": [
+      {
+        "heading": "La novedad del protocolo A2A en Gemini Enterprise",
+        "paragraphs": [
+          "Cuando una organización publica un agente personalizado mediante un kit de desarrollo dentro de la plataforma Gemini Enterprise, los empleados disponen de una interfaz web integrada para conversar con él. Sin embargo, en cuanto el despliegue se estabiliza, los equipos de ingeniería suelen plantear una nueva necesidad: permitir que otras aplicaciones internas de la compañía también puedan llamar a ese mismo asistente de forma automatizada.",
+          "Para responder a esta exigencia operativa anunciada en diciembre de 2026, la plataforma expone de manera predeterminada un proxy gestionado basado en la versión 0.3.0 del protocolo abierto Agent2Agent a través de interfaces HTTP y JSON. De este modo, los desarrolladores evitan desplegar y mantener copias duplicadas del código del agente únicamente para atender llamadas externas basadas en API."
+        ]
+      },
+      {
+        "heading": "Puntos de enlace HTTP y la diferencia frente a streamAssist",
+        "paragraphs": [
+          "Sin necesidad de modificar el código del agente, la infraestructura expone tres rutas principales bajo el dominio del motor de búsqueda y descubrimiento. La primera de ellas permite enviar mensajes de forma sincrónica para flujos empresariales y tareas de backend, mientras que la segunda transmite fragmentos de respuesta en tiempo real para interfaces de chat personalizadas. Existe además una tercera ruta destinada a recuperar la tarjeta descriptiva del agente cuando los permisos lo autorizan.",
+          "Al evaluar alternativas, conviene recordar que la interfaz tradicional de asistencia interactiva suele pausar la ejecución en el primer intercambio a la espera de una confirmación manual mediante botones. Como los procesos automatizados y las herramientas de tipo webhook carecen de un usuario humano para pulsar dichos elementos, el uso del proxy A2A directo evita esa pausa inicial y permite procesar tablas estructuradas o código de manera inmediata."
+        ]
+      },
+      {
+        "heading": "Control de acceso y privilegios mínimos de identidad",
+        "paragraphs": [
+          "La seguridad en el acceso a los agentes se apoya en los controles de compartición configurados previamente dentro de la plataforma, denegando las peticiones que no cuenten con la autorización adecuada. Los administradores deben asignar roles específicos a las cuentas de servicio o usuarios que ejecutan las llamadas, evitando conceder privilegios excesivos de gestión global que puedan eludir los permisos por agente.",
+          "Asimismo, cuando el agente se encuentra alojado en un proyecto diferente al de la aplicación cliente, es necesario configurar de forma puntual los permisos de la agencia de servicios correspondiente. La inclusión de cabeceras específicas para el proyecto de cuotas completa el esquema técnico requerido para autenticar las peticiones mediante las credenciales predeterminadas de la aplicación."
+        ]
+      },
+      {
+        "heading": "Implementación práctica mediante código y clientes",
+        "paragraphs": [
+          "Para poner en marcha una integración operativa, el primer paso consiste en construir la URL del punto de enlace combinando la región geográfica, el identificador del proyecto, la colección y el código asignado al asistente. Sobre esta ruta se pueden lanzar peticiones rápidas utilizando herramientas de línea de comandos o bibliotecas oficiales en lenguajes como Python.",
+          "Los ejemplos técnicos proporcionados por Google muestran cómo empaquetar un mensaje de usuario con un identificador único y enviarlo a través de una sesión autorizada. La respuesta obtenida permite extraer el texto generado y mantener el contexto de la sesión para turnos de conversación posteriores o tareas complejas de orquestación."
+        ]
+      },
+      {
+        "heading": "Consideraciones de producción y límites del sistema",
+        "paragraphs": [
+          "Antes de llevar estas integraciones a entornos productivos, los equipos de desarrollo deben tener en cuenta ciertos comportamientos del protocolo y del tiempo de ejecución. Por ejemplo, los flujos basados exclusivamente en mensajes estandarizados no resuelven de forma directa aquellos escenarios donde el asistente necesita detenerse a mitad de un turno para solicitar una autorización de tipo OAuth o una validación interactiva compleja.",
+          "Además, es fundamental asegurar que las peticiones se ajusten estrictamente al esquema de la versión 0.3.0, utilizando los nombres de campos y enumeraciones correctos para evitar errores de validación en el servidor. Con estas precauciones, la integración permite conectar sistemas externos de manera robusta y estandarizada."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google Cloud anunció el 17 de diciembre de 2026 un método para invocar agentes de Gemini Enterprise mediante el protocolo A2A.",
+        "evidence_id": "e-01a049f13e67-0"
+      },
+      {
+        "claim": "Gemini Enterprise expone un proxy gestionado que utiliza la versión 0.3.0 del protocolo Agent2Agent sobre HTTP y JSON.",
+        "evidence_id": "e-01a049f13e67-1918"
+      },
+      {
+        "claim": "La infraestructura expone tres puntos de enlace principales para enviar mensajes sincrónicos, transmitir flujos y obtener la tarjeta del agente.",
+        "evidence_id": "e-01a049f13e67-2791"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+    "sources": [
+      "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/"
+    ],
+    "date": "2026-12-17"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

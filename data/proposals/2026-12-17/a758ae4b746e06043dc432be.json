@@ -1,0 +1,15 @@
+{
+  "article": {
+    "blocked": "Insuficiente evidencia detallada en los fragmentos originales para redactar un artículo extenso de más de 586 palabras sobre el proceso interno detallado de la entidad bancaria sin incurrir en especulación o extrapolación no respaldada por el comunicado."
+  },
+  "topic": {
+    "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "sources": [
+      "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+    ],
+    "date": "2026-12-17T16:00:00+00:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}
