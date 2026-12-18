@@ -2,13 +2,17 @@
 
 **Agente corregido y publicación real completada para las cinco categorías.**
 
+## Ajustes de fiabilidad en esta rama
+
+La ejecución de las 08:17 de Managua se limita a 40 intentos para reservar presupuesto a la de las 14:17, que puede alcanzar el máximo compartido de 50 por día del Pacífico. Un rechazo del respaldo Groq ahora conserva su código HTTP y detiene los reintentos de esa categoría; sus solicitudes usan el mismo campo de límite de tokens verificado por el smoke test. Herramientas de IA suma consultas genéricas de imágenes, sin saltarse licencias, revisión visual ni reglas de no repetición. Estos cambios no son evidencia de una publicación posterior y surten efecto en producción al integrarse en la rama predeterminada.
+
 - [Validación y recuperación reales correctas](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42409949837): cinco borradores; segunda ejecución sin duplicados ni nuevas llamadas de redacción.
 - [Producción completada](https://github.com/Joehernandz505/money-meets-ai-publicador/actions/runs/42402887078): las cinco entradas pasaron a publicación. Sus cinco IDs aparecen en el feed público, todos con imagen.
 - 56 pruebas y compilación correctas. Conexiones con Blogger y Gemini comprobadas.
 - Fuentes por fragmentos y IDs deterministas, revisión factual por afirmación, enlaces relacionados por IDs, detección de redirecciones duplicadas y recuperación de progreso.
 - Foto institucional del BCE con licencia verificada y control de institución y reutilización. Continúan las plantillas anteriores y la separación de imágenes de Blogger/redes.
-- Los márgenes temporales de diagnóstico fueron retirados: 24 intentos de producción y 32 de validación; 50 intentos acumulados durante las pruebas de hoy. No se reinició el contador.
-- La validación inicial queda manual; ya no se dispara al editar su propio YAML. El cron de producción sigue en `17 14 * * *`, 08:17 America/Managua. Sin redes sociales.
+- Los márgenes temporales de diagnóstico fueron retirados: el tope actual es 50 intentos de producción y 32 de validación; 50 intentos acumulados durante las pruebas de entonces. No se reinició el contador.
+- La validación inicial queda manual; ya no se dispara al editar su propio YAML. El workflow contempla ejecuciones a las 08:17 y 14:17 de Managua (`17 14 * * *` y `17 20 * * *` UTC). Sin redes sociales.
 
 Detalles: [FUENTES-Y-CITAS.md](FUENTES-Y-CITAS.md). Evidencia pública en `evidence/live-publication-check-2026-11-07.json`.
 

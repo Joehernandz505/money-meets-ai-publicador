@@ -369,6 +369,11 @@ class Models:
         # Pacific day matches Gemini RPD reset. Count attempts BEFORE sending.
         day = datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
         ceiling = self.config['max_calls_per_day'] + self.config.get('_validation_extra_calls', 0)
+        run_limit = os.getenv('EDITORIAL_DAILY_CALL_LIMIT')
+        if run_limit:
+            require(run_limit.isdecimal(), 'EDITORIAL_DAILY_CALL_LIMIT debe ser un entero positivo')
+            ceiling = min(ceiling, int(run_limit))
+            require(ceiling > 0, 'EDITORIAL_DAILY_CALL_LIMIT debe ser positivo')
         reserve_model_call(self.state, day, ceiling)
         model = self.config['gemini_model']
         require(re.fullmatch(r'[a-zA-Z0-9.-]+', model), 'Modelo inválido')
@@ -400,14 +405,18 @@ class Models:
             print('Gemini: reintento ' + str(attempt + 1) + ' por ' + retry_reason + ' dentro del límite diario', flush=True)
             time.sleep(waits[attempt])
         if not image and response.status_code in (429, 503) and os.getenv('GROQ_FREE_TIER_CONFIRMED') == 'true' and self.config['fallback_model']:
-            require(os.getenv('GROQ_API_KEY'), 'Falta clave del respaldo')
+            if not os.getenv('GROQ_API_KEY'):
+                raise ModelUnavailable('Falta GROQ_API_KEY para el respaldo gratuito confirmado')
             # One fallback attempt, counted in same local ceiling.
             reserve_model_call(self.state, day, ceiling)
             response = SESSION.post('https://api.groq.com/openai/v1/chat/completions', timeout=90,
                 headers={'Authorization': 'Bearer ' + os.environ['GROQ_API_KEY']},
                 json={'model': self.config['fallback_model'], 'messages': [{'role': 'user', 'content': prompt}],
-                      'response_format': {'type': 'json_object'}, 'temperature': 0.2, 'max_tokens': 7000})
-            require(response.ok, 'Respaldo no disponible; detener sin pago')
+                      'response_format': {'type': 'json_object'}, 'temperature': 0.2,
+                      'max_completion_tokens': 7000})
+            if not response.ok:
+                raise ModelUnavailable(
+                    'Respaldo Groq no disponible (HTTP ' + str(response.status_code) + '); detener sin pago')
             return json.loads(response.json()['choices'][0]['message']['content'])
         if not response.ok:
             raise ModelUnavailable(f'Gemini no disponible (HTTP {response.status_code}); detener sin pago')
@@ -627,6 +636,7 @@ def photo_query(query, category, subject=None):
 
 
 IMAGE_FALLBACK_QUERIES = {'IA': ['computer laboratory', 'data center'],
+                          'Herramientas de IA': ['laptop computer'],
                           'Tecnología': ['server rack', 'semiconductor chip'],
                           'Economía': ['bank building', 'stock exchange building']}
 

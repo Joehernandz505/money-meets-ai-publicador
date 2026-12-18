@@ -2,7 +2,7 @@
 
 Estado actual: activación completada el 5 de noviembre de 2026; ver [evidencia y estado](ESTADO.md). Las instrucciones siguientes describen los controles exigidos y la recuperación.
 
-El propietario autorizó expresamente cinco artículos diarios: IA, Herramientas de IA, Tecnología, Biografías y Economía; sin redes sociales. Horario solicitado: 08:17 America/Managua, cron UTC `17 14 * * *`. No volver a solicitar la aprobación del alcance. Activar únicamente si se superan las comprobaciones siguientes.
+El propietario autorizó expresamente cinco artículos diarios: IA, Herramientas de IA, Tecnología, Biografías y Economía; sin redes sociales. El workflow contempla ejecuciones a las 08:17 y 14:17 America/Managua (`17 14 * * *` y `17 20 * * *` UTC); la segunda recupera categorías pendientes del mismo día. No volver a solicitar la aprobación del alcance. Activar únicamente si se superan las comprobaciones siguientes.
 
 ## Estado y diseño
 
@@ -30,7 +30,7 @@ El cuerpo de cada artículo debe tener al menos 586 palabras editoriales, el dob
 
 La selección intenta añadir hasta dos fuentes independientes de feeds oficiales cuando sus titulares se refieren al mismo tema y la página fuente es accesible. Las redes sociales no se tratan como confirmación suficiente: sus publicaciones sirven, como máximo, para localizar una fuente primaria verificable. No se permite rellenar el lote con afirmaciones no sustentadas.
 
-El tope local es de 50 intentos de producción y 32 de validación por día del Pacífico. Se aumentó producción desde 24 y luego 40, hasta el máximo de 50 intentos ya observado en validaciones anteriores, manteniendo el nivel gratuito confirmado y sin activar servicios de pago. Son topes locales, no cuotas del proveedor ni garantía de completar el lote: si la revisión agota el presupuesto disponible o el proveedor limita solicitudes, se aplaza la categoría. Sin generación de imágenes ni búsqueda facturable.
+El tope local es de hasta 50 intentos de producción y 32 de validación por día del Pacífico. La ejecución de las 08:17 queda limitada a 40; la de las 14:17 puede usar hasta 50 acumulados, reservando presupuesto para reintentar categorías pendientes. Se mantiene el nivel gratuito confirmado y no se activan servicios de pago. Son topes locales, no cuotas del proveedor ni garantía de completar el lote: si la revisión agota el presupuesto disponible o el proveedor limita solicitudes, se aplaza la categoría. Sin generación de imágenes ni búsqueda facturable.
 
 Cada categoría tiene un marcador por fecha de Managua. Un reintento recupera la misma entrada; los LIVE no se vuelven a publicar. Un DRAFT sin registro, huella coincidente o fecha original queda bloqueado. La preparación y publicación se aíslan por categoría: un fallo al validar, crear o publicar un artículo se registra y no cancela los demás que sí estén completos. Si una ejecución publica al menos una entrada, GitHub Actions la marca como exitosa y muestra las categorías pendientes en el resumen; si no publica ninguna, marca el run como fallido. La promoción de varias entradas no es una transacción atómica; ante fallo de red, reconciliar por los marcadores/IDs antes de reintentar.
 

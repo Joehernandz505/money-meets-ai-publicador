@@ -9,7 +9,8 @@ from unittest.mock import patch, Mock
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
                              Blogger, slot, official, render, image_for, read, Models, run, news_date_valid,
                              CATEGORIES, source_identity, discover, verified_topic, commons_image, resolve_source_references,
-                             historical_source, article_word_count, require_article_length, MIN_ARTICLE_WORDS, ROOT)
+                             historical_source, article_word_count, require_article_length, MIN_ARTICLE_WORDS, ROOT,
+                             select_image)
 from editorial.grounding import catalog as evidence_catalog
 from editorial.layout_drafts import build
 from editorial import apply_draft_corrections
@@ -101,6 +102,18 @@ class SafetyTests(unittest.TestCase):
         self.assertEqual(request.call_count, 2)
         self.assertEqual(request.call_args.kwargs['params']['gsrsearch'], 'smartwatch filetype:bitmap')
         models.call.assert_not_called()
+
+    def test_tools_image_search_tries_generic_laptop_without_bypassing_review(self):
+        models = Mock()
+        with patch('editorial.agent.image_for', side_effect=Blocked('No curated image')), \
+             patch('editorial.agent.read', return_value={'commons_discovery_enabled': True}), \
+             patch('editorial.agent.commons_image',
+                   side_effect=[Blocked('No relevant image'), {'url': 'https://commons.example/laptop.jpg'}]) as search:
+            result = select_image(
+                'A tool announcement', 'Herramientas de IA',
+                {'image_query': 'coding desk with laptop'}, [], models, set())
+        self.assertEqual(result['url'], 'https://commons.example/laptop.jpg')
+        self.assertEqual(search.call_args_list[1].args[0], 'laptop computer')
 
     def test_commons_returns_the_image_url_actually_verified(self):
         metadata = {k: {'value': v} for k, v in {'LicenseShortName': 'CC BY 4.0', 'Artist': 'Author',
