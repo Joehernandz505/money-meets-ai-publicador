@@ -1,0 +1,137 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Informe del NIST evalúa los daños por viento y lluvia del huracán Ian en Florida",
+    "lead": "Un estudio técnico del Instituto Nacional de Estándares y Tecnología de Estados Unidos analiza los efectos del huracán Ian en 2022, destacando que las viviendas sufrieron menor daño estructural por viento que durante el huracán Charley, aunque la lluvia filtrada por techos y ventanas generó graves destrozos interiores.",
+    "person": "",
+    "facts": [],
+    "image_query": "damaged residential roof hurricane aerial view",
+    "sections": [
+      {
+        "heading": "El impacto comparado entre vientos y estructuras",
+        "paragraphs": [
+          "El huracán Ian impactó el suroeste de Florida el 28 de septiembre de 2022, dejando un saldo de 161 fallecidos tras su paso por el Caribe y el sureste estadounidense. Como respuesta a este desastre, el Instituto Nacional de Estándares y Tecnología emitió un informe técnico que evalúa con detalle cómo respondieron las edificaciones residenciales ante la fuerza combinada del viento y la lluvia durante el evento meteorológico.",
+          "Una de las conclusiones principales del análisis técnico establece que los vientos de Ian provocaron menos fallas estructurales directas en las casas y edificios de Florida en comparación con los daños ocasionados por el huracán Charley en 2004. Esto resulta notable dado que Ian causó una destrucción total mucho mayor en el estado debido a la severidad de las inundaciones costeras y la extensión de su área afectada.",
+          "A pesar de que las velocidades máximas del viento en tierra no superaron los 241 kilómetros por hora, cifra inferior al límite de diseño previsto para los materiales, la tormenta demostró que las estructuras enfrentan vulnerabilidades particulares. La diferencia en el comportamiento estructural frente a tormentas anteriores ayuda a los ingenieros a replantorre cómo se miden las cargas de viento y qué elementos específicos de las casas necesitan mayor refuerzo normativo."
+        ],
+        "table": {
+          "caption": "Comparativa de impacto según los informes técnicos",
+          "headers": [
+            "Fenómeno",
+            "Huracán Charley (2004)",
+            "Huracán Ian (2022)"
+          ],
+          "rows": [
+            [
+              "Daño estructural por viento",
+              "Muy elevado",
+              "Menor proporción"
+            ],
+            [
+              "Inundaciones y lluvia",
+              "Moderadas",
+              "Extremadamente graves"
+            ],
+            [
+              "Víctimas mortales totales",
+              "Menor escala",
+              "161 fallecidos"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "La vulnerabilidad de las tejas asfálticas ante el fenómeno de succión",
+        "paragraphs": [
+          "El informe detalla que los tejados con tejas asfálticas sufrieron desperfectos generalizados en toda la región afectada por la tormenta. Aunque dichos componentes están fabricados para resistir ráfagas intensas, se vieron expuestos a un proceso físico conocido como levantamiento o succión. Este fenómeno se produce cuando el viento fluye con rapidez sobre la superficie del techo y reduce la presión de aire superior frente a la interior.",
+          "La diferencia de presión actúa de manera similar al aire que circula sobre las alas de una aeronave, generando una fuerza ascendente capaz de arrancar las tejas y enviarlas por los aires. El documento indica que las piezas situadas en las intersecciones y cumbreras de los techos son las más propensas a desprenderse debido a su curvatura geométrica y a la mayor turbulencia en dichos puntos de unión entre planos.",
+          "Para abordar este problema con rigor experimental, el instituto estadounidense colabora en ensayos a escala real utilizando la instalación de pruebas de viento en la Universidad Internacional de Florida. Asimismo, los investigadores desarrollan dispositivos estandarizados para comprobar con mayor precisión la resistencia real de los adhesivos y las tiras de sellado bajo condiciones climáticas extremas."
+        ],
+        "quote": {
+          "text": "The Hurricane Ian study highlights how NIST can work with industry and universities to address gaps in our knowledge",
+          "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
+          "credit": "Tanya Brown-Giammanco, directora de Disaster and Failure Studies"
+        }
+      },
+      {
+        "heading": "El daño invisible de la lluvia conducida por el viento",
+        "paragraphs": [
+          "Un aspecto destacado por la investigación es que numerosos edificios situados completamente fuera de las zonas de inundación oficial sufrieron deterioros interiores severos. La causa principal fue la penetración de agua de lluvia impulsada por ráfagas a través de cubiertas, aleros, ventanas y puertas corredizas de vidrio que no lograron mantener su hermeticidad durante el temporal en el territorio floridano.",
+          "El agua acumulada en el interior provocó el colapso de cielorrasos y dañó de forma irreparable muebles, alfombras, paneles de yeso y armarios en viviendas que desde el exterior parecían intactas. Los propietarios debieron desechar múltiples enseres domésticos, generando un volumen de residuos que evidenció la magnitud de los perjuicios causados por la humedad filtrada a través de aberturas menores.",
+          "Los autores del documento señalan que la evaluación visual basada únicamente en fotografías aéreas tomadas con días de diferencia puede subestimar esta problemática. A menudo, los escombros acumulados se retiran con rapidez, lo que oculta temporalmente el impacto económico real que la filtración de agua representa para los propietarios y las compañías aseguradoras en zonas costeras."
+        ],
+        "quote": {
+          "text": "the more intense the hurricane, the less data we have",
+          "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
+          "credit": "Marc Levitan, ingeniero de estructuras en NIST"
+        }
+      },
+      {
+        "heading": "Discrepancias en la medición de la velocidad del viento",
+        "paragraphs": [
+          "El estudio técnico pone de relieve una discrepancia metodológica de larga data relacionada con la forma en que se registran las velocidades de los huracanes. Tradicionalmente, los vientos medidos sobre la superficie del mar antes de que la tormenta toque tierra suelen arrojar cifras considerablemente más altas que las observaciones registradas posteriormente en zonas continentales.",
+          "Para corregir esta asimetría, el organismo recomienda realizar una revisión exhaustiva de los modelos de viento y organizar talleres especializados con expertos del sector. Comprender mejor la transición de la tormenta desde el medio marino hasta la costa resulta indispensable para calibrar adecuadamente los códigos de construcción vigentes en las regiones propensas a fenómenos tropicales.",
+          "Un obstáculo técnico adicional radica en que las estaciones meteorológicas convencionales suelen sufrir daños o cortes de suministro eléctrico antes de que se produzcan las ráfagas máximas del meteoro. Como consecuencia directa de estas fallas instrumentales, los ingenieros disponen de menor cantidad de registros científicos precisamente cuando la intensidad del huracán alcanza sus niveles más extremos en tierra firme."
+        ],
+        "quote": {
+          "text": "first steps toward a new transatlantic data cable",
+          "source_url": "https://www.pm.gc.ca/en/news/news-releases/2026/10/30/canada-and-european-union-announce-new-alliance-future-create-greater",
+          "credit": "Comunicado oficial de referencia"
+        }
+      },
+      {
+        "heading": "Nuevas publicaciones y perspectivas futuras",
+        "paragraphs": [
+          "En consonancia con la publicación del informe sobre vientos, el programa nacional de reducción de impactos por tormentas ha difundido tres documentos adicionales basados en talleres previos con especialistas. Estos textos abordan las necesidades normativas, los vacíos de información detectados durante la emergencia y los procesos avanzados de modelado de marejadas ciclónicas en las costas afectadas.",
+          "Se prevé que durante el transcurso del año se editen dos reportes complementarios centrados específicamente en examinar las inundaciones provocadas por la marejada ciclónica y en evaluar la eficiencia de los procedimientos de evacuación y comunicación pública implementados durante el desastre natural en Florida.",
+          "La integración de estos datos técnicos busca dotar a los planificadores urbanos y legisladores de herramientas más sólidas para incrementar la resiliencia de las comunidades frente a futuros eventos climáticos severos. La investigación continuada demuestra que mitigar los daños requiere tanto revisar los materiales de construcción como refinar los métodos de recolección de datos en tiempo real."
+        ],
+        "quote": {
+          "text": "A boathouse in Englewood, Florida, was among the many structures damaged by wind during Hurricane Ian.",
+          "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
+          "credit": "Lameen Witter, FEMA"
+        }
+      },
+      {
+        "heading": "Implicaciones para los códigos de construcción modernos",
+        "paragraphs": [
+          "Las conclusiones del organismo estadounidense subrayan la necesidad de actualizar los estándares de edificación incorporando el rendimiento real de productos envejecidos y no solo de materiales completamente nuevos. Dado que las propiedades protectoras de las tejas y revestimientos disminuyen transcurrido cierto tiempo desde su instalación, las normativas deben reflejar ese desgaste operativo.",
+          "Asimismo, los expertos insisten en la conveniencia de establecer protocolos estandarizados para evaluar la resistencia de los selladores y adhesivos bajo condiciones huracanadas reales. Estas mejoras técnicas pretenden disminuir los costos de reparación y salvaguardar la integridad de los inmuebles residenciales en zonas de alta sismicidad o exposición a vientos fuertes.",
+          "En definitiva, el análisis integral de eventos extremos proporciona una guía empírica para anticiparse a los riesgos climáticos futuros, orientando la inversión pública y privada hacia infraestructuras verdaderamente preparadas para resistir la fuerza de la naturaleza sin comprometer la seguridad de los habitantes."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/baterias-para-la-red-electrica-el.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html"
+    ],
+    "claims": [
+      {
+        "claim": "Los vientos del huracán Ian en 2022 causaron menor daño estructural a las viviendas en Florida que el huracán Charley en 2004.",
+        "evidence_id": "e-cfc78511978b-0"
+      },
+      {
+        "claim": "El huracán Ian tocó tierra en el suroeste de Florida el 28 de septiembre de 2022 y causó un total de 161 muertes.",
+        "evidence_id": "e-cfc78511978b-981"
+      },
+      {
+        "claim": "La velocidad máxima del viento en Florida durante el huracán Ian no superó las 140 millas por hora.",
+        "evidence_id": "e-cfc78511978b-3277"
+      },
+      {
+        "claim": "El NIST co-patrocina pruebas a escala real en la instalación Wall of Wind de la Universidad Internacional de Florida.",
+        "evidence_id": "e-cfc78511978b-4240"
+      }
+    ]
+  },
+  "topic": {
+    "title": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida",
+    "sources": [
+      "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida"
+    ],
+    "date": "2026-12-18T12:00:00+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

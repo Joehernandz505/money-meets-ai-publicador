@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "OpenAI presenta GPT-Live-1.2 con video en tiempo real",
+    "lead": "OpenAI anunció el lanzamiento de GPT-Live-1.2 el 18 de diciembre de 2026, un nuevo modelo de voz que incorpora compatibilidad nativa con video en tiempo real bidireccional y pantalla compartida para dispositivos móviles.",
+    "person": "",
+    "facts": [],
+    "image_query": "smartphone screen sharing and video AI interface",
+    "sections": [
+      {
+        "heading": "Qué novedades trae GPT-Live-1.2",
+        "paragraphs": [
+          "El 18 de diciembre de 2026, OpenAI presentó GPT-Live-1.2, un modelo de voz avanzado que ahora es capaz de escuchar, hablar y ver al mismo tiempo de forma nativa. Mientras que las versiones anteriores permitían mantener una conversación fluida solo mediante audio, esta actualización extiende su arquitectura para procesar flujos de video y fotogramas de la cámara o de la pantalla compartida en tiempo real durante una sesión interactiva.",
+          "Esta capacidad de análisis visual simultáneo permite que la aplicación determine cuándo debe intervenir, ofrecer explicaciones detalladas o delegar tareas de razonamiento complejo en modelos de frontera. De este modo, los usuarios pueden interactuar con el sistema de manera completamente natural, interrumpiendo o cambiando de tema a mitad de una frase sin perder el hilo de la conversación."
+        ]
+      },
+      {
+        "heading": "Usos prácticos del video en tiempo real",
+        "paragraphs": [
+          "La integración de video bidireccional abre la puerta a múltiples aplicaciones prácticas que antes requerían un esfuerzo adicional o eran imposibles con la voz sola. Por ejemplo, al enfocar con la cámara una pieza de mobiliario durante su montaje, la herramienta puede ofrecer orientación paso a paso y alertas visuales instantáneas si detecta que se ha omitido una parte del proceso.",
+          "Asimismo, resulta útil para traducir textos impresos al viajar al extranjero, identificar plantas o monumentos urbanos con solo apuntar el objetivo, o recibir sugerencias proactivas durante actividades físicas como una sesión de yoga, donde el modelo puede reaccionar de inmediato si nota que la postura requiere corrección."
+        ]
+      },
+      {
+        "heading": "Disponibilidad y acceso por planes",
+        "paragraphs": [
+          "El nuevo modelo se ha establecido como la opción predeterminada de voz en los planes Plus, Pro, Business y Enterprise dentro de ChatGPT, además de integrarse en Codex y en las llamadas de dispositivos compatibles. Los usuarios de estos niveles disfrutan de video en directo y pantalla compartida en las aplicaciones móviles para sistemas iOS y Android.",
+          "Por otro lado, los usuarios de los planes gratuitos y Go tienen acceso a GPT-Live-1.2 Quip, una versión optimizada que ofrece mayor comprensión y fluidez conversacional en los planes más accesibles. Paralelamente, la compañía ha incorporado nuevas voces y ampliado la compatibilidad lingüística global."
+        ]
+      },
+      {
+        "heading": "Herramientas para desarrolladores y API",
+        "paragraphs": [
+          "Los desarrolladores ya pueden integrar GPT-Live-1.2 directamente en la interfaz de programación de aplicaciones de OpenAI para construir agentes audiovisuales personalizados. Estos sistemas permiten guiar a un cliente en la conexión de cables para un enrutador o ayudar a un usuario a crear su primer panel de control mediante el análisis compartido de la pantalla.",
+          "Para ajustar la experiencia, la API incluye parámetros específicos como el control de la inmediatez en la respuesta, permitiendo acelerar el intercambio conversacional o conceder pausas más amplias al usuario para estructurar sus ideas antes de recibir una réplica."
+        ]
+      },
+      {
+        "heading": "Accesibilidad y consideraciones de seguridad",
+        "paragraphs": [
+          "Uno de los avances más destacados es el apoyo a personas con discapacidad visual, facilitando su autonomía mediante colaboraciones con aplicaciones externas como Be My Eyes. El sistema proporciona descripciones instantáneas del entorno, lectura de textos pequeños o apoyo detallado en tareas cotidianas.",
+          "En el ámbito de la seguridad, OpenAI ha implementado evaluaciones adicionales diseñadas específicamente para entradas de video y conversaciones complejas, buscando mitigar riesgos asociados con la interpretación errónea de movimientos rápidos o detalles gráficos diminutos durante su uso."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI lanzó GPT-Live-1.2 el 18 de diciembre de 2026 con soporte nativo para video en tiempo real.",
+        "evidence_id": "e-34f3dd74f5db-0"
+      },
+      {
+        "claim": "GPT-Live-1.2 es el modelo de voz predeterminado para usuarios Plus, Pro, Business y Enterprise.",
+        "evidence_id": "e-34f3dd74f5db-884"
+      },
+      {
+        "claim": "El modelo permite a los desarrolladores crear agentes de voz que pueden ver, oír y hablar al mismo tiempo mediante la API.",
+        "evidence_id": "e-34f3dd74f5db-5327"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "sources": [
+      "https://openai.com/index/introducing-gpt-live-1-2"
+    ],
+    "date": "2026-12-18T08:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

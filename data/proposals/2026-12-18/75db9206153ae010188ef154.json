@@ -1,0 +1,83 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Decisiones del Consejo de Gobierno del BCE en diciembre de 2026: Infraestructura y Marco Financiero",
+    "lead": "El Consejo de Gobierno del Banco Central Europeo adoptó diversas decisiones clave en diciembre de 2026 que abarcan desde el avance del euro digital y el sistema de evaluación de crédito de Grecia hasta modificaciones en el marco prudencial y la supervisión bancaria.",
+    "person": "",
+    "facts": [],
+    "image_query": "central bank meeting room",
+    "sections": [
+      {
+        "heading": "Avances en el proyecto del euro digital y operaciones de mercado",
+        "paragraphs": [
+          "El Banco Central Europeo publicó un informe detallado sobre el proyecto del euro digital, destacando los progresos logrados en la construcción de las bases técnicas y los preparativos para una fase piloto prevista para la segunda mitad de 2027. Este documento refleja el esfuerzo institucional por consolidar una infraestructura monetaria adaptada a los cambios tecnológicos y a las demandas de los ciudadanos en la zona del euro.",
+          "En el ámbito de las operaciones de mercado, el Consejo de Gobierno aprobó la incorporación del sistema revisado de evaluación de crédito interno del Banco de Grecia dentro del marco de garantía del Eurosistema. Esta medida, efectiva a partir del 1 de enero de 2027, refuerza los mecanismos disponibles para la implementación de la política monetaria y la gestión eficiente de garantías crediticias en las operaciones de refinanciación."
+        ]
+      },
+      {
+        "heading": "Modificaciones en el marco de garantías corporativas y sostenibilidad",
+        "paragraphs": [
+          "Durante su sesión, el Consejo de Gobierno decidió no seguir adelante con la vinculación de la elegibilidad de garantías con el cumplimiento de la Directiva sobre Informes de Sostenibilidad Corporativa para activos comercializables y reclamaciones de crédito. Esta decisión reviste una gran importancia técnica y modifica la postura comunicada previamente por la institución financiera central europea.",
+          "El cambio responde directamente a la adopción del paquete de simplificación ómnibus para la presentación de informes de sostenibilidad, el cual redujo considerablemente el número de empresas dentro del ámbito de aplicación. Como resultado, la institución ajustó sus criterios para evitar fricciones innecesarias en los mercados financieros y garantizar la estabilidad del fondeo disponible para los intermediarios financieros."
+        ]
+      },
+      {
+        "heading": "Infraestructura de pagos y estándares para el euro digital",
+        "paragraphs": [
+          "Para garantizar la interoperabilidad y reducir los costos de adaptación de los comercios y proveedores de servicios de pago, el Consejo de Gobierno adoptó los estándares identificados por el Consejo Europeo de Pagos para los pagos digitales en línea con el euro digital. Entre las soluciones seleccionadas figuran los códigos QR y los sistemas de verificación de beneficiarios, priorizando tecnologías abiertas y no propietarias.",
+          "Asimismo, se aprobó un Memorando de Entendimiento entre el Banco Central Europeo y el Consejo Europeo de Pagos. Este acuerdo complementa los convenios de participación ya establecidos con otros actores relevantes de la industria de tarjetas y pagos europeos, consolidando una red unificada de estándares técnicos para el futuro sistema de pagos digitales."
+        ]
+      },
+      {
+        "heading": "Reforma del marco macroprudencial e integración de infraestructuras",
+        "paragraphs": [
+          "En materia de estabilidad financiera, se aprobó un documento de posición del Eurosistema sobre reformas al marco macroprudencial y la coordinación mejorada de los requisitos de capital. Esta iniciativa busca simplificar el marco normativo prudencial europeo y operacionalizar las recomendaciones emitidas por el grupo de alto nivel encargado de agilizar la regulación sectorial.",
+          "Por otro lado, se formalizó la aprobación del acuerdo marco para que Euroclear Nordics se integre en la gobernanza de la plataforma TARGET2-Securities. Con esta decisión, se facilita la futura migración de los depositarios centrales de valores suecos hacia la infraestructura europea unificada de liquidación de valores, prevista para septiembre de 2030."
+        ]
+      },
+      {
+        "heading": "Supervisión bancaria y diseño de los nuevos billetes de euro",
+        "paragraphs": [
+          "El Consejo de Gobierno adoptó diversas decisiones relativas a la supervisión bancaria, incluyendo la no objeción a la lista de instituciones menos significativas de alto impacto para 2027 y la extensión de disposiciones transitorias sobre la evaluación de riesgos crediticios. Además, se notificó a la Autoridad Bancaria Europea la intención de cumplir con las directrices actualizadas sobre el proceso de revisión y evaluación supervisora.",
+          "En el ámbito monetario y cultural, la institución seleccionó la propuesta de diseño número ocho, centrada en la temática de ríos y aves, para la próxima serie de billetes en euros. Esta elección culmina un proceso participativo que incluyó un concurso público en toda la Unión Europea, consultas a expertos independientes y encuestas ciudadanas."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/depositos-plazo-y-dinero-disponible-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html"
+    ],
+    "claims": [
+      {
+        "claim": "El BCE publicó un informe sobre el proyecto del euro digital el 2 de diciembre de 2026.",
+        "evidence_id": "e-24c1c71a73c5-0"
+      },
+      {
+        "claim": "El Consejo de Gobierno decidió no vincular la elegibilidad de garantías con el cumplimiento de la CSRD.",
+        "evidence_id": "e-24c1c71a73c5-937"
+      },
+      {
+        "claim": "El Consejo de Gobierno adoptó los estándares del Consejo Europeo de Pagos para pagos en línea con el euro digital el 1 de diciembre de 2026.",
+        "evidence_id": "e-24c1c71a73c5-2810"
+      },
+      {
+        "claim": "El Consejo de Gobierno aprobó el acuerdo marco de TARGET2-Securities para Euroclear Nordics el 9 de diciembre de 2026.",
+        "evidence_id": "e-24c1c71a73c5-3785"
+      },
+      {
+        "claim": "El Consejo de Gobierno seleccionó la propuesta de diseño H para la nueva serie de billetes en euro el 14 de diciembre de 2026.",
+        "evidence_id": "e-24c1c71a73c5-6546"
+      }
+    ]
+  },
+  "topic": {
+    "title": " Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+    "sources": [
+      "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+    ],
+    "date": "2026-12-18T15:00:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}
