@@ -34,6 +34,8 @@ CATEGORIES = ['IA', 'Herramientas de IA', 'Tecnología', 'Biografías', 'Econom�
 MODEL_ATTEMPTS = 3
 MINIMUM_ARCHIVED_ARTICLE_WORDS = 293
 MIN_ARTICLE_WORDS = MINIMUM_ARCHIVED_ARTICLE_WORDS * 2
+SEO_EXCERPT_MIN_CHARS = 120
+SEO_EXCERPT_MAX_CHARS = 170
 
 
 class Blocked(RuntimeError):
@@ -443,7 +445,18 @@ sus cifras, fechas, condiciones y alcance. Si falta, omite ese hecho o devuelve 
 Incluye AL MENOS TRES afirmaciones en claims, y tantas como necesites para cubrir
 todos los hechos verificables del texto; dos afirmaciones no son suficientes.
 Incluye hechos verificables de título, entradilla, ficha y cuerpo en claims. No inventes citas.
-SEO para TODAS las categorías: título descriptivo y fiel con la búsqueda principal de forma natural, entradilla que responda a la intención de búsqueda, subtítulos informativos y enlaces internos pertinentes del catálogo. Evita repetir palabras clave y promesas de posicionamiento. Herramientas de IA debe explicar programas o aplicaciones concretos, incluyendo proveedores distintos de Google y OpenAI; no confundir modelos, noticias generales y aplicaciones.\nEscribe en español claro, con contexto cotidiano, analogías identificadas como editoriales,
+SEO para TODAS las categorías: identifica la consulta principal que una persona usaría para encontrar el tema.
+Usa su concepto central de forma natural al principio del título y de la entradilla, sin forzarlo ni
+repetirlo mecánicamente. Prefiere títulos únicos, claros y de 50-65 caracteres cuando sea posible;
+no sacrifiques precisión ni nombres propios para cumplir el rango. La entradilla debe tener 140-160
+caracteres, responder por sí sola a la intención de búsqueda y funcionar como resumen inicial útil,
+no como saludo, promesa o frase genérica. Organiza los H2 como subtítulos informativos que describan
+lo que cada sección realmente responde. Conserva los dos enlaces internos pertinentes, con textos
+ancla descriptivos. El texto alternativo de la imagen debe describir lo visible y pertinente sin
+acumular palabras clave. No añadas listas de keywords, texto oculto, preguntas frecuentes artificiales
+ni promesas de posicionamiento. La estructura global de metadatos depende del tema de Blogger.
+Herramientas de IA debe explicar programas o aplicaciones concretos, incluyendo proveedores distintos
+de Google y OpenAI; no confundir modelos, noticias generales y aplicaciones.\nEscribe en español claro, con contexto cotidiano, analogías identificadas como editoriales,
 fechas y unidades; separa anuncio, resultado y previsión. Atribuye declaraciones al proveedor.
 No asesoramiento personalizado, experiencias propias ni revisor humano ficticio.
 No copies textos de fuentes; las citas de evidencia son internas y no se publican.
@@ -485,10 +498,20 @@ def exact_excerpt(quote, source_text):
     return canon(quote) in canon(source_text)
 
 
+def require_seo_excerpt(article):
+    lead = article.get('lead')
+    require(isinstance(lead, str), 'Entradilla SEO ausente')
+    length = len(' '.join(lead.split()))
+    require(SEO_EXCERPT_MIN_CHARS <= length <= SEO_EXCERPT_MAX_CHARS,
+            f'Entradilla SEO fuera de rango: {length} caracteres; se requieren '
+            f'{SEO_EXCERPT_MIN_CHARS}-{SEO_EXCERPT_MAX_CHARS}')
+
+
 def evidence_valid(article, sources):
     """Require verifiable original-language evidence; tolerate only whitespace and Unicode differences."""
     require(not article.get('blocked'), 'Modelo no pudo fundamentar el artículo')
     require(spanish_title_valid(article.get('title', '')), 'Título contiene expresiones sin traducir al español')
+    require_seo_excerpt(article)
     require(article.get('title') and article.get('lead') and 5 <= len(article.get('sections', [])) <= 6,
             'Estructura incompleta: título=' + str(bool(article.get('title')))
             + ', entradilla=' + str(bool(article.get('lead')))
@@ -761,9 +784,10 @@ def render(article, category, image, sources, existing, news_published_at=None):
         published = datetime.fromisoformat(news_published_at).date()
         months = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
         published_text = f'{published.day} de {months[published.month - 1]} de {published.year}'
-        lead = ('<strong>Contexto histórico:</strong> la fuente original se publicó el '
+        history = ('<p><strong>Contexto histórico:</strong> la fuente original se publicó el '
                 + esc(published_text) + '. Este artículo no es una noticia reciente; la disponibilidad, '
-                'las condiciones y las características pueden haber cambiado.<br>' + lead)
+                'las condiciones y las características pueden haber cambiado.</p>')
+        body = history + body
     replacements = {'lead': lead, 'image': img, 'facts': facts, 'body': body,
         'sources': '<strong>Fuentes:</strong> ' + '; '.join(link(s['url'], s['title']) for s in sources) + '. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática; no es una revisión humana independiente. Revisado el ' + datetime.now(ZoneInfo('America/Managua')).date().isoformat() + '.',
         'related': ''.join('<li>' + link(u, catalog[u]) + '</li>' for u in urls)}
@@ -1055,6 +1079,11 @@ def run(mode):
                     'coverage_complete=false si falta alguno. No reescribas evidencias.\n')
                 review_prompt += ('Comprueba que el título sea íntegramente español, salvo nombres propios, marcas '
                     'y productos. No aceptes frases como Cost per task sin traducir. Devuelve title_in_spanish.\n')
+                review_prompt += ('Comprueba el SEO editorial sin alterar los hechos: título único y claro '
+                    '(preferiblemente 50-65 caracteres cuando sea posible), '
+                    'consulta principal integrada de forma natural, entradilla útil de 120-170 caracteres '
+                    'que responda a la intención, subtítulos descriptivos y enlaces internos pertinentes. '
+                    'Rechaza relleno o repetición de palabras clave; señala incumplimientos en issues.\n')
                 review_input = lambda a: json.dumps({'article': a, 'sources': sources, 'existing_titles': [e['title'] for e in existing]}, ensure_ascii=False)
                 review = models.call(review_prompt + review_input(article), schema=REVIEW_SCHEMA)
                 if not review_valid(review, article):
