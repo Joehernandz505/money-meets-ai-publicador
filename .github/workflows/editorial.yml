@@ -44,6 +44,7 @@ jobs:
       - name: Prepare daily batch
         env:
           MODE: ${{ inputs.mode || 'publish' }}
+          EDITORIAL_DAILY_CALL_LIMIT: ${{ github.event.schedule == '17 14 * * *' && '40' || '50' }}
         run: python -m editorial.agent --mode "$MODE"
       - name: Synchronize tools landing page with live articles
         if: always() && (github.event_name == 'schedule' || inputs.mode == 'publish')
