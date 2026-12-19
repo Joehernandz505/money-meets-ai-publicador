@@ -1,0 +1,233 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "El Banco Central Europeo sitúa el seguidor salarial en el 2,7 % para 2027",
+    "lead": "El Banco Central Europeo actualizó su seguidor salarial con los convenios colectivos firmados hasta finales de noviembre de 2026, extendiendo el horizonte hacia 2027 y reflejando la evolución de los acuerdos en los países participantes.",
+    "person": "",
+    "facts": [],
+    "image_query": "financial chart monitor",
+    "sections": [
+      {
+        "heading": "Qué indica la actualización de diciembre",
+        "paragraphs": [
+          "El Banco Central Europeo publica periódicamente su indicador de seguimiento salarial para observar los convenios colectivos activos en la eurozona. La actualización difundida en diciembre de 2026 incorpora los acuerdos cerrados hasta el final de noviembre y amplía el horizonte de análisis hasta el cierre de 2027. Este indicador principal abarca las negociaciones que incluyen pagos únicos distribuidos a lo largo de doce meses, ofreciendo una perspectiva sobre la marcha de las percepciones económicas pactadas.",
+          "Para el año 2027, el indicador principal de seguimiento salarial se sitúa en el 2,7 %, un incremento frente al 2,3 % registrado en 2026. Esta variación responde en parte a la desaparición progresiva de un efecto base derivado de los pagos únicos extraordinarios otorgados durante la segunda mitad de 2024, los cuales elevaron artificialmente la base de comparación para los cálculos del año anterior y cuyo impacto se diluye de cara al próximo período.",
+          "Al comparar los datos con el registro del mes anterior, el seguidor principal experimentó revisiones al alza para algunos trimestres específicos de 2027. Estas modificaciones reflejan directamente la firma de nuevos convenios durante las últimas semanas previas al cierre estadístico. No obstante, las autoridades monetarias recuerdan que estas proyecciones están sujetas a modificaciones a medida que se formalicen nuevos acuerdos colectivos en los distintos sectores económicos."
+        ]
+      },
+      {
+        "heading": "Diferencias metodológicas y pagos únicos",
+        "paragraphs": [
+          "El análisis de los salarios negociados requiere distinguir entre diferentes metodologías de cálculo. El indicador principal del Banco Central Europeo suaviza los pagos únicos a lo largo de un año, lo que facilita la observación de la dinámica trimestral o mensual. En contraste, el seguidor que mantiene los pagos únicos sin suavizar resulta más adecuado para estudiar las tendencias anuales generales de la negociación colectiva en el área euro.",
+          "Dentro de las mediciones específicas, el seguidor con pagos únicos sin suavizados alcanza un promedio del 2,8 % para el primer semestre de 2027, descendiendo levemente hasta el 2,6 % en la segunda mitad del año. Por su parte, la variante que excluye por completo los pagos únicos se sitúa ligeramente más alta, marcando un 2,9 % en el primer tramo y un 2,6 % para el período restante, lo que sugiere una estabilidad general en el ritmo de los incrementos estructurales.",
+          "Estas cifras provienen de una base de datos muy detallada que recopila información de convenios colectivos en nueve países participantes. La cobertura de empleados incluida en la muestra varía según el período y tiende a ser menor en los trimestres más alejados, ya que muchos convenios aún están pendientes de negociación o de ser incorporados formalmente por los institutos nacionales de estadística y bancos centrales."
+        ]
+      },
+      {
+        "heading": "Cobertura de empleados y evolución temporal",
+        "paragraphs": [
+          "La representatividad de los datos salariales depende del porcentaje de trabajadores cubiertos directamente por los convenios analizados en cada país. Para el año 2027, la cobertura de empleados se sitúa en el 37,1 % en el primer trimestre, reduciéndose progresivamente hasta el 25,2 % en el cuarto trimestre. Esta disminución en los trimestres finales es un patrón habitual que se corrige a medida que los agentes sociales renuevan los pactos laborales.",
+          "En una perspectiva de comparación anual, la cobertura estimada del 30,6 % para el total de 2027 es inferior al 47,5 % registrado durante 2026. Esta limitación temporal en los datos disponibles obliga a interpretar con cautela las lecturas hacia los meses posteriores, ya que la incorporación de acuerdos pendientes puede modificar la fotografía general de la evolución salarial en la eurozona durante los siguientes informes trimestrales.",
+          "El indicador no pretende sustituir a la agregación oficial completa, sino ofrecer una señal oportuna sobre las presiones de costos laborales. La colaboración entre el Banco Central Europeo y los bancos centrales nacionales permite procesar la información granular procedente de ministerios de trabajo, oficinas estadísticas y organizaciones empresariales de los países integrados en el sistema de seguimiento."
+        ]
+      },
+      {
+        "heading": "Contexto macroeconómico y proyecciones del Eurosistema",
+        "paragraphs": [
+          "Para complementar la lectura de las negociaciones salariales, las proyecciones macroeconómicas elaboradas por los expertos del Eurosistema ofrecen un panorama más amplio sobre la compensación por empleado. Dichas previsiones apuntan a una tasa de crecimiento anual de la compensación total por trabajador del 3,4 % en 2026 y del 3,7 % en 2027, reflejando factores que van más allá de los convenios estrictamente pactados.",
+          "La diferencia entre los aumentos estrictamente negociados y la compensación total por empleado radica en elementos como la deriva salarial, que incluye ascensos, horas extraordinarias o primas adicionales de productividad. Estos componentes adicionales demuestran que las remuneraciones efectivas pueden evolucionar a un ritmo distinto al marcado exclusivamente por las mesas de negociación colectiva en cada sector industrial o de servicios.",
+          "Las autoridades financieras subrayan que las señales obtenidas mediante estos seguidores deben considerarse condicionales a la información disponible en cada fecha de corte. Al coincidir el inicio de año con la mayor concentración de firmas y renovaciones de contratos en varios estados miembros, las cifras publicadas suelen experimentar ajustes significativos en los primeros meses del ejercicio fiscal."
+        ]
+      },
+      {
+        "heading": "Estructura institucional del seguimiento salarial",
+        "paragraphs": [
+          "El desarrollo y mantenimiento de esta herramienta estadística se apoya en una cooperación estrecha entre la institución monetaria central y nueve bancos nacionales de la región. Esta red recopila información detallada sobre normativas sectoriales, pactos de productividad y cláusulas de salvaguarda frente a la inflación en economías como Alemania, Francia, España, Italia y Bélgica, entre otras.",
+          "El procedimiento técnico emplea un doble nivel de agregación para evitar sesgos derivados del tamaño de cada mercado laboral. En primer lugar, se procesan los convenios individuales dentro de cada país considerando la proporción real de asalariados afectados. En una segunda fase, se combinan los resultados nacionales utilizando ponderaciones basadas en la masa salarial total de cada economía participante.",
+          "Esta metodología transparente permite a los analistas económicos y a los observadores institucionales monitorizar las tendencias de costos laborales sin depender de estimaciones retrospectivas tardías. No obstante, se reitera que el componente orientado al futuro funciona como un registro de los convenios ya depositados y no como una predicción infalible del comportamiento económico venidero."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/el-bce-elevo-sus-tasas-en-septiembre.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html"
+    ],
+    "claims": [
+      {
+        "claim": "El indicador principal de seguimiento salarial del Banco Central Europeo se sitúa en el 2,7 % para el año 2027.",
+        "evidence_id": "e-034b1a38815b-0",
+        "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+        "quote": "PRESS RELEASE ECB wage tracker at 2.7% in 2027 18 December 2026 ECB wage tracker updated with wage agreements signed up to end of November 2026; forward-looking horizon extended to end of 2027 Headline ECB wage tracker at 2.7% in 2027, up from 2.3% in 2026, as dampening effect of one-off payments in 2024 fades ECB wage tracker with unsmoothed one-off payments at 2.7% in 2027, unchanged from 2026 The European Central Bank (ECB) headline wage tracker, which covers active collective bargaining agreements with one-off payments smoothed over 12 months, indicates negotiated wage growth of 2.7% in 2027 (based on a coverage of 30.6% of employees in participating countries). The headline wage tracker increased from 2.3% in 2026 (based on a coverage of 47.5%). The relatively low figure for 2026 reflects a base effect: one-off payments made in the second half of 2024 and smoothed over the following 12 months into 2025 raise the base for the 2026 growth rates. This effect fades in 2027. ",
+        "source_start": 0,
+        "source_end": 990
+      },
+      {
+        "claim": "El indicador principal aumentó desde el 2,3 % registrado en el año 2026.",
+        "evidence_id": "e-034b1a38815b-0",
+        "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+        "quote": "PRESS RELEASE ECB wage tracker at 2.7% in 2027 18 December 2026 ECB wage tracker updated with wage agreements signed up to end of November 2026; forward-looking horizon extended to end of 2027 Headline ECB wage tracker at 2.7% in 2027, up from 2.3% in 2026, as dampening effect of one-off payments in 2024 fades ECB wage tracker with unsmoothed one-off payments at 2.7% in 2027, unchanged from 2026 The European Central Bank (ECB) headline wage tracker, which covers active collective bargaining agreements with one-off payments smoothed over 12 months, indicates negotiated wage growth of 2.7% in 2027 (based on a coverage of 30.6% of employees in participating countries). The headline wage tracker increased from 2.3% in 2026 (based on a coverage of 47.5%). The relatively low figure for 2026 reflects a base effect: one-off payments made in the second half of 2024 and smoothed over the following 12 months into 2025 raise the base for the 2026 growth rates. This effect fades in 2027. ",
+        "source_start": 0,
+        "source_end": 990
+      },
+      {
+        "claim": "La actualización publicada en diciembre de 2026 incorpora convenios colectivos firmados hasta finales de noviembre.",
+        "evidence_id": "e-034b1a38815b-0",
+        "source_url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+        "quote": "PRESS RELEASE ECB wage tracker at 2.7% in 2027 18 December 2026 ECB wage tracker updated with wage agreements signed up to end of November 2026; forward-looking horizon extended to end of 2027 Headline ECB wage tracker at 2.7% in 2027, up from 2.3% in 2026, as dampening effect of one-off payments in 2024 fades ECB wage tracker with unsmoothed one-off payments at 2.7% in 2027, unchanged from 2026 The European Central Bank (ECB) headline wage tracker, which covers active collective bargaining agreements with one-off payments smoothed over 12 months, indicates negotiated wage growth of 2.7% in 2027 (based on a coverage of 30.6% of employees in participating countries). The headline wage tracker increased from 2.3% in 2026 (based on a coverage of 47.5%). The relatively low figure for 2026 reflects a base effect: one-off payments made in the second half of 2024 and smoothed over the following 12 months into 2025 raise the base for the 2026 growth rates. This effect fades in 2027. ",
+        "source_start": 0,
+        "source_end": 990
+      }
+    ]
+  },
+  "category": "Economía",
+  "key": "11c8464d959268d501509ac7",
+  "sources": [
+    {
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "text": "PRESS RELEASE ECB wage tracker at 2.7% in 2027 18 December 2026 ECB wage tracker updated with wage agreements signed up to end of November 2026; forward-looking horizon extended to end of 2027 Headline ECB wage tracker at 2.7% in 2027, up from 2.3% in 2026, as dampening effect of one-off payments in 2024 fades ECB wage tracker with unsmoothed one-off payments at 2.7% in 2027, unchanged from 2026 The European Central Bank (ECB) headline wage tracker, which covers active collective bargaining agreements with one-off payments smoothed over 12 months, indicates negotiated wage growth of 2.7% in 2027 (based on a coverage of 30.6% of employees in participating countries). The headline wage tracker increased from 2.3% in 2026 (based on a coverage of 47.5%). The relatively low figure for 2026 reflects a base effect: one-off payments made in the second half of 2024 and smoothed over the following 12 months into 2025 raise the base for the 2026 growth rates. This effect fades in 2027. Compared with the November 2026 data release , the headline wage tracker was revised upwards by 0.1 percentage points for the first quarter of 2027 and by 0.3 percentage points for the third quarter of 2027. Both upward revisions reflected the impact of new agreements signed in the last month. The forward-looking horizon has been extended to the end of December 2027. The ECB wage tracker with unsmoothed one-off payments stands at 2.8% for the first half of 2027, easing slightly to 2.6% for the second half of the year. The wage tracker excluding one-off payments is slightly higher at 2.9% for the first half of 2027 and is at 2.6% for the second half of the year. For 2027, the ECB wage tracker averages 2.7% with unsmoothed one-off payments and 2.8% excluding one-off payments, indicating a broadly stable negotiated wage outlook in comparison with 2026. Employee coverage for 2027 stands at 37.1% in the first quarter, 32.5% in the second quarter, 27.7% in the third quarter and 25.2% in the fourth quarter. The employee coverage is still limited in 2027, especially for the second half of the year, but it will steadily increase over time as more wage agreements are signed. The employee coverage for 2026 (at 47.5%) and 2027 (at 30.6%) is broadly similar to that recorded at the same time last year, as indicated in the December 2025 data release . See Chart 1 and Table 1 for further details. In this latest release, the easing of the wage tracker indicators through 2027 should be interpreted with caution, owing to the drop in coverage from the first quarter to the fourth quarter. Agreements yet to be signed or incorporated into the ECB wage tracker will provide a fuller picture of wage developments in several countries in subsequent releases. The headline ECB wage tracker is better suited to describing quarterly or monthly dynamics in negotiated wages as it smooths one-off payments over time. By contrast, the ECB wage tracker with unsmoothed one-off payments is better suited to describing yearly dynamics in negotiated wages. Overall, the ECB wage tracker may be subject to revision, and the forward-looking component should not be interpreted as a forecast, as it only captures information that is currently available for active collective bargaining agreements. Moreover, the ECB wage tracker does not perfectly track the indicator of negotiated wage growth, which is aggregated for the euro area based on country-level data on negotiated wage growth (see Chart 1, left panel). Therefore, deviations from the indicator of negotiated wage growth are to be expected over time. For a more comprehensive assessment of wage developments in the euro area, please refer to the December 2026 Eurosystem staff macroeconomic projections for the euro area , which indicate a yearly growth rate of compensation per employee of 3.4% in 2026 and 3.7% in 2027. Compensation per employee can increase through wage drift, not just through negotiated wages, while agreements yet to be signed may further alter the outlook for negotiated wages in the coming months. The ECB publishes four wage tracker indicators for the aggregate of the nine participating euro area countries on the ECB Data Portal . Chart 1 ECB wage tracker: forward-looking signals and revisions to the previous data release Indicators between January 2025 and December 2027 Revisions to previous data release (left-hand scale: yearly growth rates, percentages; right-hand scale: percentage share of employees) (percentage points) Sources: ECB calculations based on data provided by the Nationale Bank van België/Banque nationale de Belgique, the Belgian Federal Public Service Employment, Labour and Social Dialogue, the Belgian National Social Security Office, the Deutsche Bundesbank, the Bank of Greece, the Banco de España, the Banque de France, the Banca d’Italia, the Dutch employers’ association AWVN, the Oesterreichische Nationalbank, Suomen Pankki – Finlands Bank, the Confederation of Finnish Industries, Statistics Finland and Eurostat. The indicator of negotiated wage growth is calculated using data from the Belgian Federal Public Service Employment, Labour and Social Dialogue, the Deutsche Bundesbank, the Spanish Ministry of Labour and Social Economy, the Banque de France, the Italian National Institute of Statistics (ISTAT), Statistics Netherlands, Statistics Austria, Statistics Finland, Haver Analytics and Eurostat. Notes: Dashed lines denote forward-looking information (which is not yet available for the indicator of negotiated wage growth). The latest observations are for December 2027 for the ECB wage tracker indicators (left panel), September 2026 for the indicator of negotiated wage growth (left panel) and September 2027 for revisions to the previous data release (right panel). What do the four different indicators show? The headline ECB wage tracker is a tracker of negotiated wage growth that includes collectively agreed one-off payments, such as those related to inflation compensation, bonuses or back-dated pay, which are smoothed over 12 months. The ECB wage tracker excluding one-off payments reflects the extent of structural (or permanent) negotiated wage increases. The ECB wage tracker with unsmoothed one-off payments is constructed using a methodology that, in terms of both data sources and statistical methodology, is conceptually similar to, but not necessarily the same as, that used for the ECB indicator of negotiated wage growth. The share of employees covered is the percentage of employees across the participating countries that are directly covered by ECB wage tracker data. This indicator provides information on the representativeness of the underlying (negotiated) wage growth signals obtained from the set of wage tracker indicators for the aggregate of the participating countries. Employee coverage differs across countries and within each country over time (more details can be found in Table 2). Table 1 ECB wage tracker summary (percentages) ECB wage tracker Coverage Headline indicator With unsmoothed one-off payments Excluding one-off payments Share of employees 2013-25 2.3 2.3 2.2 51.0 2026 2.3 2.7 2.6 47.5 2027 2.7 2.7 2.8 30.6 Q1 2026 1.8 2.9 2.7 48.5 Q2 2026 1.9 2.4 2.4 48.1 Q3 2026 2.5 2.7 2.6 47.0 October 2026 2.8 2.8 2.8 46.8 November 2026 2.8 2.5 2.7 46.7 December 2026 2.8 2.7 2.7 46.3 January 2027 2.7 2.2 2.8 37.3 February 2027 2.8 2.8 2.9 37.2 March 2027 3.0 3.5 3.0 36.8 Q2 2027 2.8 2.9 2.9 32.5 Q3 2027 2.7 2.6 2.7 27.7 Q4 2027 2.5 2.5 2.6 25.2 Sources: ECB calculations based on data provided by the Nationale Bank van België/Banque nationale de Belgique, the Belgian Federal Public Service Employment, Labour and Social Dialogue, the Belgian National Social Security Office, the Deutsche Bundesbank, the Bank of Greece, the Banco de España, the Banque de France, the Banca d’Italia, the Dutch employers’ association AWVN, the Oesterreichische Nationalbank, Suomen Pankki – Finlands Bank, the Confederation of Finnish Industries, Statistics Finland and Eurostat. Notes: ECB wage tracker indicators reflect yearly growth in negotiated wages as a percentage. Coverage is defined as the share of employees in participating countries as a percentage. Rows with values in italics and bold refer to the forward-looking aspect of the respective indicators. Data are subject to revision. Table 2 Employee coverage by country (share of employees in each country, percentages) Belgium Germany Greece Spain France Italy Netherlands Austria Finland Euro area 2013-25 38.7 42.8 18.5 61.6 52.9 51.9 63.9 75.5 65.9 51.0 2026 44.7 45.8 22.8 38.6 50.4 48.6 60.4 74.0 62.2 47.5 2027 44.9 34.4 13.6 15.2 18.9 43.7 42.8 36.1 59.9 30.6 Q1 2026 44.4 46.0 23.1 40.6 52.3 49.1 61.0 75.7 62.6 48.5 Q2 2026 44.8 46.0 22.9 39.6 51.6 48.9 60.8 74.1 62.9 48.1 Q3 2026 44.8 45.8 22.6 37.2 49.0 48.8 60.0 73.7 62.2 47.0 Q4 2026 44.9 45.5 22.6 37.0 48.6 47.8 59.8 72.6 61.3 46.6 Q1 2027 45.0 42.0 14.7 16.4 33.1 45.3 48.3 47.6 60.7 37.1 Q2 2027 45.0 35.3 13.3 15.7 24.6 44.1 47.4 38.3 60.2 32.5 Q3 2027 44.9 31.3 13.3 14.5 11.8 42.9 40.5 33.8 59.4 27.7 Q4 2027 44.9 29.0 13.3 14.2 6.3 42.5 35.0 24.9 59.3 25.2 Sources: ECB calculations based on data provided by the Nationale Bank van België/Banque nationale de Belgique, the Belgian Federal Public Service Employment, Labour and Social Dialogue, the Belgian National Social Security Office, the Deutsche Bundesbank, the Bank of Greece, the Banco de España, the Banque de France, the Banca d’Italia, the Dutch employers’ association AWVN, the Oesterreichische Nationalbank, Suomen Pankki – Finlands Bank, the Confederation of Finnish Industries, Statistics Finland and Eurostat. Notes: The euro area aggregate comprises the nine participating wage tracker countries. The coverage shows the relative strength of wage signals for each country and the euro area. The historical average is calculated from January 2015 for Finland and January 2016 for Greece. For the other countries, it is calculated from January 2013 to December 2025. Rows with values in italics and bold refer to the forward-looking aspect of the indicator. Data are subject to revision. For media queries, please contact Benoit Deeg , tel.: +491721683704 Notes: The ECB wage tracker is the result of a Eurosystem partnership currently comprising the ECB and nine euro area national central banks: the Nationale Bank van België/Banque nationale de Belgique, the Deutsche Bundesbank, the Bank of Greece, the Banco de España, the Banque de France, the Banca d’Italia, De Nederlandsche Bank, the Oesterreichische Nationalbank and Suomen Pankki – Finlands Bank. It is based on a highly granular database of active collective bargaining agreements for Belgium, Germany, Greece, Spain, France, Italy, the Netherlands, Austria and Finland. The wage tracker can be used to help assess wage pressures in the euro area. The wage tracker methodology uses a double aggregation approach. First, it aggregates the highly granular information on collective bargaining agreements and constructs the wage tracker indicators at the country level using information on the employee coverage within each country. Second, it uses this information to construct the aggregate for the euro area using time-varying weights based on the total compensation of employees among the participating countries. Given that the forward-looking nature of the tracker is dependent on the underlying collective bargaining agreements database, the wage signals should always be considered conditional on the information available at any given point in time and thus subject to revision. This is particularly relevant at the turn of the year, as many agreements are signed or renewed in the first quarter in some countries. Related topics Statistics and data Labour market Economic development Disclaimer Please note that related topic tags are currently available for selected content only. CONTACT European Central Bank Directorate General Communications Sonnemannstrasse 20 60314 Frankfurt am Main, Germany +49 69 1344 7455 media@ecb.europa.eu Reproduction is permitted provided that the source is acknowledged. Media contacts",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T18:20:23.559368+00:00",
+      "sha256": "107166e96ce46080c7ec3334b7e82e86a51720e929ee0b8e1716f8783d1c3a0a"
+    }
+  ],
+  "image": {
+    "topic": " ECB wage tracker at 2.7% in 2027",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-02.jpg/1280px-Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-02.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "CEphoto, Uwe Aranas",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Fachada principal del edificio de la oficina central del Banco de Taiwán, mostrando su arquitectura institucional de piedra gris, grandes puertas oscuras y columnas clásicas.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-19T18:21:25.812520+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2014-12-15 18:21:37",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Taipei Taiwan Bank-of-Taiwan-Head-Office-Building-02",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Bank of Taiwan Head Office Building|Self-published work|Information field template with formatting|Images by Cccefalon|Files with coordinates missing SDC location of creation|Images of Taiwan by User:Cccefalon",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "quality",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "GPSLatitude": {
+        "value": "25.041501",
+        "source": "commons-desc-page"
+      },
+      "GPSLongitude": {
+        "value": "121.512751",
+        "source": "commons-desc-page"
+      },
+      "GPSMapDatum": {
+        "value": "WGS-84",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Taipei, Taiwan: Head office building of the Bank of Taiwan (台灣銀行)",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2014-05-18",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Cccefalon\" title=\"User:Cccefalon\">CEphoto, Uwe Aranas</a>",
+        "source": "commons-desc-page"
+      },
+      "Permission": {
+        "value": "<div style=\"border:1px solid green; background-color:#eaeeed;\">\n<table cellpadding=\"3px\">\n<tbody><tr>\n<td align=\"center\">\n<p><span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:LOGO-CEphotoUweAranas.png\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/4/4b/LOGO-CEphotoUweAranas.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"80\" height=\"80\" class=\"mw-file-element\" data-file-width=\"80\" data-file-height=\"80\"></a></span>\n</p>\n</td>\n<td valign=\"top\" colspan=\"2\">\n<p>This photo was created by <a href=\"//commons.wikimedia.org/wiki/User:Cccefalon/Profile\" title=\"User:Cccefalon/Profile\">Uwe Aranas</a>. It is protected by law and is <u>not</u> in the <a href=\"https://en.wikipedia.org/wiki/Public_Domain\" class=\"extiw\" title=\"w:Public Domain\">Public Domain</a>. However, it can be used free of charge by everyone under the terms of the license stated below. \n</p>\n<ul><li><b>The requirements to comply with the terms of licence are:</b></li></ul>\n<dl><dd>- The image is credited with <b>\"Photo by CEphoto, Uwe Aranas\"</b> or alternatively with <b>\"© CEphoto, Uwe Aranas\"</b> in close relation to the image. If this is not possible due to shortage of space, please contact me <u>first</u>.</dd>\n<dd>- You are required to release the image under the same license.</dd></dl>\n<ul><li><b>Not required by the license but highly appreciated:</b></li></ul>\n<dl><dd>- Set up a weblink to the original image when you use the image in online media: <a class=\"external free\" href=\"https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-02.jpg\">https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-02.jpg</a></dd>\n<dd>- Send me a specimen copy or a pdf when used in print media or the URL of the website where the image is used.</dd></dl>\n<p>Please write an email to spam@aranas.de <small>(where you substitute the word <i>spam</i> by <i>cephoto2020</i>)</small>, if you\n</p>\n<ul><li>need the image in a higher resolution</li>\n<li>need my postal address for sending a specimen copy</li>\n<li>have further questions to the terms of licence</li></ul>\n</td>\n</tr>\n</tbody></table>\n</div>",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Attribution": {
+        "value": "Photo by CEphoto, Uwe Aranas <b>or alternatively</b> © CEphoto, Uwe Aranas",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 3.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "52f35636d057ff2ef1a1e9216ec44b541095a53dbf32f8b96bfbfc905f467d28"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">El Banco Central Europeo actualizó su seguidor salarial con los convenios colectivos firmados hasta finales de noviembre de 2026, extendiendo el horizonte hacia 2027 y reflejando la evolución de los acuerdos en los países participantes.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-02.jpg/1280px-Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Fachada principal del edificio de la oficina central del Banco de Taiwán, mostrando su arquitectura institucional de piedra gris, grandes puertas oscuras y columnas clásicas.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">CEphoto, Uwe Aranas, vía <a href=\"https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-02.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Qué indica la actualización de diciembre</h2><p>El Banco Central Europeo publica periódicamente su indicador de seguimiento salarial para observar los convenios colectivos activos en la eurozona. La actualización difundida en diciembre de 2026 incorpora los acuerdos cerrados hasta el final de noviembre y amplía el horizonte de análisis hasta el cierre de 2027. Este indicador principal abarca las negociaciones que incluyen pagos únicos distribuidos a lo largo de doce meses, ofreciendo una perspectiva sobre la marcha de las percepciones económicas pactadas.</p><p>Para el año 2027, el indicador principal de seguimiento salarial se sitúa en el 2,7 %, un incremento frente al 2,3 % registrado en 2026. Esta variación responde en parte a la desaparición progresiva de un efecto base derivado de los pagos únicos extraordinarios otorgados durante la segunda mitad de 2024, los cuales elevaron artificialmente la base de comparación para los cálculos del año anterior y cuyo impacto se diluye de cara al próximo período.</p><p>Al comparar los datos con el registro del mes anterior, el seguidor principal experimentó revisiones al alza para algunos trimestres específicos de 2027. Estas modificaciones reflejan directamente la firma de nuevos convenios durante las últimas semanas previas al cierre estadístico. No obstante, las autoridades monetarias recuerdan que estas proyecciones están sujetas a modificaciones a medida que se formalicen nuevos acuerdos colectivos en los distintos sectores económicos.</p><h2>Diferencias metodológicas y pagos únicos</h2><p>El análisis de los salarios negociados requiere distinguir entre diferentes metodologías de cálculo. El indicador principal del Banco Central Europeo suaviza los pagos únicos a lo largo de un año, lo que facilita la observación de la dinámica trimestral o mensual. En contraste, el seguidor que mantiene los pagos únicos sin suavizar resulta más adecuado para estudiar las tendencias anuales generales de la negociación colectiva en el área euro.</p><p>Dentro de las mediciones específicas, el seguidor con pagos únicos sin suavizados alcanza un promedio del 2,8 % para el primer semestre de 2027, descendiendo levemente hasta el 2,6 % en la segunda mitad del año. Por su parte, la variante que excluye por completo los pagos únicos se sitúa ligeramente más alta, marcando un 2,9 % en el primer tramo y un 2,6 % para el período restante, lo que sugiere una estabilidad general en el ritmo de los incrementos estructurales.</p><p>Estas cifras provienen de una base de datos muy detallada que recopila información de convenios colectivos en nueve países participantes. La cobertura de empleados incluida en la muestra varía según el período y tiende a ser menor en los trimestres más alejados, ya que muchos convenios aún están pendientes de negociación o de ser incorporados formalmente por los institutos nacionales de estadística y bancos centrales.</p><h2>Cobertura de empleados y evolución temporal</h2><p>La representatividad de los datos salariales depende del porcentaje de trabajadores cubiertos directamente por los convenios analizados en cada país. Para el año 2027, la cobertura de empleados se sitúa en el 37,1 % en el primer trimestre, reduciéndose progresivamente hasta el 25,2 % en el cuarto trimestre. Esta disminución en los trimestres finales es un patrón habitual que se corrige a medida que los agentes sociales renuevan los pactos laborales.</p><p>En una perspectiva de comparación anual, la cobertura estimada del 30,6 % para el total de 2027 es inferior al 47,5 % registrado durante 2026. Esta limitación temporal en los datos disponibles obliga a interpretar con cautela las lecturas hacia los meses posteriores, ya que la incorporación de acuerdos pendientes puede modificar la fotografía general de la evolución salarial en la eurozona durante los siguientes informes trimestrales.</p><p>El indicador no pretende sustituir a la agregación oficial completa, sino ofrecer una señal oportuna sobre las presiones de costos laborales. La colaboración entre el Banco Central Europeo y los bancos centrales nacionales permite procesar la información granular procedente de ministerios de trabajo, oficinas estadísticas y organizaciones empresariales de los países integrados en el sistema de seguimiento.</p><h2>Contexto macroeconómico y proyecciones del Eurosistema</h2><p>Para complementar la lectura de las negociaciones salariales, las proyecciones macroeconómicas elaboradas por los expertos del Eurosistema ofrecen un panorama más amplio sobre la compensación por empleado. Dichas previsiones apuntan a una tasa de crecimiento anual de la compensación total por trabajador del 3,4 % en 2026 y del 3,7 % en 2027, reflejando factores que van más allá de los convenios estrictamente pactados.</p><p>La diferencia entre los aumentos estrictamente negociados y la compensación total por empleado radica en elementos como la deriva salarial, que incluye ascensos, horas extraordinarias o primas adicionales de productividad. Estos componentes adicionales demuestran que las remuneraciones efectivas pueden evolucionar a un ritmo distinto al marcado exclusivamente por las mesas de negociación colectiva en cada sector industrial o de servicios.</p><p>Las autoridades financieras subrayan que las señales obtenidas mediante estos seguidores deben considerarse condicionales a la información disponible en cada fecha de corte. Al coincidir el inicio de año con la mayor concentración de firmas y renovaciones de contratos en varios estados miembros, las cifras publicadas suelen experimentar ajustes significativos en los primeros meses del ejercicio fiscal.</p><h2>Estructura institucional del seguimiento salarial</h2><p>El desarrollo y mantenimiento de esta herramienta estadística se apoya en una cooperación estrecha entre la institución monetaria central y nueve bancos nacionales de la región. Esta red recopila información detallada sobre normativas sectoriales, pactos de productividad y cláusulas de salvaguarda frente a la inflación en economías como Alemania, Francia, España, Italia y Bélgica, entre otras.</p><p>El procedimiento técnico emplea un doble nivel de agregación para evitar sesgos derivados del tamaño de cada mercado laboral. En primer lugar, se procesan los convenios individuales dentro de cada país considerando la proporción real de asalariados afectados. En una segunda fase, se combinan los resultados nacionales utilizando ponderaciones basadas en la masa salarial total de cada economía participante.</p><p>Esta metodología transparente permite a los analistas económicos y a los observadores institucionales monitorizar las tendencias de costos laborales sin depender de estimaciones retrospectivas tardías. No obstante, se reitera que el componente orientado al futuro funciona como un registro de los convenios ya depositados y no como una predicción infalible del comportamiento económico venidero.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html\">ECB wage tracker at 2.7% in 2027</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática; no es una revisión humana independiente. Revisado el 2026-12-19.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/el-bce-elevo-sus-tasas-en-septiembre.html\">El BCE elevó sus tasas en septiembre: por qué una subida de 0,25 puntos merece atención</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html\">Christine Lagarde y las perspectivas económicas del Banco Central Europeo</a></li></ul></div>",
+  "news_published_at": "2026-12-18T10:00:00+01:00",
+  "pipeline_version": "historical-source-aware-original-content-v3",
+  "policy_sha256": "513fc1a3ed26fa0006b1ad4201dbc2d194a6a6f65856624c100e598e31b18c4c",
+  "validation_sha256": "3589bc3067f9fe7bd4fb4a98e08e05f973e20413ded863f779079f55f13b7102"
+}

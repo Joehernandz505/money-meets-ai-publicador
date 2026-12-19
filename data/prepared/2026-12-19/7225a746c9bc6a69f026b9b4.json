@@ -1,0 +1,230 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Evaluación del NIST sobre los daños por viento y lluvia del huracán Ian en Florida",
+    "lead": "El Instituto Nacional de Estándares y Tecnología de Estados Unidos publicó en diciembre de 2026 un informe técnico sobre los impactos del huracán Ian, ocurrido en septiembre de 2022. El estudio analiza los daños estructurales y por lluvia en viviendas de Florida, ofreciendo recomendaciones para mejorar los códigos de construcción frente a futuros fenómenos meteorológicos.",
+    "person": "",
+    "facts": [],
+    "image_query": "hurricane damaged residential roof",
+    "sections": [
+      {
+        "heading": "Un balance detallado de los daños en viviendas",
+        "paragraphs": [
+          "El informe técnico emitido por el Instituto Nacional de Estándares y Tecnología analiza los efectos del huracán Ian, que azotó el suroeste de Florida el 28 de septiembre de 2022. A pesar de haber generado una destrucción global mucho mayor debido a las inundaciones en comparación con el huracán Charley de 2004, los vientos de Ian provocaron un número significativamente menor de fallas estructurales directas en las edificaciones residenciales.",
+          "Sin embargo, incluso aquellas viviendas situadas fuera de las zonas de inundación y que mantuvieron sus estructuras en pie sufrieron problemas graves. El viento impulsó la lluvia hacia el interior de los inmuebles a través de cubiertas, aleros, ventanas y puertas corredizas, generando pérdidas de decenas de miles de dólares por cada estructura afectada al colapsar techos y dañar mobiliario y revestimientos."
+        ]
+      },
+      {
+        "heading": "La vulnerabilidad de las tejas asfálticas y el fenómeno de succión",
+        "paragraphs": [
+          "Uno de los aspectos centrales de la investigación es el comportamiento de los tejados de tejas asfálticas. Aunque la velocidad máxima del viento en Florida no superó las 140 millas por hora, cifra inferior al límite de diseño de las tejas, estas resultaron vulnerables a un fenómeno físico conocido como elevación o succión. Este proceso ocurre cuando el viento cruza la superficie del tejado y reduce la presión de aire superior frente a la inferior, arrancando los materiales.",
+          "Para comprender mejor este comportamiento y mejorar los estándares de ensayo, el organismo gubernamental está colaborando en pruebas a escala real en una instalación experimental de Miami. Además, el estudio sugiere que las futuras evaluaciones de resistencia deben incorporar productos envejecidos y comprobar de manera rigurosa la efectividad de las tiras autoadhesivas bajo condiciones meteorológicas extremas."
+        ]
+      },
+      {
+        "heading": "La importancia de las imágenes aéreas y la intrusión de agua",
+        "paragraphs": [
+          "Las fotografías cenitales y aéreas resultaron herramientas determinantes para valorar los desperfectos en cubiertas y tejados que a simple vista parecían intactos. La presencia de enseres y restos domésticos depositados en el exterior de viviendas sin daños aparentes por inundación confirmó que el agua de lluvia penetró masivamente, afectando de forma severa la habitabilidad interior de los inmuebles analizados por los especialistas.",
+          "No obstante, los investigadores señalan que contar únicamente con dos capturas separadas por varios días puede llevar a pasar por alto elementos de escombro que se retiran con rapidez. Por este motivo, el documento recomienda incrementar la frecuencia de las tomas fotográficas durante los periodos de recuperación para realizar análisis precisos sobre los costes y beneficios de nuevas medidas preventivas contra la lluvia impulsada por el viento."
+        ]
+      },
+      {
+        "heading": "Discrepancias en la medición y escasez de estaciones robustas",
+        "paragraphs": [
+          "El documento técnico también pone de relieve una discrepancia histórica en la forma en que se calculan y registran las velocidades de los vientos huracanados. Habitualmente, los registros tomados sobre el agua antes de tocar tierra firme son sustancialmente superiores a los observados en tierra, lo que motivó la planificación de talleres y revisiones exhaustivas sobre los modelos de predicción vigentes.",
+          "Asimismo, los expertos destacaron que las estaciones meteorológicas convencionales suelen quedar fuera de servicio debido a fallos eléctricos antes de la llegada de las rachas máximas. Como resultado directo de esta limitación técnica, cuanto más intenso es el huracán, menor es la cantidad de datos disponibles en el momento más crítico para la validación de los estándares de construcción."
+        ]
+      },
+      {
+        "heading": "Nuevas publicaciones y perspectivas de la investigación",
+        "paragraphs": [
+          "La publicación sobre daños por viento y filtraciones forma parte de un conjunto más amplio de trabajos desarrollados bajo los auspicios del Programa Nacional de Reducción del Impacto de Viento, conocido por sus siglas en inglés NWIRP. En paralelo a este informe principal, se han emitido otros tres documentos basados en talleres especializados que abordan lagunas de conocimiento y normativas vigentes.",
+          "A lo largo de 2026 está previsto que se den a conocer dos análisis adicionales centrados específicamente en las inundaciones causadas por las mareas ciclónicas y en la eficacia de los protocolos de comunicación de emergencia y evacuación. Estas aportaciones buscan consolidar una base técnica sólida destinada a incrementar la resiliencia de las comunidades frente a futuros desastres naturales."
+        ],
+        "table": {
+          "caption": "Resumen de los informes del programa de investigación sobre el huracán Ian",
+          "headers": [
+            "Tipo de informe",
+            "Enfoque principal",
+            "Estado de publicación"
+          ],
+          "rows": [
+            [
+              "Volumen 2",
+              "Daños por viento e intrusión de agua",
+              "Publicado en diciembre de 2026"
+            ],
+            [
+              "Informes complementarios",
+              "Talleres, datos y normativas",
+              "Publicados recientemente"
+            ],
+            [
+              "Próximos estudios",
+              "Marea ciclónica y evacuación",
+              "Previstos para el transcurso de 2026"
+            ]
+          ]
+        }
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/baterias-para-la-red-electrica-el.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html"
+    ],
+    "claims": [
+      {
+        "claim": "Los vientos del huracán Ian en 2022 causaron menos daños estructurales a hogares y edificios en Florida que los vientos del huracán Charley en 2004.",
+        "evidence_id": "e-cfc78511978b-0",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
+        "quote": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida | NIST Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida NEWS NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida December 18, 2026 Share Facebook Linkedin X.com Email The winds from Hurricane Ian in 2022 caused less structural damage to homes and buildings in Florida than the winds from the comparable Hurricane Charley in 2004. However, even buildings beyond the reach of floodwaters sustained interior damage due to rain penetrating roofs, windows, sliding glass doors and other exterior openings. ",
+        "source_start": 0,
+        "source_end": 981
+      },
+      {
+        "claim": "El estudio del NIST sobre el huracán Ian identifica la necesidad de evaluar mejor la velocidad del viento y el rendimiento de las tejas asfálticas.",
+        "evidence_id": "e-cfc78511978b-981",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
+        "quote": "The study identifies a need to better measure hurricane wind speeds, assess the prevalence of rainwater intrusion, and address the real-world performance of asphalt shingles to further inform the improvement of building codes. A boathouse in Englewood, Florida, was among the many structures damaged by wind during Hurricane Ian. Credit: Lameen Witter/FEMA When Hurricane Ian tore through southwest Florida on Sept. 28, 2022, it flooded homes, pulverized roadways and toppled trees in the coastal cities of Naples, Fort Myers and Cape Coral, along with inland towns near Orlando. The deadliest storm to strike the state since 1935, Ian had already flooded western Cuba, Jamaica and the Cayman Islands, and would extend its reach to eastern North Carolina, killing a total of 161 people. ",
+        "source_start": 981,
+        "source_end": 1768
+      },
+      {
+        "claim": "El Instituto Nacional de Estándares y Tecnología emitió un informe técnico evaluando el impacto de los vientos y la lluvia de Ian en viviendas.",
+        "evidence_id": "e-cfc78511978b-1768",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
+        "quote": "The National Institute of Standards and Technology (NIST) has now issued a technical report assessing the impact of Hurricane Ian’s winds and rain on houses in Florida and recommending ways to mitigate damage from future storms. The report offers several recommendations that could make roofs stronger and more wind-resistant. “The Hurricane Ian study highlights how NIST can work with industry and universities to address gaps in our knowledge about hurricanes and identify the most effective ways to protect homes and people from future disasters,” said Tanya Brown-Giammanco, director of Disaster and Failure Studies at NIST and a collaborator on the newly released study. Hurricane Ian approaching Ocala, Florida. ",
+        "source_start": 1768,
+        "source_end": 2486
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "7225a746c9bc6a69f026b9b4",
+  "sources": [
+    {
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
+      "title": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida | NIST",
+      "text": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida | NIST Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida NEWS NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida December 18, 2026 Share Facebook Linkedin X.com Email The winds from Hurricane Ian in 2022 caused less structural damage to homes and buildings in Florida than the winds from the comparable Hurricane Charley in 2004. However, even buildings beyond the reach of floodwaters sustained interior damage due to rain penetrating roofs, windows, sliding glass doors and other exterior openings. The study identifies a need to better measure hurricane wind speeds, assess the prevalence of rainwater intrusion, and address the real-world performance of asphalt shingles to further inform the improvement of building codes. A boathouse in Englewood, Florida, was among the many structures damaged by wind during Hurricane Ian. Credit: Lameen Witter/FEMA When Hurricane Ian tore through southwest Florida on Sept. 28, 2022, it flooded homes, pulverized roadways and toppled trees in the coastal cities of Naples, Fort Myers and Cape Coral, along with inland towns near Orlando. The deadliest storm to strike the state since 1935, Ian had already flooded western Cuba, Jamaica and the Cayman Islands, and would extend its reach to eastern North Carolina, killing a total of 161 people. The National Institute of Standards and Technology (NIST) has now issued a technical report assessing the impact of Hurricane Ian’s winds and rain on houses in Florida and recommending ways to mitigate damage from future storms. The report offers several recommendations that could make roofs stronger and more wind-resistant. “The Hurricane Ian study highlights how NIST can work with industry and universities to address gaps in our knowledge about hurricanes and identify the most effective ways to protect homes and people from future disasters,” said Tanya Brown-Giammanco, director of Disaster and Failure Studies at NIST and a collaborator on the newly released study. Hurricane Ian approaching Ocala, Florida. Credit: Robert Kaufmann/FEMA Although Hurricane Ian caused far more total damage than the comparable Hurricane Charley, which made landfall in a similar area with a similar intensity 18 years earlier, the report found that Ian’s winds caused far fewer structural failures than the winds from Charley. However, even among buildings that remained standing outside of Hurricane Ian’s flood zones, wind-driven rain sometimes intruded into homes through roofs, eaves, windows and sliding doors, causing as much as tens of thousands of dollars of damage to each affected structure. The accumulated water collapsed ceilings and damaged furniture, carpets, drywall, cabinets and other contents. Singling Out Shingles The hurricane caused widespread damage to asphalt shingle roofs, the study found. Even though Hurricane Ian’s maximum wind speed in Florida didn’t exceed 140 miles per hour — below the 155 to 194 mph wind gusts the shingles were designed to withstand — the tiles remained vulnerable to a phenomenon known as uplift. Uplift occurs when hurricane winds that blow across a roof’s surface lower the air pressure above the roof compared to the pressure below, similar to how air blowing across an aircraft’s wings creates lift. The reduced pressure can send shingles flying. The report recommends that NIST collaborate with public and private partners to better evaluate the wind resistance of asphalt shingles and more accurately determine the wind speeds at which the shingles would be expected to fail. Shingles that cover hips and ridges — places where different faces of a roof meet — are particularly susceptible to hurricane winds and uplift because they are curved to fit over the intersection of two different roof planes, the report notes. Sketch shows examples of the ridge and hip sections of a roof. Shingles covering these sections are most vulnerable to hurricane winds, which can lift the shingles and send them flying. Credit: Natasha Hanacek/NIST To address these issues and develop better methods of evaluating the durability of hip and ridge shingles, NIST is co-sponsoring full-scale testing at Florida International University’s Wall of Wind experimental facility in Miami. NIST is also developing a device that would allow researchers to use a standardized testing machine to assess how well hip and ridge shingles resist wind uplift. This new capability is a first step toward standardizing tests of hip and ridge shingles similar to the way tests of all other shingles have been standardized for years. Because the performance of shingles deteriorates less than a decade after their installation, the study recommends that future shingle testing should include aged products rather than only brand-new products. In addition, the self-seal adhesive strips that accompany all shingles should be tested to determine how well they withstand wind gusts under true hurricane conditions. More Aerial Photos, More Robust Weather Stations Aerial images proved critical for assessing wind damage to homes and other buildings struck by the hurricane, including damage to shingles and other roof coverings, the report noted. The images showed that even among buildings untouched by floodwaters, people discarded furniture, cabinets, carpet, drywall and other interior debris. This indicated that some properties that appeared intact from the outside likely still suffered severe interior damage from intruding rainwater. Aerial view of damage from Hurricane Ian. Even among structures that kept their roofs intact, wind-driven rain still caused interior damage. Credit: NOAA However, more frequent aerial images taken over weeks rather than days during the recovery process would provide a fuller picture of damage caused by rainwater intrusion, noted NIST engineer and study collaborator David Webb. “If you only have two snapshots taken a few days apart, you might miss debris discarded one day and then carted away the next,” he added. “There’s a really sensitive time element in imaging.” The report recommends that NIST, in collaboration with the insurance industry and other partners, should identify the best ways to collect data on damage due to rainwater intrusion, including surveys to determine how and how often rainwater intrudes into residential buildings. This data is needed to conduct an accurate benefit-cost analysis of different methods to keep wind-driven rain out of homes. A Windy Mismatch The report also highlights a long-standing discrepancy in measurements of hurricane wind speeds. Wind speeds measured or estimated over water, up until the time a hurricane makes landfall, are often substantially higher than wind speeds observed over land. To address the mismatch, the report recommends that NIST should conduct a comprehensive review of wind speed measurements and how the winds are modeled. As part of that review, NIST is planning to hold a workshop to identify and explain the wind speed discrepancy. The report also cites the need for better, more robust weather stations with backup electrical power. “During the most severe hurricanes, weather stations typically get knocked out before arrival of the maximum wind speeds. Therefore, we don’t have the data we need to fully understand the performance of the buildings and improve building codes,” said Marc Levitan, a wind and structural engineer at NIST. At present, he noted, “the more intense the hurricane, the less data we have.” Three Additional Reports and More to Come In conjunction with the Hurricane Ian wind report, NIST has recently released three other reports as part of the overall Hurricane Ian study, which is being conducted under the authority of the National Windstorm Impact Reduction Program. These publications are based on a trio of NIST workshops that brought together experts in hurricane research to discuss data gathered during Hurricane Ian; data and knowledge gaps; codes and standards needs; and state-of-the-art storm surge modeling processes. Later this year, NIST will publish two additional reports on Hurricane Ian’s impacts. These reports will examine the hurricane’s storm surge flooding and evaluate the effectiveness of emergency communications and evacuation procedures, said NIST coastal engineer Don Slinn, who led NIST’s overall effort to study the hurricane. Report: David Webb, Tanya M. Brown-Giammanco, Nico de Toledo, Yalda Saadat, Marc L. Levitan and David Butry. National Windstorm Impact Reduction Program (NWIRP) Hurricane Ian Research Study Volume 2: An Analysis of Wind Damage and Rainwater Intrusion in Buildings. NIST NWIRP 1-2 . December 2026. Buildings and construction , Building codes and standards , Building damage and repair , Building materials , Materials , Materials characterization , Composition and structure , Mechanical properties , Resilience , Disaster and failure studies , Resilient materials and Windstorm impact reduction Media Contact Ron Cowen [email protected] (301) 975-4397 NIST in your inbox Stay up to date with the latest news from NIST. Enter Email Address Learn More National Windstorm Impact Reduction Program (NWIRP) Tornadoes Are Deadly. These New Building Codes Will Save Lives. Organizations NIST Headquarters Laboratory Programs Engineering Laboratory Materials and Structural Systems Division Structures Group Released December 18, 2026 Was this page helpful?",
+      "published_at": "2026-12-18T07:00-05:00",
+      "retrieved_at": "2026-12-19T18:14:02.259150+00:00",
+      "sha256": "ba9acd674c8318afdd9f60238f1566284d760ddaeededa9d856f22134bb4364c"
+    }
+  ],
+  "image": {
+    "topic": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Dixon%2C_New_Orleans%2C_5_October_2021_-_Residential_Architecture_46.jpg/1280px-Dixon%2C_New_Orleans%2C_5_October_2021_-_Residential_Architecture_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dixon,_New_Orleans,_5_October_2021_-_Residential_Architecture_46.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Infrogmation of New Orleans",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Fotografía exterior de una casa residencial de una planta que muestra lonas azules en el tejado cubriendo daños, ilustrando los efectos de tormentas y vientos huracanados.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-19T18:14:37.680872+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2021-10-06 23:02:09",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Dixon, New Orleans, 5 October 2021 - Residential Architecture 46",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Self-published work|Damaged roofs|Roofs in New Orleans|Driveways in New Orleans|Houses in Dixon, New Orleans|Effects of Hurricane Ida (2021) in New Orleans|October 2021 in Dixon, New Orleans",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Dixon, New Orleans, 5 October 2021 - Residential Architecture",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2021-10-05 13:15:15",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Infrogmation\" title=\"User:Infrogmation\">Infrogmation of New Orleans</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "354c1a5672e3e6da0529b18f83a1e9cb07884668ac2315d34e2a4ae1f91a4c04"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">El Instituto Nacional de Estándares y Tecnología de Estados Unidos publicó en diciembre de 2026 un informe técnico sobre los impactos del huracán Ian, ocurrido en septiembre de 2022. El estudio analiza los daños estructurales y por lluvia en viviendas de Florida, ofreciendo recomendaciones para mejorar los códigos de construcción frente a futuros fenómenos meteorológicos.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Dixon%2C_New_Orleans%2C_5_October_2021_-_Residential_Architecture_46.jpg/1280px-Dixon%2C_New_Orleans%2C_5_October_2021_-_Residential_Architecture_46.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Fotografía exterior de una casa residencial de una planta que muestra lonas azules en el tejado cubriendo daños, ilustrando los efectos de tormentas y vientos huracanados.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Infrogmation of New Orleans, vía <a href=\"https://commons.wikimedia.org/wiki/File:Dixon,_New_Orleans,_5_October_2021_-_Residential_Architecture_46.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Un balance detallado de los daños en viviendas</h2><p>El informe técnico emitido por el Instituto Nacional de Estándares y Tecnología analiza los efectos del huracán Ian, que azotó el suroeste de Florida el 28 de septiembre de 2022. A pesar de haber generado una destrucción global mucho mayor debido a las inundaciones en comparación con el huracán Charley de 2004, los vientos de Ian provocaron un número significativamente menor de fallas estructurales directas en las edificaciones residenciales.</p><p>Sin embargo, incluso aquellas viviendas situadas fuera de las zonas de inundación y que mantuvieron sus estructuras en pie sufrieron problemas graves. El viento impulsó la lluvia hacia el interior de los inmuebles a través de cubiertas, aleros, ventanas y puertas corredizas, generando pérdidas de decenas de miles de dólares por cada estructura afectada al colapsar techos y dañar mobiliario y revestimientos.</p><h2>La vulnerabilidad de las tejas asfálticas y el fenómeno de succión</h2><p>Uno de los aspectos centrales de la investigación es el comportamiento de los tejados de tejas asfálticas. Aunque la velocidad máxima del viento en Florida no superó las 140 millas por hora, cifra inferior al límite de diseño de las tejas, estas resultaron vulnerables a un fenómeno físico conocido como elevación o succión. Este proceso ocurre cuando el viento cruza la superficie del tejado y reduce la presión de aire superior frente a la inferior, arrancando los materiales.</p><p>Para comprender mejor este comportamiento y mejorar los estándares de ensayo, el organismo gubernamental está colaborando en pruebas a escala real en una instalación experimental de Miami. Además, el estudio sugiere que las futuras evaluaciones de resistencia deben incorporar productos envejecidos y comprobar de manera rigurosa la efectividad de las tiras autoadhesivas bajo condiciones meteorológicas extremas.</p><h2>La importancia de las imágenes aéreas y la intrusión de agua</h2><p>Las fotografías cenitales y aéreas resultaron herramientas determinantes para valorar los desperfectos en cubiertas y tejados que a simple vista parecían intactos. La presencia de enseres y restos domésticos depositados en el exterior de viviendas sin daños aparentes por inundación confirmó que el agua de lluvia penetró masivamente, afectando de forma severa la habitabilidad interior de los inmuebles analizados por los especialistas.</p><p>No obstante, los investigadores señalan que contar únicamente con dos capturas separadas por varios días puede llevar a pasar por alto elementos de escombro que se retiran con rapidez. Por este motivo, el documento recomienda incrementar la frecuencia de las tomas fotográficas durante los periodos de recuperación para realizar análisis precisos sobre los costes y beneficios de nuevas medidas preventivas contra la lluvia impulsada por el viento.</p><h2>Discrepancias en la medición y escasez de estaciones robustas</h2><p>El documento técnico también pone de relieve una discrepancia histórica en la forma en que se calculan y registran las velocidades de los vientos huracanados. Habitualmente, los registros tomados sobre el agua antes de tocar tierra firme son sustancialmente superiores a los observados en tierra, lo que motivó la planificación de talleres y revisiones exhaustivas sobre los modelos de predicción vigentes.</p><p>Asimismo, los expertos destacaron que las estaciones meteorológicas convencionales suelen quedar fuera de servicio debido a fallos eléctricos antes de la llegada de las rachas máximas. Como resultado directo de esta limitación técnica, cuanto más intenso es el huracán, menor es la cantidad de datos disponibles en el momento más crítico para la validación de los estándares de construcción.</p><h2>Nuevas publicaciones y perspectivas de la investigación</h2><p>La publicación sobre daños por viento y filtraciones forma parte de un conjunto más amplio de trabajos desarrollados bajo los auspicios del Programa Nacional de Reducción del Impacto de Viento, conocido por sus siglas en inglés NWIRP. En paralelo a este informe principal, se han emitido otros tres documentos basados en talleres especializados que abordan lagunas de conocimiento y normativas vigentes.</p><p>A lo largo de 2026 está previsto que se den a conocer dos análisis adicionales centrados específicamente en las inundaciones causadas por las mareas ciclónicas y en la eficacia de los protocolos de comunicación de emergencia y evacuación. Estas aportaciones buscan consolidar una base técnica sólida destinada a incrementar la resiliencia de las comunidades frente a futuros desastres naturales.</p><div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><caption style=\"text-align:left;color:#535d55;padding:12px 0\">Resumen de los informes del programa de investigación sobre el huracán Ian</caption><thead><tr><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Tipo de informe</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Enfoque principal</th><th style=\"padding:12px;text-align:left;border-bottom:1px solid #dce1d8\">Estado de publicación</th></tr></thead><tbody><tr><td style=\"padding:12px\">Volumen 2</td><td style=\"padding:12px\">Daños por viento e intrusión de agua</td><td style=\"padding:12px\">Publicado en diciembre de 2026</td></tr><tr><td style=\"padding:12px\">Informes complementarios</td><td style=\"padding:12px\">Talleres, datos y normativas</td><td style=\"padding:12px\">Publicados recientemente</td></tr><tr><td style=\"padding:12px\">Próximos estudios</td><td style=\"padding:12px\">Marea ciclónica y evacuación</td><td style=\"padding:12px\">Previstos para el transcurso de 2026</td></tr></tbody></table></div><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida\">NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida | NIST</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática; no es una revisión humana independiente. Revisado el 2026-12-19.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/baterias-para-la-red-electrica-el.html\">Baterías para la red eléctrica: el informe de la EIA pone el foco en una infraestructura menos visible</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html\">Ciberseguridad para quienes trabajan solos: NIST publica una guía pensada para pequeños negocios</a></li></ul></div>",
+  "news_published_at": "2026-12-18T12:00:00+00:00",
+  "pipeline_version": "historical-source-aware-original-content-v3",
+  "policy_sha256": "8702df2c84ab1067d808bbb02c9f05b8053962c025d9e763cbdd85d3eef8d208",
+  "validation_sha256": "ebf39d0ddef2e0df48e0b6f9a60247405ae8cff1a367367a178bda7d6aef6012"
+}

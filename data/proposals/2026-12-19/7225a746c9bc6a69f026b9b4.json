@@ -1,0 +1,100 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Evaluación del NIST sobre los daños por viento y lluvia del huracán Ian en Florida",
+    "lead": "El Instituto Nacional de Estándares y Tecnología de Estados Unidos publicó en diciembre de 2026 un informe técnico sobre los impactos del huracán Ian, ocurrido en septiembre de 2022. El estudio analiza los daños estructurales y por lluvia en viviendas de Florida, ofreciendo recomendaciones para mejorar los códigos de construcción frente a futuros fenómenos meteorológicos.",
+    "person": "",
+    "facts": [],
+    "image_query": "hurricane damaged residential roof",
+    "sections": [
+      {
+        "heading": "Un balance detallado de los daños en viviendas",
+        "paragraphs": [
+          "El informe técnico emitido por el Instituto Nacional de Estándares y Tecnología analiza los efectos del huracán Ian, que azotó el suroeste de Florida el 28 de septiembre de 2022. A pesar de haber generado una destrucción global mucho mayor debido a las inundaciones en comparación con el huracán Charley de 2004, los vientos de Ian provocaron un número significativamente menor de fallas estructurales directas en las edificaciones residenciales.",
+          "Sin embargo, incluso aquellas viviendas situadas fuera de las zonas de inundación y que mantuvieron sus estructuras en pie sufrieron problemas graves. El viento impulsó la lluvia hacia el interior de los inmuebles a través de cubiertas, aleros, ventanas y puertas corredizas, generando pérdidas de decenas de miles de dólares por cada estructura afectada al colapsar techos y dañar mobiliario y revestimientos."
+        ]
+      },
+      {
+        "heading": "La vulnerabilidad de las tejas asfálticas y el fenómeno de succión",
+        "paragraphs": [
+          "Uno de los aspectos centrales de la investigación es el comportamiento de los tejados de tejas asfálticas. Aunque la velocidad máxima del viento en Florida no superó las 140 millas por hora, cifra inferior al límite de diseño de las tejas, estas resultaron vulnerables a un fenómeno físico conocido como elevación o succión. Este proceso ocurre cuando el viento cruza la superficie del tejado y reduce la presión de aire superior frente a la inferior, arrancando los materiales.",
+          "Para comprender mejor este comportamiento y mejorar los estándares de ensayo, el organismo gubernamental está colaborando en pruebas a escala real en una instalación experimental de Miami. Además, el estudio sugiere que las futuras evaluaciones de resistencia deben incorporar productos envejecidos y comprobar de manera rigurosa la efectividad de las tiras autoadhesivas bajo condiciones meteorológicas extremas."
+        ]
+      },
+      {
+        "heading": "La importancia de las imágenes aéreas y la intrusión de agua",
+        "paragraphs": [
+          "Las fotografías cenitales y aéreas resultaron herramientas determinantes para valorar los desperfectos en cubiertas y tejados que a simple vista parecían intactos. La presencia de enseres y restos domésticos depositados en el exterior de viviendas sin daños aparentes por inundación confirmó que el agua de lluvia penetró masivamente, afectando de forma severa la habitabilidad interior de los inmuebles analizados por los especialistas.",
+          "No obstante, los investigadores señalan que contar únicamente con dos capturas separadas por varios días puede llevar a pasar por alto elementos de escombro que se retiran con rapidez. Por este motivo, el documento recomienda incrementar la frecuencia de las tomas fotográficas durante los periodos de recuperación para realizar análisis precisos sobre los costes y beneficios de nuevas medidas preventivas contra la lluvia impulsada por el viento."
+        ]
+      },
+      {
+        "heading": "Discrepancias en la medición y escasez de estaciones robustas",
+        "paragraphs": [
+          "El documento técnico también pone de relieve una discrepancia histórica en la forma en que se calculan y registran las velocidades de los vientos huracanados. Habitualmente, los registros tomados sobre el agua antes de tocar tierra firme son sustancialmente superiores a los observados en tierra, lo que motivó la planificación de talleres y revisiones exhaustivas sobre los modelos de predicción vigentes.",
+          "Asimismo, los expertos destacaron que las estaciones meteorológicas convencionales suelen quedar fuera de servicio debido a fallos eléctricos antes de la llegada de las rachas máximas. Como resultado directo de esta limitación técnica, cuanto más intenso es el huracán, menor es la cantidad de datos disponibles en el momento más crítico para la validación de los estándares de construcción."
+        ]
+      },
+      {
+        "heading": "Nuevas publicaciones y perspectivas de la investigación",
+        "paragraphs": [
+          "La publicación sobre daños por viento y filtraciones forma parte de un conjunto más amplio de trabajos desarrollados bajo los auspicios del Programa Nacional de Reducción del Impacto de Viento, conocido por sus siglas en inglés NWIRP. En paralelo a este informe principal, se han emitido otros tres documentos basados en talleres especializados que abordan lagunas de conocimiento y normativas vigentes.",
+          "A lo largo de 2026 está previsto que se den a conocer dos análisis adicionales centrados específicamente en las inundaciones causadas por las mareas ciclónicas y en la eficacia de los protocolos de comunicación de emergencia y evacuación. Estas aportaciones buscan consolidar una base técnica sólida destinada a incrementar la resiliencia de las comunidades frente a futuros desastres naturales."
+        ],
+        "table": {
+          "caption": "Resumen de los informes del programa de investigación sobre el huracán Ian",
+          "headers": [
+            "Tipo de informe",
+            "Enfoque principal",
+            "Estado de publicación"
+          ],
+          "rows": [
+            [
+              "Volumen 2",
+              "Daños por viento e intrusión de agua",
+              "Publicado en diciembre de 2026"
+            ],
+            [
+              "Informes complementarios",
+              "Talleres, datos y normativas",
+              "Publicados recientemente"
+            ],
+            [
+              "Próximos estudios",
+              "Marea ciclónica y evacuación",
+              "Previstos para el transcurso de 2026"
+            ]
+          ]
+        }
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/baterias-para-la-red-electrica-el.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html"
+    ],
+    "claims": [
+      {
+        "claim": "Los vientos del huracán Ian en 2022 causaron menos daños estructurales a hogares y edificios en Florida que los vientos del huracán Charley en 2004.",
+        "evidence_id": "e-cfc78511978b-0"
+      },
+      {
+        "claim": "El estudio del NIST sobre el huracán Ian identifica la necesidad de evaluar mejor la velocidad del viento y el rendimiento de las tejas asfálticas.",
+        "evidence_id": "e-cfc78511978b-981"
+      },
+      {
+        "claim": "El Instituto Nacional de Estándares y Tecnología emitió un informe técnico evaluando el impacto de los vientos y la lluvia de Ian en viviendas.",
+        "evidence_id": "e-cfc78511978b-1768"
+      }
+    ]
+  },
+  "topic": {
+    "title": "NIST Report Assesses Wind Damage From Hurricane Ian’s Landfall in Florida",
+    "sources": [
+      "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida"
+    ],
+    "date": "2026-12-18T12:00:00+00:00"
+  },
+  "category": "Tecnología",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

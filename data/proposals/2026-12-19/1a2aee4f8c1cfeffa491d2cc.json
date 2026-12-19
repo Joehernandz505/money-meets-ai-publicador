@@ -1,0 +1,88 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Cómo una firma de riqueza automatiza tareas con ChatGPT, Codex y puntos",
+    "lead": "Abundance Wealth Counselors integra ChatGPT, Codex y agentes auxiliares denominados puntos para gestionar trámites administrativos, procesar formularios fiscales y preparar entrevistas con gestores de fondos.",
+    "person": "",
+    "facts": [],
+    "image_query": "financial office computer desk",
+    "sections": [
+      {
+        "heading": "Automatización de tareas administrativas cotidianas",
+        "paragraphs": [
+          "El 18 de diciembre de 2026, OpenAI difundió un caso de estudio sobre Abundance Wealth Counselors, una pequeña firma de finanzas en Norteamérica que adoptó inteligencia artificial para gestionar su carga de trabajo. La adopción comenzó por tareas administrativas en ChatGPT y se amplió a medida que el equipo encontró nuevas aplicaciones prácticas.",
+          "Entre las primeras automatizaciones destaca la separación de archivos PDF con formularios fiscales K-1 para renombrarlos según las normas internas de la firma. Asimismo, el equipo utilizó ChatGPT para transferir información entre correos de administradores de planes de retiro y formularios destinados a entidades custodias.",
+          "La automatización también abarcó el registro de comunicaciones enviadas a clientes. Mediante un flujo de trabajo, la firma recopiló campañas enviadas desde Mailchimp junto con los datos de sus destinatarios para empaquetarlos en plantillas de Excel y almacenarlos en Box, un proceso que después se optimizó en un script de Python."
+        ]
+      },
+      {
+        "heading": "Preparación de entrevistas y material audiovisual",
+        "paragraphs": [
+          "Ryan Ohlson, director de operaciones y de cumplimiento en la firma, produce vídeos de actualización de mercado para los clientes, entrevistando a gestores sobre el rendimiento de sus fondos. Para preparar cada entrevista, configuró habilidades en ChatGPT que le ayudan a estructurar los contenidos.",
+          "El proceso de preparación comienza indicando a la herramienta el entrevistado, la audiencia del vídeo y los objetivos de la conversación, además de aportar contexto sobre los invitados y señalar temas que deben evitarse. A partir de esa entrada, se genera un paquete completo de información.",
+          "Este paquete incluye guías de entrevista diferenciadas tanto para el entrevistador como para el productor audiovisual encargado de ensamblar el vídeo final para su revisión de cumplimiento normativo, reduciendo horas de trabajo a minutos."
+        ]
+      },
+      {
+        "heading": "Supervisión proactiva mediante agentes auxiliares",
+        "paragraphs": [
+          "Además de ChatGPT, la firma emplea asistentes contextuales llamados puntos, representados en el caso por una herramienta específica llamada Cayde. Este agente opera en segundo plano para revisar mensajes entrantes y se encarga de señalar asuntos que requieren atención.",
+          "Entre las funciones documentadas, el asistente detectó un error de fórmula en una hoja de cálculo adjunta a un correo electrónico urgente antes de que generara inconvenientes. También ayudó a seguir una cadena de mensajes sobre plazos y firmas durante la transición hacia un nuevo custodio de activos.",
+          "La integración de estos puntos se extiende a la gestión de calendarios, la lectura de bandejas de entrada y el seguimiento de tareas operativas, permitiendo centralizar avisos importantes de proyectos y comunicaciones externas sin que el equipo deba revisar manualmente cada mensaje."
+        ]
+      },
+      {
+        "heading": "Desarrollo de herramientas internas con Codex",
+        "paragraphs": [
+          "Para ir más allá de las interfaces comerciales, el equipo utiliza Codex con el fin de construir aplicaciones adaptadas a sus necesidades específicas. La primera herramienta de este tipo surgió como un proyecto familiar para organizar actividades de cumpleaños y demostró que era posible crear software sin un perfil de desarrollo completo.",
+          "En el ámbito laboral, Codex se emplea para consolidar notas de lecturas, conferencias y blocs de notas de cara a la planificación semanal. Los asesores también utilizan habilidades construidas con Codex para resumir las aportaciones y retiradas de las cuentas de los clientes utilizando datos de Tamarac.",
+          "Adicionalmente, un programa de pasantías interno impulsado por la firma ha permitido que tres estudiantes desarrollen una experiencia de incorporación digital completamente construida a través de Codex, reemplazando un documento previo en PDF."
+        ]
+      },
+      {
+        "heading": "Perspectivas de continuidad y supervisión humana",
+        "paragraphs": [
+          "La estrategia tecnológica de la firma busca mantener la continuidad en la atención a lo largo de las relaciones con los clientes y dar más tiempo a los asesores para centrarse en el trato personal. Para ello, se está introduciendo un complemento en fase beta que unifica la preparación de reuniones con el registro de dictados de los asesores.",
+          "A pesar del grado de automatización alcanzado, la directiva de la empresa mantiene pautas estrictas de control. Toda salida generada por modelos de inteligencia artificial debe ser revisada obligatoriamente por una persona, y los materiales destinados a los clientes requieren además la validación de un segundo colaborador.",
+          "Asimismo, la firma mantiene políticas de transparencia al revelar el uso de estas tecnologías y conservar el contexto correspondiente dentro de los historiales de los clientes, asegurando que la eficiencia operativa no sustituya el rigor normativo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
+    ],
+    "claims": [
+      {
+        "claim": "Abundance Wealth Counselors adoptó inteligencia artificial empezando por tareas administrativas en ChatGPT y ampliando su uso a herramientas creadas con Codex.",
+        "evidence_id": "e-3f4680c1294b-875"
+      },
+      {
+        "claim": "El equipo utilizó ChatGPT para automatizar la separación de archivos PDF con formularios fiscales K-1 según la convención de nombres de la firma.",
+        "evidence_id": "e-3f4680c1294b-875"
+      },
+      {
+        "claim": "Ryan Ohlson utiliza habilidades en ChatGPT para preparar guías de entrevista destinadas a sus vídeos informativos con gestores de fondos.",
+        "evidence_id": "e-3f4680c1294b-2669"
+      },
+      {
+        "claim": "Un agente auxiliar denominado Cayde detectó un error de fórmula en una hoja de cálculo adjunta a un correo electrónico de forma proactiva.",
+        "evidence_id": "e-3f4680c1294b-3649"
+      },
+      {
+        "claim": "La firma exige que toda salida generada por inteligencia artificial sea revisada por una persona y que los materiales para clientes sean validados por un segundo colaborador.",
+        "evidence_id": "e-3f4680c1294b-3649"
+      }
+    ]
+  },
+  "topic": {
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "sources": [
+      "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    ],
+    "date": "2026-12-18T00:00:00+00:00"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

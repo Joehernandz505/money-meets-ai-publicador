@@ -1,0 +1,80 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "El Banco Central Europeo sitúa el seguidor salarial en el 2,7 % para 2027",
+    "lead": "El Banco Central Europeo actualizó su seguidor salarial con los convenios colectivos firmados hasta finales de noviembre de 2026, extendiendo el horizonte hacia 2027 y reflejando la evolución de los acuerdos en los países participantes.",
+    "person": "",
+    "facts": [],
+    "image_query": "financial chart monitor",
+    "sections": [
+      {
+        "heading": "Qué indica la actualización de diciembre",
+        "paragraphs": [
+          "El Banco Central Europeo publica periódicamente su indicador de seguimiento salarial para observar los convenios colectivos activos en la eurozona. La actualización difundida en diciembre de 2026 incorpora los acuerdos cerrados hasta el final de noviembre y amplía el horizonte de análisis hasta el cierre de 2027. Este indicador principal abarca las negociaciones que incluyen pagos únicos distribuidos a lo largo de doce meses, ofreciendo una perspectiva sobre la marcha de las percepciones económicas pactadas.",
+          "Para el año 2027, el indicador principal de seguimiento salarial se sitúa en el 2,7 %, un incremento frente al 2,3 % registrado en 2026. Esta variación responde en parte a la desaparición progresiva de un efecto base derivado de los pagos únicos extraordinarios otorgados durante la segunda mitad de 2024, los cuales elevaron artificialmente la base de comparación para los cálculos del año anterior y cuyo impacto se diluye de cara al próximo período.",
+          "Al comparar los datos con el registro del mes anterior, el seguidor principal experimentó revisiones al alza para algunos trimestres específicos de 2027. Estas modificaciones reflejan directamente la firma de nuevos convenios durante las últimas semanas previas al cierre estadístico. No obstante, las autoridades monetarias recuerdan que estas proyecciones están sujetas a modificaciones a medida que se formalicen nuevos acuerdos colectivos en los distintos sectores económicos."
+        ]
+      },
+      {
+        "heading": "Diferencias metodológicas y pagos únicos",
+        "paragraphs": [
+          "El análisis de los salarios negociados requiere distinguir entre diferentes metodologías de cálculo. El indicador principal del Banco Central Europeo suaviza los pagos únicos a lo largo de un año, lo que facilita la observación de la dinámica trimestral o mensual. En contraste, el seguidor que mantiene los pagos únicos sin suavizar resulta más adecuado para estudiar las tendencias anuales generales de la negociación colectiva en el área euro.",
+          "Dentro de las mediciones específicas, el seguidor con pagos únicos sin suavizados alcanza un promedio del 2,8 % para el primer semestre de 2027, descendiendo levemente hasta el 2,6 % en la segunda mitad del año. Por su parte, la variante que excluye por completo los pagos únicos se sitúa ligeramente más alta, marcando un 2,9 % en el primer tramo y un 2,6 % para el período restante, lo que sugiere una estabilidad general en el ritmo de los incrementos estructurales.",
+          "Estas cifras provienen de una base de datos muy detallada que recopila información de convenios colectivos en nueve países participantes. La cobertura de empleados incluida en la muestra varía según el período y tiende a ser menor en los trimestres más alejados, ya que muchos convenios aún están pendientes de negociación o de ser incorporados formalmente por los institutos nacionales de estadística y bancos centrales."
+        ]
+      },
+      {
+        "heading": "Cobertura de empleados y evolución temporal",
+        "paragraphs": [
+          "La representatividad de los datos salariales depende del porcentaje de trabajadores cubiertos directamente por los convenios analizados en cada país. Para el año 2027, la cobertura de empleados se sitúa en el 37,1 % en el primer trimestre, reduciéndose progresivamente hasta el 25,2 % en el cuarto trimestre. Esta disminución en los trimestres finales es un patrón habitual que se corrige a medida que los agentes sociales renuevan los pactos laborales.",
+          "En una perspectiva de comparación anual, la cobertura estimada del 30,6 % para el total de 2027 es inferior al 47,5 % registrado durante 2026. Esta limitación temporal en los datos disponibles obliga a interpretar con cautela las lecturas hacia los meses posteriores, ya que la incorporación de acuerdos pendientes puede modificar la fotografía general de la evolución salarial en la eurozona durante los siguientes informes trimestrales.",
+          "El indicador no pretende sustituir a la agregación oficial completa, sino ofrecer una señal oportuna sobre las presiones de costos laborales. La colaboración entre el Banco Central Europeo y los bancos centrales nacionales permite procesar la información granular procedente de ministerios de trabajo, oficinas estadísticas y organizaciones empresariales de los países integrados en el sistema de seguimiento."
+        ]
+      },
+      {
+        "heading": "Contexto macroeconómico y proyecciones del Eurosistema",
+        "paragraphs": [
+          "Para complementar la lectura de las negociaciones salariales, las proyecciones macroeconómicas elaboradas por los expertos del Eurosistema ofrecen un panorama más amplio sobre la compensación por empleado. Dichas previsiones apuntan a una tasa de crecimiento anual de la compensación total por trabajador del 3,4 % en 2026 y del 3,7 % en 2027, reflejando factores que van más allá de los convenios estrictamente pactados.",
+          "La diferencia entre los aumentos estrictamente negociados y la compensación total por empleado radica en elementos como la deriva salarial, que incluye ascensos, horas extraordinarias o primas adicionales de productividad. Estos componentes adicionales demuestran que las remuneraciones efectivas pueden evolucionar a un ritmo distinto al marcado exclusivamente por las mesas de negociación colectiva en cada sector industrial o de servicios.",
+          "Las autoridades financieras subrayan que las señales obtenidas mediante estos seguidores deben considerarse condicionales a la información disponible en cada fecha de corte. Al coincidir el inicio de año con la mayor concentración de firmas y renovaciones de contratos en varios estados miembros, las cifras publicadas suelen experimentar ajustes significativos en los primeros meses del ejercicio fiscal."
+        ]
+      },
+      {
+        "heading": "Estructura institucional del seguimiento salarial",
+        "paragraphs": [
+          "El desarrollo y mantenimiento de esta herramienta estadística se apoya en una cooperación estrecha entre la institución monetaria central y nueve bancos nacionales de la región. Esta red recopila información detallada sobre normativas sectoriales, pactos de productividad y cláusulas de salvaguarda frente a la inflación en economías como Alemania, Francia, España, Italia y Bélgica, entre otras.",
+          "El procedimiento técnico emplea un doble nivel de agregación para evitar sesgos derivados del tamaño de cada mercado laboral. En primer lugar, se procesan los convenios individuales dentro de cada país considerando la proporción real de asalariados afectados. En una segunda fase, se combinan los resultados nacionales utilizando ponderaciones basadas en la masa salarial total de cada economía participante.",
+          "Esta metodología transparente permite a los analistas económicos y a los observadores institucionales monitorizar las tendencias de costos laborales sin depender de estimaciones retrospectivas tardías. No obstante, se reitera que el componente orientado al futuro funciona como un registro de los convenios ya depositados y no como una predicción infalible del comportamiento económico venidero."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/el-bce-elevo-sus-tasas-en-septiembre.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html"
+    ],
+    "claims": [
+      {
+        "claim": "El indicador principal de seguimiento salarial del Banco Central Europeo se sitúa en el 2,7 % para el año 2027.",
+        "evidence_id": "e-034b1a38815b-0"
+      },
+      {
+        "claim": "El indicador principal aumentó desde el 2,3 % registrado en el año 2026.",
+        "evidence_id": "e-034b1a38815b-0"
+      },
+      {
+        "claim": "La actualización publicada en diciembre de 2026 incorpora convenios colectivos firmados hasta finales de noviembre.",
+        "evidence_id": "e-034b1a38815b-0"
+      }
+    ]
+  },
+  "topic": {
+    "title": " ECB wage tracker at 2.7% in 2027",
+    "sources": [
+      "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+    ],
+    "date": "2026-12-18T10:00:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

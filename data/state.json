@@ -44,7 +44,8 @@
     "2026-12-15": 50,
     "2026-12-16": 50,
     "2026-12-17": 50,
-    "2026-12-18": 50
+    "2026-12-18": 50,
+    "2026-12-19": 46
   },
   "records": [
     {
@@ -1915,6 +1916,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-16T09:18:02.787809+00:00",
         "sha256": "764ae3cd9bf919fd5294d5b89ca5911dc2072edf88b9507035176c56b0ad7c6c"
+      }
+    },
+    {
+      "id": "5662106798837126463",
+      "key": "7225a746c9bc6a69f026b9b4",
+      "day": "2026-12-19",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-18T12:00:00+00:00",
+      "content_sha256": "2615b361ec3f8f353335ac65ada3ddf6c05d346a2d0c91d223f6a7d7d8c7c46c",
+      "sources": [
+        {
+          "url": "https://www.nist.gov/news-events/news/2026/12/nist-report-assesses-wind-damage-hurricane-ians-landfall-florida",
+          "retrieved_at": "2026-12-19T18:14:02.259150+00:00",
+          "sha256": "ba9acd674c8318afdd9f60238f1566284d760ddaeededa9d856f22134bb4364c"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Dixon%2C_New_Orleans%2C_5_October_2021_-_Residential_Architecture_46.jpg/1280px-Dixon%2C_New_Orleans%2C_5_October_2021_-_Residential_Architecture_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dixon,_New_Orleans,_5_October_2021_-_Residential_Architecture_46.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Infrogmation of New Orleans",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-19T18:14:37.680872+00:00",
+        "sha256": "354c1a5672e3e6da0529b18f83a1e9cb07884668ac2315d34e2a4ae1f91a4c04"
+      }
+    },
+    {
+      "id": "3620489772558931496",
+      "key": "11c8464d959268d501509ac7",
+      "day": "2026-12-19",
+      "category": "Economía",
+      "news_published_at": "2026-12-18T10:00:00+01:00",
+      "content_sha256": "61d896702f7a7de0f21f53e3584b7da05d656f0af16329820cb9107f0ff2203a",
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+          "retrieved_at": "2026-12-19T18:20:23.559368+00:00",
+          "sha256": "107166e96ce46080c7ec3334b7e82e86a51720e929ee0b8e1716f8783d1c3a0a"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-02.jpg/1280px-Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Bank-of-Taiwan-Head-Office-Building-02.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "CEphoto, Uwe Aranas",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-19T18:21:25.812520+00:00",
+        "sha256": "52f35636d057ff2ef1a1e9216ec44b541095a53dbf32f8b96bfbfc905f467d28"
       }
     }
   ]
