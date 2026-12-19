@@ -1,77 +1,77 @@
 {
   "article": {
     "blocked": "",
-    "title": "Model Specializer: prototipado rápido de inteligencia artificial",
-    "lead": "Presentado el 18 de diciembre de 2026 por Peggy Bui y Andy Gao en Google Research, Model Specializer es un sistema de investigación de agentes autónomos diseñado para ayudar a expertos de diversos campos a adaptar modelos de lenguaje utilizando sus propios datos mediante la optimización de instrucciones y el ajuste fino.",
+    "title": "Por qué el mandato europeo de compartir datos de búsqueda expone la privacidad",
+    "lead": "Una evaluación publicada en diciembre de 2026 sobre la normativa de la Comisión Europea advierte de que el mandato de compartir datos de búsqueda bajo la Ley de Mercados Digitales deja expuestos a millones de usuarios en Europa a graves riesgos de privacidad frente a herramientas modernas de inteligencia artificial.",
     "person": "",
     "facts": [],
-    "image_query": "autonomous agent server architecture",
+    "image_query": "server rack privacy audit",
     "sections": [
       {
-        "heading": "El cuello de botella en la experimentación con inteligencia artificial",
+        "heading": "El origen de la obligación y las medidas de anonimización",
         "paragraphs": [
-          "Cada día, investigadores biomédicos, expertos legales y analistas de políticas públicas descubren en sus datos patrones valiosos que podrían transformar su trabajo diario. Sin embargo, convertir esos hallazgos especializados en un modelo funcional de inteligencia artificial sigue siendo un proceso complejo. Habitualmente, esta tarea exige una colaboración prolongada con equipos especializados en ingeniería de aprendizaje automático que se encargan de diseñar y llevar a producción estos sistemas.",
-          "Debido a la alta demanda de recursos de ingeniería en cualquier organización, los proyectos exploratorios pueden tardar semanas en ponerse en marcha. En numerosos casos, las hipótesis brillantes terminan archivadas simplemente porque los equipos carecen del tiempo necesario para someterlas a prueba. Cuando los expertos intentan prototipar modelos de forma independiente, se enfrentan además a riesgos metodológicos significativos, como errores en la división de los datos que contaminan los conjuntos de entrenamiento."
+          "En julio de 2026, la Comisión Europea fijó los detalles técnicos que Google debe cumplir para anonimizar los datos de búsqueda antes de entregarlos a otros buscadores bajo la Ley de Mercados Digitales. Estas reglas no utilizan los esquemas tradicionales de privacidad diferencial o k-anonimidad, sino que implementan un método experimental que incluye limitar las sesiones consecutivas y descartar el 5 % de las consultas más largas de cada idioma.",
+          "Asimismo, el sistema analiza cada consulta para detectar información personal y comprueba si cada palabra o cadena apareció en las búsquedas de al menos cincuenta usuarios autenticados durante los trece meses previos. Si no se alcanza este umbral, se descarta el registro completo; en caso contrario, el texto original de la consulta se conserva sin modificaciones.",
+          "El procedimiento también reduce la precisión de la ubicación a regiones de nivel NUTS 3. Si una celda geográfica no reúne a un mínimo de mil personas buscando el mismo día con el mismo idioma y dispositivo, la ubicación se amplía al nivel nacional o se elimina el registro por completo de los datos compartidos."
         ]
       },
       {
-        "heading": "Funcionamiento y arquitectura del sistema autónomo",
+        "heading": "Vulnerabilidades en consultas e identificación directa de usuarios",
         "paragraphs": [
-          "Para reducir estas barreras metodológicas, el nuevo sistema desarrollado por Google Research automatiza parte del flujo de trabajo de ingeniería. Tras definir conjuntamente el problema junto al usuario, la herramienta aplica buenas prácticas de aprendizaje automático, salvaguardas de validación y un enrutamiento automatizado entre el ajuste fino supervisado y la optimización automatizada de instrucciones.",
-          "El motor interno se basa en una jerarquía multiagente gobernada por un flujo de estado estricto que se ejecuta dentro de un entorno aislado. Mientras el procesador, el investigador y el programador construyen la canalización, el agente auditor actúa como mecanismo de verificación independiente para mitigar sesgos de autoevaluación, contrastando cada métrica reclamada frente a los registros de ejecución real.",
-          "En simulaciones evaluadas a lo largo de trece conjuntos de datos diversos que abarcan desde la biomedicina hasta tareas de utilidad social, el sistema completó flujos de trabajo de extremo a extremo en aproximadamente cinco turnos conversacionales y en menos de una hora y media de media, logrando automatizar decisiones metodológicas complejas sin necesidad de pruebas manuales exhaustivas."
+          "A pesar de los filtros establecidos por la normativa comunitaria, la investigación señala que un enorme volumen de información personal se comparte de forma literal. En un período de treinta días, las reglas permiten la difusión de más de dos mil ochocientos millones de consultas diferenciadas que contienen datos identificativos detectados, lo que equivale a millones de valores distintos.",
+          "El problema fundamental radica en que las especificaciones evalúan cada palabra de manera aislada sin considerar el contexto de la frase completa. Dos términos comunes pueden unirse para revelar información sumamente específica sobre una persona, y cruzar un nombre con un lugar o un número de identificación rompe el anonimato previsto inicialmente.",
+          "Además, el análisis automatizado realizado mediante herramientas actuales ha detectado miles de consultas que reflejan datos sensibles, tales como códigos fiscales completos introducidos por ciudadanos para calcular su numeración oficial, traducciones de mensajes privados con credenciales de acceso o menciones a arrestos y órdenes judiciales."
         ]
       },
       {
-        "heading": "Rendimiento en tareas clínicas y de moderación de contenido",
+        "heading": "Inferencia de metadatos y reconstrucción de historiales de búsqueda",
         "paragraphs": [
-          "Para comprobar su robustez frente a desafíos reales, el prototipo fue sometido a pruebas de estrés con quince conjuntos de datos y tres perfiles de usuario simulados. En la detección de toxicidad en línea dentro de foros públicos, donde los comentarios dañinos representan menos del dos por ciento de las muestras, los modelos iniciales sin ajustar suelen fracasar al predecir siempre la opción segura.",
-          "El sistema automatizado detectó este desequilibrio grave durante su fase exploratoria, rechazó la precisión bruta como métrica engañosa y seleccionó una puntuación equilibrada basada en la macrofrecuencia para ponderar por igual las categorías raras y comunes. De este modo, los modelos abiertos lograron mejoras significativas en el rendimiento de detección de contenidos nocivos.",
-          "En tareas complejas de extracción de entidades biomédicas a partir de literatura científica, el sistema convirtió listas de palabras con códigos numéricos en texto natural estructurado y agrupó las divisiones por documentos, superando los obstáculos habituales de pérdida de datos y logrando avances sustanciales en puntuaciones de coincidencia exacta."
+          "Los mecanismos diseñados para agrupar a los usuarios en colectivos de al menos mil personas fallan porque los resultados de búsqueda se publican sin modificar, permitiendo que atacantes reduzcan rápidamente el conjunto de posibles autores hasta dar con una única persona. Casos de estudio específicos demuestran que es posible vincular consultas locales con noticias de prensa publicadas en fechas concretas.",
+          "La situación se agrava con el fenómeno de la sessionization, que consiste en hilar múltiples consultas de un mismo usuario a lo largo del tiempo para perfilar su actividad. Aunque se eliminen los identificadores de cuenta, los textos de las búsquedas y los detalles temporales actúan como huellas digitales que facilitan la reconstrucción de historiales médicos o personales complejos.",
+          "La combinación de estos elementos con registros de clics externos procedentes de flujos comerciales amplía todavía más el alcance de las vulnerabilidades. Un receptor con acceso a los datos puede cruzar la información de una visita puntual para asociar la identidad real de un ciudadano con todo su historial de navegación acumulado en ese día."
         ]
       },
       {
-        "heading": "Salvaguardas contra fallos metodológicos comunes",
+        "heading": "La magnitud del volumen de datos expuestos en Europa",
         "paragraphs": [
-          "La experimentación con datos del mundo real suele ser desordenada, y los usuarios pueden solicitar por error métricas contradictorias o divisiones de datos que infrinjan las reglas fundamentales del aprendizaje automático. Para medir la fiabilidad del marco, los investigadores simularon perfiles como el especialista novato y el experto escéptico.",
-          "La combinación de puertas de flujo de trabajo deterministas con el agente auditor independiente redujo las tasas de error generales de forma notable. Cuando un usuario sugería atajos metodológicos incorrectos, las barreras del sistema bloqueaban el paso no válido y el agente de codificación ejecutaba una prueba retrospectiva en el entorno aislado para demostrar el error.",
-          "Estas precauciones garantizan que las mejoras observadas reflejen un progreso genuino en los puntos de referencia evaluados en lugar de una contaminación en la evaluación, ofreciendo un entorno de colaboración accesible y trazable para equipos sin conocimientos avanzados de ingeniería."
+          "Las estimaciones técnicas indican que, en la práctica, apenas el 8,2 % de los eventos de búsqueda se eliminan aplicando las normas vigentes, lo que deja un 91,8 % de la actividad disponible para su distribución a terceros. Esto se traduce en más de setecientos mil millones de eventos de búsqueda anuales en el Espacio Económico Europeo.",
+          "Este flujo masivo abarca aproximadamente diez billones de resultados de búsqueda y un billón de clics cada año. La escala de la exposición convierte un problema teórico en un riesgo real y generalizado para los ciudadanos que utilizan los motores de búsqueda para resolver dudas sobre su salud o su vida privada.",
+          "Los investigadores insisten en que estas fallas no se deben a errores menores que puedan corregirse con ajustes superficiales, sino a una dependencia de heurísticas provisionales en lugar de estándares de privacidad consolidados y evaluados por pares científicos."
         ]
       },
       {
-        "heading": "Alcance, limitaciones y perspectivas de investigación",
+        "heading": "Conclusiones y perspectivas para la comunidad de privacidad",
         "paragraphs": [
-          "Los resultados presentados corresponden a un entorno de entorno controlado utilizando una mezcla de conjuntos de datos públicos y internos anonimizados, por lo que se requieren estudios prospectivos para evaluar la usabilidad real en escenarios cotidianos fuera de la investigación.",
-          "Es importante señalar que Model Specializer constituye un sistema experimental de uso general y no un dispositivo médico ni un producto clínico. Las salidas generadas no deben utilizarse para informar directamente diagnósticos clínicos, decisiones de manejo de pacientes o recomendaciones de tratamiento sin la validación regulatoria adecuada.",
-          "A medida que se expande hacia flujos de trabajo multimodales más complejos, el proyecto acerca la posibilidad de que cualquier especialista pueda desarrollar modelos eficaces a escala, liberando al mismo tiempo a los ingenieros para centrarse en los avances tecnológicos más prometedores."
+          "Ante estos hallazgos, los autores del estudio han comunicado formalmente las vulnerabilidades detectadas a la Comisión Europea siguiendo las prácticas de divulgación responsable. El objetivo principal es alertar sobre las consecuencias de aplicar métodos de anonimización no probados frente a las capacidades avanzadas de los sistemas de inteligencia artificial.",
+          "La seguridad de los datos a gran escala sigue exigiendo marcos metodológicos rigurosos que impidan la extracción de pistas y el cruce de registros entre diferentes bases de información. La comunidad investigadora en privacidad mantiene abierta la llamada al debate técnico para garantizar una protección efectiva de los usuarios europeos."
         ]
       }
     ],
     "related_urls": [
-      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html",
-      "https://moneymeets-ai.blogspot.com/2026/11/gemini-notebook-como-investigar-con-tus.html"
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/nist-abre-un-banco-de-pruebas-para.html"
     ],
     "claims": [
       {
-        "claim": "Model Specializer fue presentado el 18 de diciembre de 2026 por Peggy Bui y Andy Gao en Google Research.",
-        "evidence_id": "e-7eecf6848d9d-0"
+        "claim": "En julio de 2026, la Comisión Europea publicó una decisión con medidas técnicas para anonimizar los datos de búsqueda de Google.",
+        "evidence_id": "e-bebd23892823-838"
       },
       {
-        "claim": "El sistema automatizado completó flujos de trabajo en menos de 1.5 horas en promedio durante sus evaluaciones simuladas.",
-        "evidence_id": "e-7eecf6848d9d-1945"
+        "claim": "Las reglas establecidas por la Comisión exigen limitar las sesiones a tres búsquedas consecutivas relacionadas.",
+        "evidence_id": "e-bebd23892823-2523"
       },
       {
-        "claim": "La combinación de puertas de flujo de trabajo y el agente auditor redujo las tasas de error generales del 14.7% al 5.3%.",
-        "evidence_id": "e-7eecf6848d9d-14144"
+        "claim": "Las medidas implementadas permiten que el 91,8 % de los eventos de búsqueda se compartan con el texto de consulta literal.",
+        "evidence_id": "e-bebd23892823-5006"
       }
     ]
   },
   "topic": {
-    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
     "sources": [
-      "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+      "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
     ],
-    "date": "2026-12-18T16:53:57+00:00"
+    "date": "2026-12-18T22:05:00+00:00"
   },
   "category": "IA",
   "status": "unvalidated",
