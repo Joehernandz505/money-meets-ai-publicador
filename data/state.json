@@ -46,7 +46,7 @@
     "2026-12-17": 50,
     "2026-12-18": 50,
     "2026-12-19": 50,
-    "2026-12-20": 29
+    "2026-12-20": 50
   },
   "records": [
     {
@@ -2017,6 +2017,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-20T18:31:19.849140+00:00",
         "sha256": "7f56ecc57da1f3402895ff477795632c30574890c9ac3b66b98a28065915102e"
+      }
+    },
+    {
+      "id": "8490311192680980678",
+      "key": "acf9cb083c4a3b91c6c0f612",
+      "day": "2026-12-20",
+      "category": "IA",
+      "news_published_at": "2026-12-18T16:53:57+00:00",
+      "content_sha256": "f8e6134b81afb8002679357e4be649818491e20c6c635cdc49d521c8f15b1c44",
+      "sources": [
+        {
+          "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+          "retrieved_at": "2026-12-20T23:36:45.227259+00:00",
+          "sha256": "e12056ca21d98705fa7f8b3c89a34b28236366498144afd83b6f4ddb50085a63"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Data-labelled-door.jpg/1280px-Data-labelled-door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Data-labelled-door.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Bracteantha",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-20T23:37:54.116713+00:00",
+        "sha256": "3216b5a4ebebd0861d4efaaf82fbfaf2dfa74807be9c0e2cf7515f065b119b19"
+      }
+    },
+    {
+      "id": "8505946803196011656",
+      "key": "27f6b3625b79a66360808d78",
+      "day": "2026-12-20",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-18T00:00:00+00:00",
+      "content_sha256": "31b142223eb2f054b953cd8e71f893d457bc1831166ef9d654b9f3514eb741c6",
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors/",
+          "retrieved_at": "2026-12-20T23:38:56.139685+00:00",
+          "sha256": "6e0c35b9463a0bdd3a4c02d70eb43e694d4d17fbe33fee1d634e7768f7c3a57d"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/ADAC-Zentrale%2C_Munich%2C_March_2017-05.jpg/1280px-ADAC-Zentrale%2C_Munich%2C_March_2017-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ADAC-Zentrale,_Munich,_March_2017-05.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Martin Falbisoner",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-20T23:39:47.650666+00:00",
+        "sha256": "ef162bf9d87713c309fa6bca016c3d20ce7c72950f13c2278329e63582163d5e"
       }
     }
   ]
