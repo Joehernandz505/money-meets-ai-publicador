@@ -70,6 +70,11 @@ jobs:
             cat run/result.json >> "$GITHUB_STEP_SUMMARY"
             echo '```' >> "$GITHUB_STEP_SUMMARY"
           fi
+      - name: Alert when publishing produced no posts
+        if: always() && (github.event_name == 'schedule' || inputs.mode == 'publish')
+        env:
+          MODE: ${{ inputs.mode || 'publish' }}
+        run: python -c "import os; from editorial.agent import alert_no_publication; alert_no_publication(os.environ['MODE'])"
       # No artifact upload: avoids storage charges and publishing source extracts.
       # Inspect local previews locally; Blogger drafts stay in Blogger.
 

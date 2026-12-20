@@ -635,10 +635,13 @@ def photo_query(query, category, subject=None):
     return query
 
 
-IMAGE_FALLBACK_QUERIES = {'IA': ['computer laboratory', 'data center'],
-                          'Herramientas de IA': ['laptop computer'],
-                          'Tecnología': ['server rack', 'semiconductor chip'],
-                          'Economía': ['bank building', 'stock exchange building']}
+IMAGE_FALLBACK_QUERIES = {'IA': ['computer laboratory', 'data center', 'robot arm'],
+                          'Herramientas de IA': ['laptop computer', 'desktop workstation',
+                                                  'smartphone apps'],
+                          'Tecnología': ['server rack', 'semiconductor chip',
+                                         'fiber optic cables'],
+                          'Economía': ['bank building', 'stock exchange building',
+                                       'central bank building']}
 
 
 def commons_image(query, category, models, subject=None, excluded_images=None, max_reviews=3):
@@ -647,14 +650,14 @@ def commons_image(query, category, models, subject=None, excluded_images=None, m
     if excluded_images is None:
         excluded_images = set()
     words = query.split()
-    queries = [(query, 3)]
+    queries = [(query, 8)]
     if category == 'Biografías':
         queries.extend([(query + ' portrait', 6), (query + ' photograph', 6)])
     elif len(words) > 1:
         concrete = next((word for word in words if word.lower() in
             ['laptop', 'computer', 'server', 'smartwatch', 'robot', 'chip', 'bank',
              'office', 'laboratory', 'telescope', 'satellite']), words[0])
-        queries.append((concrete, 8))
+        queries.append((concrete, 20))
     visual_checks = 0
     for search_query, limit in queries:
         response = SESSION.get('https://commons.wikimedia.org/w/api.php', timeout=30, params={
@@ -677,6 +680,8 @@ def commons_image(query, category, models, subject=None, excluded_images=None, m
                 continue
             if urlparse(url).hostname not in ['upload.wikimedia.org', 'thumb.wikimedia.org']:
                 continue
+            if visual_checks >= max_reviews:
+                break
             image_response = SESSION.get(https(url), timeout=30, allow_redirects=False)
             mime = image_response.headers.get('Content-Type', '').split(';')[0]
             if not image_response.ok or mime not in ['image/jpeg', 'image/png', 'image/webp'] or len(image_response.content) > 4000000:
@@ -684,8 +689,6 @@ def commons_image(query, category, models, subject=None, excluded_images=None, m
             image_sha = hashlib.sha256(image_response.content).hexdigest()
             if 'sha256:' + image_sha in excluded_images:
                 continue
-            if visual_checks >= max_reviews:
-                break
             visual_checks += 1
             topic = subject or query
             review = models.call('Revisa esta imagen para Money Meets AI. El tema es ' + topic +
@@ -1211,6 +1214,32 @@ def failure_diagnostics():
     except (OSError, KeyError, ValueError, TypeError):
         pass
     return result
+
+
+def alert_no_publication(mode):
+    if mode != 'publish':
+        return
+    try:
+        result = read('run/result.json')
+    except FileNotFoundError:
+        result = {'reason': 'No se generó el archivo de resultado de la ejecución.'}
+    if result.get('published', 0) > 0:
+        return
+    reasons = result.get('incomplete', {})
+    lines = ['### Ejecución sin publicaciones',
+             'El workflow terminó con **0 artículos publicados**.']
+    if result.get('reason'):
+        lines.append('Motivo general: ' + str(result['reason']))
+    if isinstance(reasons, dict):
+        for category, reason in sorted(reasons.items()):
+            lines.append('- **' + str(category) + '**: ' + str(reason))
+    summary = os.getenv('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary, 'a', encoding='utf-8') as output:
+            output.write('\n'.join(lines) + '\n')
+    print('::error title=Sin publicaciones::La ejecución terminó con 0 artículos publicados; revisa el resumen del workflow.',
+          flush=True)
+    raise SystemExit(1)
 
 
 def main():

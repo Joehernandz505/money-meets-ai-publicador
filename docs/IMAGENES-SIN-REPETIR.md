@@ -24,6 +24,15 @@ entrada tuviera una imagen no detectaba la reutilización entre categorías.
 - Prompt y revisión semántica exigen título en español, conservando nombres propios
   y marcas; guardia explícita para frases sin traducir como «Cost per task».
 
+## Recuperación de imágenes elegibles
+
+Las búsquedas de Commons solicitan más candidatos por término y prueban alternativas
+fotográficas específicas de cada categoría. El máximo de revisiones visuales no se
+aumenta: los candidatos adicionales solo ayudan a encontrar archivos con licencia,
+crédito y relevancia aceptables sin consumir llamadas de revisión innecesarias.
+Se mantiene el bloqueo si no aparece una imagen segura; no se repiten fotos usadas
+ni se sustituye el retrato auténtico exigido para biografías.
+
 ## Cambio auditado sobre las dos entradas LIVE
 
 Se prepara un PATCH limitado a título y bloque de foto/créditos. Se comprueban
