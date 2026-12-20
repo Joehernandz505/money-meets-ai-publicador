@@ -45,7 +45,8 @@
     "2026-12-16": 50,
     "2026-12-17": 50,
     "2026-12-18": 50,
-    "2026-12-19": 50
+    "2026-12-19": 50,
+    "2026-12-20": 29
   },
   "records": [
     {
@@ -1966,6 +1967,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-19T18:21:25.812520+00:00",
         "sha256": "52f35636d057ff2ef1a1e9216ec44b541095a53dbf32f8b96bfbfc905f467d28"
+      }
+    },
+    {
+      "id": "5910687940405666455",
+      "key": "c1623c476f807c0e1b4025d4",
+      "day": "2026-12-20",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-17T12:00:00+00:00",
+      "content_sha256": "0128e43b8fd9e73d78ce2ecdea6837137a657eec472848e0eb1012fbedaff108",
+      "sources": [
+        {
+          "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+          "retrieved_at": "2026-12-20T18:25:45.803308+00:00",
+          "sha256": "ae938d44d81e8b5a109ee7e940e38fce76dde50fb25987a7d1ca0c1a90395d40"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Home_Minister_Salahuddin_Ahmed_at_CID_Forensic_Chemical_Lab%2C_Mohakhali%2C_Dhaka%2C_2026-05-25.jpg/1280px-Home_Minister_Salahuddin_Ahmed_at_CID_Forensic_Chemical_Lab%2C_Mohakhali%2C_Dhaka%2C_2026-05-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Home_Minister_Salahuddin_Ahmed_at_CID_Forensic_Chemical_Lab,_Mohakhali,_Dhaka,_2026-05-25.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "author": "Press Information Department",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-20T18:26:19.446535+00:00",
+        "sha256": "cfd9b1f0442fc7a4c3e637457622455de0b72b4a675c71cd0012eba73fa82df7"
+      }
+    },
+    {
+      "id": "8685231699756862189",
+      "key": "c42b8abf1e3a933240e240df",
+      "day": "2026-12-20",
+      "category": "Economía",
+      "news_published_at": "2026-12-17T20:30:00+00:00",
+      "content_sha256": "8deb76e9846bce306b68e8d7a94c3601e00376a46349b530be633b5b44b07de2",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+          "retrieved_at": "2026-12-20T18:29:12.619186+00:00",
+          "sha256": "d39bada54ee156f71e53c5d47b39038b3451d4aee07c72f12566d99d0a83c04a"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Old_Federal_Building_in_Victoria%2C_Texas.jpg/1280px-Old_Federal_Building_in_Victoria%2C_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Old_Federal_Building_in_Victoria,_Texas.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Jim Evans",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-20T18:31:19.849140+00:00",
+        "sha256": "7f56ecc57da1f3402895ff477795632c30574890c9ac3b66b98a28065915102e"
       }
     }
   ]

@@ -1,0 +1,218 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "NIST impulsa una iniciativa para verificar pruebas digitales y detectar deepfakes",
+    "lead": "Ante la proliferación de contenidos generados por sistemas de superinteligencia, el Instituto Nacional de Estándares y Tecnologías de Estados Unidos ha lanzado un proyecto enfocado en recopilar métodos de peritos forenses y ofrecer herramientas de validación para proteger la fiabilidad de las investigaciones.",
+    "person": "",
+    "facts": [],
+    "image_query": "forensic audio image verification lab",
+    "sections": [
+      {
+        "heading": "Un desafío creciente en la investigación forense",
+        "paragraphs": [
+          "La creación de material manipulado mediante tecnologías avanzadas se ha vuelto notablemente accesible y difícil de separar de los registros auténticos. Esta evolución tecnológica genera dificultades significativas para los examinadores forenses, quienes deben determinar con precisión la validez de las pruebas en investigaciones de carácter penal.",
+          "Para afrontar este obstáculo, el Instituto Nacional de Estándares y Tecnologías ha puesto en marcha un proyecto denominado Guardians of Forensic Evidence. Esta iniciativa responde directamente a las directrices establecidas en el plan de acción sobre inteligencia artificial promulgado por la administración estadounidense en julio de 2025.",
+          "El propósito central de este esfuerzo es consolidar la confianza de los peritos en las herramientas analíticas de detección. De este modo, los profesionales podrán respaldar sus testimonios en los tribunales con un respaldo técnico sólido, garantizando que el análisis de grabaciones de voz, imágenes y vídeos mantenga estándares rigurosos."
+        ]
+      },
+      {
+        "heading": "Una estrategia basada en la colaboración y la práctica",
+        "paragraphs": [
+          "A diferencia de disciplinas más consolidadas como el análisis de ADN, la detección de material manipulado carece de pautas uniformes debido a la rápida evolución de la tecnología. Ante la ausencia de una técnica única e infalible, la institución federal ha optado por implementar un enfoque dividido en dos fases principales.",
+          "En primer lugar, el organismo gubernamental busca recopilar perspectivas procedentes de laboratorios forenses en todo el país mediante una solicitud oficial de información. Esta fase pretende comprender las divergencias operativas entre jurisdicciones, reconociendo que los recursos y la experiencia técnica varían considerablemente según el presupuesto disponible de cada entidad.",
+          "La segunda parte del plan contempla la distribución de un kit práctico de evaluación previsto para el año 2027. Este recurso funcionará como una herramienta de formación destinada a que los examinadores validen de manera independiente la eficacia de sus propios métodos de análisis ante contenidos complejos."
+        ]
+      },
+      {
+        "heading": "La diversidad de recursos en los laboratorios",
+        "paragraphs": [
+          "Las capacidades técnicas de las oficinas periciales presentan diferencias sustanciales según su ubicación y financiación. Mientras algunas dependencias cuentan con equipos avanzados y personal altamente especializado, otras operan con presupuestos ajustados y equipos más reducidos.",
+          "Esta disparidad influye de manera directa en cómo cada laboratorio aborda los retos derivados de la manipulación digital. Conocer estas realidades operativas permite diseñar marcos de evaluación más inclusivos y adaptados a las limitaciones prácticas que enfrentan los profesionales sobre el terreno.",
+          "La recopilación de datos abiertos busca precisamente examinar aspectos cotidianos como la gestión de casos, los protocolos de formación interna y la definición operativa que cada centro otorga a estos incidentes tecnológicos antes de fijar normativas definitivas."
+        ]
+      },
+      {
+        "heading": "Actualización terminológica y marco institucional",
+        "paragraphs": [
+          "En concordancia con directrices ejecutivas recientes publicadas a finales de septiembre de 2026, la agencia gubernamental ha modificado su comunicación oficial para adoptar el término de superinteligencia en sustitución de la denominación convencional de inteligencia artificial.",
+          "Este ajuste refleja la transformación conceptual en el ámbito tecnológico y busca alinear la terminología institucional con la complejidad de los sistemas generativos actuales. La transición conceptual abarca tanto los informes públicos como las guías técnicas dirigidas al sector de la tecnología de la información.",
+          "La participación activa de los peritos en este proceso de consulta permanece abierta hasta mediados de febrero de 2027, constituyendo un paso fundamental para actualizar de manera continua los procedimientos de validación ante el avance constante de los generadores de contenidos."
+        ]
+      },
+      {
+        "heading": "Perspectivas y límites de la validación técnica",
+        "paragraphs": [
+          "Ningún kit de evaluación o procedimiento analítico elimina por completo la necesidad de una revisión humana rigurosa. Los métodos de detección tienden a degradarse cuando se enfrentan a material capturado en condiciones reales y desordenadas del entorno cotidiano.",
+          "Por esta razón, la actualización frecuente de las herramientas de análisis se perfila como una necesidad ineludible para los laboratorios. Mantener la vigencia de los protocolos exige comprender las limitaciones operativas específicas de cada sistema implementado.",
+          "El desarrollo de marcos normativos y mejores prácticas representa un avance importante, pero la solidez jurídica de una prueba continuará dependiente de la rigurosidad metodológica con la que cada especialista examine y valide la evidencia digital disponible."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-seguridad-poscuantica-ya-tiene.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html"
+    ],
+    "claims": [
+      {
+        "claim": "El Instituto Nacional de Estándares y Tecnologías ha iniciado un proyecto llamado Guardians of Forensic Evidence para ayudar a distinguir material manipulado de contenido real.",
+        "evidence_id": "e-eb4c61ba193d-1755",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+        "quote": "To help examiners perform the increasingly difficult task of recognizing deepfake deceptions, the National Institute of Standards and Technology (NIST) is initiating a project designed to help develop best practices for spotting them. The project, called Guardians of Forensic Evidence , aims to assist law enforcement and forensic examiners so that their work can stand up in court. Specified in the White House’s July 2025 AI Action Plan , the project focuses on voice recordings, images and videos created with super intelligence (SI).* The goal is to build forensic examiners’ trust in deepfake analytic tools, so they have confidence in their testimony in the courtroom. “Our goals are to develop and share a deepfake evaluation framework and deliver best practices for the forensic sciences,” said NIST’s Sahithi Adari, one of the project’s technical leads. “To tackle the problem of deepfakes, we need to advance the science of detection. ",
+        "source_start": 1755,
+        "source_end": 2701
+      },
+      {
+        "claim": "El proyecto enfocado en la detección de contenidos generados por superinteligencia está especificado en el plan de acción de inteligencia artificial de julio de 2025.",
+        "evidence_id": "e-eb4c61ba193d-1755",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+        "quote": "To help examiners perform the increasingly difficult task of recognizing deepfake deceptions, the National Institute of Standards and Technology (NIST) is initiating a project designed to help develop best practices for spotting them. The project, called Guardians of Forensic Evidence , aims to assist law enforcement and forensic examiners so that their work can stand up in court. Specified in the White House’s July 2025 AI Action Plan , the project focuses on voice recordings, images and videos created with super intelligence (SI).* The goal is to build forensic examiners’ trust in deepfake analytic tools, so they have confidence in their testimony in the courtroom. “Our goals are to develop and share a deepfake evaluation framework and deliver best practices for the forensic sciences,” said NIST’s Sahithi Adari, one of the project’s technical leads. “To tackle the problem of deepfakes, we need to advance the science of detection. ",
+        "source_start": 1755,
+        "source_end": 2701
+      },
+      {
+        "claim": "La institución ha publicado una solicitud oficial de información pidiendo respuestas a los examinadores forenses hasta el martes 16 de febrero.",
+        "evidence_id": "e-eb4c61ba193d-3586",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+        "quote": "Where one lab might be well funded, highly experienced and using state-of-the-art equipment, another might be operating on a shoestring budget and a small, less experienced staff. The two labs may not only have dramatically different approaches to dealing with deepfakes, but also different challenges and concerns. Accordingly, the NIST team is trying to learn what examiners in the field are doing. To gather this data, the team has posted an official Request for Information (RFI), asking examiners to respond by Tuesday, Feb. 16. “We are assuming we know nothing about their processes and can gain insights from their experience,” Adari said. “We would like to hear from examiners about every aspect of their process. This ranges from deepfake detection handling and examiner training to the definition and prevalence of deepfakes.” As part of the evaluation framework, along with the Request for Information, the NIST team is also putting out what it calls a “challenge kit” in 2027. ",
+        "source_start": 3586,
+        "source_end": 4575
+      },
+      {
+        "claim": "Como parte del marco de evaluación, el equipo gubernamental lanzará un kit de prueba en el año 2027.",
+        "evidence_id": "e-eb4c61ba193d-4575",
+        "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+        "quote": "The kit functions as a hands-on training tool designed to teach forensic examiners how to independently validate and evaluate a deepfake detection method. By mastering the kit's workflows, examiners learn to uncover their method’s precise limitations, operational boundaries and performance degradation when exposed to messy, real-world forensic media. Validating detection tools is important, Adari said, because deepfake creation methods are improving constantly. It is likely that examiners will need to revalidate their chosen tools frequently. “We want to help examiners stay on top of rapid technological change,” she said. “Using our challenge kit can help examiners learn how to determine how well their own deepfake detection approach is working and then update that approach if necessary.” * In accordance with the Sept. ",
+        "source_start": 4575,
+        "source_end": 5406
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "c1623c476f807c0e1b4025d4",
+  "sources": [
+    {
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence | NIST",
+      "text": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence | NIST Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Lock A locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence NEWS NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence December 17, 2026 Share Facebook Linkedin X.com Email With “deepfake” materials rapidly growing easier to create and more difficult to distinguish from authentic content, NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio. NIST is also releasing educational materials to assist forensic laboratories with validating the performance of their own deepfake detection tools and processes. The two efforts will support NIST’s goal of developing an evaluation framework for detecting deepfakes for the forensic sciences. Can you tell which image is the deepfake? See the “More info” link below for the answer. Generative super intelligence was used in the creation of this visual asset. Created on October 23, 2026, by Gemini. More info Look closely at the two images accompanying this story. Only one is a genuine photograph; the other is a deepfake. Can you tell which one is the real thing? Challenges like this are common nowadays, and while they can be an engaging (if maddening) pastime, they pose serious problems for professional forensic examiners, who must distinguish real evidence from fake in criminal cases. To help examiners perform the increasingly difficult task of recognizing deepfake deceptions, the National Institute of Standards and Technology (NIST) is initiating a project designed to help develop best practices for spotting them. The project, called Guardians of Forensic Evidence , aims to assist law enforcement and forensic examiners so that their work can stand up in court. Specified in the White House’s July 2025 AI Action Plan , the project focuses on voice recordings, images and videos created with super intelligence (SI).* The goal is to build forensic examiners’ trust in deepfake analytic tools, so they have confidence in their testimony in the courtroom. “Our goals are to develop and share a deepfake evaluation framework and deliver best practices for the forensic sciences,” said NIST’s Sahithi Adari, one of the project’s technical leads. “To tackle the problem of deepfakes, we need to advance the science of detection. To do that, you have to have science underpinning it.” There is no single technique for detecting deepfakes. In contrast with examining more established forms of forensic evidence — DNA samples, for instance — there are few clear guidelines for evaluating deepfakes, mainly because the technology is so new and changing so rapidly. To address this problem, in this initial stage, NIST is launching a two-pronged effort: First, it will obtain insights from examiners across the country on how they approach deepfake detection in their own labs; second, it will use those insights to develop and create an evaluation framework that consists of a challenge kit and guidelines. The information request aims to develop better understanding of the operational challenges that SI-based deepfakes create for forensic examiners. Forensic labs can vary widely from one jurisdiction to the next. Where one lab might be well funded, highly experienced and using state-of-the-art equipment, another might be operating on a shoestring budget and a small, less experienced staff. The two labs may not only have dramatically different approaches to dealing with deepfakes, but also different challenges and concerns. Accordingly, the NIST team is trying to learn what examiners in the field are doing. To gather this data, the team has posted an official Request for Information (RFI), asking examiners to respond by Tuesday, Feb. 16. “We are assuming we know nothing about their processes and can gain insights from their experience,” Adari said. “We would like to hear from examiners about every aspect of their process. This ranges from deepfake detection handling and examiner training to the definition and prevalence of deepfakes.” As part of the evaluation framework, along with the Request for Information, the NIST team is also putting out what it calls a “challenge kit” in 2027. The kit functions as a hands-on training tool designed to teach forensic examiners how to independently validate and evaluate a deepfake detection method. By mastering the kit's workflows, examiners learn to uncover their method’s precise limitations, operational boundaries and performance degradation when exposed to messy, real-world forensic media. Validating detection tools is important, Adari said, because deepfake creation methods are improving constantly. It is likely that examiners will need to revalidate their chosen tools frequently. “We want to help examiners stay on top of rapid technological change,” she said. “Using our challenge kit can help examiners learn how to determine how well their own deepfake detection approach is working and then update that approach if necessary.” * In accordance with the Sept. 29, 2026, Executive Order 14434: Inaugurating the Era of Super Intelligence , NIST has updated its communications to use the term “super intelligence” in place of “artificial intelligence.” Super intelligence , Forensic science , Digital evidence and Information technology Media Contact Chad Boutin [email protected] (301) 975-4261 NIST in your inbox Stay up to date with the latest news from NIST. Enter Email Address Learn More Federal Register: Request for Information Guardians of Forensic Evidence Organizations NIST Headquarters Laboratory Programs Information Technology Laboratory Technology Test and Evaluation Division Multimedia Language Technologies Group Released December 17, 2026, Updated December 18, 2026 Was this page helpful?",
+      "published_at": "2026-12-17T07:00-05:00",
+      "retrieved_at": "2026-12-20T18:25:45.803308+00:00",
+      "sha256": "ae938d44d81e8b5a109ee7e940e38fce76dde50fb25987a7d1ca0c1a90395d40"
+    }
+  ],
+  "image": {
+    "topic": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Home_Minister_Salahuddin_Ahmed_at_CID_Forensic_Chemical_Lab%2C_Mohakhali%2C_Dhaka%2C_2026-05-25.jpg/1280px-Home_Minister_Salahuddin_Ahmed_at_CID_Forensic_Chemical_Lab%2C_Mohakhali%2C_Dhaka%2C_2026-05-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Home_Minister_Salahuddin_Ahmed_at_CID_Forensic_Chemical_Lab,_Mohakhali,_Dhaka,_2026-05-25.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "author": "Press Information Department",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Un grupo de personas, incluyendo oficiales de policía y autoridades con mascarilla, visitando un laboratorio forense y químico para inspeccionar equipos y pruebas.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-20T18:26:19.446535+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2026-05-25 13:09:50",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Home Minister Salahuddin Ahmed at CID Forensic Chemical Lab, Mohakhali, Dhaka, 2026-05-25",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Bangladesh photographs taken on 2026-05-25|Uploaded with pypan|PID-BD images from May 2026|Salahuddin Ahmed in 2026",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Home Minister Salahuddin Ahmed visited the Forensic Chemical Lab of the Criminal Investigation Department (CID) in Mohakhali, Dhaka, on Monday, May 25, 2026.<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-issue\" role=\"presentation\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Noun_Data_2223266.svg/60px-Noun_Data_2223266.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Noun_Data_2223266.svg/120px-Noun_Data_2223266.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"100\" data-file-height=\"100\"></span></span></td><td class=\"mbox-text\">The English description and title of this file were generated using a <b><a href=\"https://www.wikidata.org/wiki/Special:GoToLinkedPage/enwiki,enwiki/Q115305900\" class=\"extiw\" title=\"wikidata:Special:GoToLinkedPage/enwiki,enwiki/Q115305900\">large language model</a></b> (<a href=\"https://www.wikidata.org/wiki/Special:GoToLinkedPage/enwiki,enwiki/Q116698014\" class=\"extiw\" title=\"wikidata:Special:GoToLinkedPage/enwiki,enwiki/Q116698014\">Google Gemini</a> - <code><a rel=\"nofollow\" class=\"external text\" href=\"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-1-flash-lite\">gemini-3.1-flash-lite</a></code>) from the original Bengali description provided by the <a href=\"https://www.wikidata.org/wiki/Special:GoToLinkedPage/enwiki,enwiki/Q48735017\" class=\"extiw\" title=\"wikidata:Special:GoToLinkedPage/enwiki,enwiki/Q48735017\">Press Information Department</a>.\n<style data-mw-deduplicate=\"TemplateStyles:r1222379263\">.mw-parser-output .hidden-begin{box-sizing:border-box;width:100%;padding:5px;border:none;font-size:95%}.mw-parser-output .hidden-title{font-weight:bold;line-height:1.6;text-align:left}.mw-parser-output .hidden-content{text-align:left}@media all and (max-width:500px){.mw-parser-output .hidden-begin{width:auto!important;clear:none!important;float:none!important}}</style><div class=\"hidden-begin mw-collapsible mw-collapsed\" style=\"padding: 0px;\"><div class=\"hidden-title skin-nightmode-reset-color\" style=\"text-align:left; padding: 0px;\"><div style=\"text-align:right;\">Show prompts used: </div></div><div class=\"hidden-content mw-collapsible-content\" style=\"text-align:left; padding: 0px;\"><b>Translation prompt:</b>\n<div class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" dir=\"ltr\"><pre><span></span>Translate the following Bengali text into English in encyclopedic style.\nYou may rearrange words or sentences for clarity, but retain all information.\nDo not add or omit anything. Only output the translation text and nothing else.\nDo not say \"description\" or include Bengali text in your answer.\nGive me only the translation — no options, no explanations.\nText: \"{text}\"\n</pre></div>\n<p><b>Filename generation prompt:</b>\n</p>\n<div class=\"mw-highlight mw-highlight-lang-text mw-content-ltr\" dir=\"ltr\"><pre><span></span>Convert this image description into a single Wikimedia Commons–compliant filename\n(do NOT add the \"File:\" prefix, wikitext, \"Title:\", or a file extension).\nFollow Wikimedia Commons file naming guidelines: be descriptive, specific, precise,\nconcise and neutral; include date as YYYY-MM-DD if present; avoid photographer/source-only names.\nRemove any political bias or references to previous governments and strip flattering,\npropagandistic, or honorific language.\nOutput ONLY the filename (no explanation), Regular Case, remove illegal filesystem\ncharacters but KEEP spaces, commas and hyphens. Keep ≤240 bytes. No file extension.\nText: \"{text}\"\n</pre></div></div></div>\n<hr>\nIf you have verified that the English translation and filename are accurate, you may remove this notice by removing this template <code>{{Auto-translated PID English description}}</code> in the source editor.<div style=\"height: 0px;\"></div><div style=\"text-align: center;\"><span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=File:Home_Minister_Salahuddin_Ahmed_at_CID_Forensic_Chemical_Lab,_Mohakhali,_Dhaka,_2026-05-25.jpg&amp;action=edit&amp;summary=Removing%20LLM%20description-verification%20notice%20%28reviewed%2C%20accurate%29\" href=\"https://commons.wikimedia.org/w/index.php?title=File:Home_Minister_Salahuddin_Ahmed_at_CID_Forensic_Chemical_Lab,_Mohakhali,_Dhaka,_2026-05-25.jpg&amp;action=edit&amp;summary=Removing%20LLM%20description-verification%20notice%20%28reviewed%2C%20accurate%29\"><span class=\"submit ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only ui-button-blue\" role=\"button\"><span class=\"ui-button-text\">Remove this notice</span></span></a></span></div></td><td class=\"mbox-imageright\"><span typeof=\"mw:File\"><a href=\"https://gemini.google.com\" rel=\"nofollow\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Google_Gemini_icon_2025.svg/60px-Google_Gemini_icon_2025.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Google_Gemini_icon_2025.svg/120px-Google_Gemini_icon_2025.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></a></span></td></tr></tbody></table>",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "25 May 2026, 18:29:00",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pressinform/2026/4/96001f7a-7a30-432b-88c1-09de0ec75c38.jpg\">pressinform.gov.bd</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/*/https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pressinform/2026/4/96001f7a-7a30-432b-88c1-09de0ec75c38.jpg\">archive</a>)",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Press_Information_Department\" class=\"extiw\" title=\"w:en:Press Information Department\"><span title=\"A department of the Bangladesh government\">Press Information Department</span></a>\n</bdi>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "cfd9b1f0442fc7a4c3e637457622455de0b72b4a675c71cd0012eba73fa82df7"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\">Ante la proliferación de contenidos generados por sistemas de superinteligencia, el Instituto Nacional de Estándares y Tecnologías de Estados Unidos ha lanzado un proyecto enfocado en recopilar métodos de peritos forenses y ofrecer herramientas de validación para proteger la fiabilidad de las investigaciones.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Home_Minister_Salahuddin_Ahmed_at_CID_Forensic_Chemical_Lab%2C_Mohakhali%2C_Dhaka%2C_2026-05-25.jpg/1280px-Home_Minister_Salahuddin_Ahmed_at_CID_Forensic_Chemical_Lab%2C_Mohakhali%2C_Dhaka%2C_2026-05-25.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Un grupo de personas, incluyendo oficiales de policía y autoridades con mascarilla, visitando un laboratorio forense y químico para inspeccionar equipos y pruebas.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Press Information Department, vía <a href=\"https://commons.wikimedia.org/wiki/File:Home_Minister_Salahuddin_Ahmed_at_CID_Forensic_Chemical_Lab,_Mohakhali,_Dhaka,_2026-05-25.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Un desafío creciente en la investigación forense</h2><p>La creación de material manipulado mediante tecnologías avanzadas se ha vuelto notablemente accesible y difícil de separar de los registros auténticos. Esta evolución tecnológica genera dificultades significativas para los examinadores forenses, quienes deben determinar con precisión la validez de las pruebas en investigaciones de carácter penal.</p><p>Para afrontar este obstáculo, el Instituto Nacional de Estándares y Tecnologías ha puesto en marcha un proyecto denominado Guardians of Forensic Evidence. Esta iniciativa responde directamente a las directrices establecidas en el plan de acción sobre inteligencia artificial promulgado por la administración estadounidense en julio de 2025.</p><p>El propósito central de este esfuerzo es consolidar la confianza de los peritos en las herramientas analíticas de detección. De este modo, los profesionales podrán respaldar sus testimonios en los tribunales con un respaldo técnico sólido, garantizando que el análisis de grabaciones de voz, imágenes y vídeos mantenga estándares rigurosos.</p><h2>Una estrategia basada en la colaboración y la práctica</h2><p>A diferencia de disciplinas más consolidadas como el análisis de ADN, la detección de material manipulado carece de pautas uniformes debido a la rápida evolución de la tecnología. Ante la ausencia de una técnica única e infalible, la institución federal ha optado por implementar un enfoque dividido en dos fases principales.</p><p>En primer lugar, el organismo gubernamental busca recopilar perspectivas procedentes de laboratorios forenses en todo el país mediante una solicitud oficial de información. Esta fase pretende comprender las divergencias operativas entre jurisdicciones, reconociendo que los recursos y la experiencia técnica varían considerablemente según el presupuesto disponible de cada entidad.</p><p>La segunda parte del plan contempla la distribución de un kit práctico de evaluación previsto para el año 2027. Este recurso funcionará como una herramienta de formación destinada a que los examinadores validen de manera independiente la eficacia de sus propios métodos de análisis ante contenidos complejos.</p><h2>La diversidad de recursos en los laboratorios</h2><p>Las capacidades técnicas de las oficinas periciales presentan diferencias sustanciales según su ubicación y financiación. Mientras algunas dependencias cuentan con equipos avanzados y personal altamente especializado, otras operan con presupuestos ajustados y equipos más reducidos.</p><p>Esta disparidad influye de manera directa en cómo cada laboratorio aborda los retos derivados de la manipulación digital. Conocer estas realidades operativas permite diseñar marcos de evaluación más inclusivos y adaptados a las limitaciones prácticas que enfrentan los profesionales sobre el terreno.</p><p>La recopilación de datos abiertos busca precisamente examinar aspectos cotidianos como la gestión de casos, los protocolos de formación interna y la definición operativa que cada centro otorga a estos incidentes tecnológicos antes de fijar normativas definitivas.</p><h2>Actualización terminológica y marco institucional</h2><p>En concordancia con directrices ejecutivas recientes publicadas a finales de septiembre de 2026, la agencia gubernamental ha modificado su comunicación oficial para adoptar el término de superinteligencia en sustitución de la denominación convencional de inteligencia artificial.</p><p>Este ajuste refleja la transformación conceptual en el ámbito tecnológico y busca alinear la terminología institucional con la complejidad de los sistemas generativos actuales. La transición conceptual abarca tanto los informes públicos como las guías técnicas dirigidas al sector de la tecnología de la información.</p><p>La participación activa de los peritos en este proceso de consulta permanece abierta hasta mediados de febrero de 2027, constituyendo un paso fundamental para actualizar de manera continua los procedimientos de validación ante el avance constante de los generadores de contenidos.</p><h2>Perspectivas y límites de la validación técnica</h2><p>Ningún kit de evaluación o procedimiento analítico elimina por completo la necesidad de una revisión humana rigurosa. Los métodos de detección tienden a degradarse cuando se enfrentan a material capturado en condiciones reales y desordenadas del entorno cotidiano.</p><p>Por esta razón, la actualización frecuente de las herramientas de análisis se perfila como una necesidad ineludible para los laboratorios. Mantener la vigencia de los protocolos exige comprender las limitaciones operativas específicas de cada sistema implementado.</p><p>El desarrollo de marcos normativos y mejores prácticas representa un avance importante, pero la solidez jurídica de una prueba continuará dependiente de la rigurosidad metodológica con la que cada especialista examine y valide la evidencia digital disponible.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence\">NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence | NIST</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática; no es una revisión humana independiente. Revisado el 2026-12-20.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-seguridad-poscuantica-ya-tiene.html\">La seguridad poscuántica ya tiene estándares: el trabajo empieza por saber qué sistemas hay que actualizar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/ciberseguridad-para-quienes-trabajan.html\">Ciberseguridad para quienes trabajan solos: NIST publica una guía pensada para pequeños negocios</a></li></ul></div>",
+  "news_published_at": "2026-12-17T12:00:00+00:00",
+  "pipeline_version": "historical-source-aware-original-content-v3",
+  "policy_sha256": "8702df2c84ab1067d808bbb02c9f05b8053962c025d9e763cbdd85d3eef8d208",
+  "validation_sha256": "755ad4b0cc7789f82ecf0759efae17314b621d2084071ad35ee4cb0fddbe6069"
+}
