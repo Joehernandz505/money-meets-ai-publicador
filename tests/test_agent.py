@@ -6,6 +6,7 @@ import tempfile
 from pathlib import Path
 from datetime import datetime, timedelta, timezone
 from unittest.mock import patch, Mock
+from editorial import agent
 from editorial.agent import (Blocked, activation_valid, duplicate, evidence_valid,
                              Blogger, slot, official, render, image_for, read, Models, run, news_date_valid,
                              CATEGORIES, source_identity, discover, verified_topic, commons_image, resolve_source_references,
@@ -101,6 +102,8 @@ class SafetyTests(unittest.TestCase):
             commons_image('smartwatch sensor heart pulse', 'IA', models)
         self.assertEqual(request.call_count, 2)
         self.assertEqual(request.call_args.kwargs['params']['gsrsearch'], 'smartwatch filetype:bitmap')
+        self.assertEqual(request.call_args_list[0].kwargs['params']['gsrlimit'], 8)
+        self.assertEqual(request.call_args_list[1].kwargs['params']['gsrlimit'], 20)
         models.call.assert_not_called()
 
     def test_tools_image_search_tries_generic_laptop_without_bypassing_review(self):
@@ -114,6 +117,51 @@ class SafetyTests(unittest.TestCase):
                 {'image_query': 'coding desk with laptop'}, [], models, set())
         self.assertEqual(result['url'], 'https://commons.example/laptop.jpg')
         self.assertEqual(search.call_args_list[1].args[0], 'laptop computer')
+
+    def test_zero_publication_alert_is_visible_and_includes_category_reasons(self):
+        import json
+        import tempfile
+        from contextlib import redirect_stdout
+        from io import StringIO
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'run').mkdir()
+            result_path = root / 'run' / 'result.json'
+            summary_path = root / 'summary.md'
+            result_path.write_text(json.dumps({
+                'mode': 'publish', 'published': 0,
+                'incomplete': {'IA': 'No hubo imagen licenciada'},
+            }), encoding='utf-8')
+            output = StringIO()
+            with patch.object(agent, 'ROOT', root), \
+                 patch.dict(os.environ, {'GITHUB_STEP_SUMMARY': str(summary_path)}), \
+                 redirect_stdout(output), self.assertRaises(SystemExit) as raised:
+                agent.alert_no_publication('publish')
+            self.assertEqual(raised.exception.code, 1)
+            self.assertIn('::error title=Sin publicaciones::', output.getvalue())
+            self.assertIn('0 artículos publicados', summary_path.read_text(encoding='utf-8'))
+            self.assertIn('IA', summary_path.read_text(encoding='utf-8'))
+
+    def test_zero_publication_alert_ignores_partial_success_and_non_publish_modes(self):
+        import json
+        import tempfile
+        from contextlib import redirect_stdout
+        from io import StringIO
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'run').mkdir()
+            (root / 'run' / 'result.json').write_text(
+                json.dumps({'mode': 'publish', 'published': 2}), encoding='utf-8')
+            summary_path = root / 'summary.md'
+            with patch.object(agent, 'ROOT', root), \
+                 patch.dict(os.environ, {'GITHUB_STEP_SUMMARY': str(summary_path)}), \
+                 redirect_stdout(StringIO()) as output:
+                agent.alert_no_publication('publish')
+                agent.alert_no_publication('draft')
+            self.assertEqual(output.getvalue(), '')
+            self.assertFalse(summary_path.exists())
 
     def test_commons_returns_the_image_url_actually_verified(self):
         metadata = {k: {'value': v} for k, v in {'LicenseShortName': 'CC BY 4.0', 'Artist': 'Author',
