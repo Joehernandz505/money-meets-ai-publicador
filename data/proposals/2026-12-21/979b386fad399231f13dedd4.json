@@ -1,0 +1,84 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Google amplía su suite de robótica con Gemini Helium y complementos para Antigravity",
+    "lead": "El 18 de diciembre de 2026, Google presentó Gemini Helium junto con nuevas capacidades para su entorno de robótica Antigravity, orientadas a mejorar el razonamiento multimodal, la precisión en tareas físicas y el desarrollo de aplicaciones autónomas en dominios de hardware.",
+    "person": "",
+    "facts": [],
+    "image_query": "robot arm testing setup",
+    "sections": [
+      {
+        "heading": "Una nueva versión orientada a la eficiencia y el control de robots",
+        "paragraphs": [
+          "El anuncio publicado por Google Developers Blog el 18 de diciembre de 2026 detalla la llegada de Gemini Helium, un modelo diseñado para ofrecer mayor eficiencia en tareas de programación agéntica y razonamiento multimodal en comparación con versiones anteriores como Hydrogen.",
+          "Entre las mejoras destacadas se encuentra el aumento en la precisión de las tareas en diversos flujos de trabajo de robótica, reduciendo de manera simultánea el tiempo de procesamiento y el consumo total de tokens en las pruebas realizadas.",
+          "Asimismo, la compañía amplió su plataforma de desarrollo Antigravity con nuevos complementos concebidos para facilitar la creación de aplicaciones robóticas y acelerar los tiempos de ejecución mediante la integración directa de este nuevo modelo de inteligencia artificial."
+        ]
+      },
+      {
+        "heading": "Planificación, control interactivo y calibración física",
+        "paragraphs": [
+          "El complemento de Planificación y Control de Robótica introduce modos de control interactivo que permiten evaluar los movimientos de los brazos robóticos directamente desde fotogramas de cámaras en vivo antes de ejecutar las acciones físicas.",
+          "Para optimizar la precisión entre la simulación y el entorno real, el sistema incorpora herramientas como la calibración ChArUco y la identificación de sistemas, orientadas a reducir errores de re σουproyección y desalineaciones mecánicas.",
+          "Estas mejoras facilitan la creación de scripts de control autónomo y reducen los márgenes de fallo en tareas de manipulación y recogida de objetos en entornos de laboratorio o de pruebas industriales."
+        ]
+      },
+      {
+        "heading": "Simulación integrada y diseño de hardware con MuJoCo",
+        "paragraphs": [
+          "La integración de MuJoCo Studio dentro de Antigravity permite simular escenarios tridimensionales y verificar la solvencia de las tareas antes de transferir las instrucciones al hardware físico.",
+          "Los usuarios pueden describir objetivos en lenguaje natural para comprobar el alcance de los brazos robóticos, la ausencia de colisiones y la estabilidad frente a la gravedad, facilitando la validación anticipada de movimientos complejos.",
+          "Además, el sistema combina el diseño de hardware con la simulación para desarrollar piezas impresas en tres dimensiones y verificar aspectos como la fuerza de contacto y el agarre antes de su fabricación final."
+        ]
+      },
+      {
+        "heading": "Interacción entre humanos y robots mediante gestos y audio",
+        "paragraphs": [
+          "El módulo de interacción humano-robot permite convertir clips de video cortos en bibliotecas de gestos que el sistema puede transferir y reproducir en plataformas físicas en cuestión de minutos.",
+          "La herramienta también posibilita la sincronización de interpretaciones musicales y movimientos corporales continuos ajustados a los tiempos de audio, facilitando la programación de coreografías para pequeños robots de escritorio.",
+          "Esta funcionalidad busca simplificar procesos que tradicionalmente requerían horas de trabajo manual en la definición de fotogramas clave y secuencias expresivas."
+        ]
+      },
+      {
+        "heading": "Disponibilidad abierta y perspectivas de desarrollo",
+        "paragraphs": [
+          "Todas las habilidades y complementos presentados se encuentran disponibles en GitHub bajo la licencia Apache 2.0, permitiendo que la comunidad de desarrolladores y fabricantes de hardware contribuya con nuevas capacidades de arranque e integración.",
+          "Las guías y herramientas publicadas buscan estandarizar el despliegue en diversas plataformas de hardware, desde brazos robóticos educativos hasta sistemas experimentales complejos construidos con componentes accesibles.",
+          "No obstante, la efectividad de estas herramientas depende de la correcta configuración de los parámetros físicos y del cumplimiento de las condiciones de calibración descritas en la documentación técnica."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/google-gemini-robotics-ia-robots.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google lanzó Gemini Helium el 18 de diciembre de 2026 para mejorar la eficiencia y el razonamiento multimodal en robótica.",
+        "evidence_id": "e-74b50e3a1a12-0"
+      },
+      {
+        "claim": "El complemento de Planificación y Control incluye herramientas como la calibración ChArUco y la identificación de sistemas.",
+        "evidence_id": "e-74b50e3a1a12-1837"
+      },
+      {
+        "claim": "La integración de MuJoCo Studio en Antigravity permite simular escenas tridimensionales y verificar la solvencia de las tareas.",
+        "evidence_id": "e-74b50e3a1a12-3734"
+      },
+      {
+        "claim": "Las habilidades y complementos desarrollados están disponibles en GitHub bajo la licencia Apache 2.0.",
+        "evidence_id": "e-74b50e3a1a12-8157"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+    "sources": [
+      "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/"
+    ],
+    "date": "2026-12-18"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

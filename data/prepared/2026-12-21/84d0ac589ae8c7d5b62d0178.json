@@ -1,0 +1,235 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Agentes de inteligencia artificial en la salud: del laboratorio a la cabecera del paciente",
+    "lead": "Durante una sesión celebrada el 3 de diciembre de 2026 en el GTC de Washington, D.C., Rory Kelleher, director global de salud y ciencias de la vida en NVIDIA, expuso cómo los agentes especializados y la superinteligencia buscan transformar la atención médica y la investigación clínica ante el reto de escasez global de personal sanitario.",
+    "person": "",
+    "facts": [],
+    "image_query": "hospital room medical monitor",
+    "sections": [
+      {
+        "heading": "El contexto de la escasez y la necesidad de agentes especializados",
+        "paragraphs": [
+          "El sector sanitario global se enfrenta a una previsión de déficit de 11 millones de trabajadores de la salud hacia el año 2030, según expuso NVIDIA durante su encuentro en Washington. Ante este escenario, la compañía argumenta que la inteligencia artificial general o superinteligencia puede colaborar para ofrecer una atención más amplia y acelerar descubrimientos médicos enfocados en cada paciente.",
+          "Para lograr un impacto real en un entorno tan delicado, Rory Kelleher señaló que los sistemas generales no bastan. La industria requiere de superagentes diseñados para tareas concretas y de alta especialización, como la formulación de hipótesis científicas y la ejecución de experimentos virtuales mediante simulaciones moleculares avanzadas.",
+          "Entre las soluciones aceleradas por GPU mencionadas en el evento figuran herramientas como Parabricks para genómica, cuPotential para simulaciones de dinámica molecular con hasta 4 veces de aceleración, y bibliotecas de imagen médica como MONAI, la cual supera los 13 millones de descargas a nivel global."
+        ]
+      },
+      {
+        "heading": "Avances en medicina personalizada y análisis clínico avanzado",
+        "paragraphs": [
+          "El desarrollo de modelos específicos también abarca el diseño de proteínas y el procesamiento del lenguaje biológico. Un ejemplo destacado es el modelo abierto CodonFM 5B de BioNeMo, concebido para traducir el lenguaje biológico con el fin de detectar enfermedades de manera temprana y diseñar mejores medicamentos.",
+          "Empresas del sector ya aplican estas tecnologías en sus flujos de trabajo diarios. Radiology Partners utilizó MONAI para construir modelos capaces de analizar radiografías de tórax, logrando en una investigación retrospectiva con 100 000 imágenes una tasa de detección mejorada superior al 40 % en 10 afecciones distintas.",
+          "Asimismo, casos como el de Therna Biosciences demuestran cómo un modelo agéntico respaldado por tecnología de NVIDIA logró diseñar una medicina personalizada para un bebé enfermo en tan solo tres semanas, un proceso que tradicionalmente habría requerido varios años de investigación convencional."
+        ]
+      },
+      {
+        "heading": "Asistencia virtual en la cabecera del paciente y reducción del agotamiento",
+        "paragraphs": [
+          "Más allá del laboratorio, la tecnología de agentes busca apoyar la operativa diaria en los hospitales. En Texas, soluciones de empresas como Nesa conectan a los pacientes con enfermeras remotas para gestionar admisiones, dudas frecuentes e instrucciones de alta, permitiendo que el personal presencial en la planta disponga de más tiempo para cuidados directos.",
+          "La plataforma opera en unas 8 000 habitaciones de hospitales en Estados Unidos, incluyendo el UT Health San Antonio Multispecialty and Research Hospital. En este centro, cada enfermera virtual asiste a cerca de una docena de pacientes, complementando a las enfermeras de planta que habitualmente atienden de cuatro a seis personas por turno.",
+          "De acuerdo con las evaluaciones institucionales, estas herramientas de inteligencia de cuidados contribuyen a disminuir el agotamiento y la rotación del personal, al tiempo que respaldan la posición del hospital entre los mejores en satisfacción de los pacientes y reducen las caídas con lesiones en un 38 %."
+        ]
+      },
+      {
+        "heading": "Integración futura con registros electrónicos y resúmenes automatizados",
+        "paragraphs": [
+          "En la siguiente fase de desarrollo tecnológico, Nesa proyecta integrar los modelos de razonamiento NVIDIA Cosmos y de voz Canary para sintetizar la actividad de las habitaciones dentro de Epic, el principal sistema de registro electrónico de salud utilizado en la red sanitaria.",
+          "Estas síntesis automatizadas tienen como propósito ofrecer a los equipos médicos una visibilidad constante sobre los acontecimientos en el área del paciente, como emitir un aviso inmediato si una persona intenta levantarse de la cama sin asistencia y corre riesgo de caída.",
+          "La evolución de estos sistemas refleja un cambio en las expectativas operativas de los centros médicos, donde la supervisión apoyada por inteligencia artificial empieza a perfilarse como un estándar habitual de seguridad y eficiencia asistencial."
+        ]
+      },
+      {
+        "heading": "Retos pendientes y lectura crítica de la adopción tecnológica",
+        "paragraphs": [
+          "A pesar del optimismo expresado en las presentaciones industriales, la incorporación de agentes en entornos clínicos requiere cumplir estrictos requisitos de seguridad, validación rigurosa e interoperabilidad con los sistemas informáticos preexistentes en los centros de salud.",
+          "Una comparación editorial ayuda a dimensionar el reto: disponer de una herramienta de monitorización avanzada equivale a instalar un radar meteorológico de alta precisión en una aeronave; el equipo avisa de las turbulencias, pero la responsabilidad de pilotar y tomar decisiones críticas sigue recayendo enteramente en el equipo humano.",
+          "Por ello, los especialistas recuerdan que los datos presentados corresponden a proyectos piloto y validaciones retrospectivas específicas, por lo que su desempeño definitivo dependerá de cómo se comporten al integrarse de forma masiva en la práctica clínica diaria."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html"
+    ],
+    "claims": [
+      {
+        "claim": "Rory Kelleher indicó en el evento GTC de Washington, D.C., que se espera una escasez mundial de 11 millones de trabajadores sanitarios para 2030.",
+        "evidence_id": "e-b22262de0b6d-0",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+        "quote": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences at NVIDIA, opened by sharing why championing intelligence in healthcare is a cause close to home. “At the end of the day, like all of us in this room, I am a patient,” Kelleher said, sharing that he lost his mother to breast cancer. “The most important application of all is healthcare and life sciences. ",
+        "source_start": 0,
+        "source_end": 652
+      },
+      {
+        "claim": "MONAI es una biblioteca de imagen médica que cuenta con más de 13 millones de descargas.",
+        "evidence_id": "e-b22262de0b6d-652",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+        "quote": "It’s personal for every single one of us.” Read All NVIDIA GTC Washington, D.C., News Making an impact in the high-stakes healthcare environment requires more than general-purpose agents, Kelleher explained: The industry needs super agents, built for specialized, domain-specific tasks like designing hypotheses and running virtual experiments using molecular simulations. Among the specialized, NVIDIA-accelerated tools available for healthcare and life sciences are: Parabricks , a genomics analysis toolkit that provides GPU-accelerated versions of trusted, open source tools. cuPotential , a library that accelerates molecular dynamics computations by up to 4x. MONAI , a collection of medical imaging libraries with more than 13 million downloads. RFD4-Proteina , a recently announced protein design model developed in collaboration with Nobel laureate David Baker and his team at the University of Washington Institute of Protein Design. ",
+        "source_start": 652,
+        "source_end": 1596
+      },
+      {
+        "claim": "Radiology Partners reportó una mejora superior al 40 % en la tasa de detección en 10 condiciones usando modelos basados en MONAI.",
+        "evidence_id": "e-b22262de0b6d-1596",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+        "quote": "CodonFM 5B , a new NVIDIA BioNeMo open model that translates biological language to detect disease and design better medicines. These tools are already in use by healthcare and life sciences companies like Radiology Partners , which tapped MONAI to build models that analyze chest X-rays to identify important findings and draft reports for clinicians. In internal retrospective research involving 100,000 chest X-rays, Radiology Partners reported an average enhanced detection rate of over 40% across 10 conditions. During the talk, Kelleher invited to the stage Dr. Jesse Ehrenfeld, global chief medical officer at Aidoc , a company that helps flag suspected critical findings in medical scans with its aiOS platform. The company is now working on the security requirements needed to bring its diagnostic models to radiology workflows at Veterans Affairs Medical Centers. ",
+        "source_start": 1596,
+        "source_end": 2470
+      },
+      {
+        "claim": "La plataforma Nesa está desplegada en aproximadamente 8 000 habitaciones de pacientes, principalmente en Estados Unidos.",
+        "evidence_id": "e-b22262de0b6d-3329",
+        "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+        "quote": "It’s here.” Bringing Virtual Care to the Bedside Kelleher also shared how healthcare staff in Texas are benefiting from technology solutions offered by companies like Nesa , which connects patients with remote nurses who help with admissions, questions and discharge instructions, giving bedside teams more time for hands-on care. The Nesa platform is deployed in about 8,000 patient rooms, mainly in the U.S. — including in every room at UT Health San Antonio Multispecialty and Research Hospital , where each virtual nurse supports about a dozen patients, supplementing floor nurses who typically care for four to six patients per shift. https://blogs.nvidia.com/wp-content/uploads/2026/12/UT_Virtual-Nurses.mp4 “The majority of the time, patients are in hospital rooms by themselves, which is a real challenge for nurses because they want to know what’s going on with their patients all the time,” said Dr. ",
+        "source_start": 3329,
+        "source_end": 4239
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "84d0ac589ae8c7d5b62d0178",
+  "sources": [
+    {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench | NVIDIA Blog",
+      "text": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences at NVIDIA, opened by sharing why championing intelligence in healthcare is a cause close to home. “At the end of the day, like all of us in this room, I am a patient,” Kelleher said, sharing that he lost his mother to breast cancer. “The most important application of all is healthcare and life sciences. It’s personal for every single one of us.” Read All NVIDIA GTC Washington, D.C., News Making an impact in the high-stakes healthcare environment requires more than general-purpose agents, Kelleher explained: The industry needs super agents, built for specialized, domain-specific tasks like designing hypotheses and running virtual experiments using molecular simulations. Among the specialized, NVIDIA-accelerated tools available for healthcare and life sciences are: Parabricks , a genomics analysis toolkit that provides GPU-accelerated versions of trusted, open source tools. cuPotential , a library that accelerates molecular dynamics computations by up to 4x. MONAI , a collection of medical imaging libraries with more than 13 million downloads. RFD4-Proteina , a recently announced protein design model developed in collaboration with Nobel laureate David Baker and his team at the University of Washington Institute of Protein Design. CodonFM 5B , a new NVIDIA BioNeMo open model that translates biological language to detect disease and design better medicines. These tools are already in use by healthcare and life sciences companies like Radiology Partners , which tapped MONAI to build models that analyze chest X-rays to identify important findings and draft reports for clinicians. In internal retrospective research involving 100,000 chest X-rays, Radiology Partners reported an average enhanced detection rate of over 40% across 10 conditions. During the talk, Kelleher invited to the stage Dr. Jesse Ehrenfeld, global chief medical officer at Aidoc , a company that helps flag suspected critical findings in medical scans with its aiOS platform. The company is now working on the security requirements needed to bring its diagnostic models to radiology workflows at Veterans Affairs Medical Centers. “There’s always more work than we can do, and the frightening thing is when you’ve got 100 scans to review, and you’re just going first in, first out,” Ehrenfeld said. “We help teams know where to look now, so that the thing that’s hiding on scan 47 that’s going to harm a patient, potentially kill them, we can deal with in the moment.” Kelleher also brought on Nazli Azimi, cofounder and CEO of Therna Biosciences, a biotech company that designs RNA medicines. Azimi shared how the company’s agentic model, built using NVIDIA technology, designed a personalized medicine for a sick baby in just three weeks — a process that would have traditionally taken years. “This technology was not available two, three years ago,” Azimi said. “It’s a new reality — it’s the dawn of a new era that personalized medicine addressing these individual patients is upon us. It’s here.” Bringing Virtual Care to the Bedside Kelleher also shared how healthcare staff in Texas are benefiting from technology solutions offered by companies like Nesa , which connects patients with remote nurses who help with admissions, questions and discharge instructions, giving bedside teams more time for hands-on care. The Nesa platform is deployed in about 8,000 patient rooms, mainly in the U.S. — including in every room at UT Health San Antonio Multispecialty and Research Hospital , where each virtual nurse supports about a dozen patients, supplementing floor nurses who typically care for four to six patients per shift. https://blogs.nvidia.com/wp-content/uploads/2026/12/UT_Virtual-Nurses.mp4 “The majority of the time, patients are in hospital rooms by themselves, which is a real challenge for nurses because they want to know what’s going on with their patients all the time,” said Dr. Edward Sankary, vice president and chief health information and value officer at the UT Health San Antonio Regional Physician Network. “With virtual nurses and care intelligence, we can now monitor a whole group of patients simultaneously, which will likely become the expectation, not the exception, for patient care.” Sankary said virtual nursing contributes to the hospital’s top 2% ranking for patient satisfaction scores while also helping reduce nurse burnout and turnover. For its next phase, Nesa plans to combine NVIDIA Cosmos reasoning and Canary speech models to summarize patient-room activity in Epic, the leading electronic health record system. These summaries can give care teams insight into what’s happening in a patient’s room — such as by alerting a nurse if a patient falls getting out of bed. Across its care programs, Nesa reports 38% fewer falls causing injury. Read more about NVIDIA’s healthcare announcements at GTC Washington, D.C . Read All NVIDIA GTC Washington, D.C., News The Best of GTC Berlin Deep dive on tech advances. Watch On Demand Recent News Robotics Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents December 17, 2026 AI What Should Companies Invest in When AI Models Keep Getting Better? December 14, 2026 AI Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA December 8, 2026 AI Infrastructure American Manufacturing Needs You, NVIDIA’s Suppliers Say December 7, 2026 View All Recent News Categories: AI Tags: Agentic AI AI for Good GTC 2026 Healthcare and Life Sciences Science Related News AI Infrastructure NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’ Dec 3, 2026 AI Infrastructure NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline Dec 3, 2026 AI Infrastructure NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines Dec 1, 2026 AI NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents Dec 1, 2026",
+      "published_at": "2026-12-03T16:00:33+00:00",
+      "retrieved_at": "2026-12-21T22:13:08.731033+00:00",
+      "sha256": "5a1d3b79c9a1a5e9f5c34d4ee70ae19eb3da080f12e1013a90afeaf0184335fd"
+    }
+  ],
+  "image": {
+    "topic": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Doctors_Hospital_from_the_Southwest_1.jpg/1280px-Doctors_Hospital_from_the_Southwest_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Doctors_Hospital_from_the_Southwest_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Sixflashphoto",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Vista exterior del Doctors Hospital desde el suroeste, mostrando el edificio y el aparcamiento frontal con varios vehículos estacionados.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-21T22:13:49.765276+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2018-08-19 23:45:53",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Doctors Hospital from the Southwest 1",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Self-published work|Files with coordinates missing SDC location of creation|Doctors Hospital (Ohio)|Hospitals in the United States photographed in 2018",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "quality|valued",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "GPSLatitude": {
+        "value": "39.952056",
+        "source": "commons-desc-page"
+      },
+      "GPSLongitude": {
+        "value": "-83.135750",
+        "source": "commons-desc-page"
+      },
+      "GPSMapDatum": {
+        "value": "WGS-84",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "A southwest view of the front of <a href=\"https://en.wikipedia.org/wiki/Doctors_Hospital_(Columbus,_Ohio)\" class=\"extiw\" title=\"w:Doctors Hospital (Columbus, Ohio)\">Doctors Hospital</a>, located on Broad Street (<a href=\"https://en.wikipedia.org/wiki/U.S._Route_40\" class=\"extiw\" title=\"w:U.S. Route 40\">U.S. Route 40</a>). A couple of license plates were slightly blurred to protect their right to privacy at a hospital.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2018-08-17 18:47:07",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Sixflashphoto\" title=\"User:Sixflashphoto\">Sixflashphoto</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "1c2625c3816ccd7d06d4e3c1ce912e7477f912e371a9da7dabdb36ce8da63e23"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      },
+      {
+        "claim_index": 3,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\"><strong>Contexto histórico:</strong> la fuente original se publicó el 3 de diciembre de 2026. Este artículo no es una noticia reciente; la disponibilidad, las condiciones y las características pueden haber cambiado.<br>Durante una sesión celebrada el 3 de diciembre de 2026 en el GTC de Washington, D.C., Rory Kelleher, director global de salud y ciencias de la vida en NVIDIA, expuso cómo los agentes especializados y la superinteligencia buscan transformar la atención médica y la investigación clínica ante el reto de escasez global de personal sanitario.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Doctors_Hospital_from_the_Southwest_1.jpg/1280px-Doctors_Hospital_from_the_Southwest_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Vista exterior del Doctors Hospital desde el suroeste, mostrando el edificio y el aparcamiento frontal con varios vehículos estacionados.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Sixflashphoto, vía <a href=\"https://commons.wikimedia.org/wiki/File:Doctors_Hospital_from_the_Southwest_1.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>El contexto de la escasez y la necesidad de agentes especializados</h2><p>El sector sanitario global se enfrenta a una previsión de déficit de 11 millones de trabajadores de la salud hacia el año 2030, según expuso NVIDIA durante su encuentro en Washington. Ante este escenario, la compañía argumenta que la inteligencia artificial general o superinteligencia puede colaborar para ofrecer una atención más amplia y acelerar descubrimientos médicos enfocados en cada paciente.</p><p>Para lograr un impacto real en un entorno tan delicado, Rory Kelleher señaló que los sistemas generales no bastan. La industria requiere de superagentes diseñados para tareas concretas y de alta especialización, como la formulación de hipótesis científicas y la ejecución de experimentos virtuales mediante simulaciones moleculares avanzadas.</p><p>Entre las soluciones aceleradas por GPU mencionadas en el evento figuran herramientas como Parabricks para genómica, cuPotential para simulaciones de dinámica molecular con hasta 4 veces de aceleración, y bibliotecas de imagen médica como MONAI, la cual supera los 13 millones de descargas a nivel global.</p><h2>Avances en medicina personalizada y análisis clínico avanzado</h2><p>El desarrollo de modelos específicos también abarca el diseño de proteínas y el procesamiento del lenguaje biológico. Un ejemplo destacado es el modelo abierto CodonFM 5B de BioNeMo, concebido para traducir el lenguaje biológico con el fin de detectar enfermedades de manera temprana y diseñar mejores medicamentos.</p><p>Empresas del sector ya aplican estas tecnologías en sus flujos de trabajo diarios. Radiology Partners utilizó MONAI para construir modelos capaces de analizar radiografías de tórax, logrando en una investigación retrospectiva con 100 000 imágenes una tasa de detección mejorada superior al 40 % en 10 afecciones distintas.</p><p>Asimismo, casos como el de Therna Biosciences demuestran cómo un modelo agéntico respaldado por tecnología de NVIDIA logró diseñar una medicina personalizada para un bebé enfermo en tan solo tres semanas, un proceso que tradicionalmente habría requerido varios años de investigación convencional.</p><h2>Asistencia virtual en la cabecera del paciente y reducción del agotamiento</h2><p>Más allá del laboratorio, la tecnología de agentes busca apoyar la operativa diaria en los hospitales. En Texas, soluciones de empresas como Nesa conectan a los pacientes con enfermeras remotas para gestionar admisiones, dudas frecuentes e instrucciones de alta, permitiendo que el personal presencial en la planta disponga de más tiempo para cuidados directos.</p><p>La plataforma opera en unas 8 000 habitaciones de hospitales en Estados Unidos, incluyendo el UT Health San Antonio Multispecialty and Research Hospital. En este centro, cada enfermera virtual asiste a cerca de una docena de pacientes, complementando a las enfermeras de planta que habitualmente atienden de cuatro a seis personas por turno.</p><p>De acuerdo con las evaluaciones institucionales, estas herramientas de inteligencia de cuidados contribuyen a disminuir el agotamiento y la rotación del personal, al tiempo que respaldan la posición del hospital entre los mejores en satisfacción de los pacientes y reducen las caídas con lesiones en un 38 %.</p><h2>Integración futura con registros electrónicos y resúmenes automatizados</h2><p>En la siguiente fase de desarrollo tecnológico, Nesa proyecta integrar los modelos de razonamiento NVIDIA Cosmos y de voz Canary para sintetizar la actividad de las habitaciones dentro de Epic, el principal sistema de registro electrónico de salud utilizado en la red sanitaria.</p><p>Estas síntesis automatizadas tienen como propósito ofrecer a los equipos médicos una visibilidad constante sobre los acontecimientos en el área del paciente, como emitir un aviso inmediato si una persona intenta levantarse de la cama sin asistencia y corre riesgo de caída.</p><p>La evolución de estos sistemas refleja un cambio en las expectativas operativas de los centros médicos, donde la supervisión apoyada por inteligencia artificial empieza a perfilarse como un estándar habitual de seguridad y eficiencia asistencial.</p><h2>Retos pendientes y lectura crítica de la adopción tecnológica</h2><p>A pesar del optimismo expresado en las presentaciones industriales, la incorporación de agentes en entornos clínicos requiere cumplir estrictos requisitos de seguridad, validación rigurosa e interoperabilidad con los sistemas informáticos preexistentes en los centros de salud.</p><p>Una comparación editorial ayuda a dimensionar el reto: disponer de una herramienta de monitorización avanzada equivale a instalar un radar meteorológico de alta precisión en una aeronave; el equipo avisa de las turbulencias, pero la responsabilidad de pilotar y tomar decisiones críticas sigue recayendo enteramente en el equipo humano.</p><p>Por ello, los especialistas recuerdan que los datos presentados corresponden a proyectos piloto y validaciones retrospectivas específicas, por lo que su desempeño definitivo dependerá de cómo se comporten al integrarse de forma masiva en la práctica clínica diaria.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/\">NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench | NVIDIA Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática; no es una revisión humana independiente. Revisado el 2026-12-21.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-ia-entra-en-la-investigacion-medica.html\">La IA entra en la investigación médica: qué puede aportar y qué debe demostrar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html\">Los centros de datos podrían consumir 950 TWh en 2030: la IA también necesita enchufes</a></li></ul></div>",
+  "news_published_at": "2026-12-03T16:00:33+00:00",
+  "pipeline_version": "historical-source-aware-original-content-v3",
+  "policy_sha256": "8702df2c84ab1067d808bbb02c9f05b8053962c025d9e763cbdd85d3eef8d208",
+  "validation_sha256": "cccf57a43adc223a26180939e7ace73e79674c64ef1f76f695cded2d94efd368"
+}

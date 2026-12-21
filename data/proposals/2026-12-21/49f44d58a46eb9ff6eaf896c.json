@@ -1,0 +1,100 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "James H Wilkinson: trayectoria y contribuciones",
+    "lead": "James Hardy Wilkinson fue un destacado matemático inglés cuya labor resultó fundamental para el desarrollo del análisis numérico moderno. Su enfoque en el cálculo práctico durante la Segunda Guerra Mundial y sus contribuciones pioneras en álgebra lineal computacional sentaron las bases para los métodos de cálculo que utilizan las computadoras actuales.",
+    "person": "James H Wilkinson",
+    "facts": [
+      {
+        "label": "Nacimiento",
+        "value": "27 de septiembre de 1919"
+      },
+      {
+        "label": "Lugar",
+        "value": "Strood, Kent, Inglaterra"
+      },
+      {
+        "label": "Formación",
+        "value": "Trinity College, Cambridge"
+      },
+      {
+        "label": "Aporte principal",
+        "value": "Desarrollo del análisis numérico y el análisis de error hacia atrás"
+      },
+      {
+        "label": "Proyectos",
+        "value": "Automatic Computing Engine (ACE), Pilot ACE y NAG"
+      },
+      {
+        "label": "Actualización",
+        "value": "21 de diciembre de 2026"
+      }
+    ],
+    "image_query": "vintage mechanical calculator",
+    "sections": [
+      {
+        "heading": "Infancia y formación matemática en Cambridge",
+        "paragraphs": [
+          "James Hardy Wilkinson nació en Strood, Kent, en septiembre de 1919, en el seno de una familia trabajadora que sufrió dificultades económicas tras el colapso de su negocio lechero durante la década de 1930. Desde muy pequeño mostró una notable habilidad y un marcado entusiasmo por realizar cálculos aritméticos complejos, lo que anticipaba su futura trayectoria en las matemáticas aplicadas.",
+          "A la edad de once años obtuvo una beca para ingresar en la escuela secundaria de Rochester. Posteriormente, a los dieciséis años, consiguió una beca para estudiar en el Trinity College de Cambridge. Allí recibió clases de reconocidos matemáticos y obtuvo excelentes resultados en sus exámenes finales, lo que inicialmente parecía orientarlo hacia una carrera en el análisis clásico."
+        ]
+      },
+      {
+        "heading": "El giro hacia la computación durante la guerra",
+        "paragraphs": [
+          "El estallido de la Segunda Guerra Mundial modificó de forma drástica la dirección de su investigación. En lugar de incorporarse a la infantería, Wilkinson comenzó a trabajar en problemas relacionados con la termodinámica de las explosiones, la balística y el flujo supersónico. En esta etapa inicial intentó resolver los problemas analíticamente, tal como había aprendido en la universidad.",
+          "Pronto comprendió que para obtener resultados prácticos en un tiempo razonable necesitaba recurrir a métodos numéricos aproximados. Dedicó sus esfuerzos a la resolución numérica de ecuaciones diferenciales parciales utilizando máquinas calculadoras mecánicas que operaba manualmente mediante una manivela, lo que consolidó su fascinación por el cálculo computacional."
+        ]
+      },
+      {
+        "heading": "El trabajo en el Laboratorio Nacional de Física y la computadora ACE",
+        "paragraphs": [
+          "Al finalizar el conflicto bélico, Wilkinson se incorporó en mayo de 1946 al Laboratorio Nacional de Física en Londres como asistente de Alan Turing. En esta institución participó en el proyecto de la computadora Automatic Computing Engine, conocida como ACE. Aunque en ese momento todavía no existía un equipo físico operativo, Wilkinson escribió subroutines esenciales para realizar operaciones aritméticas de coma flotante.",
+          "Tras la marcha de Turing, asumió un papel protagonista en el desarrollo de una versión modificada y más accesible llamada Pilot ACE, cuya demostración pública en mayo de 1950 resultó un éxito rotundo. Esta experiencia le permitió comprender el enorme potencial práctico de las computadoras digitales y orientar definitivamente su carrera hacia la investigación de algoritmos numéricos."
+        ]
+      },
+      {
+        "heading": "Aportes al álgebra lineal y análisis de errores",
+        "paragraphs": [
+          "Con la llegada de computadoras capaces de ejecutar programas, Wilkinson aprovechó su experiencia previa para avanzar con rapidez en el campo del álgebra lineal numérica. Desarrolló métodos de análisis de error hacia atrás, una técnica fundamental para comprender y controlar la propagación de inexactitudes en los cálculos computacionales realizados por máquinas.",
+          "Publicó más de cien artículos académicos y consolidó su reputación internacional mediante obras de referencia como su libro sobre errores de redondez en procesos algebraicos y su tratado sobre el problema algebraico de autovalores. Su contribución teórica aportó rigor metodológico al diseño de software matemático comercial y científico."
+        ]
+      },
+      {
+        "heading": "Reconocimientos y legado en el análisis numérico",
+        "paragraphs": [
+          "El impacto de su obra teórica y práctica le valió numerosos galardones a lo largo de su carrera. En 1969 fue elegido miembro de la Royal Society de Londres y al año siguiente recibió tanto el prestigioso premio Turing de la Association for Computing Machinery como el premio John von Neumann otorgado por la Society for Industrial and Applied Mathematics.",
+          "Su influencia trascendió la investigación individual al colaborar de forma determinante en la creación de bibliotecas de rutinas numéricas, como las desarrolladas por el Numerical Algorithms Group a partir de 1970. Wilkinson falleció en su domicilio en octubre de 1986, dejando un legado perdurable que continúa sustentando el cálculo científico contemporáneo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/grace-hopper-la-pionera-que-acerco-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/donald-knuth-algoritmos-ensenanza-y.html"
+    ],
+    "claims": [
+      {
+        "claim": "James Hardy Wilkinson nació el 27 de septiembre de 1919 en Strood, Kent, Inglaterra.",
+        "evidence_id": "e-88c050511e77-0"
+      },
+      {
+        "claim": "Wilkinson se incorporó como asistente de Alan Turing en el Laboratorio Nacional de Física en mayo de 1946.",
+        "evidence_id": "e-88c050511e77-2696"
+      },
+      {
+        "claim": "Fue elegido miembro de la Royal Society en el año 1969.",
+        "evidence_id": "e-88c050511e77-4469"
+      }
+    ]
+  },
+  "topic": {
+    "person": "James H Wilkinson",
+    "title": "James H Wilkinson: trayectoria y contribuciones",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Wilkinson/"
+    ]
+  },
+  "category": "Biografías",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

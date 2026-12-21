@@ -46,7 +46,8 @@
     "2026-12-17": 50,
     "2026-12-18": 50,
     "2026-12-19": 50,
-    "2026-12-20": 50
+    "2026-12-20": 50,
+    "2026-12-21": 40
   },
   "records": [
     {
@@ -2067,6 +2068,31 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-20T23:39:47.650666+00:00",
         "sha256": "ef162bf9d87713c309fa6bca016c3d20ce7c72950f13c2278329e63582163d5e"
+      }
+    },
+    {
+      "id": "7954729111539086657",
+      "key": "84d0ac589ae8c7d5b62d0178",
+      "day": "2026-12-21",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-03T16:00:33+00:00",
+      "content_sha256": "b09174d188080c68bc423239738775176142c289bc58bbfc14fc7a387a867b37",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+          "retrieved_at": "2026-12-21T22:13:08.731033+00:00",
+          "sha256": "5a1d3b79c9a1a5e9f5c34d4ee70ae19eb3da080f12e1013a90afeaf0184335fd"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Doctors_Hospital_from_the_Southwest_1.jpg/1280px-Doctors_Hospital_from_the_Southwest_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Doctors_Hospital_from_the_Southwest_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Sixflashphoto",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-21T22:13:49.765276+00:00",
+        "sha256": "1c2625c3816ccd7d06d4e3c1ce912e7477f912e371a9da7dabdb36ce8da63e23"
       }
     }
   ]
