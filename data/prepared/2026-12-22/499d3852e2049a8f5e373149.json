@@ -1,0 +1,215 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "ChatGPT para servicios financieros integra GPT-6.3 Astra y herramientas de búsqueda",
+    "lead": "OpenAI anunció el 22 de diciembre de 2026 una actualización de ChatGPT para Servicios Financieros que incorpora el modelo GPT-6.3 Astra y nuevas capacidades de búsqueda para evaluar oportunidades.",
+    "person": "",
+    "facts": [],
+    "image_query": "financial analyst workstation dual screens",
+    "sections": [
+      {
+        "heading": "Razonamiento financiero y modelos avanzados",
+        "paragraphs": [
+          "El 22 de diciembre de 2026, OpenAI presentó una actualización dirigida al sector financiero que integra el modelo GPT-6.3 Astra. Esta tecnología busca ofrecer mayor solidez en el razonamiento y juicio analítico, aspectos fundamentales cuando los profesionales del sector estudian los resultados reportados por distintas compañías. A menudo, un incremento en los ingresos puede provenir de adquisiciones recientes y no de la actividad central del negocio, lo cual exige conectar múltiples documentos para valorar el rendimiento real.",
+          "Para medir el desempeño de esta tecnología, la compañía evaluó el modelo en cincuenta y seis tareas internas de banca de inversión. Cada sistema recibió la información necesaria para resolver los ejercicios, centrando la prueba en la capacidad de razonamiento. En dichas evaluaciones, GPT-6.3 Astra obtuvo un promedio del 50,9 por ciento, en comparación con el 46,8 por ciento registrado por Claude Fable 5.2, con un costo por tarea aproximadamente un setenta por ciento inferior según los datos difundidos por el proveedor.",
+          "Instituciones y firmas de inversión como Evercore y BBVA colaboran con el desarrollo de estas herramientas para adaptarlas a sus metodologías de trabajo diario. Desde el punto de vista técnico, la meta consiste en que la aplicación funcione como una extensión natural de los equipos analíticos, facilitando la revisión de datos complejos sin añadir puntos de fricción innecesarios en la rutina de los asesores."
+        ]
+      },
+      {
+        "heading": "Búsqueda especializada y gestión de documentos",
+        "paragraphs": [
+          "La investigación financiera requiere habitualmente consultar informes anuales, transcripciones de llamadas de resultados y presentaciones corporativas que superan las cientos de páginas. Un detalle en una nota a pie de página puede modificar por completo la perspectiva sobre la deuda o la posición de liquidez de una empresa. Para simplificar esta labor, la actualización incorpora un índice de búsqueda diseñado específicamente para documentos financieros, construido sobre la misma infraestructura que el buscador web general.",
+          "Antes de que el usuario formule una consulta, el sistema procesa y resume la documentación para facilitar la localización de datos ocultos en textos extensos. Esta mejora se probó utilizando dos referencias externas, denominadas FrontierFinance y Vals AI’s Finance Agent v2.1, donde el modelo alcanzó puntuaciones superiores en todos los niveles de esfuerzo de razonamiento evaluados tras la integración del nuevo índice.",
+          "Entre las funciones prácticas destaca la capacidad de identificar discrepancias entre vencimientos de deuda anunciados y refinanciaciones posteriores reflejadas en informes trimestrales. De este modo, los analistas disponen de una fotografía más fiel sobre las necesidades financieras a corto plazo de sus contrapartes sin tener que revisar manualmente cada documento de manera aislada."
+        ]
+      },
+      {
+        "heading": "Nuevos cribadores de empresas y datos integrados",
+        "paragraphs": [
+          "Junto con el razonamiento y la búsqueda, la plataforma introduce herramientas de cribado empresarial que permiten a los inversores filtrar entidades según sus criterios particulares. Un analista de un fondo de cobertura puede identificar empresas de software con crecimientos específicos de ingresos y márgenes operativos positivos, obteniendo además referencias directas a las divulgaciones financieras subyacentes que respaldan la información.",
+          "Asimismo, la plataforma amplía sus fuentes de datos integradas incorporando estimaciones de consenso de LSEG I/B/E/S y perfiles de empresas privadas de Grata Intelligence. Estas fuentes se suman a catálogos previos de proveedores como Daloopa, PitchBook, Crunchbase y Nasdaq, permitiendo a los equipos corporativos contrastar los resultados publicados con las expectativas del mercado e identificar posibles objetivos de adquisición.",
+          "Para complementar la investigación, la función de llamadas de resultados permite saltar desde una línea específica del texto transcrito hasta el momento exacto de la grabación en audio. Esto resulta útil para comprobar si las explicaciones de la gerencia sobre un envío retrasado corresponden a una fecha confirmada o a una simple estimación provisional."
+        ]
+      },
+      {
+        "heading": "Integración con herramientas ofimáticas y de correo",
+        "paragraphs": [
+          "La continuidad en el flujo de trabajo es otro de los ejes de la actualización, que actualiza los complementos para Excel, Word y PowerPoint. Los usuarios pueden mantener un historial compartido, habilidades y memorias de cuenta entre la interfaz principal de la plataforma y las aplicaciones ofimáticas tradicionales, facilitando la transición desde la investigación inicial hasta la preparación de una presentación corporativa.",
+          "En el ámbito del correo electrónico, la herramienta permite reenviar hojas de términos iniciales y revisadas recibidas de prestamistas para obtener una comparación lado a lado directamente en la bandeja de entrada. El sistema destaca cambios en tasas de interés, comisiones y límites de endeudamiento, ayudando a los asesores a identificar las condiciones que merecen un análisis detallado con sus clientes.",
+          "Además, la conexión ampliada con Datasite permite a los equipos autorizados analizar documentos de diligencia debida directamente desde el entorno de trabajo, manteniendo los permisos de acceso y la seguridad de los datos dentro de la infraestructura prevista por la firma."
+        ]
+      },
+      {
+        "heading": "Controles de seguridad empresarial y disponibilidad",
+        "paragraphs": [
+          "Los administradores de sistemas disponen de controles para definir qué aplicaciones y fuentes de datos pueden utilizar los empleados, establecer permisos por roles y publicar plantillas corporativas aprobadas para aplicaciones ofimáticas. Las empresas pueden configurar espacios de trabajo separados para mantener barreras de información entre diferentes departamentos y decidir las ubicaciones de almacenamiento y procesamiento de inferencia según la región.",
+          "Para flujos de trabajo locales, la aplicación de escritorio permite enrutar solicitudes directamente a servicios en la nube de terceros como Amazon Bedrock utilizando los permisos existentes de AWS. Del mismo modo, las firmas que desarrollan sus propias aplicaciones pueden acceder a los modelos a través de entornos empresariales en Azure y Google Cloud, garantizando el cifrado de la información en tránsito y en reposo sin utilizar los datos de los clientes para entrenar los modelos por defecto.",
+          "El acceso a estas herramientas está disponible desde el lanzamiento para instituciones financieras como bancos, gestores de activos y firmas de inversión. Los clientes que ya disponen de cuentas empresariales pueden solicitar la habilitación a través de sus equipos de cuenta, mientras que los nuevos usuarios deben contactar con el departamento comercial para iniciar el proceso de integración."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI anunció una actualización de ChatGPT para Servicios Financieros que incorpora el modelo GPT-6.3 Astra el 22 de diciembre de 2026.",
+        "evidence_id": "e-c07d26e5eb91-0",
+        "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
+        "quote": "December 22, 2026 Product The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth. Contact sales Share Earlier this month, we released GPT‑6.3 Astra ⁠ , which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents. Today, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence. ",
+        "source_start": 0,
+        "source_end": 935
+      },
+      {
+        "claim": "GPT-6.3 Astra obtuvo una puntuación del 50,9 por ciento en cincuenta y seis tareas internas de banca de inversión.",
+        "evidence_id": "e-c07d26e5eb91-1933",
+        "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
+        "quote": "A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition. Understanding how much of that growth came from the underlying business can materially change an analyst’s assessment of the company. GPT‑6.3 Astra brings stronger reasoning and judgment to these questions, helping analysts connect information across financial documents to better understand what’s driving a company’s performance. We evaluated GPT‑6.3 Astra on 56 internal investment banking tasks. Each model received all the information needed to complete the assignments, allowing us to focus on its ability to reason through financial problems and exercise judgment. GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task. Internal investment banking eval “ Financial teams don’t need another place to look for information. They need a better way to turn it into analysis they can check and use. ",
+        "source_start": 1933,
+        "source_end": 2925
+      },
+      {
+        "claim": "La actualización incorpora datos de LSEG I/B/E/S para estimaciones de consenso y perfiles de Grata Intelligence para empresas privadas.",
+        "evidence_id": "e-c07d26e5eb91-6426",
+        "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
+        "quote": "Explore new financial data We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, Quartr, Crunchbase, Nasdaq, FMP, and Fiscal.ai. LSEG I/B/E/S provides consensus estimates, allowing analysts to compare a company’s reported financial results with market expectations and investigate what drove any differences. Grata Intelligence provides private company profiles, ownership information, and revenue estimates, helping corporate development teams identify and compare potential acquisition targets. Connect your existing financial data and tools ChatGPT’s directory includes more than 10,000 plugins. Beyond the financial data built into ChatGPT for Financial Services, we’re working with S&P Global, MSCI, Moody’s, and others to let teams use their ChatGPT sign-in to access data covered by their firm’s existing subscriptions. ",
+        "source_start": 6426,
+        "source_end": 7370
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "499d3852e2049a8f5e373149",
+  "sources": [
+    {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | OpenAI",
+      "text": "December 22, 2026 Product The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth. Contact sales Share Earlier this month, we released GPT‑6.3 Astra ⁠ , which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents. Today, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence. Through our work with leading financial institutions and investment firms, such as BBVA ⁠ , Evercore, Millennium ⁠ , Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day. “ At Evercore, we believe financial services requires more than just powerful technology. It requires tools built around the way financial professionals work. We are working with OpenAI to help their models become a more natural extension of our teams, integrated into how we work and helping us deliver the best advice to our clients. ” Sandeep Saini – Chief Information Officer, Evercore Stronger financial reasoning with GPT‑6.3 Astra Financial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition. Understanding how much of that growth came from the underlying business can materially change an analyst’s assessment of the company. GPT‑6.3 Astra brings stronger reasoning and judgment to these questions, helping analysts connect information across financial documents to better understand what’s driving a company’s performance. We evaluated GPT‑6.3 Astra on 56 internal investment banking tasks. Each model received all the information needed to complete the assignments, allowing us to focus on its ability to reason through financial problems and exercise judgment. GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task. Internal investment banking eval “ Financial teams don’t need another place to look for information. They need a better way to turn it into analysis they can check and use. That’s what we want to solve with ChatGPT for Financial Services at BBVA. ” Elena Alfaro – Head of Global AI Adoption, BBVA Improved financial search Financial research often requires finding and connecting information scattered across hundreds of pages of filings, earnings call transcripts, and investor presentations. A single footnote can materially change an analyst’s understanding of a company’s financial position. For example, a company’s annual report might show $800 million in debt coming due the following year. A footnote in a subsequent quarterly filing could reveal that $500 million of that debt has since been refinanced, extending its maturity by five years. Finding that disclosure gives the analyst a more accurate picture of the company’s near-term refinancing needs. We’ve built a new financial search index on the same infrastructure that powers ChatGPT’s web search. Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT to find relevant information, including details buried in lengthy filings and footnotes. We also trained GPT‑6.3 Astra to search our financial index more effectively. Through tasks drawn from real financial transactions, the model learned to find and reconcile information across financial documents to reason through complex financial questions. To measure the impact of the new search index, we evaluated GPT‑6.3 Astra using both the previous and updated indexes on two external benchmarks, FrontierFinance and Vals AI’s Finance Agent v2.1. On both benchmarks, GPT‑6.3 Astra scored higher with the new index at all five reasoning effort levels we tested. New in ChatGPT for Financial Services Alongside improvements in reasoning and search, we’re introducing new tools and financial datasets to help teams research companies, evaluate investment opportunities, and prepare for client conversations. Find companies that meet your investment criteria With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. A hedge fund analyst can identify publicly traded software companies with annual revenue growth above 10% and positive operating margins, then ask ChatGPT what’s driving that growth, with citations to the underlying financial disclosures. Prepare for client conversations from your inbox Email with ChatGPT lets investment bankers forward a lender’s original and revised term sheets and receive a side-by-side comparison in their inbox. ChatGPT can highlight changes in interest rates, fees, and borrowing limits, helping bankers identify terms worth discussing with their clients. Continue your analysis across ChatGPT and Office We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history, skills, plugins, account memory, and smart suggested prompts. An analyst can research a company in ChatGPT, then pick up the conversation in Excel to test how slower revenue growth would affect its valuation or in PowerPoint to prepare a client presentation using their firm’s templates. Go beyond the earnings transcript With Earnings Calls & Live Events, equity researchers can jump from a line in an earnings transcript to the corresponding moment in the recording. Before revising a revenue forecast, they can replay management’s comments about a delayed order to check whether the company confirmed a new shipping date or simply provided an estimate. Explore new financial data We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, Quartr, Crunchbase, Nasdaq, FMP, and Fiscal.ai. LSEG I/B/E/S provides consensus estimates, allowing analysts to compare a company’s reported financial results with market expectations and investigate what drove any differences. Grata Intelligence provides private company profiles, ownership information, and revenue estimates, helping corporate development teams identify and compare potential acquisition targets. Connect your existing financial data and tools ChatGPT’s directory includes more than 10,000 plugins. Beyond the financial data built into ChatGPT for Financial Services, we’re working with S&P Global, MSCI, Moody’s, and others to let teams use their ChatGPT sign-in to access data covered by their firm’s existing subscriptions. The expanded Datasite integration lets authorized deal teams open and analyze diligence documents from within ChatGPT via their MCP connection to Datasite, which ensures access permissions and keeps the content securely within Datasite. Enterprise security and controls Administrators can control which apps and data sources employees can access, choose which actions teams can take by role, and publish approved templates for Excel and PowerPoint. Firms can also use separate workspaces to maintain information barriers between teams. Eligible firms can choose where ChatGPT stores their content ⁠ (opens in a new window) and, in supported regions, where model inference runs. For local workflows in the ChatGPT desktop app, firms can configure ChatGPT Work to send requests for supported models directly to Amazon Bedrock ⁠ (opens in a new window) using their existing AWS permissions. Firms building their own financial applications can also access OpenAI models through Microsoft Foundry on Azure ⁠ (opens in a new window) and Google Cloud ⁠ (opens in a new window) , using the infrastructure and access controls they already have in place. We encrypt your firm’s business data in transit and at rest and don’t use it to train our models by default. Administrators can set data retention policies, and compliance teams can export supported workspace logs to their existing audit systems. Get started ChatGPT for Financial Services is available today to financial institutions, including banks, asset managers, and investment firms. Existing ChatGPT Enterprise customers can request access through their account team. New customers can get in touch with sales ⁠ to get started. Once your firm has access, you can set up your workspace ⁠ (opens in a new window) , manage access to financial data and connected tools, and configure firm templates and style guides to help teams produce work in their firm’s format and voice. Keep reading View all Introducing OpenAI Voyager Release Dec 21, 2026 Introducing GPT-6.2 Cyber Product Dec 21, 2026 Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026",
+      "published_at": null,
+      "retrieved_at": "2026-12-22T20:27:40.218531+00:00",
+      "sha256": "8bbcfd473b62bac6bc5268d84ae8f6c3ac4b5723f4822650043193cf52fc7533"
+    }
+  ],
+  "image": {
+    "topic": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Boston_City_Financial_district.jpg/1280px-Boston_City_Financial_district.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boston_City_Financial_district.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Marc-Lautenbacher",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Ilustración de distrito financiero con edificios de piedra y cristal en Boston",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-22T20:28:47.863819+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2024-04-21 22:05:52",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Boston City Financial district",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "2015 in Boston|Financial District, Boston|Self-published work|May 2015 in Massachusetts",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Financial district in Boston, Massachusetts in the United States. You see Columbian National Life and Boston Savings buildings.The Financial District of Boston is located in Downtown Boston, near Government Center and Chinatown.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2015-05-23 15:37:48",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Marc-Lautenbacher\" title=\"User:Marc-Lautenbacher\">Marc-Lautenbacher</a>",
+        "source": "commons-desc-page"
+      },
+      "Permission": {
+        "value": "<span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Logo_against_the_use_of_Facebook.png\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/3/30/Logo_against_the_use_of_Facebook.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"225\" height=\"225\" class=\"mw-file-element\" data-file-width=\"225\" data-file-height=\"225\"></a></span>",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "a82e696aec4079047af5a1ebda1d067b80c2d585878f18d7f61d9896625be1bc"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\">OpenAI anunció el 22 de diciembre de 2026 una actualización de ChatGPT para Servicios Financieros que incorpora el modelo GPT-6.3 Astra y nuevas capacidades de búsqueda para evaluar oportunidades.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Boston_City_Financial_district.jpg/1280px-Boston_City_Financial_district.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Ilustración de distrito financiero con edificios de piedra y cristal en Boston\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Marc-Lautenbacher, vía <a href=\"https://commons.wikimedia.org/wiki/File:Boston_City_Financial_district.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Razonamiento financiero y modelos avanzados</h2><p>El 22 de diciembre de 2026, OpenAI presentó una actualización dirigida al sector financiero que integra el modelo GPT-6.3 Astra. Esta tecnología busca ofrecer mayor solidez en el razonamiento y juicio analítico, aspectos fundamentales cuando los profesionales del sector estudian los resultados reportados por distintas compañías. A menudo, un incremento en los ingresos puede provenir de adquisiciones recientes y no de la actividad central del negocio, lo cual exige conectar múltiples documentos para valorar el rendimiento real.</p><p>Para medir el desempeño de esta tecnología, la compañía evaluó el modelo en cincuenta y seis tareas internas de banca de inversión. Cada sistema recibió la información necesaria para resolver los ejercicios, centrando la prueba en la capacidad de razonamiento. En dichas evaluaciones, GPT-6.3 Astra obtuvo un promedio del 50,9 por ciento, en comparación con el 46,8 por ciento registrado por Claude Fable 5.2, con un costo por tarea aproximadamente un setenta por ciento inferior según los datos difundidos por el proveedor.</p><p>Instituciones y firmas de inversión como Evercore y BBVA colaboran con el desarrollo de estas herramientas para adaptarlas a sus metodologías de trabajo diario. Desde el punto de vista técnico, la meta consiste en que la aplicación funcione como una extensión natural de los equipos analíticos, facilitando la revisión de datos complejos sin añadir puntos de fricción innecesarios en la rutina de los asesores.</p><h2>Búsqueda especializada y gestión de documentos</h2><p>La investigación financiera requiere habitualmente consultar informes anuales, transcripciones de llamadas de resultados y presentaciones corporativas que superan las cientos de páginas. Un detalle en una nota a pie de página puede modificar por completo la perspectiva sobre la deuda o la posición de liquidez de una empresa. Para simplificar esta labor, la actualización incorpora un índice de búsqueda diseñado específicamente para documentos financieros, construido sobre la misma infraestructura que el buscador web general.</p><p>Antes de que el usuario formule una consulta, el sistema procesa y resume la documentación para facilitar la localización de datos ocultos en textos extensos. Esta mejora se probó utilizando dos referencias externas, denominadas FrontierFinance y Vals AI’s Finance Agent v2.1, donde el modelo alcanzó puntuaciones superiores en todos los niveles de esfuerzo de razonamiento evaluados tras la integración del nuevo índice.</p><p>Entre las funciones prácticas destaca la capacidad de identificar discrepancias entre vencimientos de deuda anunciados y refinanciaciones posteriores reflejadas en informes trimestrales. De este modo, los analistas disponen de una fotografía más fiel sobre las necesidades financieras a corto plazo de sus contrapartes sin tener que revisar manualmente cada documento de manera aislada.</p><h2>Nuevos cribadores de empresas y datos integrados</h2><p>Junto con el razonamiento y la búsqueda, la plataforma introduce herramientas de cribado empresarial que permiten a los inversores filtrar entidades según sus criterios particulares. Un analista de un fondo de cobertura puede identificar empresas de software con crecimientos específicos de ingresos y márgenes operativos positivos, obteniendo además referencias directas a las divulgaciones financieras subyacentes que respaldan la información.</p><p>Asimismo, la plataforma amplía sus fuentes de datos integradas incorporando estimaciones de consenso de LSEG I/B/E/S y perfiles de empresas privadas de Grata Intelligence. Estas fuentes se suman a catálogos previos de proveedores como Daloopa, PitchBook, Crunchbase y Nasdaq, permitiendo a los equipos corporativos contrastar los resultados publicados con las expectativas del mercado e identificar posibles objetivos de adquisición.</p><p>Para complementar la investigación, la función de llamadas de resultados permite saltar desde una línea específica del texto transcrito hasta el momento exacto de la grabación en audio. Esto resulta útil para comprobar si las explicaciones de la gerencia sobre un envío retrasado corresponden a una fecha confirmada o a una simple estimación provisional.</p><h2>Integración con herramientas ofimáticas y de correo</h2><p>La continuidad en el flujo de trabajo es otro de los ejes de la actualización, que actualiza los complementos para Excel, Word y PowerPoint. Los usuarios pueden mantener un historial compartido, habilidades y memorias de cuenta entre la interfaz principal de la plataforma y las aplicaciones ofimáticas tradicionales, facilitando la transición desde la investigación inicial hasta la preparación de una presentación corporativa.</p><p>En el ámbito del correo electrónico, la herramienta permite reenviar hojas de términos iniciales y revisadas recibidas de prestamistas para obtener una comparación lado a lado directamente en la bandeja de entrada. El sistema destaca cambios en tasas de interés, comisiones y límites de endeudamiento, ayudando a los asesores a identificar las condiciones que merecen un análisis detallado con sus clientes.</p><p>Además, la conexión ampliada con Datasite permite a los equipos autorizados analizar documentos de diligencia debida directamente desde el entorno de trabajo, manteniendo los permisos de acceso y la seguridad de los datos dentro de la infraestructura prevista por la firma.</p><h2>Controles de seguridad empresarial y disponibilidad</h2><p>Los administradores de sistemas disponen de controles para definir qué aplicaciones y fuentes de datos pueden utilizar los empleados, establecer permisos por roles y publicar plantillas corporativas aprobadas para aplicaciones ofimáticas. Las empresas pueden configurar espacios de trabajo separados para mantener barreras de información entre diferentes departamentos y decidir las ubicaciones de almacenamiento y procesamiento de inferencia según la región.</p><p>Para flujos de trabajo locales, la aplicación de escritorio permite enrutar solicitudes directamente a servicios en la nube de terceros como Amazon Bedrock utilizando los permisos existentes de AWS. Del mismo modo, las firmas que desarrollan sus propias aplicaciones pueden acceder a los modelos a través de entornos empresariales en Azure y Google Cloud, garantizando el cifrado de la información en tránsito y en reposo sin utilizar los datos de los clientes para entrenar los modelos por defecto.</p><p>El acceso a estas herramientas está disponible desde el lanzamiento para instituciones financieras como bancos, gestores de activos y firmas de inversión. Los clientes que ya disponen de cuentas empresariales pueden solicitar la habilitación a través de sus equipos de cuenta, mientras que los nuevos usuarios deben contactar con el departamento comercial para iniciar el proceso de integración.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://openai.com/index/chatgpt-financial-services-updates/\">The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | OpenAI</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática; no es una revisión humana independiente. Revisado el 2026-12-22.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/gemini-4-argon-apunta-al-codigo-y-la.html\">Gemini 4 Argon apunta al código y la ciberseguridad con un despliegue gradual</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html\">OpenAI llega a Google Cloud: qué cambia para las empresas y qué sigue pendiente</a></li></ul></div>",
+  "news_published_at": "2026-12-22T19:00:00+00:00",
+  "pipeline_version": "historical-source-aware-original-content-v3",
+  "policy_sha256": "513fc1a3ed26fa0006b1ad4201dbc2d194a6a6f65856624c100e598e31b18c4c",
+  "validation_sha256": "c8f7222099253b460fed7ff49e6ad124099415e3bf9ca3fb30dd73812a75c6b6"
+}

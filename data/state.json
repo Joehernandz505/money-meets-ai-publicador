@@ -47,7 +47,8 @@
     "2026-12-18": 50,
     "2026-12-19": 50,
     "2026-12-20": 50,
-    "2026-12-21": 50
+    "2026-12-21": 50,
+    "2026-12-22": 31
   },
   "records": [
     {
@@ -2093,6 +2094,56 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-21T22:13:49.765276+00:00",
         "sha256": "1c2625c3816ccd7d06d4e3c1ce912e7477f912e371a9da7dabdb36ce8da63e23"
+      }
+    },
+    {
+      "id": "4254883439892889328",
+      "key": "499d3852e2049a8f5e373149",
+      "day": "2026-12-22",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-22T19:00:00+00:00",
+      "content_sha256": "2ac3197965ec4ca74f16207f8bad3de7585880173124502c28de30cd67ce0f6d",
+      "sources": [
+        {
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "retrieved_at": "2026-12-22T20:27:40.218531+00:00",
+          "sha256": "8bbcfd473b62bac6bc5268d84ae8f6c3ac4b5723f4822650043193cf52fc7533"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Boston_City_Financial_district.jpg/1280px-Boston_City_Financial_district.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boston_City_Financial_district.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Marc-Lautenbacher",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-22T20:28:47.863819+00:00",
+        "sha256": "a82e696aec4079047af5a1ebda1d067b80c2d585878f18d7f61d9896625be1bc"
+      }
+    },
+    {
+      "id": "2881217043439145664",
+      "key": "75ea52ad652af50f2e305708",
+      "day": "2026-12-22",
+      "category": "Economía",
+      "news_published_at": "2026-12-21T12:00:00+01:00",
+      "content_sha256": "0ed97d529165ae1cae60fb4fd65c7f8869c1ab8771958683a0366e356d81e94c",
+      "sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+          "retrieved_at": "2026-12-22T20:35:36.354981+00:00",
+          "sha256": "5edf5da995ba2aeea4e03e348310bfd9f74d62bf42dcce5ace4c47388fc7817b"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2016_Rangun%2C_Bank_AYA_%2803%29.jpg/1280px-2016_Rangun%2C_Bank_AYA_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Rangun,_Bank_AYA_(03).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Marcin Konsek",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-22T20:36:32.966402+00:00",
+        "sha256": "c8e1ce39b474ce260da10f1d561ae10b9574e07e65b19962c49eda25d4953ab8"
       }
     }
   ]
