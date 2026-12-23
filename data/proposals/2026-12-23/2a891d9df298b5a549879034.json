@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "La Reserva Federal mantiene los requisitos de capital para grandes bancos hasta finales de 2027",
+    "lead": "El Consejo de Gobernadores de la Reserva Federal anunció que mantendrá los requerimientos adicionales de capital para las entidades bancarias de mayor tamaño y complejidad en los niveles de 2026 hasta el 31 de diciembre de 2027, antes de la entrada en vigor de una normativa revisada.",
+    "person": "",
+    "facts": [],
+    "image_query": "financial district bank building",
+    "sections": [
+      {
+        "heading": "Qué establece la decisión del banco central",
+        "paragraphs": [
+          "El Consejo de Gobernadores de la Reserva Federal informó el lunes 21 de diciembre de 2026 que el requisito de capital adicional aplicable a las organizaciones bancarias más grandes y complejas del sistema financiero se mantendrá sin cambios durante todo el próximo año. Esta disposición congela los parámetros vigentes hasta el 31 de diciembre de 2027, estableciendo un horizonte temporal claro para las instituciones afectadas.",
+          "La medida anunciada por la autoridad monetaria responde a la necesidad de gestionar con previsibilidad los recursos propios que deben mantener las entidades financieras. Al fijar este periodo de transición, el banco central otorga margen a las instituciones para planificar su estructura financiera de cara a los cambios regulatorios previstos para el futuro cercano sin alterar la operativa actual."
+        ]
+      },
+      {
+        "heading": "El calendario de la normativa y la entrada en vigor",
+        "paragraphs": [
+          "Aunque las modificaciones sustanciales a este requerimiento de capital adicional se completaron a principios de diciembre de 2026, su aplicación práctica no será inmediata. Las nuevas directrices adoptadas por el organismo regulador comenzarán a regir formalmente a partir del 1 de enero de 2028, marcando el inicio de un nuevo marco para la supervisión bancaria.",
+          "Este decalaje temporal entre la finalización de la norma y su efectividad busca evitar alteraciones abruptas en el mercado. La pausa normativa permite que el sector se adapte de forma gradual a los nuevos criterios sin generar tensiones innecesarias en la asignación de recursos y en la concesión de crédito por parte de los grandes intermediarios financieros."
+        ]
+      },
+      {
+        "heading": "El objetivo de evitar volatilidad en el sistema",
+        "paragraphs": [
+          "La principal justificación ofrecida por la Reserva Federal para mantener estos niveles durante 2027 es la prevención de oscilaciones imprevistas en las exigencias de capital. La estabilidad regulatoria es un factor determinante para que las entidades bancarias puedan operar con certidumbre y mantener el flujo de financiación hacia la economía real.",
+          "Las fluctuaciones repentinas en los colchones de capital exigidos a las entidades sistémicamente importantes pueden repercutir en los mercados monetarios y en las condiciones generales de financiación. Al prorrogar los estándares actuales, el organismo busca blindar la estabilidad macroeconómica frente a ajustes regulatorios prematuros."
+        ]
+      },
+      {
+        "heading": "Contexto y alcance de la supervisión bancaria",
+        "paragraphs": [
+          "Los requerimientos de capital adicional forman parte de las herramientas de supervisión macroprudencial diseñadas para fortalecer la resistencia de los intermediarios financieros frente a escenarios de tensión extrema. Estas exigencias complementan los estándares mínimos generales y se calibran en función del tamaño, la interconectividad y la complejidad operativa de cada entidad.",
+          "La supervisión de estas instituciones requiere un delicado equilibrio entre la exigencia de solvencia y la capacidad de intermediación. Las decisiones adoptadas por el Consejo de Gobernadores reflejan la complejidad de regular a un sector cuyas actividades transfronterizas y mercados de derivados exigen normativas altamente especializadas y revisadas de manera continua."
+        ]
+      },
+      {
+        "heading": "Implicaciones para el sector financiero y próximos pasos",
+        "paragraphs": [
+          "Para los analistas y gestores de riesgos, la confirmación de este calendario elimina la incertidumbre a corto plazo sobre los costos de cumplimiento normativo. Las entidades disponen de un marco temporal definido para alinear sus balances con las exigencias que entrarán en vigor a comienzos de 2028.",
+          "El seguimiento de estas directrices continuará siendo un elemento central en los informes periódicos de estabilidad financiera. La evolución de los mercados y el cumplimiento de los plazos establecidos marcarán la agenda regulatoria de la Reserva Federal en los próximos trimestres hasta la materialización definitiva de la reforma."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/el-fmi-preve-un-crecimiento-mundial-del.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html"
+    ],
+    "claims": [
+      {
+        "claim": "El Consejo de Gobernadores de la Reserva Federal anunció el 21 de diciembre de 2026 que el requisito de capital adicional para los bancos más grandes se mantendrá en los niveles de 2026 hasta el 31 de diciembre de 2027.",
+        "evidence_id": "e-0d3379667578-1548"
+      },
+      {
+        "claim": "Los cambios en el requisito de capital adicional fueron finalizados a principios de diciembre de 2026 y entrarán en vigor el 1 de enero de 2028.",
+        "evidence_id": "e-0d3379667578-1548"
+      },
+      {
+        "claim": "Esta acción de la Reserva Federal tiene como objetivo prevenir una volatilidad innecesaria en los requerimientos de capital de las entidades financieras.",
+        "evidence_id": "e-0d3379667578-1548"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "sources": [
+      "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+    ],
+    "date": "2026-12-21T21:00:00+00:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

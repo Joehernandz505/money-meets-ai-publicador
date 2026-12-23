@@ -48,7 +48,8 @@
     "2026-12-19": 50,
     "2026-12-20": 50,
     "2026-12-21": 50,
-    "2026-12-22": 50
+    "2026-12-22": 50,
+    "2026-12-23": 32
   },
   "records": [
     {
@@ -2144,6 +2145,86 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-22T20:36:32.966402+00:00",
         "sha256": "c8e1ce39b474ce260da10f1d561ae10b9574e07e65b19962c49eda25d4953ab8"
+      }
+    },
+    {
+      "id": "3015709213719865503",
+      "key": "a567264a1fa38647d22a1390",
+      "day": "2026-12-23",
+      "category": "IA",
+      "news_published_at": "2026-12-23T15:21:10+00:00",
+      "content_sha256": "a10380d8f4e0a4d82f55db0cd6c418640b09bb2e127b8afcdc5ab97fab132ac3",
+      "sources": [
+        {
+          "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+          "retrieved_at": "2026-12-23T19:58:26.790732+00:00",
+          "sha256": "02e9d0bb14d7b8ebc46123f62332043d2fb366a856177960fd6a0e887a3c9a3e"
+        },
+        {
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+          "retrieved_at": "2026-12-23T19:58:26.975634+00:00",
+          "sha256": "8596c793e632c2811155ce910f5adb111e8c5744020ed9ce20010a7511b17270"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Laboratory_of_Dust_Plasma_Diagnostics.jpg/1280px-Laboratory_of_Dust_Plasma_Diagnostics.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Laboratory_of_Dust_Plasma_Diagnostics.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "author": "Stanislav Liubauskas",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-23T19:59:45.540964+00:00",
+        "sha256": "9ab9e8873907078de7dabc8177ada0f91edffe30e1fa6188d0c11b9fd9c282c8"
+      }
+    },
+    {
+      "id": "9126398776251744707",
+      "key": "8607729563d3919488a95dfb",
+      "day": "2026-12-23",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-18T08:00:00+00:00",
+      "content_sha256": "d75d467b809d5359306704ee67b139699ca4fba11dc7a6d032e95799b3ca846b",
+      "sources": [
+        {
+          "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+          "retrieved_at": "2026-12-23T20:00:16.091577+00:00",
+          "sha256": "27ecbd38726327e0155b5a8bb4dcdb01fca32a645a1f95d909e9f30d616bdf05"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Dual_touch_screen_laptop.jpg/1280px-Dual_touch_screen_laptop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dual_touch_screen_laptop.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Wikideas1",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-23T20:01:38.418585+00:00",
+        "sha256": "8049f542e7b651e8ee3a2f31a82556b7ee63388e0c6da5accea311794ed8466e"
+      }
+    },
+    {
+      "id": "7756861906035111106",
+      "key": "2a891d9df298b5a549879034",
+      "day": "2026-12-23",
+      "category": "Economía",
+      "news_published_at": "2026-12-21T21:00:00+00:00",
+      "content_sha256": "36d5ceb2c1233ba550188c2b8d7c03f9a1ad2f86be9784aa8f7533dc19a8604c",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "retrieved_at": "2026-12-23T20:07:09.491310+00:00",
+          "sha256": "8fb911540cc5d4c337b1f1c2f351b45cc8f4e54285277e6d4c66c3d6d5219b1b"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Federal_Reserve_Building_%28Detroit%29_exterior_at_midday%2C_from_southwest_%281%29.jpg/1280px-Federal_Reserve_Building_%28Detroit%29_exterior_at_midday%2C_from_southwest_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Building_(Detroit)_exterior_at_midday,_from_southwest_(1).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "42-BRT",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-23T20:07:42.286966+00:00",
+        "sha256": "c0de07bdb4a330a8de0c92c680544bf66f664c5d439407381b8dc73a7ef4c6bc"
       }
     }
   ]
