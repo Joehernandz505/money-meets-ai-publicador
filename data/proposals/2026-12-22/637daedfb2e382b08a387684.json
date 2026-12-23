@@ -1,68 +1,120 @@
 {
   "article": {
     "blocked": "",
-    "title": "La Misión Génesis del Departamento de Energía de Estados Unidos y NVIDIA: un año de aceleración científica",
-    "lead": "A un año de su inicio tras una orden ejecutiva, la Misión Génesis del Departamento de Energía de Estados Unidos acumula cientos de proyectos en áreas como la energía de fusión y los materiales avanzados, respaldada por una red de socios y la incorporación de modelos abiertos.",
+    "title": "El primer año de la misión Genesis: supercomputación e inteligencia artificial en la ciencia estadounidense",
+    "lead": "Un informe presentado en diciembre de 2026 detalló los avances de la iniciativa del Departamento de Energía de Estados Unidos, que en doce meses pasó de un decreto ejecutivo a cientos de proyectos científicos.",
     "person": "",
     "facts": [],
-    "image_query": "server rack supercomputer",
+    "image_query": "supercomputer server room high performance computing",
     "sections": [
       {
-        "heading": "El contexto y el alcance del primer año",
+        "heading": "El despliegue inicial y la respuesta institucional",
         "paragraphs": [
-          "El 2 de diciembre de 2026, el Departamento de Energía de Estados Unidos y NVIDIA presentaron un balance del primer año de la Misión Génesis durante el evento GTC celebrado en Washington, D.C. La iniciativa nacional, orientada a impulsar la investigación científica mediante superinteligencia y tecnologías emergentes, surgió originalmente a partir de una orden ejecutiva y se ha traducido en cientos de proyectos activos.",
-          "Las propuestas presentadas al amparo de esta iniciativa superaron las cinco mil, lo que supuso una respuesta sin precedentes en la historia del departamento. Para respaldar este esfuerzo, un consorcio formado por setenta socios se comprometió a aportar dos mil quinientos millones de dólares en capacidad de cálculo, acceso a modelos y otros recursos clave para los laboratorios nacionales.",
-          "NVIDIA participa activamente en más de ciento setenta proyectos de la primera fase y en la totalidad de los catorce desafíos principales de la segunda fase. Este despliegue complementa el compromiso previo de mil millones de dólares anunciado por la compañía en julio para ser distribuido a lo largo de un período de cinco años."
+          "El 2 de diciembre de 2026, representantes del Departamento de Energía de Estados Unidos y de empresas del sector tecnológico presentaron un balance del primer año de la misión Genesis en un evento celebrado en Washington, D.C. La iniciativa nacional, impulsada para acelerar la investigación científica mediante el uso de supercomputación y modelos avanzados, partió de un decreto ejecutivo y se tradujo rápidamente en cientos de proyectos activos en distintos laboratorios.",
+          "Para articular este esfuerzo, el departamento canalizó más de cinco mil propuestas enviadas por la comunidad investigadora, lo que representó la respuesta más amplia en la historia de la instituci52n. Las propuestas abarcan campos muy diversos que van desde la bósqueda de fusión energética hasta el análisis de materiales críticos, con el fin de transformar las prácticas tradicionales de la ingeniería y la ciencia aplicada en el país.",
+          "Una coalición formada por setenta socios respaldó el programa con recursos de computación y acceso a modelos especializados. Entre los participantes destacó NVIDIA, compañía que se involucró en más de ciento setenta proyectos iniciales y en todas las fases de grandes desafíos planteados por la administración federal, consolidando un compromiso financiero y de experiencia técnica asumido previamente a lo largo de cinco años."
         ]
       },
       {
-        "heading": "Modelos abiertos y personalización en los laboratorios",
+        "heading": "Modelos abiertos y personalización para laboratorios",
         "paragraphs": [
-          "El uso de modelos abiertos se ha consolidado como un pilar fundamental para la comunidad científica estadounidense. Los responsables de la iniciativa estiman que aproximadamente el setenta y cinco por ciento de los tokens consumidos por los cuarenta mil científicos e ingenieros de los laboratorios nacionales provendrán de modelos abiertos en entornos alojados para mantener los costos bajo control.",
-          "En lugar de construir modelos de frontera desde cero, los laboratorios se centran en adaptarlos mediante su experiencia sectorial y conjuntos de datos exclusivos. Esta combinación transforma un modelo general en una herramienta especializada para disciplinas como la dinámica molecular o la investigación en física de plasmas.",
-          "Asimismo, el despliegue de agentes de inteligencia artificial permite que cada investigador pueda delegar tareas complejas en decenas de subagentes simultáneamente, optimizando los tiempos de análisis y reduciendo semanas de trabajo rutinario a unos pocos días."
-        ]
+          "El acceso a modelos abiertos se estableció como un pilar fundamental para mantener la colaboración en el ámbito científico. Los responsables del programa estimaron que una parte sustancial de los tokens consumidos por los cuarenta mil científicos e ingenieros de los laboratorios nacionales debían provenir de modelos abiertos en entornos alojados para controlar los costos operativos y garantizar la transparencia.",
+          "Los laboratorios no desarrollaron modelos fundamentales desde cero de forma aislada, sino que optaron por adaptarlos utilizando su propia experiencia en dominios específicos y conjuntos de datos especializados que no están disponibles en otros lugares. Esta personalización permite transformar un modelo de propósito general en una herramienta orientada a tareas concretas, como la dinámica molecular o la fusión nuclear.",
+          "La integración de estos sistemas se vio ampliada con el uso de agentes autónomos de inteligencia artificial, diseñados para ayudar a los investigadores en sus tareas cotidianas. Mientras que una persona puede coordinar decenas de subtareas, el objetivo a largo plazo planteado por los responsables es construir una infraestructura interconectada donde los agentes organicen experimentos en supercomputadores, telescopios y sistemas de fabricación de forma coordinada."
+        ],
+        "table": {
+          "caption": "Componentes principales de la infraestructura de la misión Genesis.",
+          "headers": [
+            "Categoría",
+            "Descripción operativa"
+          ],
+          "rows": [
+            [
+              "Modelos abiertos",
+              "Soporte para el 75% de los tokens consumidos por los laboratorios."
+            ],
+            [
+              "Proyectos de fase uno",
+              "Más de 170 iniciativas con colaboración industrial directa."
+            ],
+            [
+              "Computación cuántica",
+              "Esfuerzos dirigidos a lograr sistemas tolerantes a fallos para 2028."
+            ]
+          ]
+        }
       },
       {
-        "heading": "Simulaciones y el objetivo de la energía de fusión",
+        "heading": "Simulación avanzada y reactores de fusión",
         "paragraphs": [
-          "Uno de los avances más destacados dentro de la segunda fase de la misión es la creación de un gemelo digital completo del reactor de fusión SPARC. Este proyecto conjunto con el MIT y Commonwealth Fusion Systems busca simular el comportamiento de todo el reactor en un entorno informático antes de que comience a operar físicamente.",
-          "Históricamente, la única ocasión en que la fusión nuclear ha logrado generar una ganancia neta de energía ocurrió en el Laboratorio Nacional Lawrence Livermore, un proceso que requirió cerca de dos décadas de desarrollo. El uso de gemelos digitales pretende guiar los experimentos futuros con el objetivo de demostrar dicha ganancia en cuestión de semanas o meses tras el encendido.",
-          "Como complemento a estas simulaciones, NVIDIA introdujo herramientas específicas como la biblioteca cuPlasma para agilizar la investigación teórica y experimental en física de fusión, facilitando el procesamiento de cálculos complejos relacionados con el confinamiento magnético."
-        ]
+          "Entre los casos de aplicación práctica más destacados figuró un proyecto conjunto con el laboratorio Argonne para reducir los tiempos necesarios en simulaciones de materiales. Lo que anteriormente demandaba semanas de recopilación de datos y análisis pasó a resolverse en pocos días mediante el uso de herramientas de automatización y modelos ajustados para laboratorios.",
+          "Asimismo, una iniciativa de la segunda fase enfocada en la fusión nuclear reunió a instituciones como el Instituto Tecnológico de Massachusetts y empresas del sector para construir un géminis digital completo del reactor SPARC. El propósito de esta réplica virtual es simular el comportamiento de la instalación antes de su encendido real para guiar futuros experimentos orientados a demostrar la ganancia de energía.",
+          "Los expertos señalaron que la combinación de simulaciones exhaustivas y la experimentación posterior busca comprimir plazos que tradicionalmente requerían décadas. Aunque la única demostración previa de ganancia neta de energía en fusión había tomado casi veinte horas de trabajo acumulado y años de desarrollo en otros centros, las herramientas actuales pretenden acortar esa validación a semanas o meses tras el inicio de operaciones del reactor."
+        ],
+        "quote": {
+          "text": "The central thesis of Genesis is that this computing revolution is going to transform the practice of science and engineering in America",
+          "source_url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+          "credit": "Darío Gil, under secretary for science at the U.S. DOE"
+        }
       },
       {
-        "heading": "Computación cuántica y la expansión federal",
+        "heading": "Expansión federal y objetivos hacia 2028",
         "paragraphs": [
-          "La iniciativa Quantum Genesis, impulsada durante el verano, incluye una competición destinada a desarrollar el primer computador cuántico tolerante a fallos y relevante desde el punto de vista científico para el año 2028. Equipos de investigación trabajan paralelamente en modelos abiertos orientados a acelerar la corrección de errores cuánticos.",
-          "Para el próximo año, el programa prevé la incorporación de quince agencias federales adicionales, las cuales aportarán su propia financiación y comunidades de investigación a la plataforma tecnológica compartida. Esta expansión busca unificar los esfuerzos de distintos organismos públicos bajo una infraestructura común.",
-          "Los responsables del programa insisten en que la capacidad tecnológica actual ya no representa una incógnita, por lo que el enfoque prioritario consiste en dotar a las herramientas de un propósito claro y seguro, orientado a resolver problemas prácticos de alto impacto para la sociedad."
-        ]
+          "El programa Quantum Genesis, lanzado durante el verano de 2026, incluyó una competencia orientada a desarrollar el primer computador cuántico tolerante a fallos y relevante desde el punto de vista científico para el año 2028. En paralelo, los equipos de investigación trabajaron en la creación de modelos abiertos para acelerar la corrección de errores cuánticos y la detección precisa de cúbits.",
+          "Para el año siguiente, la estructura organizativa prevé la incorporación de nuevas agencias federales de la administración estadounidense, elevando a quince el total de organismos que aportarán fondos y comunidades de investigación a la plataforma tecnológica compartida, diversificando así las aplicaciones científicas del proyecto.",
+          "Los responsables del programa insistieron en que la capacidad técnica de los sistemas actuales ya no es el principal interrogante, sino la orientación ética y práctica de las aplicaciones. El enfoque principal recae en resolver problemas de impacto real para la sociedad y garantizar que el desarrollo tecnológico se mantenga seguro y útil para los ciudadanos."
+        ],
+        "table": {
+          "caption": "Hitos previstos en el desarrollo de la iniciativa.",
+          "headers": [
+            "Objetivo",
+            "Plazo estimado"
+          ],
+          "rows": [
+            [
+              "Demostración en reactor SPARC",
+              "Hacia 2028"
+            ],
+            [
+              "Computador cuántico tolerante a fallos",
+              "Hacia 2028"
+            ],
+            [
+              "Integración de agencias federales",
+              "Año 2027"
+            ]
+          ]
+        }
       },
       {
-        "heading": "Implicaciones y perspectivas futuras de la misión",
+        "heading": "Implicaciones y perspectivas editoriales",
         "paragraphs": [
-          "La articulación de supercomputadores, telescopios, microscopios y sistemas de fabricación mediante redes de agentes inteligentes dibuja el concepto de un internet de la ciencia. Esta infraestructura coordinada pretende transformar la metodología tradicional de experimentación en un proceso automatizado y colaborativo.",
-          "No obstante, los expertos advierten que la adopción de estas tecnologías requiere una supervisión rigurosa para garantizar la fiabilidad de los resultados obtenidos mediante inteligencia artificial. La transición desde la fase de planificación hasta la aplicación operativa en los laboratorios marca una nueva etapa en la política científica estadounidense."
+          "El impulso a la supercomputación en la investigación pública ilustra la dependencia creciente entre los grandes volúmenes de cálculo y el progreso industrial. La colaboración entre agencias gubernamentales y fabricantes de hardware refleja un modelo de cofinanciamiento donde el sector privado aporta infraestructura y soporte técnico especializado para resolver problemas de alta complejidad.",
+          "No obstante, la transición desde las pruebas conceptuales en entornos controlados hasta la aplicación industrial masiva enfrenta retos de adopción y mantenimiento. La dependencia de arquitecturas avanzadas exige también una gestión rigurosa del consumo energético y de la disponibilidad de talento capacitado para operar sistemas de simulación a gran escala.",
+          "En definitiva, el primer año de la iniciativa deja abierto un debate sobre los límites de la aceleración tecnológica en el ámbito público. Si bien la compresión de plazos en campos como la fusión y los materiales muestra resultados prometedores, la consolidación de estos avances dependerá de la estabilidad presupuestaria y de la seguridad de las plataformas desplegadas a largo plazo."
         ]
       }
     ],
     "related_urls": [
-      "https://moneymeets-ai.blogspot.com/2026/10/la-electricidad-de-bajas-emisiones.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
       "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
     ],
     "claims": [
       {
-        "claim": "La Misión Génesis del Departamento de Energía de Estados Unidos ha acumulado cientos de proyectos en su primer año tras una orden ejecutiva.",
+        "claim": "La misión Genesis del Departamento de Energia de Estados Unidos pasó de un decreto ejecutivo a cientos de proyectos en su primer año.",
         "evidence_id": "e-75afb9ebb44b-0"
       },
       {
-        "claim": "Un consorcio de setenta socios se ha comprometido a aportar 2.500 millones de dólares en recursos de computación y modelos.",
+        "claim": "Una consorcio de 70 socios, incluyendo a NVIDIA, comprometió 2.500 millones de dólares en recursos de computación y acceso a modelos.",
         "evidence_id": "e-75afb9ebb44b-903"
       },
       {
-        "claim": "Un proyecto de la segunda fase con Commonwealth Fusion Systems y el MIT construye un gemelo digital del reactor SPARC para demostrar ganancia de energía.",
+        "claim": "El proyecto de segunda fase con Commonwealth Fusion Systems y otras entidades busca construir un géminis digital del reactor de fusión SPARC.",
         "evidence_id": "e-75afb9ebb44b-1579"
+      },
+      {
+        "claim": "El esfuerzo Quantum Genesis incluye una competencia para construir el primer computador cuántico tolerante a fallos para 2028.",
+        "evidence_id": "e-75afb9ebb44b-2563"
       }
     ]
   },
