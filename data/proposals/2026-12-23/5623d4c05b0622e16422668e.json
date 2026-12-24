@@ -1,8 +1,8 @@
 {
   "article": {
     "blocked": "",
-    "title": "James H Wilkinson: trayectoria y contribuciones a la computación",
-    "lead": "James Hardy Wilkinson fue un matemático inglés fundamental para el análisis numérico y el desarrollo de la computación moderna, recordado por sus aportes en el cálculo de matrices y la corrección de errores de redondeo.",
+    "title": "James H Wilkinson: trayectoria y contribuciones",
+    "lead": "James H Wilkinson fue un destacado matemático británico cuyas investigaciones en análisis numérico y álgebra lineal marcaron el desarrollo de la computación moderna. Su labor sentó las bases metodológicas para resolver problemas complejos mediante algoritmos precisos.",
     "person": "James H Wilkinson",
     "facts": [
       {
@@ -18,53 +18,53 @@
         "value": "Trinity College, Cambridge"
       },
       {
-        "label": "Aporte",
-        "value": "Análisis de errores hacia atrás y desarrollo de métodos numéricos en álgebra lineal"
+        "label": "Aporte principal",
+        "value": "Análisis de error hacia atrás y métodos en álgebra lineal numérica"
       },
       {
         "label": "Proyectos",
-        "value": "ACE, Pilot ACE y bibliotecas NAG"
+        "value": "ACE, Pilot ACE y librerías NAG"
       },
       {
         "label": "Actualización",
-        "value": "Febrero de 2005"
+        "value": "febrero de 2005"
       }
     ],
-    "image_query": "mechanical calculator desk",
+    "image_query": "vintage calculating machine",
     "sections": [
       {
-        "heading": "De los cálculos infantiles al Trinity College",
+        "heading": "Primeros años y formación en Cambridge",
         "paragraphs": [
-          "Jim Wilkinson nació en Strood, Kent, en septiembre de 1919. Desde su infancia demostró una habilidad y un gusto notables por resolver problemas aritméticos complejos. Ganó una beca para estudiar en la escuela de Sir Joseph Williamson a los once años, un apoyo crucial después de que el negocio lechero de sus padres colapsara durante la década de 1930.",
-          "A los dieciséis años obtuvo una beca para el Trinity College de Cambridge, donde destacó en sus exámenes y fue instruido por figuras de la talla de Hardy y Besicovitch. En esa etapa inicial su trayectoria parecía orientada hacia el análisis clásico dentro de las matemáticas teóricas, pero el estallido de la Segunda Guerra Mundial modificó por completo el rumbo de su investigación."
+          "James Hardy Wilkinson nació en Strood, Kent, mostrando desde su infancia una notable habilidad y agrado por realizar cálculos aritméticos complejos. Obtuvo una beca para estudiar en la escuela matemática de Rochester a los once años, un apoyo fundamental tras las dificultades económicas sufridas por su familia durante la década de 1930.",
+          "Años más tarde, obtuvo una beca para ingresar en el Trinity College de Cambridge, donde destacó en sus estudios bajo la tutela de reconocidos académicos. Aunque su formación inicial lo orientaba hacia el análisis clásico, los acontecimientos históricos modificaron sustancialmente el rumbo de su carrera profesional hacia la investigación aplicada."
         ]
       },
       {
-        "heading": "La transición hacia los métodos numéricos en tiempos de guerra",
+        "heading": "De la investigación bélica al cálculo computacional",
         "paragraphs": [
-          "En 1940, en lugar de ingresar en la infantería, Wilkinson comenzó trabajos de investigación militar vinculados con la termodinámica de explosiones, la balística y el flujo supersónico. Aunque al principio intentó resolver los problemas analíticamente tal como había aprendido en la universidad, pronto comprendió que necesitaba recurrir a métodos numéricos aproximados si quería obtener resultados útiles.",
-          "Dediqué sus mayores esfuerzos a la solución numérica de ecuaciones diferenciales parciales mediante métodos de diferencias finitas, realizando las operaciones en una máquina calculadora mecánica que operaba girando una manivela. Aunque inicialmente pensaba volver a Cambridge si la guerra duraba poco, los seis años dedicados al cálculo numérico lo cautivaron y reorientaron su carrera profesional."
+          "Durante la Segunda Guerra Mundial, Wilkinson participó en tareas científicas relacionadas con la termodinámica de explosiones, la balística y el flujo supersónico. En esta etapa inicial intentó resolver los problemas analíticamente, pero pronto comprendió que la complejidad de los fenómenos exigía el uso de métodos numéricos aproximados.",
+          "Centró sus esfuerzos en la solución numérica de ecuaciones diferenciales parciales mediante calculadoras mecánicas que operaba manualmente. Este periodo de seis años vinculado al cálculo lo apartó temporalmente de la matemática pura y despertó en él un profundo interés por la naciente computación numérica."
         ]
       },
       {
-        "heading": "El trabajo junto a Turing en el National Physical Laboratory",
+        "heading": "El proyecto ACE y la colaboración con Alan Turing",
         "paragraphs": [
-          "Al finalizar el conflicto bélico, se incorporó en mayo de 1946 como asistente de Alan Turing en el National Physical Laboratory de Londres. Allí colaboró en el proyecto de computadora ACE, escribiendo subrutinas para realizar aritmética de punto flotante antes de que existiera una máquina física capaz de ejecutarlas.",
-          "Gracias a su capacidad de cooperación y su destreza técnica, Wilkinson asumió un papel destacado en el desarrollo de una versión modificada llamada Pilot ACE, cuyo funcionamiento exitoso se demostró públicamente en mayo de 1950. Esta experiencia consolidó su interés por la redacción de artículos especializados en álgebra lineal numérica."
+          "En mayo de 1946 se incorporó al Laboratorio Nacional de Física en Londres como asistente de Alan Turing, participando activamente en el diseño del ordenador ACE. Aunque la máquina todavía no existía físicamente, se encargó de escribir las rutinas secundarias necesarias para realizar operaciones aritméticas en coma flotante.",
+          "Gracias a su destreza técnica y capacidad de cooperación, asumió un papel protagonista en el desarrollo de una versión modificada llamada Pilot ACE, la cual demostró un gran éxito operativo en demostraciones públicas desde 1950. Esta experiencia consolidó su dedicación al análisis numérico y a la producción de publicaciones especializadas."
         ]
       },
       {
-        "heading": "Errores de redondeo y reconocimiento científico",
+        "heading": "Contribuciones al álgebra lineal y análisis de errores",
         "paragraphs": [
-          "Con la experiencia acumulada en el uso de aritmética de punto flotante, Wilkinson desarrolló métodos de análisis de error hacia atrás aplicados a la resolución de sistemas de ecuaciones lineales y problemas de valores propios. Su producción bibliográfica incluyó más de un centenar de artículos y obras de referencia como los volúmenes sobre procesos algebraicos y problemas de valores propios publicados en la década de 1960.",
-          "Su contribución teórica y práctica le valió múltiples galardones internacionales, entre los cuales destacan su nombramiento como miembro de la Royal Society en 1969 y la recepción simultánea del premio Turing y la conferencia von Neumann en 1970, además de varios doctorados honorarios otorgados por distintas universidades europeas."
+          "Basándose en su experiencia previa con la aritmética de coma flotante, Wilkinson desarrolló métodos de análisis de error hacia atrás fundamentales para la estabilidad numérica. Sus aportaciones teóricas abarcaron la resolución de sistemas de ecuaciones lineales y problemas de valores propios, temas sobre los que escribió numerosos artículos científicos y obras de referencia.",
+          "Su prestigio internacional se vio respaldado por su elección como miembro de la Royal Society en 1969 y la recepción de importantes galardones en el ámbito de las matemáticas aplicadas y la computación. Asimismo, su contribución teórica impulsó la creación de bibliotecas de rutinas de software matemático utilizadas posteriormente por la industria y la investigación."
         ]
       },
       {
-        "heading": "Legado en bibliotecas de software y últimos años",
+        "heading": "Legado y reconocimiento en la computación científica",
         "paragraphs": [
-          "Además de sus publicaciones teóricas, Wilkinson participó activamente en el diseño de software matemático mediante la producción de rutinas numéricas. Gran parte del código de álgebra lineal incorporado en el grupo de algoritmos numéricos conocido como NAG, iniciado en 1970, tuvo su origen en su trabajo y sus investigaciones previas.",
-          "Fuera del ámbito académico, cultivó un profundo conocimiento sobre música clásica y vinos, manteniendo siempre un carácter competitivo y jovial. Falleció en su domicilio en octubre de 1986 a consecuencia de un infarto, dejando un legado institucional y metodológico que sigue sustentando gran parte del cálculo científico contemporáneo."
+          "La influencia de Wilkinson en la disciplina científica se extendió durante décadas a través de sus publicaciones académicas y su participación en congresos internacionales. Su enfoque metodológico ayudó a transformar la forma en que los investigadores entienden y calculan las soluciones aproximadas en sistemas numéricos complejos.",
+          "Falleció en 1986, dejando un archivo bibliográfico y un conjunto de principios algorítmicos que continúan vigentes en la formación matemática y en el desarrollo de software computacional avanzado de alta precisión."
         ]
       }
     ],
@@ -78,11 +78,11 @@
         "evidence_id": "e-88c050511e77-0"
       },
       {
-        "claim": "En mayo de 1946 se incorporó como asistente de Alan Turing en el National Physical Laboratory.",
+        "claim": "Wilkinson se incorporó como asistente de Turing en el National Physical Laboratory en mayo de 1946.",
         "evidence_id": "e-88c050511e77-2696"
       },
       {
-        "claim": "Fue elegido miembro de la Royal Society en 1969.",
+        "claim": "Wilkinson fue elegido miembro de la Royal Society en 1969.",
         "evidence_id": "e-88c050511e77-4469"
       }
     ]
