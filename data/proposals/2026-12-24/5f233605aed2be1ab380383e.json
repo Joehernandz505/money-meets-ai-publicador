@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "OpenAI presenta herramientas de inteligencia artificial para crear animaciones editables",
+    "lead": "OpenAI ha compartido un adelanto de sus nuevos modelos de inteligencia artificial diseñados para ayudar a los artistas a crear y refinar animaciones completamente editables mediante la combinación de código, simulación de físicas y control creativo detallado.",
+    "person": "",
+    "facts": [],
+    "image_query": "3d animation software interface",
+    "sections": [
+      {
+        "heading": "Una nueva vista previa de la animación asistida por inteligencia artificial",
+        "paragraphs": [
+          "OpenAI ha ofrecido una visión más profunda sobre el uso de sus modelos más avanzados en la industria de la animación y la producción cinematográfica. La propuesta busca proporcionar a los creadores la capacidad de construir y animar mundos virtuales completos mediante el uso de código y herramientas especializadas, manteniendo un control preciso sobre aspectos técnicos y estéticos como la iluminación, los materiales y el movimiento de los personajes.",
+          "El desarrollo inicial de esta iniciativa cuenta con la participación de organizaciones de investigación y empresas seleccionadas que obtienen acceso anticipado a estas capacidades. A través de este programa, la compañía pretende explorar cómo los modelos de inteligencia artificial pueden colaborar en el proceso creativo sin reemplazar la dirección artística individual ni limitar la capacidad de realizar modificaciones durante la producción."
+        ]
+      },
+      {
+        "heading": "GPT-Ada y la generación de elementos tridimensionales",
+        "paragraphs": [
+          "Uno de los primeros modelos integrados en este programa es GPT-Ada, una tecnología capaz de escribir código y utilizar herramientas profesionales en tres dimensiones para dar forma a personajes, escenarios y movimientos de cámara complejos. Esta estructura permite que los artistas editen cada componente de manera independiente a lo largo de las distintas fases del desarrollo.",
+          "La ventaja principal de este enfoque es la flexibilidad para revisar decisiones creativas sin perder los detalles esenciales de una escena. Al trabajar directamente con simulaciones basadas en código, los creadores pueden experimentar con múltiples direcciones estéticas y preservar la coherencia visual de todo el proyecto cinematográfico o interactivo."
+        ]
+      },
+      {
+        "heading": "Simulación de físicas y comportamiento de materiales",
+        "paragraphs": [
+          "La construcción de un entorno animado requiere un razonamiento avanzado sobre la interacción de la luz, el movimiento de los objetos y las reacciones físicas en cadena dentro de una escena. Los modelos desarrollados por OpenAI utilizan código para simular estos fenómenos complejos, abarcando desde la deformación de telas y tejidos hasta corrientes submarinas y la caída de elementos en entornos virtuales.",
+          "En las demostraciones técnicas compartidas, el sistema ha sido capaz de calcular fuerzas de gravedad, tensión superficial y trayectorias de luz en millones de puntos de cálculo. Esto permite representar con precisión el comportamiento de líquidos, interacciones entre objetos sólidos y la forma en que la iluminación natural o artificial modifica el aspecto final de las superficies."
+        ]
+      },
+      {
+        "heading": "Iteración conversacional y personalización detallada",
+        "paragraphs": [
+          "El flujo de trabajo permite a los artistas interactuar de forma continua con el sistema mediante descripciones en lenguaje natural y pautas específicas. A través de instrucciones sucesivas, es posible modificar elementos concretos como la iluminación de un valle, la adición de condiciones climatológicas, la vegetación o los rasgos morfológicos de un personaje en pantalla.",
+          "Este diálogo iterativo no sustituye la intervención humana, sino que actúa como una herramienta complementaria. Los creadores pueden aceptar las sugerencias generadas automáticamente, realizar ajustes precisos de manera manual o combinar ambos métodos para adaptar la escena final exactamente a su visión artística."
+        ]
+      },
+      {
+        "heading": "Perspectivas futuras y colaboración con la industria",
+        "paragraphs": [
+          "La integración de estas tecnologías también abre nuevas posibilidades en el diseño de efectos sonoros sincronizados con las acciones visuales de la pantalla. La capacidad de razonar sobre la física de cada movimiento facilita la correspondencia entre los elementos gráficos y su contraparte auditiva, desde pequeños detalles ambientales hasta interacciones complejas.",
+          "OpenAI señala que este trabajo de investigación continuará desarrollándose en colaboración con profesionales del sector para comprender mejor las necesidades de los estudios y equipos pequeños. El objetivo a largo plazo es ampliar el acceso a capacidades avanzadas que permitan abordar proyectos ambiciosos con mayor libertad experimental."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/la-ia-en-la-empresa-el-salto-dificil.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI compartió un adelanto de cómo los artistas pueden usar modelos de inteligencia artificial para crear animaciones completamente editables.",
+        "evidence_id": "e-660f48668591-0"
+      },
+      {
+        "claim": "GPT-Ada es uno de los primeros modelos en el programa, capaz de escribir código y utilizar herramientas profesionales 3D.",
+        "evidence_id": "e-660f48668591-865"
+      },
+      {
+        "claim": "Los modelos de OpenAI pueden utilizar código para simular interacciones físicas complejas y adaptar mundos animados para el desarrollo de juegos.",
+        "evidence_id": "e-660f48668591-1693"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Animating worlds",
+    "sources": [
+      "https://openai.com/index/animating-worlds"
+    ],
+    "date": "2026-12-23T00:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

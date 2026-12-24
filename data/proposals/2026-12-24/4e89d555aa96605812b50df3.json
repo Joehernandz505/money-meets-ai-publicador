@@ -1,0 +1,75 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "El Eurosystem detalla propuestas para simplificar el marco prudencial europeo y unificar los requisitos de capital",
+    "lead": "El Banco Central Europeo publica un documento de posición con propuestas operativas para simplificar la regulación bancaria en la Unión Europea, integrando el mercado y unificando los colchones de capital para preservar la resiliencia del sector financiero.",
+    "person": "",
+    "facts": [],
+    "image_query": "banking financial district architecture",
+    "sections": [
+      {
+        "heading": "Una estrategia para simplificar la regulación bancaria",
+        "paragraphs": [
+          "El Banco Central Europeo publicó el 21 de diciembre de 2026 un documento de posición que establece propuestas operativas concretas destinadas a simplificar el marco prudencial de la Unión Europea. El objetivo principal es incrementar la consistencia y la eficiencia en el establecimiento de los requerimientos de capital sin comprometer la solidez y la estabilidad del sector financiero europeo en su conjunto.",
+          "Esta iniciativa busca además alcanzar una visión holística sobre la demanda global de capital en el marco de la unión bancaria. Las propuestas presentadas pretenden alimentar el próximo proceso legislativo relacionado con la revisión de la legislación bancaria europea, un hito que las autoridades consideran clave para profundizar en la integración del mercado financiero regional y eliminar complejidades innecesarias."
+        ]
+      },
+      {
+        "heading": "Hacia un colchón de capital único y liberable",
+        "paragraphs": [
+          "Una de las medidas centrales sugeridas por el Eurosistema consiste en fusionar el actual colchón de capital anticíclico y el colchón de riesgo sistémico en un único colchón liberable. Esta modificación normativa simplificaría de manera sustancial la arquitectura de los colchones de capital vigentes, manteniendo al mismo tiempo la capacidad de respuesta frente a vulnerabilidades tanto cíclicas como estructurales en el sistema financiero.",
+          "Para garantizar una aplicación homogénea de este nuevo instrumento en todos los Estados miembros, el plan contempla la activación temprana obligatoria en entornos de riesgo estándar. De este modo, el capital liberable estaría disponible de manera oportuna para mitigar riesgos sistémicos, tomando como referencia el nivel de riesgo estructural específico de cada país."
+        ]
+      },
+      {
+        "heading": "Indicadores comunes y armonización metodológica",
+        "paragraphs": [
+          "El documento también plantea el establecimiento de un conjunto mínimo de indicadores de riesgo comunes y metodologías de calibración estandarizadas. Estas herramientas deberían ser consultadas por las autoridades nacionales al evaluar riesgos y calibrar el colchón liberable, mejorando la coherencia transfronteriza sin despojar a los organismos nacionales de sus competencias regulatorias actuales.",
+          "En paralelo, se abordan fórmulas para simplificar la estructura del ratio de apalancamiento. Entre las opciones analizadas figuran la supresión de los complementos específicos del Pilar 2 para este ratio o la conservación de un único componente, lo que facilitaría la usabilidad efectiva de los colchones de capital."
+        ]
+      },
+      {
+        "heading": "Coordinación reforzada entre autoridades de supervisión",
+        "paragraphs": [
+          "El marco propuesto por el Eurosistema contempla intensificar la coordinación entre las entidades responsables de fijar los requisitos microprudenciales, macroprudenciales y de resolución. Esta sincronización busca evitar duplicidades en la cobertura de riesgos y asegurar que las exigencias de capital reflejen de manera coherente tanto la situación particular de cada institución como los riesgos sistémicos globales.",
+          "La alineación de las medidas de capital, en particular entre la guía del Pilar 2 y el nuevo colchón liberable, pretende dotar de mayor previsibilidad a las entidades supervisadas. Las autoridades estiman que este enfoque coordinado fortalecerá la efectividad de la supervisión bancaria en toda la zona euro."
+        ]
+      },
+      {
+        "heading": "Contexto y próximos pasos en la legislación europea",
+        "paragraphs": [
+          "Las propuestas operativas dadas a conocer operationalizan las recomendaciones emitidas por el grupo de alto nivel sobre simplificación del BCE a finales de 2025, así como las aportaciones formuladas en la consulta sobre la competitividad del sector bancario europeo. El organismo europeo reitera de este modo su respaldo a una agenda de reformas ambiciosa que reduzca cargas burocráticas.",
+          "El análisis detallado de la demanda de capital en la unión bancaria continuará durante los próximos meses a medida que avance el debate legislativo. La intención de las autoridades es consolidar un sistema financiero más transparente, eficiente y preparado para absorber potenciales perturbaciones económicas sin fricciones innecesarias."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/depositos-plazo-y-dinero-disponible-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html"
+    ],
+    "claims": [
+      {
+        "claim": "El Eurosistema publicó un documento de posición con propuestas operativas para simplificar el marco prudencial de la Unión Europea el 21 de diciembre de 2026.",
+        "evidence_id": "e-1f7ad25b9701-0"
+      },
+      {
+        "claim": "Las propuestas operativas formalizan las recomendaciones del grupo de alto nivel sobre simplificación del BCE de diciembre de 2025.",
+        "evidence_id": "e-1f7ad25b9701-911"
+      },
+      {
+        "claim": "Se propone fusionar el colchón anticíclico y el colchón de riesgo sistémico en un único colchón liberable.",
+        "evidence_id": "e-1f7ad25b9701-1683"
+      }
+    ]
+  },
+  "topic": {
+    "title": " Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework ",
+    "sources": [
+      "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
+    ],
+    "date": "2026-12-21T12:00:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}
