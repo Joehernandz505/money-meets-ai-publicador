@@ -1,0 +1,80 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Gemini Enterprise y el protocolo A2A para conectar agentes de IA",
+    "lead": "El 17 de diciembre de 2026, ingenieros de Google Cloud detallaron el uso del protocolo abierto Agent2Agent para integrar agentes de Gemini Enterprise con aplicaciones externas y sistemas corporativos.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack api integration",
+    "sections": [
+      {
+        "heading": "El contexto del anuncio y la necesidad de integración",
+        "paragraphs": [
+          "Cuando una organización publica un asistente personalizado mediante herramientas como el Kit de Desarrollo de Agentes, los empleados encuentran un espacio centralizado para interactuar con él desde la aplicación web. Sin embargo, poco después del lanzamiento inicial, los equipos de negocio suelen solicitar que otras plataformas de la compañía también puedan invocar ese mismo asistente de forma directa.",
+          "Entre los casos habituales descritos en diciembre de 2026 destacan plataformas de gestión de incidencias que necesitan activar un auditor de cumplimiento normativo de manera automática, o herramientas de mensajería interna que requieren realizar consultas sin duplicar el mantenimiento del asistente en múltiples servicios independientes.",
+          "El desafío técnico consiste en permitir estas conexiones externas sin eludir los controles de acceso y la visibilidad centralizada configurados previamente. Para resolverlo sin obligar a los desarrolladores a desplegar servidores dedicados, Google Cloud presentó una aproximación basada en un proxy gestionado y el protocolo estándar Agent2Agent."
+        ]
+      },
+      {
+        "heading": "Funcionamiento técnico del proxy gestionado y el protocolo",
+        "paragraphs": [
+          "El protocolo Agent2Agent, en su versión 0.3.0, facilita el intercambio de mensajes estructurados mediante peticiones HTTPS entre sistemas y arquitecturas multiagente. En lugar de exigir la creación de un servidor independiente con un punto final de tarjeta de agente, la plataforma expone de manera predeterminada un proxy gestionado frente a cada asistente registrado.",
+          "Este componente opera bajo rutas HTTP y JSON utilizando un prefijo específico para canalizar las peticiones. Dependiendo de los requerimientos del flujo de trabajo, la infraestructura expone un punto final para enviar mensajes sincrónicos y obtener respuestas completas, y otro destinado a la transmisión de fragmentos incrementales en tiempo real.",
+          "Gracias a esta arquitectura, los sistemas externos evitan pasar por capas intermedias de síntesis conversacional, lo que permite que las respuestas devueltas mantengan un formato estructurado y predecible, facilitando su consumo por parte de otros programas y servicios automatizados."
+        ]
+      },
+      {
+        "heading": "Diferencias operativas frente a interfaces previas",
+        "paragraphs": [
+          "Al desarrollar soluciones sobre Gemini Enterprise, los equipos suelen utilizar inicialmente interfaces orientadas a asistentes integrados. No obstante, al dirigir peticiones automáticas hacia agentes personalizados o definidos mediante flujos de bajo código, el planificador interactivo tradicional suele pausar la ejecución en el primer punto de transferencia.",
+          "Esa pausa requiere que un usuario haga clic en un botón de confirmación dentro de la interfaz web corporativa. En un entorno automatizado o en procesos de negocio entre empresas, la ausencia de un operador humano detiene el flujo antes de que el código del agente llegue a ejecutarse.",
+          "El uso del proxy gestionado elimina esa interrupción al reenviar las respuestas directamente desde el agente, permitiendo que los sistemas externos operen de forma autónoma sin depender de una interacción manual para superar barreras iniciales de autorización."
+        ]
+      },
+      {
+        "heading": "Configuración de seguridad y control de acceso",
+        "paragraphs": [
+          "La integración de estos componentes requiere una correcta configuración de los permisos de gestión de identidad y acceso para garantizar que cada interlocutor invoque exclusivamente los recursos que tiene autorizados. Los administradores deben asignar roles específicos en función de las necesidades operativas de cada aplicación cliente.",
+          "Se recomienda evitar la asignación de privilegios excesivos de administración en los entornos de ejecución, limitando el acceso a las funciones estrictamente necesarias para el envío de mensajes. Asimismo, es preciso configurar correctamente los proyectos y las credenciales cuando el agente se encuentra alojado en un entorno distinto al de la aplicación que realiza la llamada.",
+          "Estos controles de compartición por agente aseguran que las restricciones definidas en la plataforma principal se mantengan vigentes cuando las solicitudes provienen de canales externos, devolviendo los códigos de error correspondientes en caso de que un cliente intente acceder a recursos no compartidos."
+        ]
+      },
+      {
+        "heading": "Ejecución práctica y consideraciones para producción",
+        "paragraphs": [
+          "La implementación práctica mediante herramientas de línea de comandos o lenguajes de programación permite construir peticiones estructuradas que incluyen identificadores de sesión y contenido textual parametrizado. Los desarrolladores pueden reutilizar dichos identificadores para mantener el contexto conversacional a lo largo de sucesivas llamadas.",
+          "Antes de llevar estas integraciones a entornos de producción, es fundamental tener en cuenta ciertos comportamientos del protocolo y del tiempo de ejecución. Por ejemplo, los flujos basados en mensajes estandarizados no gestionan por sí mismos aquellas interrupciones intermedias que requieran autorizaciones complejas o datos de entrada adicionales del usuario.",
+          "Comprender estas limitaciones ayuda a diseñar arquitecturas más robustas, asegurando que las aplicaciones externas aprovechen las capacidades de los agentes de manera eficiente y segura, conforme a las especificaciones técnicas documentadas por los proveedores de la plataforma."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html"
+    ],
+    "claims": [
+      {
+        "claim": "El protocolo Agent2Agent permite el intercambio de mensajes estructurados sobre HTTPS entre aplicaciones y sistemas multiagente.",
+        "evidence_id": "e-20a1bac9ce83-1918"
+      },
+      {
+        "claim": "Gemini Enterprise expone automáticamente un proxy gestionado con la versión 0.3.0 del protocolo bajo el prefijo de ruta v1.",
+        "evidence_id": "e-20a1bac9ce83-1918"
+      },
+      {
+        "claim": "Las peticiones dirigidas a un agente personalizado mediante una interfaz estándar pueden pausarse al requerir una confirmación manual por parte del usuario.",
+        "evidence_id": "e-20a1bac9ce83-3787"
+      }
+    ]
+  },
+  "topic": {
+    "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+    "sources": [
+      "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/"
+    ],
+    "date": "2026-12-17"
+  },
+  "category": "Herramientas de IA",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

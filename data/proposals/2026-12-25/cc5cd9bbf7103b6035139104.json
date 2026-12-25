@@ -1,0 +1,80 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Decisiones del Consejo de Gobierno del Banco Central Europeo de diciembre de 2026",
+    "lead": "El Banco Central Europeo adoptó el 18 de diciembre de 2026 un conjunto de resoluciones sobre infraestructura financiera, marcos normativos y el proyecto del euro digital, correspondientes al cierre de sus actividades del año.",
+    "person": "",
+    "facts": [],
+    "image_query": "European Central Bank headquarters Frankfurt",
+    "sections": [
+      {
+        "heading": "Progreso en el euro digital y estándares de pago",
+        "paragraphs": [
+          "El 2 de diciembre de 2026, el Banco Central Europeo publicó un informe sobre el proyecto del euro digital que resume los avances en los preparativos técnicos y los preparativos para la fase piloto programada para iniciar en el segundo semestre de 2027. Este documento detalla las bases tecnológicas necesarias para una moneda digital emitida por el banco central.",
+          "En el ámbito de la infraestructura de pagos, el Consejo de Gobierno adoptó el 1 de diciembre de 2026 los estándares propuestos por el Consejo Europeo de Pagos para los pagos en línea con euro digital. La decisión prioriza soluciones abiertas y no propietarias para reducir los costos de adaptación de los comercios y proveedores de servicios de pago.",
+          "Estas medidas complementan los acuerdos de participación previos establecidos con otros operadores de tarjetas y esquemas de pago europeos, buscando asegurar una interoperabilidad amplia desde el diseño inicial de la plataforma."
+        ]
+      },
+      {
+        "heading": "Actualizaciones en garantías y sistemas de evaluación crediticia",
+        "paragraphs": [
+          "El 27 de noviembre de 2026, el Consejo de Gobierno aprobó la aceptación del sistema revisado de evaluación crediticia interna del Banco de Grecia dentro del marco general de garantías del Eurosistema. Esta modificación comenzó a aplicarse a partir del 1 de enero de 2027 para las operaciones de crédito colateralizadas.",
+          "Los sistemas operados por los bancos centrales nacionales constituyen una fuente relevante de valoraciones crediticias en la instrumentación de la política monetaria. La incorporación de este esquema busca mantener la flexibilidad en la aceptación de activos elegibles para las entidades financieras de la región.",
+          "Paralelamente, las autoridades revisaron los criterios vinculados a la sostenibilidad corporativa dentro del mismo marco de garantías, ajustando las exigencias conforme a los cambios normativos recientes en la Unión Europea."
+        ]
+      },
+      {
+        "heading": "Modificación en los criterios de sostenibilidad corporativa",
+        "paragraphs": [
+          "El 27 de noviembre de 2026, el Consejo de Gobierno determinó dejar sin efecto la vinculación entre la elegibilidad de garantías y el cumplimiento de la Directiva sobre información corporativa en materia de sostenibilidad para activos comercializables y reclamaciones de crédito.",
+          "Esta resolución reviste el anuncio previo realizado en julio de 2022 y modificado en julio de 2025. La decisión responde a la adopción del paquete de simplificación legislativa que redujo de forma considerable el número de empresas sujetas a dicha directiva.",
+          "No obstante, el Eurosistema indicó que reevaluará su postura si se producen cambios sustanciales en los marcos legislativos europeos en el futuro, manteniendo la vigilancia sobre la transparencia corporativa."
+        ]
+      },
+      {
+        "heading": "Infraestructura de mercado y ampliación de sistemas de liquidación",
+        "paragraphs": [
+          "El 9 de diciembre de 2026, el Consejo de Gobierno aprobó el acuerdo marco para la incorporación de Euroclear Nordics a la plataforma TARGET2-Securities. Esta autorización permite al depositario central de valores de Suecia integrarse en la gobernanza con vistas a su migración definitiva prevista para septiembre de 2030.",
+          "La decisión se basó en una evaluación de viabilidad favorable por parte de la Junta de Infraestructura de Mercado. Este tipo de integraciones persigue unificar los procedimientos de liquidación de valores en el mercado financiero europeo de forma segura.",
+          "El seguimiento de estas infraestructuras técnicas resulta esencial para garantizar la estabilidad operativa de los pagos y las transacciones de valores a gran escala en todo el espacio comunitario."
+        ]
+      },
+      {
+        "heading": "Opiniones consultivas y diseño de nuevos billetes",
+        "paragraphs": [
+          "Durante las primeras semanas de diciembre de 2026, el Consejo de Gobierno emitió diversos dictámenes jurídicos solicitados por ministerios de economía y bancos centrales nacionales en materias tales como fiscalidad de instituciones financieras y redes de efectivo.",
+          "Asimismo, el 14 de diciembre de 2026 se seleccionó la propuesta de diseño para la próxima serie de billetes en euros, basada en el tema de ríos y aves, tras un concurso público y consultas ciudadanas organizadas en el ámbito europeo.",
+          "Estas actuaciones normativas y de diseño reflejan el trabajo administrativo continuo del banco central en paralelo con sus decisiones propiamente monetarias y de supervisión prudencial."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/depositos-plazo-y-dinero-disponible-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/10/el-bce-elevo-sus-tasas-en-septiembre.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 2 de diciembre de 2026 el Banco Central Europeo publicó un informe sobre el proyecto del euro digital.",
+        "evidence_id": "e-24c1c71a73c5-0"
+      },
+      {
+        "claim": "El 27 de noviembre de 2026 el Consejo de Gobierno decidió aceptar el sistema de evaluación crediticia del Banco de Grecia.",
+        "evidence_id": "e-24c1c71a73c5-0"
+      },
+      {
+        "claim": "El 14 de diciembre de 2026 el Consejo de Gobierno seleccionó la propuesta de diseño para la nueva serie de billetes en euros.",
+        "evidence_id": "e-24c1c71a73c5-6546"
+      }
+    ]
+  },
+  "topic": {
+    "title": " Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+    "sources": [
+      "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+    ],
+    "date": "2026-12-18T15:00:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}
