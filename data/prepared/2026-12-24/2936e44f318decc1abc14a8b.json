@@ -1,0 +1,210 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Google amplía su plataforma de robótica con Gemini Helium y Google Antigravity",
+    "lead": "El 18 de diciembre de 2026, Google presentó Gemini Helium y nuevas funciones en su suite Antigravity para simplificar el desarrollo de aplicaciones robóticas. La actualización busca mejorar el razonamiento multimodal, acelerar la programación de tareas físicas y facilitar la simulación y el diseño de hardware.",
+    "person": "",
+    "facts": [],
+    "image_query": "robotics research laboratory server rack",
+    "sections": [
+      {
+        "heading": "Una actualización centrada en la eficiencia y la precisión",
+        "paragraphs": [
+          "El anuncio del 18 de diciembre de 2026 detalló el lanzamiento de Gemini Helium, un modelo diseñado para ofrecer mayor eficiencia en razonamiento multimodal y programación orientada a agentes. Según la información proporcionada por los desarrolladores, esta versión incrementa la precisión en flujos de trabajo de robótica en comparación con la generación anterior, denominada Hydrogen.",
+          "Entre las mejoras técnicas destacadas en la documentación oficial se menciona la reducción en el tiempo de procesamiento y en el uso de tokens durante tareas de control interactivo. Estas métricas pretenden optimizar el rendimiento general al ejecutar operaciones complejas en entornos automatizados.",
+          "Asimismo, el despliegue incluyó la ampliación de la suite Antigravity mediante la incorporación de complementos orientados a facilitar la creación de aplicaciones para distintos dominios robóticos, integrando herramientas de planificación y simulación en un mismo entorno de trabajo."
+        ]
+      },
+      {
+        "heading": "Planificación y control interactivo en escenarios físicos",
+        "paragraphs": [
+          "El componente de planificación y control incorporado en la plataforma permite realizar operaciones como la manipulación de objetos sobre mesas mediante la inspección visual de fotogramas en directo. De este modo, el sistema puede verificar la alineación antes de ejecutar acciones de agarre y elevación.",
+          "Para mejorar la precisión geométrica y la alineación entre la simulación y el mundo real, la plataforma admite métodos de calibración como el uso de hojas ChArUco. Esta técnica ayuda a corregir las desviaciones extrínsecas de las cámaras, la inclinación de la superficie y los desfases articulares en los brazos robóticos compatibles.",
+          "Adicionalmente, se integraron capacidades de identificación de sistemas para ajustar variables físicas como la fricción, la inercia y las ganancias dentro del simulador MuJoCo, buscando reducir los errores de seguimiento en el hardware físico."
+        ]
+      },
+      {
+        "heading": "Simulación integrada y diseño de componentes físicos",
+        "paragraphs": [
+          "La integración de MuJoCo Studio dentro de Antigravity permite a los usuarios diseñar escenas tridimensionales, realizar auditorías de física y definir tareas mediante descripciones en lenguaje natural. Esta función evalúa de forma previa la accesibilidad de los brazos mecánicos y la estabilidad gravitacional.",
+          "En el ámbito del diseño de hardware, la plataforma posibilita la creación conjunta de herramientas personalizadas, accesorios y piezas imprimibles junto con los comportamientos del robot. Los usuarios pueden verificar la idoneidad de los diseños antes de exportar archivos en formatos orientados a la fabricación aditiva.",
+          "Las pruebas de validación física realizadas con estas herramientas mostraron un incremento en la tasa de éxito general de las tareas evaluadas, combinando la coevolución de la geometría asistida por diseño asistido por ordenador y los parámetros de control."
+        ]
+      },
+      {
+        "heading": "Interacción humano-robot y generación de gestos",
+        "paragraphs": [
+          "El complemento de interacción entre humanos y robots permite transformar breves fragmentos de vídeo protagonizados por personas en bibliotecas de gestos reproducibles por dispositivos físicos. Esta característica busca simplificar el proceso tradicional de creación manual de fotogramas clave.",
+          "La herramienta también ofrece la posibilidad de coordinar actuaciones sincronizadas mediante la interpretación de archivos de audio. Al suministrar una pista musical, el sistema genera movimientos continuos adaptados a las pausas y los inicios de sílabas detectados.",
+          "Estas funciones experimentales se han aplicado en demostraciones con plataformas de pequeño formato, explorando nuevas vías para la programación expresiva de comportamientos automatizados y coreografías sincronizadas."
+        ]
+      },
+      {
+        "heading": "Disponibilidad de los complementos y código abierto",
+        "paragraphs": [
+          "Las capacidades anunciadas se encuentran disponibles dentro de las opciones de personalización de la plataforma Antigravity, organizadas en un repositorio específico para ingeniería de hardware y robótica. Los usuarios pueden seleccionar los complementos según sus necesidades de simulación o control físico.",
+          "Además, los desarrolladores indicaron que las habilidades y rutinas asociadas a estas herramientas se distribuyen bajo licencias abiertas en plataformas de código compartido, permitiendo la contribución de fabricantes de equipos originales mediante solicitudes de incorporación de mejoras.",
+          "Este enfoque pretende fomentar la colaboración en el ecosistema de desarrollo robótico, ofreciendo guías y recursos orientados a facilitar la integración de nuevos modelos de brazos y plataformas experimentales."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/google-gemini-robotics-ia-robots.html"
+    ],
+    "claims": [
+      {
+        "claim": "Google lanzó Gemini Helium el 18 de diciembre de 2026 para mejorar la eficiencia y el razonamiento en robótica.",
+        "evidence_id": "e-5af38c5c462b-0",
+        "source_url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+        "quote": "Go agentic across robotics domains with Gemini Helium and Google Antigravity\n            \n            \n            - Google Developers Blog Go agentic across robotics domains with Gemini Helium and Google Antigravity DEC. 18, 2026 Alvin Zhou Senior Product Manager Alex Gruenstein Distinguished Software Engineer Share Facebook Twitter LinkedIn Mail Today, we released Gemini Helium , bringing stronger agentic coding and multimodal reasoning with higher efficiency. Gemini Helium also improves task accuracy over Hydrogen across a range of robotics workflows while cutting wall time and token usage. Now we’re expanding our Antigravity robotics suite with new plugins that make it easier to build robotics applications, and even faster with Gemini Helium: Robotics Planning & Control: Bring up robots, speed up tabletop manipulation code authoring and tighten physical accuracy with ChArUco calibration and system identification. ",
+        "source_start": 0,
+        "source_end": 931
+      },
+      {
+        "claim": "La integración del simulador MuJoCo Studio dentro de Antigravity permite realizar auditorías físicas y verificar la estabilidad de las escenas.",
+        "evidence_id": "e-5af38c5c462b-3734",
+        "source_url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+        "quote": "The Robotics Simulation plugin puts MuJoCo Studio inside Antigravity, enabling users to go from a prompt to a high-quality simulation scene and define tasks with advanced solvability verification and unambiguous success criteria. In this release, we’ve added interactive task authoring and validation alongside skills for 3D asset authoring, physics audits, RL, and sim-to-real. Describe your robot, scene, goal, and steps in plain language to Gemini Helium in Antigravity, and it checks arm reachability, collision-free meshes, and gravity stability, then opens the task in MuJoCo Studio with 3D goal zones, solved IK keyframes, direct object dragging, and live 0–100% success scoring so you can test edge cases. Sorry, your browser doesn't support playback for this video Authoring and testing a bimanual YAM drawer-organization task interactively in MuJoCo Studio. 3. ",
+        "source_start": 3734,
+        "source_end": 4605
+      },
+      {
+        "claim": "El complemento de interacción humano-robot permite convertir secuencias breves de vídeo en gestos ejecutables por el hardware.",
+        "evidence_id": "e-5af38c5c462b-6316",
+        "source_url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+        "quote": "Human-Robot Interaction: human videos to robot gestures and beat-synced shows Expressive gestures and body language make a robot come alive. Teams often pre-curate a library of gestures that a conversational robot can trigger on demand, often involving hours to weeks of manual keyframing. The Human-Robot Interaction plugin paired with Robotics Simulation , can turn short human video clips into expressive robot gestures in minutes in MuJoCo and transfers them to real hardware. You can even vibe-direct a live performance straight from audio. Feed Antigravity a song to compose continuous pan-tilt sweeps, head-bobs, and a closing bow matched to syllable onsets and pauses, then tighten predictive servo lead over a few live camera-and-mic takes until the physical robots stay on beat, like these four desktop Tinybots performing a holiday dance. Link to Youtube Video (visible only when JS is disabled) 5. ",
+        "source_start": 6316,
+        "source_end": 7226
+      }
+    ]
+  },
+  "category": "Herramientas de IA",
+  "key": "2936e44f318decc1abc14a8b",
+  "sources": [
+    {
+      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity\n            \n            \n            - Google Developers Blog",
+      "text": "Go agentic across robotics domains with Gemini Helium and Google Antigravity\n            \n            \n            - Google Developers Blog Go agentic across robotics domains with Gemini Helium and Google Antigravity DEC. 18, 2026 Alvin Zhou Senior Product Manager Alex Gruenstein Distinguished Software Engineer Share Facebook Twitter LinkedIn Mail Today, we released Gemini Helium , bringing stronger agentic coding and multimodal reasoning with higher efficiency. Gemini Helium also improves task accuracy over Hydrogen across a range of robotics workflows while cutting wall time and token usage. Now we’re expanding our Antigravity robotics suite with new plugins that make it easier to build robotics applications, and even faster with Gemini Helium: Robotics Planning & Control: Bring up robots, speed up tabletop manipulation code authoring and tighten physical accuracy with ChArUco calibration and system identification. Robotics Simulation: Use MuJoCo Studio right in Antigravity to create 3D assets, interactively build and validate scenes, perform physics audits, and create policies with RL. Robotics Hardware Design: Co-design and MuJoCo-verify 3D-printable tools, fixtures, and manipulation skills with Gemini. Human-Robot Interaction: Turn short human video clips into MuJoCo-verified gesture libraries and even choreograph audio-synced robot performances. The new Robotics & Hardware Engineering shelf. 1. Robotics Planning & Control: interactive control and enhanced calibration Using Gemini Helium and the Robotics Planning & Control plugin improves bring-up, safety, and perception skills and includes an out-of-the-box interactive manipulation mode. Prompt \"Pick up the blue box and place it in the packing zone\" , and Gemini inspects live camera frames and visually confirms alignment before grasping and lifting. Then ask Antigravity to \"save that workflow as a standalone Python script\" to bundle the calibrated camera transforms, grasp heights, and live computer vision + IK pipeline into reusable code that can run offline. On one live control task using Helium and the upgraded skills, interactive control runs finished up to 55% faster with up to 58% fewer total tokens and yielded more reliable offline scripts, compared to Hydrogen with the previous plugin version. For tighter precision and sim-to-real alignment, calibration scales with the task: rely on camera-guided alignment for zero-setup tasks, place a printed ChArUco calibration sheet on the table to solve camera extrinsics, table tilt, latency, and joint offsets, or pair with Robotics Simulation and prompt \"Run system identification on my I2RT YAM arm\" to run excitation sweeps and fit MuJoCo friction, inertia, and gains to real hardware. In hardware tests on one robot arm, ChArUco cut camera sweep reprojection error by up to 51%, reducing mis-grasps. SysID cut held-out joint tracking error by up to 24%. Comparing Hydrogen vs Helium and previous vs new plugin on control efficiency on one live control task, as well as ChArUco and SysID error reductions. Sorry, your browser doesn't support playback for this video Using Helium, ChArUco calibration and the plugin’s interactive control mode, Antigravity is able to efficiently design an offline visual servoing script that achieves millimeter pick and place precision. This release improves on bringup support for SO-101 , I2RT YAM , and Franka Research 3 (FR3 Duo) , and adds guided XLeRobot bring-up and an OEM Bring-Up Contribution Guide on GitHub so robot makers can contribute new bring-up skills via pull request. 2. Robotics Simulation: run MuJoCo with interactive task authoring and verification Simulation is critical for benchmarking and improving agentic robotics systems. The Robotics Simulation plugin puts MuJoCo Studio inside Antigravity, enabling users to go from a prompt to a high-quality simulation scene and define tasks with advanced solvability verification and unambiguous success criteria. In this release, we’ve added interactive task authoring and validation alongside skills for 3D asset authoring, physics audits, RL, and sim-to-real. Describe your robot, scene, goal, and steps in plain language to Gemini Helium in Antigravity, and it checks arm reachability, collision-free meshes, and gravity stability, then opens the task in MuJoCo Studio with 3D goal zones, solved IK keyframes, direct object dragging, and live 0–100% success scoring so you can test edge cases. Sorry, your browser doesn't support playback for this video Authoring and testing a bimanual YAM drawer-organization task interactively in MuJoCo Studio. 3. Robotics Hardware Design: co-design printable tools, fixtures, and skills For tasks that need custom hardware, pair the Robotics Hardware Design with Robotics Simulation plugins to design custom grippers, fixtures, or printable parts alongside robot skills in MuJoCo before you print. Start with a plain prompt: \"Design a support-free holiday ball track with a pop-up Star-Tree flag, and test it with my SO-101 in MuJoCo.\" Using the CAD and Simulation plugin, Antigravity builds snap-fit parts, checks printability and stress, and tests grasp clearance, slip, and contact forces in MuJoCo. When both pass, it exports printable STL/3MF files and SKILL.md as offline script. After your first print, drop in a quick test clip: \"Watch this test clip: the ball bounces out of the finish gate. Remove the front arch, deepen the catch pocket, and re-verify in MuJoCo.\" Antigravity reproduces the bounce in MuJoCo, fixes the CAD (including wrist-camera clearance and baseplate slip), re-verifies catches, and updates SKILL.md . Sorry, your browser doesn't support playback for this video Co-designing a 3D-printed holiday ball track and skill to play in MuJoCo, refined from desk video and played live on an SO-101. Ball-track MuJoCo physics gates (Panel A) and 21-task hardware benchmark comparing Gemini 4 Hydrogen, Gemini Helium, and Gemini Helium with the plugin (Panels B and C). In MuJoCo physics checks on the ball track, co-evolving CAD geometry and manipulation control reached 12/12 collision-free passes vs 0/12 for CAD-only or control-only edits. From end-to-end, Gemini Helium and the plugin together improved overall task pass rates from 71% to 100%, reduced wall time by 71% and output tokens by 76%. 4. Human-Robot Interaction: human videos to robot gestures and beat-synced shows Expressive gestures and body language make a robot come alive. Teams often pre-curate a library of gestures that a conversational robot can trigger on demand, often involving hours to weeks of manual keyframing. The Human-Robot Interaction plugin paired with Robotics Simulation , can turn short human video clips into expressive robot gestures in minutes in MuJoCo and transfers them to real hardware. You can even vibe-direct a live performance straight from audio. Feed Antigravity a song to compose continuous pan-tilt sweeps, head-bobs, and a closing bow matched to syllable onsets and pauses, then tighten predictive servo lead over a few live camera-and-mic takes until the physical robots stay on beat, like these four desktop Tinybots performing a holiday dance. Link to Youtube Video (visible only when JS is disabled) 5. Bringing it all together: designing and building a new toy robot end-to-end Link to Youtube Video (visible only when JS is disabled) With Antigravity and the Robotics plugins, we were able to design and build a walking dinosaur in one weekend . This covered CAD design, electronics integration, 3D printing, guided assembly, MuJoCo RL training, hardware calibration, and Raspberry Pi deployment. Bonus: an SO-101 arm places a Christmas hat on the T-Rex. Getting started Choose plugins : Have a robot? Pair Robotics Planning & Control with Robotics Simulation . Starting in sim? Install Robotics Simulation . Prototyping tools? Add Robotics Hardware Design (with CAD and Simulation ). Curating gestures or performances? Add Human-Robot Interaction . Install in Antigravity: Open Google Antigravity , go to Customizations , and install from the Robotics & Hardware Engineering shelf. Select Gemini Helium and paste any prompt above. Build openly: All skills are Apache 2.0 on GitHub and GitHub Discussions . posted in: AI Tutorials Case Studies How-To Guides Announcements Learn Explore Solve Previous Next Related Posts AI Cloud Case Studies Best Practices How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP DEC. 22, 2026 AI Cloud Tutorials Best Practices Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU DEC. 22, 2026 Mobile Web Tutorials How-To Guides Using decision models with A2UI DEC. 21, 2026",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-25T00:15:17.280718+00:00",
+      "sha256": "b7c68927d8c025fb7d158502b3fce10abf15ed6ff943e78126f9531f94c3e689"
+    }
+  ],
+  "image": {
+    "topic": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Laboratory_Fortepan_870.jpg/1280px-Laboratory_Fortepan_870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "FOTO:Fortepan — ID 870 : Adományozó/Donor: UVATERV.",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Fotografía en blanco y negro de un laboratorio antiguo con instrumental científico y mesas de trabajo.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-25T00:16:27.210774+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2016-05-29 14:46:15",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Laboratory Fortepan 870",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Laboratories|Images from Fortepan|Images uploaded by Fæ|Media needing category review as of 29 May 2016",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "<ul><li>Tags: laboratory</li></ul>",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "1951",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.fortepan.hu/_photo/download/fortepan_3601.jpg\">http://www.fortepan.hu/_photo/download/fortepan_3601.jpg</a>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "FOTO:Fortepan — <b>ID 870</b>: <span typeof=\"mw:File\"><a href=\"https://fortepan.hu/\" rel=\"nofollow\"><img alt=\"Home page\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Nuvola_filesystems_folder_home.svg/40px-Nuvola_filesystems_folder_home.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Nuvola_filesystems_folder_home.svg/60px-Nuvola_filesystems_folder_home.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"128\" data-file-height=\"128\"></a></span><span typeof=\"mw:File\"><a href=\"http://www.fortepan.hu/_photo/download/fortepan_3601.jpg\" rel=\"nofollow\"><img alt=\"Picture\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Inkscape.svg/40px-Inkscape.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Inkscape.svg/60px-Inkscape.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"60\" data-file-height=\"60\"></a></span><span typeof=\"mw:File\"><a href=\"http://www.fortepan.hu/?lang=en&amp;img=870\" rel=\"nofollow\"><img alt=\"Information page\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Information_icon.svg/40px-Information_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Information_icon.svg/60px-Information_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"620\" data-file-height=\"620\"></a></span><br>Adományozó/Donor: UVATERV.",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 3.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "3681fbda64dfeec68e235fe1e014da8a549b58282a7c5577ba3f06fc4506fe53"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size:20px;line-height:1.6\"><strong>Contexto histórico:</strong> la fuente original se publicó el 18 de diciembre de 2026. Este artículo no es una noticia reciente; la disponibilidad, las condiciones y las características pueden haber cambiado.<br>El 18 de diciembre de 2026, Google presentó Gemini Helium y nuevas funciones en su suite Antigravity para simplificar el desarrollo de aplicaciones robóticas. La actualización busca mejorar el razonamiento multimodal, acelerar la programación de tareas físicas y facilitar la simulación y el diseño de hardware.</p><figure style=\"margin:30px 0\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Laboratory_Fortepan_870.jpg/1280px-Laboratory_Fortepan_870.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" alt=\"Fotografía en blanco y negro de un laboratorio antiguo con instrumental científico y mesas de trabajo.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">FOTO:Fortepan — ID 870 : Adományozó/Donor: UVATERV., vía <a href=\"https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Una actualización centrada en la eficiencia y la precisión</h2><p>El anuncio del 18 de diciembre de 2026 detalló el lanzamiento de Gemini Helium, un modelo diseñado para ofrecer mayor eficiencia en razonamiento multimodal y programación orientada a agentes. Según la información proporcionada por los desarrolladores, esta versión incrementa la precisión en flujos de trabajo de robótica en comparación con la generación anterior, denominada Hydrogen.</p><p>Entre las mejoras técnicas destacadas en la documentación oficial se menciona la reducción en el tiempo de procesamiento y en el uso de tokens durante tareas de control interactivo. Estas métricas pretenden optimizar el rendimiento general al ejecutar operaciones complejas en entornos automatizados.</p><p>Asimismo, el despliegue incluyó la ampliación de la suite Antigravity mediante la incorporación de complementos orientados a facilitar la creación de aplicaciones para distintos dominios robóticos, integrando herramientas de planificación y simulación en un mismo entorno de trabajo.</p><h2>Planificación y control interactivo en escenarios físicos</h2><p>El componente de planificación y control incorporado en la plataforma permite realizar operaciones como la manipulación de objetos sobre mesas mediante la inspección visual de fotogramas en directo. De este modo, el sistema puede verificar la alineación antes de ejecutar acciones de agarre y elevación.</p><p>Para mejorar la precisión geométrica y la alineación entre la simulación y el mundo real, la plataforma admite métodos de calibración como el uso de hojas ChArUco. Esta técnica ayuda a corregir las desviaciones extrínsecas de las cámaras, la inclinación de la superficie y los desfases articulares en los brazos robóticos compatibles.</p><p>Adicionalmente, se integraron capacidades de identificación de sistemas para ajustar variables físicas como la fricción, la inercia y las ganancias dentro del simulador MuJoCo, buscando reducir los errores de seguimiento en el hardware físico.</p><h2>Simulación integrada y diseño de componentes físicos</h2><p>La integración de MuJoCo Studio dentro de Antigravity permite a los usuarios diseñar escenas tridimensionales, realizar auditorías de física y definir tareas mediante descripciones en lenguaje natural. Esta función evalúa de forma previa la accesibilidad de los brazos mecánicos y la estabilidad gravitacional.</p><p>En el ámbito del diseño de hardware, la plataforma posibilita la creación conjunta de herramientas personalizadas, accesorios y piezas imprimibles junto con los comportamientos del robot. Los usuarios pueden verificar la idoneidad de los diseños antes de exportar archivos en formatos orientados a la fabricación aditiva.</p><p>Las pruebas de validación física realizadas con estas herramientas mostraron un incremento en la tasa de éxito general de las tareas evaluadas, combinando la coevolución de la geometría asistida por diseño asistido por ordenador y los parámetros de control.</p><h2>Interacción humano-robot y generación de gestos</h2><p>El complemento de interacción entre humanos y robots permite transformar breves fragmentos de vídeo protagonizados por personas en bibliotecas de gestos reproducibles por dispositivos físicos. Esta característica busca simplificar el proceso tradicional de creación manual de fotogramas clave.</p><p>La herramienta también ofrece la posibilidad de coordinar actuaciones sincronizadas mediante la interpretación de archivos de audio. Al suministrar una pista musical, el sistema genera movimientos continuos adaptados a las pausas y los inicios de sílabas detectados.</p><p>Estas funciones experimentales se han aplicado en demostraciones con plataformas de pequeño formato, explorando nuevas vías para la programación expresiva de comportamientos automatizados y coreografías sincronizadas.</p><h2>Disponibilidad de los complementos y código abierto</h2><p>Las capacidades anunciadas se encuentran disponibles dentro de las opciones de personalización de la plataforma Antigravity, organizadas en un repositorio específico para ingeniería de hardware y robótica. Los usuarios pueden seleccionar los complementos según sus necesidades de simulación o control físico.</p><p>Además, los desarrolladores indicaron que las habilidades y rutinas asociadas a estas herramientas se distribuyen bajo licencias abiertas en plataformas de código compartido, permitiendo la contribución de fabricantes de equipos originales mediante solicitudes de incorporación de mejoras.</p><p>Este enfoque pretende fomentar la colaboración en el ecosistema de desarrollo robótico, ofreciendo guías y recursos orientados a facilitar la integración de nuevos modelos de brazos y plataformas experimentales.</p><div style=\"font-size:14px;color:#535d55;margin-top:30px\"><strong>Fuentes:</strong> <a href=\"https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/\">Go agentic across robotics domains with Gemini Helium and Google Antigravity\n            \n            \n            - Google Developers Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática; no es una revisión humana independiente. Revisado el 2026-12-24.</div><div style=\"border:1px solid #dce1d8;border-radius:12px;margin:36px 0;padding:22px\"><h2 style=\"margin-top:0\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html\">La búsqueda con IA avanza hacia los agentes: qué cambia al pasar de encontrar a actuar</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/google-gemini-robotics-ia-robots.html\">Google presenta una IA que permite a los robots comprender su entorno y tomar decisiones</a></li></ul></div>",
+  "news_published_at": "2026-12-18",
+  "pipeline_version": "historical-source-aware-original-content-v3",
+  "policy_sha256": "513fc1a3ed26fa0006b1ad4201dbc2d194a6a6f65856624c100e598e31b18c4c",
+  "validation_sha256": "102d6bfd8cee097a4c6f9069b3c0a8b38918fc8bf3706007a4080ffae1a18617"
+}

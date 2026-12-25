@@ -1,77 +1,78 @@
 {
   "article": {
     "blocked": "",
-    "title": "Google Finance lanza su nueva aplicaci3n en iOS para datos de mercados y contexto en tiempo real",
-    "lead": "El 17 de diciembre de 2026, Google anunci3 el lanzamiento global de su aplicaci3n Google Finance para dispositivos iOS. La herramienta busca facilitar el seguimiento de cotizaciones, noticias de 'ultima hora' y carteras de inversi3n desde el m'ovil, tras su llegada previa a Android a lo largo del mismo a3o.",
+    "title": "Google amplía su plataforma de robótica con Gemini Helium y Google Antigravity",
+    "lead": "El 18 de diciembre de 2026, Google presentó Gemini Helium y nuevas funciones en su suite Antigravity para simplificar el desarrollo de aplicaciones robóticas. La actualización busca mejorar el razonamiento multimodal, acelerar la programación de tareas físicas y facilitar la simulación y el diseño de hardware.",
     "person": "",
     "facts": [],
-    "image_query": "smartphone screen financial charts",
+    "image_query": "robotics research laboratory server rack",
     "sections": [
       {
-        "heading": "Una aplicaci3n de mercados para el ecosistema m'ovil",
+        "heading": "Una actualización centrada en la eficiencia y la precisión",
         "paragraphs": [
-          "El anuncio realizado el 17 de diciembre de 2026 por Barine Tee, ingeniero principal de b'usqueda, detalla la disponibilidad global de Google Finance en la App Store de Apple. Esta herramienta pretende ofrecer un punto de acceso directo a informaci3n financiera actualizada sin necesidad de recurrir constantemente a navegadores web tradicionales.",
-          "El desarrollo llega despu'es de que la plataforma tuviera un recorrido centrado en escritorios y una implementaci3n anterior en terminales Android. La expansi3n a iOS responde a la demanda de los usuarios de contar con un espacio unificado donde consultar el pulso burs'atil de forma inmediata mientras realizan otras tareas.",
-          "No obstante, la disponibilidad de una aplicaci3n en una tienda digital no sustituye un an'alisis detallado ni garantiza por s'i sola mejores decisiones de inversi3n. La utilidad de estas herramientas depende de c'omo cada persona contraste las alertas autom'aticas con fuentes macroecon'omicas independientes y con sus propios objetivos financieros a largo plazo."
+          "El anuncio del 18 de diciembre de 2026 detalló el lanzamiento de Gemini Helium, un modelo diseñado para ofrecer mayor eficiencia en razonamiento multimodal y programación orientada a agentes. Según la información proporcionada por los desarrolladores, esta versión incrementa la precisión en flujos de trabajo de robótica en comparación con la generación anterior, denominada Hydrogen.",
+          "Entre las mejoras técnicas destacadas en la documentación oficial se menciona la reducción en el tiempo de procesamiento y en el uso de tokens durante tareas de control interactivo. Estas métricas pretenden optimizar el rendimiento general al ejecutar operaciones complejas en entornos automatizados.",
+          "Asimismo, el despliegue incluyó la ampliación de la suite Antigravity mediante la incorporación de complementos orientados a facilitar la creación de aplicaciones para distintos dominios robóticos, integrando herramientas de planificación y simulación en un mismo entorno de trabajo."
         ]
       },
       {
-        "heading": "Seguimiento en directo y listas personalizadas",
+        "heading": "Planificación y control interactivo en escenarios físicos",
         "paragraphs": [
-          "Entre las funciones anunciadas para la versi3n de iOS se encuentra la consulta de datos en tiempo real para mantenerse al tanto de movimientos burs'atiles y noticias de 'ultima hora. Los usuarios pueden configurar listas de seguimiento personalizadas para vigilar aquellos valores que consideren m'as relevantes para sus intereses particulares.",
-          "A esto se suman gr'aficas interactivas dise3adas para identificar momentos clave que expliquen por qu'e una determinada acci3n experiment3 fluctuaciones en una jornada concreta. Estos elementos visuales pretenden contextualizar los datos brutos, aunque la comprensi3n de un t'itulo exige observar tendencias m'as amplias que una simple variaci3n diaria.",
-          "El uso de gr'aficos interactivos ayuda a descomponer la sesion burs'atil, pero la interpretaci3n de los acontecimientos sigue requiriendo criterio editorial y humano. Las alertas r'apidas informan sobre el cambio, pero rara vez explican por s'i solas las complejas din'amicas geopol'iticas o empresariales que provocan tales variaciones."
+          "El componente de planificación y control incorporado en la plataforma permite realizar operaciones como la manipulación de objetos sobre mesas mediante la inspección visual de fotogramas en directo. De este modo, el sistema puede verificar la alineación antes de ejecutar acciones de agarre y elevación.",
+          "Para mejorar la precisión geométrica y la alineación entre la simulación y el mundo real, la plataforma admite métodos de calibración como el uso de hojas ChArUco. Esta técnica ayuda a corregir las desviaciones extrínsecas de las cámaras, la inclinación de la superficie y los desfases articulares en los brazos robóticos compatibles.",
+          "Adicionalmente, se integraron capacidades de identificación de sistemas para ajustar variables físicas como la fricción, la inercia y las ganancias dentro del simulador MuJoCo, buscando reducir los errores de seguimiento en el hardware físico."
         ]
       },
       {
-        "heading": "Sincronizaci3n de carteras e informaci3n de activos",
+        "heading": "Simulación integrada y diseño de componentes físicos",
         "paragraphs": [
-          "La aplicaci3n permite crear o modificar carteras de valores y supervisar las tenencias en un 'unico lugar. Uno de los aspectos t'ecnicamente destacados es la sincronizaci3n autom'atica entre la aplicaci3n m'ovil y la versi3n web, lo que evita discrepancies manuales en el registro de los activos acumulados.",
-          "Asimismo, el sistema ofrece desgloses de la asignaci3n de activos, riesgos de concentraci3n y movimientos diarios. Esta visibilidad pretende que el inversor comprenda mejor la exposici3n de su capital frente a diferentes sectores econ'omicos, sin necesidad de calcular manualmente cada porcentaje.",
-          "Conviene recordar que una representaci3n visual automatizada de riesgos no elimina la incertidumbre inherente a los mercados financieros. La concentraci3n de un portafolio en determinados sectores puede parecer equilibrada sobre el papel, pero seguir'a expuesta a imprevistos regulatorios o ca'idas globales."
+          "La integración de MuJoCo Studio dentro de Antigravity permite a los usuarios diseñar escenas tridimensionales, realizar auditorías de física y definir tareas mediante descripciones en lenguaje natural. Esta función evalúa de forma previa la accesibilidad de los brazos mecánicos y la estabilidad gravitacional.",
+          "En el ámbito del diseño de hardware, la plataforma posibilita la creación conjunta de herramientas personalizadas, accesorios y piezas imprimibles junto con los comportamientos del robot. Los usuarios pueden verificar la idoneidad de los diseños antes de exportar archivos en formatos orientados a la fabricación aditiva.",
+          "Las pruebas de validación física realizadas con estas herramientas mostraron un incremento en la tasa de éxito general de las tareas evaluadas, combinando la coevolución de la geometría asistida por diseño asistido por ordenador y los parámetros de control."
         ]
       },
       {
-        "heading": "Respuestas basadas en inteligencia artificial",
+        "heading": "Interacción humano-robot y generación de gestos",
         "paragraphs": [
-          "Un componente distintivo de la nueva herramienta es la integraci3n de respuestas impulsadas por inteligencia artificial para resolver dudas sobre el mundo financiero. Los usuarios pueden formular preguntas y recibir explicaciones automatizadas acompa3adas de enlaces a informaci3n relevante disponible en la web.",
-          "Esta funci3n est'a concebida para desglosar tendencias de mercado, comparar distintas acciones y aportar contexto sobre el desempe3o de una cartera particular. Google busca as'i transformar la b'usqueda est'atica en un di'alogo guiado por un asistente conversacional.",
-          "Como ocurre con cualquier sistema de asistencia generativa, las respuestas autom'aticas deben tomarse con cautela. La presencia de enlaces adjuntos es 'util para la verificaci3n, pero corresponde al usuario comprobar si la fuente externa respalda realmente lo que el modelo afirma en su resumen."
+          "El complemento de interacción entre humanos y robots permite transformar breves fragmentos de vídeo protagonizados por personas en bibliotecas de gestos reproducibles por dispositivos físicos. Esta característica busca simplificar el proceso tradicional de creación manual de fotogramas clave.",
+          "La herramienta también ofrece la posibilidad de coordinar actuaciones sincronizadas mediante la interpretación de archivos de audio. Al suministrar una pista musical, el sistema genera movimientos continuos adaptados a las pausas y los inicios de sílabas detectados.",
+          "Estas funciones experimentales se han aplicado en demostraciones con plataformas de pequeño formato, explorando nuevas vías para la programación expresiva de comportamientos automatizados y coreografías sincronizadas."
         ]
       },
       {
-        "heading": "L'imites y acceso a la plataforma",
+        "heading": "Disponibilidad de los complementos y código abierto",
         "paragraphs": [
-          "La aplicaci3n est'a disponible para su descarga en la App Store de Apple y en Google Play, seg'un el comunicado oficial difundido en diciembre de 2026. La instalaci3n abre la puerta a estas funciones de monitorizaci3n y consulta asistida, orientadas tanto a inversores experimentados como a usuarios curiosos.",
-          "Sin embargo, ning'un software sustituye la asesor'ia financiera profesional ni exime de los riesgos asociados a la fluctuaci3n de los valores. Las herramientas digitales ofrecen comodidad y rapidez, pero el an'alisis riguroso de una inversi3n requiere tiempo, prudencia y fuentes contrastadas."
+          "Las capacidades anunciadas se encuentran disponibles dentro de las opciones de personalización de la plataforma Antigravity, organizadas en un repositorio específico para ingeniería de hardware y robótica. Los usuarios pueden seleccionar los complementos según sus necesidades de simulación o control físico.",
+          "Además, los desarrolladores indicaron que las habilidades y rutinas asociadas a estas herramientas se distribuyen bajo licencias abiertas en plataformas de código compartido, permitiendo la contribución de fabricantes de equipos originales mediante solicitudes de incorporación de mejoras.",
+          "Este enfoque pretende fomentar la colaboración en el ecosistema de desarrollo robótico, ofreciendo guías y recursos orientados a facilitar la integración de nuevos modelos de brazos y plataformas experimentales."
         ]
       }
     ],
     "related_urls": [
-      "https://moneymeets-ai.blogspot.com/2026/10/el-fmi-preve-un-crecimiento-mundial-del.html",
-      "https://moneymeets-ai.blogspot.com/2026/10/nicaragua-preve-crecer-entre-35-y-45-en.html"
+      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/google-gemini-robotics-ia-robots.html"
     ],
     "claims": [
       {
-        "claim": "La aplicaci3n Google Finance se lanza globalmente en iOS el 17 de diciembre de 2026.",
-        "evidence_id": "e-c0a7bad76474-0"
+        "claim": "Google lanzó Gemini Helium el 18 de diciembre de 2026 para mejorar la eficiencia y el razonamiento en robótica.",
+        "evidence_id": "e-5af38c5c462b-0"
       },
       {
-        "claim": "Barine Tee es el ingeniero principal de b'usqueda que firma el anuncio de la aplicaci3n.",
-        "evidence_id": "e-c0a7bad76474-0"
+        "claim": "La integración del simulador MuJoCo Studio dentro de Antigravity permite realizar auditorías físicas y verificar la estabilidad de las escenas.",
+        "evidence_id": "e-5af38c5c462b-3734"
       },
       {
-        "claim": "La aplicaci3n permite crear o modificar portafolios y ver las tenencias sincronizadas entre m'ovil y web.",
-        "evidence_id": "e-c0a7bad76474-0"
+        "claim": "El complemento de interacción humano-robot permite convertir secuencias breves de vídeo en gestos ejecutables por el hardware.",
+        "evidence_id": "e-5af38c5c462b-6316"
       }
     ]
   },
   "topic": {
-    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
     "sources": [
-      "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+      "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/"
     ],
-    "date": "2026-12-17T17:00:00+00:00"
+    "date": "2026-12-18"
   },
   "category": "Herramientas de IA",
   "status": "unvalidated",

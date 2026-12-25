@@ -50,7 +50,7 @@
     "2026-12-21": 50,
     "2026-12-22": 50,
     "2026-12-23": 44,
-    "2026-12-24": 34
+    "2026-12-24": 50
   },
   "records": [
     {
@@ -2301,6 +2301,31 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-24T20:09:39.170287+00:00",
         "sha256": "281c76047ad0ec9a91c42fb4624aceb31b37d46f2c1991c8d8b85a059f102b33"
+      }
+    },
+    {
+      "id": "6965052250489918449",
+      "key": "2936e44f318decc1abc14a8b",
+      "day": "2026-12-24",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-18",
+      "content_sha256": "4c4ed8df3fcacf29534d36599c51cf404288c50e67dc2bea820129d066f5c9ea",
+      "sources": [
+        {
+          "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+          "retrieved_at": "2026-12-25T00:15:17.280718+00:00",
+          "sha256": "b7c68927d8c025fb7d158502b3fce10abf15ed6ff943e78126f9531f94c3e689"
+        }
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Laboratory_Fortepan_870.jpg/1280px-Laboratory_Fortepan_870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Laboratory_Fortepan_870.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "FOTO:Fortepan — ID 870 : Adományozó/Donor: UVATERV.",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-25T00:16:27.210774+00:00",
+        "sha256": "3681fbda64dfeec68e235fe1e014da8a549b58282a7c5577ba3f06fc4506fe53"
       }
     }
   ]
