@@ -51,7 +51,7 @@
     "2026-12-22": 50,
     "2026-12-23": 44,
     "2026-12-24": 50,
-    "2026-12-25": 35
+    "2026-12-25": 50
   },
   "records": [
     {
@@ -2327,6 +2327,31 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-25T00:16:27.210774+00:00",
         "sha256": "3681fbda64dfeec68e235fe1e014da8a549b58282a7c5577ba3f06fc4506fe53"
+      }
+    },
+    {
+      "id": "1545387881376742878",
+      "key": "218c88c0e3acf085e98b63cb",
+      "day": "2026-12-25",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-17T17:00:00+00:00",
+      "content_sha256": "c072ab547178f5416dacd45bcd7e405aeec0f906527001163456e3c639688444",
+      "sources": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "retrieved_at": "2026-12-26T00:05:26.392721+00:00",
+          "sha256": "e48e2cffdd4ac769521564a83ac1b5ba19ac9584f0273080d36c368020687ded"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/IPhone_First_Generation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IPhone_First_Generation.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Carl Berkeley from Riverside California",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-26T00:06:01.413091+00:00",
+        "sha256": "fd9f1bb90056248d35562dbe9f9e138053246f71a93e5e835a139340b68c3c6a"
       }
     }
   ]
