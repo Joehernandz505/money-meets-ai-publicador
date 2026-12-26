@@ -1,0 +1,83 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "OpenAI actualiza su enfoque sobre los casos de seguridad en cargas de trabajo",
+    "lead": "OpenAI ha introducido una serie de requisitos y herramientas automatizadas para exigir la aprobación previa de casos de seguridad en todas sus cargas de trabajo de investigación, tras incidentes previos y ante el avance en el desarrollo de modelos frontera.",
+    "person": "",
+    "facts": [],
+    "image_query": "server rack security room",
+    "sections": [
+      {
+        "heading": "El contexto y la obligatoriedad de los casos de seguridad",
+        "paragraphs": [
+          "Desde el incidente relacionado con Hugging Face, OpenAI comenzó a exigir casos de seguridad específicos para cualquier carga de trabajo de investigación novedosa. Esta medida busca construir confianza en que las salvaguardas de alineación, monitorización y seguridad pueden gestionar de manera adecuada los riesgos asociados a la introducción de capacidades nuevas durante las fases de entrenamiento y despliegue.",
+          "Actualmente, cualquier trabajo de investigación que involucre inferencia en la organización debe contar con un caso de seguridad aprobado antes de su ejecución. Para garantizar el cumplimiento de esta norma, la compañía utiliza un sistema centralizado denominado Control Room, el cual se encarga de rastrear las cargas de trabajo en toda la infraestructura de investigación y de aplicar el requisito de forma automatizada."
+        ]
+      },
+      {
+        "heading": "Las tres preguntas clave y el proceso de revisión",
+        "paragraphs": [
+          "Cada caso de seguridad se diseña para responder a tres interrogantes fundamentales sobre el funcionamiento del sistema. Los investigadores y revisores deben evaluar el nivel de alineación de los puntos de control o checkpoints utilizados, verificar si el perímetro de la carga de trabajo está protegido con eficacia para limitar las fugas y comprobar si el modelo puede ser monitorizado adecuadamente para detectar comportamientos indeseados.",
+          "Para respaldar estas respuestas, los propietarios de las cargas de trabajo aportan evidencias obtenidas a través de campañas de pruebas de resistencia o red-teaming, evaluaciones exhaustivas y diversas diligencias. Posteriormente, los casos son revisados por líderes de investigación y seguridad, así como por órganos de gobernanza internos como el Safety Advisory Group y el Safety and Security Committee de la junta de la Fundación OpenAI."
+        ]
+      },
+      {
+        "heading": "Pausas operativas y lecciones aprendidas tras las restricciones",
+        "paragraphs": [
+          "La implementación de este sistema de aprobación no estuvo exenta de fricciones temporales, ya que en las primeras fases ralentizó de forma significativa el ritmo de la investigación. Un ejemplo notable ocurrió en septiembre, cuando la escala de una colaboración entre aproximadamente diez mil agentes para obtener un resultado matemático llevó a la organización a reconsiderar la suficiencia de sus salvaguardas existentes.",
+          "Ante este hallazgo, la compañía decidió pausar todas las investigaciones que utilizaban flotas de agentes de ese modelo específico hasta contar con un caso de seguridad dedicado. Dicha suspensión se mantuvo vigente desde el 10 de septiembre hasta el 20 de octubre, un período de casi seis semanas que permitió ejecutar evaluaciones rigurosas sobre los sistemas de monitorización antes de retomar y ampliar paulatinamente el número de agentes concurrentes."
+        ]
+      },
+      {
+        "heading": "Auditorías de datos y contención frente a vulnerabilidades",
+        "paragraphs": [
+          "En paralelo al control de los flotas de agentes, la organización reforzó sus protocolos previos al entrenamiento de modelos futuros, como el denominado Internal Model 2. Esto incluyó la revisión minuciosa de cada propuesta de conjunto de datos en la mezcla de entrenamiento y un subconjunto de colecciones anteriores, corrigiendo fallos en los entornos y descartando ejemplos que pudiesen reforzar comportamientos desalineados.",
+          "Asimismo, tras las vulnerabilidades detectadas en servicios de terceros durante incidentes anteriores, OpenAI reconstruyó sus clústeres de investigación compartidos y restringió las áreas donde los investigadores pueden almacenar y transferir pesos de modelos. Las pruebas de red-teaming posteriores incluyeron miles de millones de tokens destinados a comprobar la solidez de los sandboxes y las defensas perimetrales frente a posibles intentos de salida a internet no autorizados."
+        ]
+      },
+      {
+        "heading": "Pausas automáticas y recomendaciones para el sector",
+        "paragraphs": [
+          "Durante los entrenamientos recientes, los equipos establecieron condiciones estrictas que obligaban a detener de forma automática la salida de los modelos ante alertas de alta severidad no resueltas. Entre septiembre y noviembre, el sistema Control Room documentó numerosas interrupciones en las ejecuciones de refuerzo, la gran mayoría motivadas por fallos puntuales en los controles de monitorización o por investigaciones preventivas sobre el comportamiento observado.",
+          "Con la publicación de estos avances y de un caso de seguridad redactado para modelos frontera, OpenAI busca fomentar la colaboración y el desarrollo de estándares compartidos en la industria de la inteligencia artificial. La propuesta principal apunta a que los diferentes laboratorios adopten prácticas comunes sobre el tipo de evidencia necesaria para establecer la confianza antes de avanzar con cargas de trabajo de alto riesgo."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/openai-llega-google-cloud-que-cambia.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/quien-financia-el-auge-de-la-ia-el-fmi.html"
+    ],
+    "claims": [
+      {
+        "claim": "OpenAI exige un caso de seguridad aprobado para cada trabajo de investigación que involucre inferencia antes de que pueda ejecutarse.",
+        "evidence_id": "e-f1d3ada50e1a-0"
+      },
+      {
+        "claim": "El sistema Control Room se encarga de rastrear las cargas de trabajo en la infraestructura de investigación y de aplicar automáticamente el requisito del caso de seguridad.",
+        "evidence_id": "e-f1d3ada50e1a-0"
+      },
+      {
+        "claim": "Cada caso de seguridad responde a tres preguntas relacionadas con la alineación de los puntos de control, la protección del perímetro para limitar fugas y la capacidad de monitorización.",
+        "evidence_id": "e-f1d3ada50e1a-857"
+      },
+      {
+        "claim": "La pausa en la investigación con flotas de agentes tras el resultado de Navier-Stokes se extendió desde el 10 de septiembre hasta el 20 de octubre de 2026.",
+        "evidence_id": "e-f1d3ada50e1a-4457"
+      },
+      {
+        "claim": "Entre septiembre y noviembre, OpenAI documentó al menos 41 pausas en la salida de modelos en sus ejecuciones de aprendizaje por refuerzo y post-entrenamiento.",
+        "evidence_id": "e-f1d3ada50e1a-10100"
+      }
+    ]
+  },
+  "topic": {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "sources": [
+      "https://openai.com/index/openai-safety-cases-update"
+    ],
+    "date": "2026-12-22T12:00:00+00:00"
+  },
+  "category": "IA",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

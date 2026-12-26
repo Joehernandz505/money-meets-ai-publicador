@@ -1,0 +1,88 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "Decisiones del Consejo de Gobierno del Banco Central Europeo de diciembre de 2026",
+    "lead": "El Banco Central Europeo publicó en diciembre de 2026 un conjunto de decisiones sobre pagos digitales, marcos macroprudenciales y operaciones de mercado. Este artículo contextualiza las medidas anunciadas entonces por la institución.",
+    "person": "",
+    "facts": [],
+    "image_query": "European Central Bank building Frankfurt",
+    "sections": [
+      {
+        "heading": "El proyecto del euro digital y el sistema griego",
+        "paragraphs": [
+          "El 2 de diciembre de 2026, el Banco Central Europeo publicó un informe sobre el proyecto del euro digital, detallando los avances en las preparaciones técnicas y el trabajo previo para un piloto previsto para la segunda mitad de 2027. Este documento resume los pasos preparatorios sin constituir la puesta en marcha definitiva de la moneda digital.",
+          "Asimismo, el 27 de noviembre de 2026, el Consejo de Gobierno decidió aceptar el sistema revisado de evaluación de crédito interno del Banco de Grecia dentro del marco de crédito del Eurosistema a partir del 1 de enero de 2027. Los sistemas operados por los bancos centrales nacionales constituyen una fuente relevante de evaluaciones de crédito en la aplicación de las operaciones de política monetaria con garantía.",
+          "Estas decisiones reflejan la continua adaptación de las infraestructuras técnicas de supervisión y soporte monetario en la eurozona. La preparación del euro digital avanza mediante fases de diseño técnico que buscan minimizar costos de adaptación para los proveedores de servicios de pago y los comercios minoristas."
+        ]
+      },
+      {
+        "heading": "Modificaciones en el criterio de elegibilidad y normas de informes",
+        "paragraphs": [
+          "El 27 de noviembre de 2026, el Consejo de Gobierno decidió no seguir vinculando la elegibilidad de garantías con el cumplimiento de la Directiva sobre información corporativa en materia de sostenibilidad para activos comercializables emitidos o reclamaciones de crédito de deudores dentro del ámbito de dicha normativa.",
+          "Esta decisión revirtió un anuncio previo de julio de 2022 y siguió al aplazamiento comunicado en julio de 2025. El cambio estuvo motivado por la adopción del paquete de simplificación ómnibus para la presentación de informes de sostenibilidad, que redujo significativamente el número de empresas dentro del alcance normativo.",
+          "La institución indicó que revisaría su postura en caso de producirse modificaciones materiales en los marcos legislativos futuros. Esta medida aligera los requisitos operativos para los emisores de activos y deudores de créditos movilizados afectados por las revisiones reglamentarias."
+        ]
+      },
+      {
+        "heading": "Infraestructura de pagos y estándares para el euro digital",
+        "paragraphs": [
+          "El 1 de diciembre de 2026, el Consejo de Gobierno aprobó la adopción de estándares identificados como los más adecuados para los pagos digitales en línea con el euro digital, incluyendo la verificación de beneficiarios y códigos QR. También se aprobó un memorando de entendimiento con el Consejo Europeo de Pagos.",
+          "El objetivo principal de esta adopción consiste en minimizar los costos de adaptación para comerciantes, proveedores de servicios de pago y fabricantes de dispositivos mediante la priorización de normas abiertas y no propietarias. Este acuerdo complementa los convenios de participación previamente establecidos con otras cooperativas de tarjetas y grupos sectoriales.",
+          "Por otra parte, el 9 de diciembre de 2026 se aprobó el acuerdo marco para la adhesión de Euroclear Nordics AB a la plataforma TARGET2-Securities, facilitando su migración prevista para septiembre de 2030 tras una evaluación positiva de viabilidad realizada por la junta de infraestructura de mercado."
+        ]
+      },
+      {
+        "heading": "Reformas macroprudenciales y dictámenes consultivos",
+        "paragraphs": [
+          "El 16 de diciembre de 2026, tras una consulta con el Consejo de Supervisión, se aprobó un documento de posición sobre reformas al marco macroprudencial y una mayor coordinación de los requisitos de capital. La publicación presenta propuestas para operacionalizar las recomendaciones del grupo de tarea de alto nivel sobre simplificación.",
+          "Durante el mismo período, el Consejo de Gobierno adoptó varios dictámenes consultivos a petición de diversas autoridades nacionales. Entre ellos figuran opiniones relativas a la fiscalidad de instituciones financieras en Italia, redes de infraestructura de efectivo en Hungría, y evaluaciones de idoneidad y multas administrativas en Bélgica.",
+          "Otros dictámenes abordaron la circulación de valores en Luxemburgo y la designación de autoridades nacionales de resolución para empresas de seguros y reaseguros en Grecia. Estos dictámenes oficiales forman parte de los procedimientos consultivos habituales entre el Banco Central Europeo y los ministerios y bancos centrales nacionales."
+        ]
+      },
+      {
+        "heading": "Billetes, supervisión bancaria y normativas prudenciales",
+        "paragraphs": [
+          "El 14 de diciembre de 2026, el Consejo de Gobierno seleccionó la propuesta de diseño H, basada en el tema de ríos y aves, para la próxima serie de billetes en euros, tras un concurso europeo y consultas públicas. Este anuncio cerró una etapa participativa destinada a renovar la estética del efectivo físico en la zona euro.",
+          "En el ámbito de la supervisión bancaria, el 30 de noviembre de 2026 no se presentaron objeciones a la lista de instituciones menos significativas de gran impacto para 2027. Asimismo, el 3 de diciembre se adoptaron reglamentos y directrices para extender hasta finales de 2027 las disposiciones transitorias que permiten el uso de evaluaciones de crédito externas.",
+          "Finalmente, en diciembre de 2026 se notificó a la Autoridad Bancaria Europea la intención de cumplir con las directrices revisadas sobre procedimientos y metodologías comunes para el proceso de revisión y evaluación supervisora a partir del 1 de enero de 2027."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/depositos-plazo-y-dinero-disponible-los.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/christine-lagarde-y-las-perspectivas.html"
+    ],
+    "claims": [
+      {
+        "claim": "El 2 de diciembre de 2026 el BCE publicó un informe sobre el proyecto del euro digital con avances en las preparaciones técnicas.",
+        "evidence_id": "e-24c1c71a73c5-0"
+      },
+      {
+        "claim": "El 27 de noviembre de 2026 el Consejo de Gobierno decidió aceptar el sistema revisado de evaluación de crédito del Banco de Grecia a partir del 1 de enero de 2027.",
+        "evidence_id": "e-24c1c71a73c5-0"
+      },
+      {
+        "claim": "El 27 de noviembre de 2026 el Consejo de Gobierno decidió no seguir vinculando la elegibilidad de garantías con el cumplimiento de la CSRD para activos comercializables.",
+        "evidence_id": "e-24c1c71a73c5-937"
+      },
+      {
+        "claim": "El 1 de diciembre de 2026 el Consejo de Gobierno adoptó estándares para pagos digitales en línea del euro digital como verificación de beneficiarios y códigos QR.",
+        "evidence_id": "e-24c1c71a73c5-2810"
+      },
+      {
+        "claim": "El 14 de diciembre de 2026 el Consejo de Gobierno seleccionó la propuesta de diseño H basada en ríos y aves para la nueva serie de billetes en euros.",
+        "evidence_id": "e-24c1c71a73c5-6546"
+      }
+    ]
+  },
+  "topic": {
+    "title": " Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+    "sources": [
+      "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+    ],
+    "date": "2026-12-18T15:00:00+01:00"
+  },
+  "category": "Economía",
+  "status": "unvalidated",
+  "pipeline_version": "historical-source-aware-original-content-v3"
+}

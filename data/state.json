@@ -51,7 +51,8 @@
     "2026-12-22": 50,
     "2026-12-23": 44,
     "2026-12-24": 50,
-    "2026-12-25": 50
+    "2026-12-25": 50,
+    "2026-12-26": 25
   },
   "records": [
     {
@@ -2352,6 +2353,31 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-26T00:06:01.413091+00:00",
         "sha256": "fd9f1bb90056248d35562dbe9f9e138053246f71a93e5e835a139340b68c3c6a"
+      }
+    },
+    {
+      "id": "2698233488137192278",
+      "key": "6db05d4b5fb2499a530923c6",
+      "day": "2026-12-26",
+      "category": "Herramientas de IA",
+      "news_published_at": "2026-12-16T20:03:38+00:00",
+      "content_sha256": "6e9ccf0094994e372df38e7ab243cd0f70db7f809e325eb39b15c73680dbc516",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "retrieved_at": "2026-12-26T19:00:23.827639+00:00",
+          "sha256": "ab6c2f9ad9bbfb2c48bae6b4d06c4c858d0ee07a0164477da5973b3748353595"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Intel_Perceptual_Computing_Group_piloting_facial_recognition_app.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Intel_Perceptual_Computing_Group_piloting_facial_recognition_app.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "author": "Intel Free Press",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-26T19:01:00.122940+00:00",
+        "sha256": "41d20b95ae0b58204a9a31caa442489213fe7a2cf694d6d17c55fcddd143cf84"
       }
     }
   ]
