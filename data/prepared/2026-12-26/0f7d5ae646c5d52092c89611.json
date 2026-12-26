@@ -1,0 +1,210 @@
+{
+  "article": {
+    "blocked": "",
+    "title": "La mision Genesis del Departamento de Energia de EE. UU. y NVIDIA en su primer aniversario",
+    "lead": "El balance del primer año de la Misión Genesis del Departamento de Energía de Estados Unidos y NVIDIA muestra el inicio de cientos de proyectos científicos y tecnológicos impulsados por supercomputación e inteligencia artificial.",
+    "person": "",
+    "facts": [],
+    "image_query": "supercomputer server rack",
+    "sections": [
+      {
+        "heading": "Un esfuerzo acelerado en la ciencia y la ingenieria",
+        "paragraphs": [
+          "La Misión Genesis del Departamento de Energía de Estados Unidos pasó de una orden ejecutiva inicial a impulsar cientos de proyectos en áreas que van desde la energía de fusión hasta los materiales críticos. Darío Gil, subsecretario de ciencia en el departamento, e Ian Buck, vicepresidente de computación de alto rendimiento en NVIDIA, presentaron este balance en una charla en Washington, D.C.",
+          "El objetivo central de la iniciativa consiste en transformar la práctica de la ciencia y la ingeniería en el país mediante la superinteligencia y la infraestructura avanzada. Este impulso nacional para acelerar la investigación científica recibió miles de propuestas, generando la mayor respuesta en la historia de la institución federal.",
+          "Una analogía útil para comprender esta aceleración es el paso de diseñar una pieza mecánica usando papel y lápiz a utilizar una simulación tridimensional integrada. La infraestructura compartida busca reducir los tiempos necesarios para pasar de la hipótesis teórica a la comprobación práctica en laboratorio."
+        ]
+      },
+      {
+        "heading": "Compromisos de computacion y modelos abiertos",
+        "paragraphs": [
+          "Un consorcio compuesto por setenta socios, entre los que figura NVIDIA, comprometió recursos valorados en dos mil quinientos millones de dólares en capacidad de cálculo y acceso a modelos avanzados. La empresa tecnológica participa en una parte sustancial de los proyectos de la primera fase y en la totalidad de los desafíos principales de la segunda etapa.",
+          "El uso de modelos de inteligencia artificial abiertos ocupa un lugar central en la estrategia debido a que la investigación científica requiere colaboración y transparencia. Se calcula que una gran proporción de los tokens consumidos por los laboratorios nacionales provendrá de modelos abiertos alojados en entornos seguros para controlar los costos operativos.",
+          "Los laboratorios no desarrollan modelos frontera desde cero de manera aislada, sino que los personalizan empleando su propia experiencia sectorial y conjuntos de datos exclusivos. Una vez adaptado, un modelo general pasa a cumplir funciones especializadas para áreas concretas como la dinámica molecular."
+        ]
+      },
+      {
+        "heading": "Agentes autonomos y simulaciones de reactores de fusion",
+        "paragraphs": [
+          "Los agentes de inteligencia artificial permiten que los investigadores deleguen tareas complejas y coordinen de forma simultánea decenas de subtareas técnicas. Esta automatización transforma semanas de recopilación de datos y simulaciones de materiales en periodos de pocos días dentro de los laboratorios nacionales.",
+          "Entre los trabajos destacados figura el desarrollo de un gemelo digital completo del reactor de fusión SPARC, impulsado por instituciones como el Instituto Tecnológico de Massachusetts y diversas empresas tecnológicas. La herramienta digital pretende simular el comportamiento de todo el dispositivo antes de su encendido físico con el propósito de demostrar la ganancia de energía.",
+          "Esta compresión del tiempo resulta clave para proyectos complejos, donde el desarrollo tradicional suele requerir décadas de experimentación. El gemelo digital servirá para guiar los experimentos reales en cuanto el reactor comience a operar de forma efectiva."
+        ]
+      },
+      {
+        "heading": "Computacion cuantica y colaboracion gubernamental",
+        "paragraphs": [
+          "La iniciativa Quantum Genesis, lanzada durante el verano, incluye una competición orientada a construir el primer computador cuántico tolerante a fallos y relevante para la ciencia hacia el año 2028. Equipos de investigación de NVIDIA desarrollan modelos abiertos destinados a acelerar la corrección de errores y la detección de cúbits.",
+          "Durante el próximo año, diversas agencias de la administración federal estadounidense incorporarán sus propios presupuestos y comunidades científicas a la plataforma compartida. Esta integración multisectorial busca dotar a las herramientas tecnológicas de un propósito claro centrado en resolver problemas prácticos.",
+          "Los responsables del programa señalan que la capacidad técnica actual ya no genera dudas, por lo que la prioridad consiste en aplicar estas tecnologías de manera segura y orientada a las necesidades reales de las personas en su vida cotidiana."
+        ]
+      },
+      {
+        "heading": "Infraestructura fisica y contexto historico",
+        "paragraphs": [
+          "El anuncio original de estos avances se produjo durante el año 2026 en el contexto de las sesiones técnicas celebradas en Washington, D.C. Las declaraciones y cifras presentadas corresponden a ese balance temporal específico y reflejan el estado de la colaboración público-privada en ese momento preciso.",
+          "Para valorar la magnitud de estos proyectos sin asumir vigencias automáticas, conviene distinguir entre los prototipos de investigación anunciados y los servicios comerciales generalizados. La integración de librerías especializadas para la investigación en física de plasmas ilustra cómo el soporte de hardware avanzado respalda los avances teóricos.",
+          "El seguimiento de estos hitos científicos requiere observar los resultados publicados en revistas especializadas y los informes oficiales de las agencias participantes, manteniendo una distinción clara entre los objetivos planteados y los logros experimentales ya verificados."
+        ]
+      }
+    ],
+    "related_urls": [
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
+    ],
+    "claims": [
+      {
+        "claim": "La mision Genesis del Departamento de Energia de EE. UU. paso de una orden ejecutiva a cientos de proyectos en su primer ano.",
+        "evidence_id": "e-75afb9ebb44b-0",
+        "source_url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+        "quote": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis Mission’s first year Wednesday at GTC Washington, D.C., in a fireside chat titled “How Emerging Technologies Are Driving Scientific Breakthroughs.” “The central thesis of Genesis is that this [computing] revolution is going to transform the practice of science and engineering in America,” Gil said. Read All NVIDIA GTC Washington, D.C., News The DOE-led national push to speed up American science with super intelligence has kicked off hundreds of projects drawn from more than 5,000 proposals. Gil called it the biggest response in the department’s history. ",
+        "source_start": 0,
+        "source_end": 903
+      },
+      {
+        "claim": "Un consorcio de 70 socios comprometio 2.500 millones de dolares en computacion y otros recursos.",
+        "evidence_id": "e-75afb9ebb44b-903",
+        "source_url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+        "quote": "A consortium of 70 partners, including NVIDIA, has committed $2.5 billion in compute, model access and other resources. NVIDIA is involved in more than 170 of the phase one projects and all 14 phase two grand challenges, Buck said. That builds on the $1 billion in compute, people and expertise NVIDIA committed to the mission in July, to be delivered over five years. Open models are central to the effort, Gil said, because “science is an open endeavor. It’s a collaborative endeavor.” He estimated that roughly 75% of the tokens consumed by the national labs 40,000 scientists and engineers will need to come from open models in hosted environments to keep costs in check. ",
+        "source_start": 903,
+        "source_end": 1579
+      },
+      {
+        "claim": "Un proyecto de la segunda fase con el MIT y otras entidades busca construir un gemelo digital del reactor de fusion SPARC.",
+        "evidence_id": "e-75afb9ebb44b-1579",
+        "source_url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+        "quote": "The labs won’t build frontier models on their own, he added, but will customize them with domain expertise and “datasets that no one else has in the world.” Buck said a tuned open model “can go from being a general-purpose frontier model to being a domain-specific, purpose-built model,” pointing to early results in fusion and molecular dynamics. AI agents extend that further, he added, with every scientist now able to call on “50 or 100 subagents to help them do their work.” Gil described the goal as “an internet of science,” where agents orchestrate experiments across supercomputers, telescopes, microscopes and manufacturing systems. Buck pointed to an early agent project with Argonne National Laboratory that turns weeks of materials simulations, data collection and reporting into days. A phase two project with Commonwealth Fusion Systems, MIT, NVIDIA and others is building a full digital twin of the SPARC fusion reactor, which aims to demonstrate energy gain by 2028. ",
+        "source_start": 1579,
+        "source_end": 2563
+      }
+    ]
+  },
+  "category": "Tecnología",
+  "key": "0f7d5ae646c5d52092c89611",
+  "sources": [
+    {
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "title": "'What Matters Is Doing It': US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year | NVIDIA Blog",
+      "text": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis Mission’s first year Wednesday at GTC Washington, D.C., in a fireside chat titled “How Emerging Technologies Are Driving Scientific Breakthroughs.” “The central thesis of Genesis is that this [computing] revolution is going to transform the practice of science and engineering in America,” Gil said. Read All NVIDIA GTC Washington, D.C., News The DOE-led national push to speed up American science with super intelligence has kicked off hundreds of projects drawn from more than 5,000 proposals. Gil called it the biggest response in the department’s history. A consortium of 70 partners, including NVIDIA, has committed $2.5 billion in compute, model access and other resources. NVIDIA is involved in more than 170 of the phase one projects and all 14 phase two grand challenges, Buck said. That builds on the $1 billion in compute, people and expertise NVIDIA committed to the mission in July, to be delivered over five years. Open models are central to the effort, Gil said, because “science is an open endeavor. It’s a collaborative endeavor.” He estimated that roughly 75% of the tokens consumed by the national labs 40,000 scientists and engineers will need to come from open models in hosted environments to keep costs in check. The labs won’t build frontier models on their own, he added, but will customize them with domain expertise and “datasets that no one else has in the world.” Buck said a tuned open model “can go from being a general-purpose frontier model to being a domain-specific, purpose-built model,” pointing to early results in fusion and molecular dynamics. AI agents extend that further, he added, with every scientist now able to call on “50 or 100 subagents to help them do their work.” Gil described the goal as “an internet of science,” where agents orchestrate experiments across supercomputers, telescopes, microscopes and manufacturing systems. Buck pointed to an early agent project with Argonne National Laboratory that turns weeks of materials simulations, data collection and reporting into days. A phase two project with Commonwealth Fusion Systems, MIT, NVIDIA and others is building a full digital twin of the SPARC fusion reactor, which aims to demonstrate energy gain by 2028. The idea, Buck said, is to “simulate the entire fusion reactor in the computer before it even turns on.” The only time fusion has produced energy gain was at Lawrence Livermore National Laboratory, Gil said, and it took almost 20 years from the start of that effort to get there. The SPARC digital twin will guide experiments once the reactor switches on, with the goal of demonstrating gain “in a matter of weeks or months.” “That’s compression,” Gil said. “That is acceleration.” There are “very few things we could do that are more impactful than making fusion a reality,” Gil said. The mission’s Quantum Genesis effort, launched this summer, includes a competition to build the first scientifically relevant, fault-tolerant quantum computer by 2028, Gil said. Buck said NVIDIA researchers are building open models to speed quantum error correction and qubit detection. Next year, agencies across the federal government, now 15 in all, will bring their own funding and research communities onto the mission’s shared platform, Gil said. Gil said the technology’s capability is no longer in question. What the moment calls for, he said, is to give it “purpose” and make it “safe,” with purpose meaning “solving problems that really matter to people.” “It’s not enough to talk about it on stage,” Gil said. “What matters is doing it.” The conversation came a day after Buck’s GTC Washington, D.C., spotlight session , where he highlighted NVIDIA’s work on the Genesis Mission, including the new NVIDIA cuPlasma library for fusion research. Read All NVIDIA GTC Washington, D.C., News The Best of GTC Berlin Deep dive on tech advances. Watch On Demand Recent News Robotics Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents December 17, 2026 AI What Should Companies Invest in When AI Models Keep Getting Better? December 14, 2026 AI Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA December 8, 2026 AI Infrastructure American Manufacturing Needs You, NVIDIA’s Suppliers Say December 7, 2026 View All Recent News Categories: Research Supercomputing Tags: Agentic AI Events GTC 2026 Open Source Quantum Computing Supercomputing Related News AI Infrastructure NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’ Dec 3, 2026 AI Infrastructure NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline Dec 3, 2026 AI Infrastructure NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines Dec 1, 2026 AI NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents Dec 1, 2026",
+      "published_at": "2026-12-02T21:58:18+00:00",
+      "retrieved_at": "2026-12-26T23:48:33.178128+00:00",
+      "sha256": "41180c8dcf911813d26120078bbc8e412bf2b3c0af5bfb0a21cda370cc356b43"
+    }
+  ],
+  "image": {
+    "topic": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Vlsci_pan_e_small-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vlsci_pan_e_small-2.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Vlsci",
+    "changes": "Versión publicada en Commons; sin retoques adicionales del publicador.",
+    "alt": "Panorámica de una sala de servidores con varios bastidores de computación y almacenamiento de datos, representando infraestructura tecnológica avanzada.",
+    "reviewed_clean": true,
+    "commercial_reuse": true,
+    "reviewed_by": "Gemini: revisión automática, no humana",
+    "reviewed_at": "2026-12-26T23:49:07.497151+00:00",
+    "authentic_portrait": false,
+    "metadata": {
+      "DateTime": {
+        "value": "2011-08-17 05:00:06",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Vlsci pan e small-2",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "University of Melbourne|Server rooms|IBM supercomputers|Self-published work",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "VLSCI machine room",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2011-08-17",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Vlsci&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Vlsci (page does not exist)\">Vlsci</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 3.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    },
+    "sha256": "87deb9f16fa74e11385a2a6426aab03baa6040c9d482ae9d92d479e0c75da7e2"
+  },
+  "review": {
+    "approved": true,
+    "coverage_complete": true,
+    "title_in_spanish": true,
+    "issues": [],
+    "claim_checks": [
+      {
+        "claim_index": 0,
+        "supported": true
+      },
+      {
+        "claim_index": 1,
+        "supported": true
+      },
+      {
+        "claim_index": 2,
+        "supported": true
+      }
+    ]
+  },
+  "content": "<p style=\"font-size: 20px; line-height: 1.6;\"><strong>Contexto histórico:</strong> la fuente original se publicó el 2 de diciembre de 2026. Este artículo no es una noticia reciente; la disponibilidad, las condiciones y las características pueden haber cambiado.<br>El balance del primer año de la Misión Genesis del Departamento de Energía de Estados Unidos y NVIDIA muestra el inicio de cientos de proyectos científicos y tecnológicos impulsados por supercomputación e inteligencia artificial.</p><figure style=\"margin: 30px 0px;\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/5/5c/Vlsci_pan_e_small-2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled\" alt=\"Panorámica de una sala de servidores con varios bastidores de computación y almacenamiento de datos, representando infraestructura tecnológica avanzada.\" style=\"display:block;width:100%;height:auto;border-radius:14px\" loading=\"eager\" fetchpriority=\"high\"><figcaption style=\"font-size:13px;line-height:1.5;color:#535d55;margin-top:10px\">Vlsci, vía <a href=\"https://commons.wikimedia.org/wiki/File:Vlsci_pan_e_small-2.jpg\">fuente de la imagen</a>. <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>. Versión publicada en Commons; sin retoques adicionales del publicador. Fotografía de archivo utilizada como ilustración; no documenta el anuncio descrito.</figcaption></figure><h2>Un esfuerzo acelerado en la ciencia y la ingenieria</h2><p>La Misión Genesis del Departamento de Energía de Estados Unidos pasó de una orden ejecutiva inicial a impulsar cientos de proyectos en áreas que van desde la energía de fusión hasta los materiales críticos. Darío Gil, subsecretario de ciencia en el departamento, e Ian Buck, vicepresidente de computación de alto rendimiento en NVIDIA, presentaron este balance en una charla en Washington, D.C.</p><p>El objetivo central de la iniciativa consiste en transformar la práctica de la ciencia y la ingeniería en el país mediante la superinteligencia y la infraestructura avanzada. Este impulso nacional para acelerar la investigación científica recibió miles de propuestas, generando la mayor respuesta en la historia de la institución federal.</p><p>Una analogía útil para comprender esta aceleración es el paso de diseñar una pieza mecánica usando papel y lápiz a utilizar una simulación tridimensional integrada. La infraestructura compartida busca reducir los tiempos necesarios para pasar de la hipótesis teórica a la comprobación práctica en laboratorio.</p><h2>Compromisos de computacion y modelos abiertos</h2><p>Un consorcio compuesto por setenta socios, entre los que figura NVIDIA, comprometió recursos valorados en dos mil quinientos millones de dólares en capacidad de cálculo y acceso a modelos avanzados. La empresa tecnológica participa en una parte sustancial de los proyectos de la primera fase y en la totalidad de los desafíos principales de la segunda etapa.</p><p>El uso de modelos de inteligencia artificial abiertos ocupa un lugar central en la estrategia debido a que la investigación científica requiere colaboración y transparencia. Se calcula que una gran proporción de los tokens consumidos por los laboratorios nacionales provendrá de modelos abiertos alojados en entornos seguros para controlar los costos operativos.</p><p>Los laboratorios no desarrollan modelos frontera desde cero de manera aislada, sino que los personalizan empleando su propia experiencia sectorial y conjuntos de datos exclusivos. Una vez adaptado, un modelo general pasa a cumplir funciones especializadas para áreas concretas como la dinámica molecular.</p><h2>Agentes autonomos y simulaciones de reactores de fusion</h2><p>Los agentes de inteligencia artificial permiten que los investigadores deleguen tareas complejas y coordinen de forma simultánea decenas de subtareas técnicas. Esta automatización transforma semanas de recopilación de datos y simulaciones de materiales en periodos de pocos días dentro de los laboratorios nacionales.</p><p>Entre los trabajos destacados figura el desarrollo de un gemelo digital completo del reactor de fusión SPARC, impulsado por instituciones como el Instituto Tecnológico de Massachusetts y diversas empresas tecnológicas. La herramienta digital pretende simular el comportamiento de todo el dispositivo antes de su encendido físico con el propósito de demostrar la ganancia de energía.</p><p>Esta compresión del tiempo resulta clave para proyectos complejos, donde el desarrollo tradicional suele requerir décadas de experimentación. El gemelo digital servirá para guiar los experimentos reales en cuanto el reactor comience a operar de forma efectiva.</p><h2>Computacion cuantica y colaboracion gubernamental</h2><p>La iniciativa Quantum Genesis, lanzada durante el verano, incluye una competición orientada a construir el primer computador cuántico tolerante a fallos y relevante para la ciencia hacia el año 2028. Equipos de investigación de NVIDIA desarrollan modelos abiertos destinados a acelerar la corrección de errores y la detección de cúbits.</p><p>Durante el próximo año, diversas agencias de la administración federal estadounidense incorporarán sus propios presupuestos y comunidades científicas a la plataforma compartida. Esta integración multisectorial busca dotar a las herramientas tecnológicas de un propósito claro centrado en resolver problemas prácticos.</p><p>Los responsables del programa señalan que la capacidad técnica actual ya no genera dudas, por lo que la prioridad consiste en aplicar estas tecnologías de manera segura y orientada a las necesidades reales de las personas en su vida cotidiana.</p><h2>Infraestructura fisica y contexto historico</h2><p>El anuncio original de estos avances se produjo durante el año 2026 en el contexto de las sesiones técnicas celebradas en Washington, D.C. Las declaraciones y cifras presentadas corresponden a ese balance temporal específico y reflejan el estado de la colaboración público-privada en ese momento preciso.</p><p>Para valorar la magnitud de estos proyectos sin asumir vigencias automáticas, conviene distinguir entre los prototipos de investigación anunciados y los servicios comerciales generalizados. La integración de librerías especializadas para la investigación en física de plasmas ilustra cómo el soporte de hardware avanzado respalda los avances teóricos.</p><p>El seguimiento de estos hitos científicos requiere observar los resultados publicados en revistas especializadas y los informes oficiales de las agencias participantes, manteniendo una distinción clara entre los objetivos planteados y los logros experimentales ya verificados.</p><div style=\"color: #535d55; font-size: 14px; margin-top: 30px;\"><strong>Fuentes:</strong> <a href=\"https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/\">&#x27;What Matters Is Doing It&#x27;: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year | NVIDIA Blog</a>. Ejemplos y análisis: elaboración editorial. Apoyo sustancial de IA en la redacción y comprobación automática; no es una revisión humana independiente. Revisado el 2026-12-26.</div><div style=\"border-radius: 12px; border: 1px solid rgb(220, 225, 216); margin: 36px 0px; padding: 22px;\"><h2 style=\"margin-top: 0px;\">Para seguir entendiendo</h2><ul><li><a href=\"https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html\">Los centros de datos podrían consumir 950 TWh en 2030: la IA también necesita enchufes</a></li><li><a href=\"https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html\">Herramientas de código abierto de NVIDIA impulsan el desarrollo de redes 6G</a></li></ul></div>",
+  "news_published_at": "2026-12-02T21:58:18+00:00",
+  "pipeline_version": "historical-source-aware-original-content-v3",
+  "policy_sha256": "8702df2c84ab1067d808bbb02c9f05b8053962c025d9e763cbdd85d3eef8d208",
+  "validation_sha256": "20cdce1df5f53d83e6daaead3635070268c712782f9a08740ed67c7e1a85dfb4"
+}

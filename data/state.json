@@ -52,7 +52,7 @@
     "2026-12-23": 44,
     "2026-12-24": 50,
     "2026-12-25": 50,
-    "2026-12-26": 25
+    "2026-12-26": 50
   },
   "records": [
     {
@@ -2378,6 +2378,31 @@
         "reviewed_by": "Gemini: revisión automática, no humana",
         "reviewed_at": "2026-12-26T19:01:00.122940+00:00",
         "sha256": "41d20b95ae0b58204a9a31caa442489213fe7a2cf694d6d17c55fcddd143cf84"
+      }
+    },
+    {
+      "id": "4498747483805012624",
+      "key": "0f7d5ae646c5d52092c89611",
+      "day": "2026-12-26",
+      "category": "Tecnología",
+      "news_published_at": "2026-12-02T21:58:18+00:00",
+      "content_sha256": "6b55f1f9c0c3c7fcd8d502297894fd9be35ad571842cfe8b4e3741c276be8890",
+      "sources": [
+        {
+          "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+          "retrieved_at": "2026-12-26T23:48:33.178128+00:00",
+          "sha256": "41180c8dcf911813d26120078bbc8e412bf2b3c0af5bfb0a21cda370cc356b43"
+        }
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Vlsci_pan_e_small-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vlsci_pan_e_small-2.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "author": "Vlsci",
+        "reviewed_by": "Gemini: revisión automática, no humana",
+        "reviewed_at": "2026-12-26T23:49:07.497151+00:00",
+        "sha256": "87deb9f16fa74e11385a2a6426aab03baa6040c9d482ae9d92d479e0c75da7e2"
       }
     }
   ]

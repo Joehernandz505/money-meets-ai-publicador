@@ -1,73 +1,78 @@
 {
   "article": {
     "blocked": "",
-    "title": "Jensen Huang aborda la seguridad en agentes de inteligencia artificial en GTC Washington",
-    "lead": "Durante su intervención del 2 de diciembre de 2026 en el evento GTC en Washington, D.C., el consejero delegado de NVIDIA, Jensen Huang, participó en un panel sobre la seguridad de los agentes inteligentes. El directivo expuso que la capacidad operativa y la protección no deben considerarse opuestas, sino elementos complementarios para desplegar sistemas avanzados en entornos reales.",
+    "title": "La mision Genesis del Departamento de Energia de EE. UU. y NVIDIA en su primer aniversario",
+    "lead": "El balance del primer año de la Misión Genesis del Departamento de Energía de Estados Unidos y NVIDIA muestra el inicio de cientos de proyectos científicos y tecnológicos impulsados por supercomputación e inteligencia artificial.",
     "person": "",
     "facts": [],
-    "image_query": "server rack AI data center",
+    "image_query": "supercomputer server rack",
     "sections": [
       {
-        "heading": "Contexto y fecha original del anuncio tecnológico",
+        "heading": "Un esfuerzo acelerado en la ciencia y la ingenieria",
         "paragraphs": [
-          "El 2 de diciembre de 2026, el consejero delegado de NVIDIA, Jensen Huang, intervino en la conferencia GTC celebrada en Washington, D.C. Durante el encuentro, el directivo formó parte de un panel centrado en el avance de la seguridad y la protección en la era de los sistemas autónomos, un asunto que reúne a portavoces de diversos sectores industriales y gubernamentales.",
-          "Este artículo de contexto examina lo ocurrido en aquella fecha concreta. No debe interpretarse como una novedad comercial actual ni como una confirmación de que los precios, especificaciones o disponibilidad de los productos mencionados sigan vigentes tal como se presentaron entonces en el evento estadounidense."
+          "La Misión Genesis del Departamento de Energía de Estados Unidos pasó de una orden ejecutiva inicial a impulsar cientos de proyectos en áreas que van desde la energía de fusión hasta los materiales críticos. Darío Gil, subsecretario de ciencia en el departamento, e Ian Buck, vicepresidente de computación de alto rendimiento en NVIDIA, presentaron este balance en una charla en Washington, D.C.",
+          "El objetivo central de la iniciativa consiste en transformar la práctica de la ciencia y la ingeniería en el país mediante la superinteligencia y la infraestructura avanzada. Este impulso nacional para acelerar la investigación científica recibió miles de propuestas, generando la mayor respuesta en la historia de la institución federal.",
+          "Una analogía útil para comprender esta aceleración es el paso de diseñar una pieza mecánica usando papel y lápiz a utilizar una simulación tridimensional integrada. La infraestructura compartida busca reducir los tiempos necesarios para pasar de la hipótesis teórica a la comprobación práctica en laboratorio."
         ]
       },
       {
-        "heading": "Infraestructura espacial y sistemas para agentes inteligentes",
+        "heading": "Compromisos de computacion y modelos abiertos",
         "paragraphs": [
-          "En su intervención, Huang repasó varias novedades presentadas por la compañía durante la semana del evento. Entre los proyectos citados figuran la supercomputación Kyber Galaxy orientada a entornos espaciales, así como la infraestructura en contenedores DSX POD concebida para gestionar cargas de trabajo especializadas en entornos corporativos.",
-          "Para el funcionamiento de agentes de inteligencia artificial, el responsable de NVIDIA indicó que resulta indispensable contar con un perímetro protector de permisos mínimos y supervisión constante. Según la exposición, los sistemas deben someterse a pruebas rigurosas en entornos de gemelos digitales antes de operar de manera autónoma."
+          "Un consorcio compuesto por setenta socios, entre los que figura NVIDIA, comprometió recursos valorados en dos mil quinientos millones de dólares en capacidad de cálculo y acceso a modelos avanzados. La empresa tecnológica participa en una parte sustancial de los proyectos de la primera fase y en la totalidad de los desafíos principales de la segunda etapa.",
+          "El uso de modelos de inteligencia artificial abiertos ocupa un lugar central en la estrategia debido a que la investigación científica requiere colaboración y transparencia. Se calcula que una gran proporción de los tokens consumidos por los laboratorios nacionales provendrá de modelos abiertos alojados en entornos seguros para controlar los costos operativos.",
+          "Los laboratorios no desarrollan modelos frontera desde cero de manera aislada, sino que los personalizan empleando su propia experiencia sectorial y conjuntos de datos exclusivos. Una vez adaptado, un modelo general pasa a cumplir funciones especializadas para áreas concretas como la dinámica molecular."
         ]
       },
       {
-        "heading": "Modelos abiertos y gemelos digitales en la industria",
+        "heading": "Agentes autonomos y simulaciones de reactores de fusion",
         "paragraphs": [
-          "El uso de equipos de prueba adversarios operando dentro de simulaciones virtuales permite anticipar fallos antes de que los programas interactúen con el mundo físico. Desde la perspectiva de la firma organizadora, la capacidad técnica y los mecanismos de salvaguarda se retroalimentan mutuamente para garantizar un despliegue confiable.",
-          "Asimismo, el directivo defendió los modelos abiertos como un elemento democratizador en el desarrollo tecnológico. En su opinión, disponer de arquitecturas accesibles favorece la transparencia y permite que distintos actores colaboren en la mejora de los estándares de seguridad aplicados a la inteligencia artificial."
+          "Los agentes de inteligencia artificial permiten que los investigadores deleguen tareas complejas y coordinen de forma simultánea decenas de subtareas técnicas. Esta automatización transforma semanas de recopilación de datos y simulaciones de materiales en periodos de pocos días dentro de los laboratorios nacionales.",
+          "Entre los trabajos destacados figura el desarrollo de un gemelo digital completo del reactor de fusión SPARC, impulsado por instituciones como el Instituto Tecnológico de Massachusetts y diversas empresas tecnológicas. La herramienta digital pretende simular el comportamiento de todo el dispositivo antes de su encendido físico con el propósito de demostrar la ganancia de energía.",
+          "Esta compresión del tiempo resulta clave para proyectos complejos, donde el desarrollo tradicional suele requerir décadas de experimentación. El gemelo digital servirá para guiar los experimentos reales en cuanto el reactor comience a operar de forma efectiva."
         ]
       },
       {
-        "heading": "Robótica avanzada y la perspectiva industrial a largo plazo",
+        "heading": "Computacion cuantica y colaboracion gubernamental",
         "paragraphs": [
-          "Más allá del software de oficina, la estrategia expuesta vincula la inteligencia artificial física y la robótica con la renovación de los procesos productivos. La visión presentada apunta a construir capacidades industriales orientadas al futuro, evitando replicar esquemas tradicionales y apostando por una mayor automatización local.",
-          "En el horizonte de largo plazo, las intervenciones en el evento también sugirieron la posibilidad de trasladar centros de procesamiento y plantas de ensamblaje fuera de la Tierra. Aunque se trata de una perspectiva lejana, el planteamiento ilustra la ambición de ampliar la huella tecnológica hacia nuevos escenarios orbitales."
+          "La iniciativa Quantum Genesis, lanzada durante el verano, incluye una competición orientada a construir el primer computador cuántico tolerante a fallos y relevante para la ciencia hacia el año 2028. Equipos de investigación de NVIDIA desarrollan modelos abiertos destinados a acelerar la corrección de errores y la detección de cúbits.",
+          "Durante el próximo año, diversas agencias de la administración federal estadounidense incorporarán sus propios presupuestos y comunidades científicas a la plataforma compartida. Esta integración multisectorial busca dotar a las herramientas tecnológicas de un propósito claro centrado en resolver problemas prácticos.",
+          "Los responsables del programa señalan que la capacidad técnica actual ya no genera dudas, por lo que la prioridad consiste en aplicar estas tecnologías de manera segura y orientada a las necesidades reales de las personas en su vida cotidiana."
         ]
       },
       {
-        "heading": "Valoración editorial sobre la seguridad en sistemas autónomos",
+        "heading": "Infraestructura fisica y contexto historico",
         "paragraphs": [
-          "Una comparación editorial ayuda a comprender la complejidad de estos sistemas: confiar la operación de un programa autónomo sin un entorno de pruebas equivale a poner en marcha una maquinaria compleja sin revisar sus frenos. La simulación previa ofrece un margen de error controlado, aunque no elimina por completo los riesgos imprevistos en la ejecución real.",
-          "Para las organizaciones que evalúan estas tecnologías, la principal lección radica en separar la promesa comercial de los requisitos de infraestructura. Contar con un marco de permisos estrictos y supervisión continua es una exigencia técnica ineludible para cualquier empresa que pretenda integrar agentes automatizados en sus operaciones cotidianas."
+          "El anuncio original de estos avances se produjo durante el año 2026 en el contexto de las sesiones técnicas celebradas en Washington, D.C. Las declaraciones y cifras presentadas corresponden a ese balance temporal específico y reflejan el estado de la colaboración público-privada en ese momento preciso.",
+          "Para valorar la magnitud de estos proyectos sin asumir vigencias automáticas, conviene distinguir entre los prototipos de investigación anunciados y los servicios comerciales generalizados. La integración de librerías especializadas para la investigación en física de plasmas ilustra cómo el soporte de hardware avanzado respalda los avances teóricos.",
+          "El seguimiento de estos hitos científicos requiere observar los resultados publicados en revistas especializadas y los informes oficiales de las agencias participantes, manteniendo una distinción clara entre los objetivos planteados y los logros experimentales ya verificados."
         ]
       }
     ],
     "related_urls": [
-      "https://moneymeets-ai.blogspot.com/2026/10/la-busqueda-con-ia-avanza-hacia-los.html",
-      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html"
+      "https://moneymeets-ai.blogspot.com/2026/10/los-centros-de-datos-podrian-consumir.html",
+      "https://moneymeets-ai.blogspot.com/2026/11/herramientas-de-codigo-abierto-de.html"
     ],
     "claims": [
       {
-        "claim": "Jensen Huang participó en un panel sobre seguridad en la conferencia GTC celebrada en Washington, D.C.",
-        "evidence_id": "e-eeaa3b5bd9bb-0"
+        "claim": "La mision Genesis del Departamento de Energia de EE. UU. paso de una orden ejecutiva a cientos de proyectos en su primer ano.",
+        "evidence_id": "e-75afb9ebb44b-0"
       },
       {
-        "claim": "Jensen Huang defendió los modelos abiertos como una base importante para garantizar la seguridad tecnológica.",
-        "evidence_id": "e-eeaa3b5bd9bb-987"
+        "claim": "Un consorcio de 70 socios comprometio 2.500 millones de dolares en computacion y otros recursos.",
+        "evidence_id": "e-75afb9ebb44b-903"
       },
       {
-        "claim": "La plataforma orbital Kyber Galaxy fue desarrollada en colaboración con SpaceX.",
-        "evidence_id": "e-eeaa3b5bd9bb-1746"
+        "claim": "Un proyecto de la segunda fase con el MIT y otras entidades busca construir un gemelo digital del reactor de fusion SPARC.",
+        "evidence_id": "e-75afb9ebb44b-1579"
       }
     ]
   },
   "topic": {
-    "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+    "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
     "sources": [
-      "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/"
+      "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
     ],
-    "date": "2026-12-02T19:50:00+00:00"
+    "date": "2026-12-02T21:58:18+00:00"
   },
   "category": "Tecnología",
   "status": "unvalidated",
